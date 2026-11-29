@@ -1,0 +1,21 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T09:26:59.898861Z,ai.segmentflow/mcp,Segmentflow,1.0.0,,streamable-http,"Email marketing for Shopify and WooCommerce: find customers, draft and edit campaigns."
+2026-11-29T09:34:08.073169Z,app.web.carrier-risk-agent/carrier-risk-check,US Freight Carrier Risk Check,1.0.0,,streamable-http,Risk-check US trucking carriers by USDOT/MC from daily FMCSA data. $0.50 USDC per check via x402.
+2026-11-29T09:35:00.461736Z,ai.algofinix.api/quant-mcp,"Algofinix Quant Desk — Blind Swarm, Trade Audit & Portfolio VaR",1.0.0,,streamable-http,"Blind Swarm stock debates, 7-engine FIFO trade/tilt audits & 95% VaR crash hedge stress-testing."
+2026-11-29T09:36:40.241399Z,com.usefreebox/freebox,"Freebox — $0 Local Electronics, Audio & Power Tool Flip Radar",1.1.0,,streamable-http,"24/7 AI radar for $0 local electronics, vintage audio, power tools & appliances + eBay comps."
+2026-11-29T09:42:48.345154Z,je.qd.apistead/marketplace,APIStead,0.9.0,https://github.com/spnkrn/x402-apistead,streamable-http,"Discover, inspect and pay for first-party x402 APIs for AI agents."
+2026-11-29T09:44:49.546378Z,com.sakinafoods/mcp,Sakina Foods,1.0.0,,streamable-http,"Facts, FAQ answers and guides from Sakina Foods, makers of Sakina Talbina. Read-only."
+2026-11-29T09:44:50.36082Z,com.sakinafoods/guides-mcp,Sakina talbina guides,1.0.0,,streamable-http,"Sakina Foods' guides on talbina: what it is, how to make it, suhoor ideas. Read-only."
+2026-11-29T09:47:50.937708Z,com.runime/runime,runime,1.0.0,,streamable-http,"Make whole animated films from a script or an idea: screenplay, cast, sets, shots, voices, MP4."
+2026-11-29T09:58:27.874581Z,ai.lumimusic/mcp,LumiMusic,1.0.0,https://github.com/lumimusic-ai/lumimusic-mcp,streamable-http,"Generate songs, remix, split stems, analyze audio, and master tracks via LumiMusic AI Music Studio."
+2026-11-29T09:59:12.174525Z,io.osinttools/osint-tools,OSINTtools.io,2.3.0,,streamable-http,"Find OSINT tools by the lead you hold, with pricing, footprint and maintenance. Free, read-only."
+2026-11-29T10:02:34.151432Z,app.cookiesforai/mcp,CookiesForAI,1.1.0,https://github.com/cookiesforai/mcp,streamable-http,"Checked facts about agent skills, MCP servers, AI coding tools and apps, with sources and dates."
+2026-11-29T10:03:12.737844Z,com.advancedtcg/catalog,AdvancedTCG Pokémon card catalog,1.0.0,,streamable-http,"Find Pokémon TCG cards, sets in 13 languages and AdvancedTCG price guides. Read-only."
+2026-11-29T10:05:52.008575Z,app.pixelwright/pixelwright,Pixelwright,1.0.0,,streamable-http,"A pixel-art studio your AI draws in, live: sprites, characters, tilesets, game exports."
+2026-11-29T10:08:48.349089Z,io.github.piotr-agier/google-drive-mcp,Google Drive MCP,2.14.0,https://github.com/piotr-agier/google-drive-mcp,,"Secure access to Google Drive, Docs, Sheets, Slides, and Calendar through MCP."
+2026-11-29T10:12:08.847013Z,com.xomily/xomily,Xomily,1.0.0,,streamable-http,"Create AI images, videos and Wow effects from a prompt or your own photos, paid with Xomily tokens."
+2026-11-29T10:13:30.894529Z,works.tensegrity/foundations,Foundations,1.2.0,https://github.com/Tensegrity-Systems/foundations-mcp,streamable-http,"Foundations MCP: Elements, Personas, and admin Spells corpus tools for agents (OAuth)."
+2026-11-29T10:15:55.718469Z,io.github.shantanu-deshmukh/chunktuner,chunktuner,0.3.0,https://github.com/shantanu-deshmukh/chunktuner,,Benchmark chunking strategies on your corpus and recommend the best RAG chunking config.
+2026-11-29T10:18:06.279828Z,com.bigviewcloud/low-code-designer,Low-Code Designer,0.4.0,,streamable-http,"Build and edit BigView dashboards, preview layouts, and analyze authorized datasets."
+2026-11-29T10:18:22.119183Z,io.github.velaagentworks-bot/agent-readiness-docs-mcp,Agent Readiness Docs MCP,1.0.0,https://github.com/velaagentworks-bot/agent-readiness,,Three-tool stdlib MCP server template for saved docs and FAQ; no network calls at request time.
+2026-11-29T10:19:58.062108Z,io.github.GetTranscript/gettranscript-mcp,GetTranscript,0.1.1,https://github.com/GetTranscript/gettranscript-mcp,,"YouTube transcripts for one video or up to 100 at once, via the GetTranscript API."

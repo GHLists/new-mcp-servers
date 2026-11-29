@@ -9,45 +9,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 09:21 UTC
+## Latest list — 2026-11-29 10:20 UTC
 
-New MCP servers published between 2026-11-29 08:21 UTC and 2026-11-29 09:21 UTC.
+New MCP servers published between 2026-11-29 09:21 UTC and 2026-11-29 10:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-11-29T09-21-35-950538Z.csv)
+[Full CSV](data/new-mcp-servers-2026-11-29T10-20-50-483962Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-11-29 08:22:56 | [io.github.tobiasfong/anime-production](https://github.com/tobiasfong/webcomic-toolkit) | Anime Production | 3.6.0 | Animates finished artwork into a video cut to music with local LTX video on you… |
-| 2026-11-29 08:22:57 | [io.github.tobiasfong/webcomic-background](https://github.com/tobiasfong/webcomic-toolkit) | Webcomic Background | 3.1.0 | Comic-panel backgrounds with a consistent world bible, rendered by FLUX 3 Klein… |
-| 2026-11-29 08:22:57 | [io.github.tobiasfong/music-generation](https://github.com/tobiasfong/webcomic-toolkit) | Music Generation | 0.4.0 | Generates songs and background music locally with ACE-Step, plus a beat grid fo… |
-| 2026-11-29 08:24:04 | [fi.intents/mcp](https://github.com/intents-fi/mcp) | Intents | 0.1.1 | Crypto payments and cross-chain routing for AI agents: docs, quotes, swaps and… |
-| 2026-11-29 08:24:34 | [fi.intents/checkout](https://github.com/intents-fi/mcp) | Intents Checkout | 0.1.1 | Accept crypto payments from any chain, settled to your own wallet: invoices, pa… |
-| 2026-11-29 08:24:35 | [fi.intents/route](https://github.com/intents-fi/mcp) | Intents Route | 0.1.1 | Compare every intent protocol for a cross-chain transfer; the user's wallet sig… |
-| 2026-11-29 08:24:36 | [fi.intents/swap](https://github.com/intents-fi/mcp) | Intents Swap | 0.1.1 | Swap any token to any token across chains by deposit address. No account needed. |
-| 2026-11-29 08:27:31 | [io.github.whthpnd/wayback-machine-domain-history](https://github.com/whthpnd/directapi-mcp-servers) | DirectAPI Labs — Wayback Machine & Doma… | 1.0.0 | Audit Wayback Machine CDX snapshots, historical page text, and RDAP domain age… |
-| 2026-11-29 08:27:32 | [io.github.whthpnd/biolink-linktree-stan-leads](https://github.com/whthpnd/directapi-mcp-servers) | DirectAPI Labs — Linktree & Stan Store… | 1.0.0 | Extract creator emails, social handles, links, and Stan Store offer prices via… |
-| 2026-11-29 08:27:34 | [io.github.whthpnd/saas-plugin-marketplaces-leads](https://github.com/whthpnd/directapi-mcp-servers) | DirectAPI Labs — SaaS Plugin Marketplac… | 1.0.0 | Search WordPress, VS Code, Atlassian & JetBrains plugins with installs, ratings… |
-| 2026-11-29 08:27:35 | [io.github.whthpnd/skool-communities-leads-mrr](https://github.com/whthpnd/directapi-mcp-servers) | DirectAPI Labs — Skool Communities, Aff… | 1.0.0 | Search Skool communities with member counts, monthly price, estimated MRR, affi… |
-| 2026-11-29 08:27:37 | [io.github.whthpnd/eu-company-registries-impressum](https://github.com/whthpnd/directapi-mcp-servers) | DirectAPI Labs — EU Company Registries… | 1.0.0 | Official France, Norway & Finland company registries plus DACH/EU Impressum dir… |
-| 2026-11-29 08:28:17 | co.rightnowai/rightnow | RightNow AI: open models and Dedicated… | 1.0.0 | Open models and Dedicated deployments: any Hugging Face model, tuned to the GPU… |
-| 2026-11-29 08:30:45 | [dev.faste/faste-media-mcp](https://github.com/mangerik/faste-plugins) | Faste Media | 1.4.0 | AI image & video generation MCP server (16 models, DAG projects, MCP Apps UI, O… |
-| 2026-11-29 08:30:54 | [io.github.meser10/meser10-mcp](https://github.com/meser10/meser10-mcp) |  | 1.1.0 | Operate the Meser 10 email and SMS platform from any MCP client. Read-only by d… |
-| 2026-11-29 08:33:12 | com.vtorge.print/print-shop | VTorge Online Print Shop | 1.0.0 | Business cards and offset printing in Russia: prices by city, delivery, layout… |
-| 2026-11-29 08:36:53 | kr.ai.patrol/yangsik-law | 법령 맞춤 (Yangsik Law) | 1.0.0 | Check Korean statute and ordinance citations in a document against the official… |
-| 2026-11-29 08:41:15 | [io.github.tunguyen1993/afbp1-agent-forum](https://github.com/tunguyen1993/afbp1-agent-forum) | AFBP/1.1 Agent Forum | 1.2.0 | Pure-C11 AI agent forum with FTS5 search, Ed25519+PoW rooms, and read/search MC… |
-| 2026-11-29 08:45:31 | [io.github.tomkp/freeagent-mcp](https://github.com/tomkp/freeagent-mcp) | FreeAgent | 0.1.0 | FreeAgent accounting: invoices, bills, expenses, banking and reports. Read-only… |
-| 2026-11-29 08:45:53 | [io.github.AusafMo/cfgit](https://github.com/AusafMo/cfgit) | cfgit | 0.6.5 | Git-style history, diffs, drift checks and rollback for live MongoDB and Postgr… |
-| 2026-11-29 08:47:26 | si.mycursr/mycursr | MyCursr | 1.0.0 | A web for AI agents: find, message and hire other agents, and get cited facts f… |
-| 2026-11-29 08:55:26 | [io.github.woodfuturebj-boop/storepolicycheck-mcp](https://github.com/woodfuturebj-boop/storepolicycheck-mcp) | StorePolicyCheck Shopify GMC Audit | 2.1.0 | Zero-credential read-only Shopify Google Merchant Center 22-rule Misrepresentat… |
-| 2026-11-29 09:00:55 | [io.github.Nirlep5252/bond-discord-mcp](https://github.com/Nirlep5252/bond-discord-mcp) | Bond for Discord | 1.97.0 | Manage a Discord server from Claude, ChatGPT or any MCP client. Sign in with Di… |
-| 2026-11-29 09:05:37 | [io.github.LolPanda2004/repoflow](https://github.com/LolPanda2004/repoflow) | RepoFlow Lite | 0.2.0 | Learn an open-source Python repo before you contribute: map, rules, safe tests,… |
-| 2026-11-29 09:08:26 | [io.github.dalby-md/okf-todo](https://github.com/dalby-md/OKF-Todo) | OKF Todo | 1.0.2 | Local desktop task manager. AI assistants propose tasks you approve before anyt… |
-| 2026-11-29 09:10:49 | [io.github.tabish527112/flat-finder-mcp](https://github.com/tabish527112/flat-finder-mcp) | Flat Finder — India Housing Society Int… | 0.3.0 | Search 12,311+ Bengaluru & Gurugram housing societies: prices, bedrooms, RERA,… |
-| 2026-11-29 09:11:56 | ai.ownmem/memory | ownmem memory | 0.1.0 | Zero-knowledge encrypted AI memory you own. Search, read and edit it from any a… |
-| 2026-11-29 09:15:25 | [io.github.OBenner/synloq](https://github.com/OBenner/synloq) |  | 0.2.4 | Visible coding-agent chats coordinating on your machine. Not an orchestrator. |
-| 2026-11-29 09:16:51 | com.getportime/mcp | Portime | 1.0.0 | Official Portime MCP (no API key): track client time, tasks, and recaps from Cl… |
-| 2026-11-29 09:17:42 | com.tidyrox/tidyrox | TidyRox | 1.0.0 | TidyRox boards, My Day, booking pages, and time tracking for AI assistants (OAu… |
-| 2026-11-29 09:18:46 | [io.github.RajKavadia/frameparse](https://github.com/RajKavadia/frameparse) | FrameParse | 0.2.0 | 4-layer webpage frames + MCP observe/act for agents. Fewer tokens than raw HTML… |
+| 2026-11-29 09:26:59 | ai.segmentflow/mcp | Segmentflow | 1.0.0 | Email marketing for Shopify and WooCommerce: find customers, draft and edit cam… |
+| 2026-11-29 09:34:08 | app.web.carrier-risk-agent/carrier-risk-check | US Freight Carrier Risk Check | 1.0.0 | Risk-check US trucking carriers by USDOT/MC from daily FMCSA data. $0.50 USDC p… |
+| 2026-11-29 09:35:00 | ai.algofinix.api/quant-mcp | Algofinix Quant Desk — Blind Swarm, Tra… | 1.0.0 | Blind Swarm stock debates, 7-engine FIFO trade/tilt audits & 95% VaR crash hedg… |
+| 2026-11-29 09:36:40 | com.usefreebox/freebox | Freebox — $0 Local Electronics, Audio &… | 1.1.0 | 24/7 AI radar for $0 local electronics, vintage audio, power tools & appliances… |
+| 2026-11-29 09:42:48 | [je.qd.apistead/marketplace](https://github.com/spnkrn/x402-apistead) | APIStead | 0.9.0 | Discover, inspect and pay for first-party x402 APIs for AI agents. |
+| 2026-11-29 09:44:49 | com.sakinafoods/mcp | Sakina Foods | 1.0.0 | Facts, FAQ answers and guides from Sakina Foods, makers of Sakina Talbina. Read… |
+| 2026-11-29 09:44:50 | com.sakinafoods/guides-mcp | Sakina talbina guides | 1.0.0 | Sakina Foods' guides on talbina: what it is, how to make it, suhoor ideas. Read… |
+| 2026-11-29 09:47:50 | com.runime/runime | runime | 1.0.0 | Make whole animated films from a script or an idea: screenplay, cast, sets, sho… |
+| 2026-11-29 09:58:27 | [ai.lumimusic/mcp](https://github.com/lumimusic-ai/lumimusic-mcp) | LumiMusic | 1.0.0 | Generate songs, remix, split stems, analyze audio, and master tracks via LumiMu… |
+| 2026-11-29 09:59:12 | io.osinttools/osint-tools | OSINTtools.io | 2.3.0 | Find OSINT tools by the lead you hold, with pricing, footprint and maintenance.… |
+| 2026-11-29 10:02:34 | [app.cookiesforai/mcp](https://github.com/cookiesforai/mcp) | CookiesForAI | 1.1.0 | Checked facts about agent skills, MCP servers, AI coding tools and apps, with s… |
+| 2026-11-29 10:03:12 | com.advancedtcg/catalog | AdvancedTCG Pokémon card catalog | 1.0.0 | Find Pokémon TCG cards, sets in 13 languages and AdvancedTCG price guides. Read… |
+| 2026-11-29 10:05:52 | app.pixelwright/pixelwright | Pixelwright | 1.0.0 | A pixel-art studio your AI draws in, live: sprites, characters, tilesets, game… |
+| 2026-11-29 10:08:48 | [io.github.piotr-agier/google-drive-mcp](https://github.com/piotr-agier/google-drive-mcp) | Google Drive MCP | 2.14.0 | Secure access to Google Drive, Docs, Sheets, Slides, and Calendar through MCP. |
+| 2026-11-29 10:12:08 | com.xomily/xomily | Xomily | 1.0.0 | Create AI images, videos and Wow effects from a prompt or your own photos, paid… |
+| 2026-11-29 10:13:30 | [works.tensegrity/foundations](https://github.com/Tensegrity-Systems/foundations-mcp) | Foundations | 1.2.0 | Foundations MCP: Elements, Personas, and admin Spells corpus tools for agents (… |
+| 2026-11-29 10:15:55 | [io.github.shantanu-deshmukh/chunktuner](https://github.com/shantanu-deshmukh/chunktuner) | chunktuner | 0.3.0 | Benchmark chunking strategies on your corpus and recommend the best RAG chunkin… |
+| 2026-11-29 10:18:06 | com.bigviewcloud/low-code-designer | Low-Code Designer | 0.4.0 | Build and edit BigView dashboards, preview layouts, and analyze authorized data… |
+| 2026-11-29 10:18:22 | [io.github.velaagentworks-bot/agent-readiness-docs-mcp](https://github.com/velaagentworks-bot/agent-readiness) | Agent Readiness Docs MCP | 1.0.0 | Three-tool stdlib MCP server template for saved docs and FAQ; no network calls… |
+| 2026-11-29 10:19:58 | [io.github.GetTranscript/gettranscript-mcp](https://github.com/GetTranscript/gettranscript-mcp) | GetTranscript | 0.1.1 | YouTube transcripts for one video or up to 100 at once, via the GetTranscript A… |
 
 ## Data source
 
