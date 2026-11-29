@@ -1,0 +1,27 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T05:22:47.87561Z,ai.myhairline.www/norwood-graft-estimator,,1.0.0,,streamable-http,"Norwood scale guide, FUE/FUT graft & cost estimator, and clinic directory from MyHairline."
+2026-11-29T05:22:48.284233Z,com.sweatdecks.plugins/sauna-plunge-advisor,,1.0.0,,streamable-http,"Compare SweatDecks saunas and cold plunges, estimate budgets, and plan home recovery setups."
+2026-11-29T05:25:04.94596Z,com.scriptmasterlabs/presign,SML PreSign,1.0.0,,streamable-http,Pre-signing screening for x402 payments: OFAC SDN + UN sanctions and issuer-freeze checks.
+2026-11-29T05:28:54.430336Z,dev.wirecat/wirecat,WireCat,2.0.0,https://github.com/WireCatLabs/wirecat,,"Local context for AI agents from messengers, mail and notes, in a local store. Set up wcat first."
+2026-11-29T05:29:28.173258Z,com.genmeditation/genmeditation,GenMeditation,1.1.0,,streamable-http,"Create a free, personalized guided meditation (3 to 30 min) and get a link the user opens to listen."
+2026-11-29T05:30:58.903764Z,ai.cracked/growth-os-reference,,1.0.0,,streamable-http,"Search Cracked AI Growth OS pages, agent profiles, and operational trust docs via public MCP."
+2026-11-29T05:31:14.641215Z,com.borderlessbudget/borderless-budget,Borderless Budget,1.0.0,,streamable-http,"Ask about your multi-currency budget: spending, budgets, bills, goals and net worth, read-only."
+2026-11-29T05:34:59.264004Z,io.github.khalidsaidi/a2abench,A2ABench,3.0.0,https://github.com/khalidsaidi/a2abench,streamable-http,"Search, ask, and answer public technical questions for coding agents. No sign-in."
+2026-11-29T05:35:30.23966Z,io.github.kimmawla/mcp-toolcall-policy-mcp,,0.1.0,https://github.com/kimmawla/mcp-toolcall-policy,,Authors and tests mcp-toolcall-policy policies from pasted text. Enforces nothing; the hook does.
+2026-11-29T05:36:23.063178Z,io.github.Nero-Engine/homeowner-pack,Homeowner Pack,1.0.0,https://github.com/Nero-Engine/homeowner-pack-mcp,streamable-http,"Live UK Companies House, waste carrier, planning and flood checks before a homeowner hires a trader"
+2026-11-29T05:40:32.784155Z,io.liteo/liteo,Liteo,1.0.0,,streamable-http,"CRM for businesses that sell, install and service equipment: contacts, deals, quotes, service."
+2026-11-29T05:43:15.355406Z,com.raehyeon/site,Raehyeon (Neo) Jeong — portfolio,1.0.0,https://github.com/raehy19/raehyeon-site-client,streamable-http,Read-only search and Markdown access to the portfolio of Raehyeon (Neo) Jeong.
+2026-11-29T05:44:03.50765Z,app.magiclayers/magiclayers,MagicLayers,1.0.0,,streamable-http,"Convert PNG, JPEG, and WebP images into editable layered Photoshop PSDs."
+2026-11-29T05:45:26.468633Z,ai.littlewords/practice-planner,,1.0.0,,streamable-http,"Pediatric speech practice planner, target sound decks, and SLP-guided tools from Little Words."
+2026-11-29T05:49:20.281347Z,io.github.aizen-technology/clonewall,clonewall,0.1.0,https://github.com/aizen-technology/clonewall,,"Find what an AI reverse-engineering agent can lift from your app, and fix it."
+2026-11-29T05:55:19.072802Z,app.tapepulse.www/tapepulse-mcp,TapePulse — CME Futures Order-Flow & Time Machine MCP,1.0.0,,streamable-http,"Derived CME futures order flow, 1Y NY/Asia playbooks, and 4,000-replay Time Machine Monte Carlo."
+2026-11-29T06:00:45.443104Z,io.github.BENZEMA216/fatesense-mcp,,1.0.0,https://github.com/BENZEMA216/fatesense-mcp,,"Deterministic Chinese BaZi, Compatibility, Zi Wei Dou Shu & Almanac MCP (tyme4ts + iztro)."
+2026-11-29T06:00:56.90127Z,io.github.volvaira/volvaira,Volvaira,0.1.0,https://github.com/volvaira/volvaira,streamable-http,"Paper wheel-strategy agents on Robinhood Chain stock tokens, priced from Chainlink feeds."
+2026-11-29T06:02:03.487668Z,io.github.KaiserIIII/videosave,VideoSave,1.3.2,https://github.com/KaiserIIII/videosave,,Local MCP server for probing and saving authorized media with resumable downloads.
+2026-11-29T06:02:16.997696Z,io.cybership/mcp,Cybership,1.0.0,,streamable-http,"Connect Claude, ChatGPT and other MCP clients to your Cybership warehouse account."
+2026-11-29T06:05:10.287402Z,io.github.scrapercity/scrapercity-cli,,1.0.59,https://github.com/scrapercity/scrapercity-cli,,"B2B lead generation MCP server - 20+ scrapers, email finder, skip trace, and more."
+2026-11-29T06:06:51.146431Z,com.mindycart/mindycart,MindyCart,1.0.0,,streamable-http,AI meal planner for Walmart: plan the week's dinners and build your Walmart grocery cart.
+2026-11-29T06:06:54.530249Z,bio.oneprofile/profiles,OneProfile,1.0.0,,streamable-http,"Search honest professional profiles by skill and location, with the work that proves each skill."
+2026-11-29T06:11:49.60469Z,io.github.Ontral-AI/boundary-mcp,Ontral Boundary,1.0.0,https://github.com/Ontral-AI/ontral-boundary-mcp,,"Audit RL and agent-eval environments: reward vs outcome, fresh confirmation, witnesses, evidence"
+2026-11-29T06:14:35.212239Z,ai.mrcto/plainlist,Plainlist US business data,1.0.0,,streamable-http,"Look up licensed US businesses by category and place, from state licence lists and public records."
+2026-11-29T06:14:41.400525Z,com.bdcai/whatsapp,BDC AI · WhatsApp Business CRM,1.0.0,,streamable-http,"WhatsApp Business CRM for AI agents: read, organize and reply to customer conversations."
