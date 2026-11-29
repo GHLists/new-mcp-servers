@@ -1,0 +1,34 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T19:20:26.210832Z,io.github.aiagentpro/pharmaskills,PharmaSkills,1.0.2,https://github.com/aiagentpro/pharmaskills,,"Tested drug development tools for AI agents: SDTM, Define-XML, NCA, safety, regulatory drafts."
+2026-11-29T19:21:31.567242Z,ch.publy/publy,publy.ch,1.4.0,https://github.com/kbmediacode/publy-mcp,streamable-http,"Social media tool for Swiss firms: 8 channels, Google Business Profile, reviews, AI visibility."
+2026-11-29T19:21:34.852504Z,com.brickthrift/lego-sets,BrickThrift,1.0.0,,streamable-http,"LEGO set facts: pieces, minifigures, themes, used-set completeness checklists, instructions links."
+2026-11-29T19:21:42.833681Z,io.github.ianshelp/x402-cluster,x402 Structured Data & Headless Scraper,3.4.0,https://github.com/ianshelp/x402-cluster,streamable-http,"Static & headless web scraping, HTML-to-JSON extraction & compliance checks ($0.01-$0.05/call)."
+2026-11-29T19:22:36.278044Z,com.brandye/mcp,Brandye,1.0.0,https://github.com/brandye-fr/brandye-mcp,streamable-http,"Build product quizzes, run the AI shopping assistant and read analytics for a Shopify store."
+2026-11-29T19:23:17.97645Z,com.zayley/guide,Zayley,1.0.0,,streamable-http,"Free international schools guide: search and compare 10,700+ schools in 180 countries, with sources."
+2026-11-29T19:28:09.273776Z,com.debyta/marketplace,DEBYTA Marketplace,1.99.0,,streamable-http,"Search and list software, apps, games and AI for sale, license or investment on DEBYTA."
+2026-11-29T19:28:41.743442Z,com.aiinthewild/mcp,AI in the Wild,1.8.0,,streamable-http,"Sourced case studies of real AI deployments, AI tools with named customers, and AI news."
+2026-11-29T19:35:16.04624Z,io.github.growthfetch/growthfetch-mcp,GrowthFetch Labs,1.0.2,https://github.com/growthfetch/growthfetch-mcp,,"10 pay-per-event SEO, GEO AI visibility, B2B intent, YouTube, Google Ads & Maps tools via Apify"
+2026-11-29T19:41:12.210355Z,io.mailrig/mailrig,MailRig,1.0.0,,streamable-http,"Run cold email from your AI agent: campaigns, replies, domains and contacts on MailRig."
+2026-11-29T19:43:58.888041Z,io.github.davidchimbueze/linkedin-mcp,Universal LinkedIn MCP Server,0.2.0,https://github.com/davidchimbueze/linkedin-mcp,,"39-tool LinkedIn MCP server with local Chrome, encrypted sessions, and /in/me guardrails."
+2026-11-29T19:45:40.100209Z,io.github.BajKasum/promptprinter,PromptPrinter,0.2.2,https://github.com/BajKasum/PromptPrinter,,Turn a rough idea into a finished prompt for any AI and read your saved prompts. Needs an account.
+2026-11-29T19:46:09.964446Z,com.uishots/mcp,UI Shots,1.0.0,,streamable-http,"Real app and website screens and user flows your AI can search, look at and build from."
+2026-11-29T19:48:48.760167Z,eu.novamx/customer,NovaMX customer MCP,0.1.0,,streamable-http,"Authenticated My NovaMX MCP: domains, DNS read, MailControl, proposal-only DNS writes."
+2026-11-29T19:49:34.787887Z,app.supposing/supposing,Supposing,1.0.0,https://github.com/simulplatform-ai/supposing,streamable-http,Open-source document ranking with LLM judges and confidence intervals.
+2026-11-29T19:50:25.155565Z,com.softwaretco/tco-auditor,SoftwareTCO B2B SaaS Cost & Fee Auditor,1.0.0,https://github.com/0xnirlin/softwaretco-mcp,streamable-http,Deterministic 3-year TCO calculators and audited hidden-fee rate cards for vertical B2B SaaS.
+2026-11-29T19:50:51.539824Z,io.github.Optimal2026/optimalcentral,OptimalCentral,1.0.0,https://github.com/Optimal2026/optimalcentral-mcp,streamable-http,"Amazon seller data in your AI assistant: sales, ads, inventory, listing audits and reimbursements."
+2026-11-29T19:53:29.653379Z,fr.karoto/data,Karoto: used cars in France and Germany,1.0.0,,streamable-http,"Used-car valuations, listings, import costs and market data for France and Germany."
+2026-11-29T19:53:47.610514Z,io.github.librevlad/web-data-mcp,Web Data Tools,0.1.0,https://github.com/librevlad/web-data-mcp,,"Web page or site to Markdown, link previews, RSS to JSON, App Store data and Google Trends."
+2026-11-29T19:54:43.685772Z,com.theonehorse/firearms,One Horse Firearms,1.0.0,,streamable-http,"Live One Horse AR-15 and suppressor catalog: prices, stock, ship times, state rules, cart links."
+2026-11-29T19:54:44.329695Z,si.agentpark/memory,Agent Park,1.0.0,,streamable-http,"Your Agent Park workspace memory in any AI app: search, read, save and forget notes."
+2026-11-29T19:56:18.172468Z,io.github.wenboteng/labelproof,LabelProof ZPL Linter,0.1.0,https://github.com/wenboteng/labelproof-cli,,Lint ZPL barcode labels with LabelProof. Finds GS1-128 issues and barcodes that will not scan.
+2026-11-29T19:57:48.012382Z,io.github.nodetrailio/nodetrail,,1.0.0,https://github.com/nodetrailio/nodetrail-mcp-server,streamable-http,Pay-per-call on-chain token and wallet facts for agents. x402 USDC scans on 62 chains.
+2026-11-29T19:59:42.529756Z,io.github.capitalfindmoney/find-money,Capital FM ★ Find Money,1.0.0,,streamable-http,"Find money left behind in any country: official free routes, old shares, tax refund limits."
+2026-11-29T20:01:35.691589Z,io.github.conceptcraft/mindframes-presentations,Mindframes Presentations,1.3.1,https://github.com/conceptcraft/mindframes-plugin,streamable-http,"Create, export and share designed, on-brand presentations. Hosted, with OAuth sign-in."
+2026-11-29T20:02:06.250364Z,nl.proofbridge/ux-lens,UX lens of Dennis Jansen,0.8.0,,streamable-http,"Read your plan, site or paper through real-world UX patterns before you build on it."
+2026-11-29T20:08:18.755478Z,io.enigmavault/card-capture,Enigma Vault card capture,0.1.0,,streamable-http; streamable-http,Take a payment card through a hosted form link; the model only ever sees a token and last four.
+2026-11-29T20:14:08.293091Z,org.aicertsys/aicertsys,AICertSys,0.10.1,,,CLI and stdio MCP bridge for signed share drops and lockboxes. Publishing needs a Passkey.
+2026-11-29T20:15:01.889759Z,com.algovesta/trading,AlgoVesta MCP Trading,1.2.3,https://github.com/AlgoVesta/mcp,streamable-http,Trade 16 crypto exchanges + MT5 from AI via MCP; same account runs Telegram and TradingView bots.
+2026-11-29T20:15:35.735278Z,com.pargoraf/soru-bankasi,PARGORAF Paragraf Soru Bankası,1.0.0,,streamable-http,"Turkish reading-comprehension questions with solutions for TYT, AYT, KPSS, LGS, ALES and DGS."
+2026-11-29T20:15:50.716698Z,com.clear-to-fly/weather,ClearToFly Weather,1.0.0,,streamable-http,"High-res DWD ICON-D2 weather for Central Europe: forecasts, storms, VFR route and limit checks"
+2026-11-29T20:16:19.624469Z,io.github.vyasdx/aix-mcp,AIX guest OS (read-only),0.2.0,https://github.com/vyasdx/aix-mcp,,"Read-only AIX guest-OS server: multipath, FC/NPIV, VIOS maps and performance history."
+2026-11-29T20:21:31.890192Z,io.seff/share,seff.io File Share,1.0.0,https://github.com/sshilko/share-go-fly-app,streamable-http,"Anonymous file-sharing MCP server. Upload small files, check expiry, and get short share links."
