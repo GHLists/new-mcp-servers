@@ -1,0 +1,25 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T03:20:28.44582Z,com.bitcoinstratigraphy/mcp,Bitcoin Stratigraphy MCP Server,2.1.3,,streamable-http,"Bitcoin L402 telemetry, OpenTimestamps notarization, and tamper-evident AI audit MCP server."
+2026-11-29T03:21:11.631218Z,io.github.relayshield/relayshield-firewall,RelayShield Firewall,0.3.0,https://github.com/relayshield/relayshield-firewall,streamable-http,"RelayShield MCP Proxy Firewall. Screens every MCP tool call. 50 free calls, then $49/month."
+2026-11-29T03:25:28.193137Z,io.github.vivil/kikori,kikori,0.3.1,https://github.com/vivil/kikori,,"An MCP server that audits WCAG 2.2 in a real browser, beyond what axe-core can check."
+2026-11-29T03:27:34.997012Z,io.github.mmxb88/aeverix,,0.0.9,https://github.com/mmxb88/Aeverix,,Bounded execution of reconstructed AEVRIX programs via local stdio MCP.
+2026-11-29T03:28:44.999485Z,io.github.jstevoh/sendreel,sendreel,0.1.2,https://github.com/jstevoh/sendreel,,"Your YouTube channel from your assistant: private-first uploads, captions, Shorts, analytics."
+2026-11-29T03:29:48.295841Z,com.150ct/mcp,150ct,1.0.0,,streamable-http,"Free no sign-up links: potluck sheets, date polls, Secret Santa, registries, football squares."
+2026-11-29T03:33:44.573147Z,com.justposthuman/posthuman,Posthuman,1.0.0,,streamable-http,"Social media scheduler your AI assistant runs: plan, schedule, edit and track posts on one calendar."
+2026-11-29T03:37:44.431656Z,io.github.clytjpgemini/agentkit-x402,AgentKit x402 Edge API & MCP,1.2.0,https://github.com/clytjpgemini/agentkit-x402,streamable-http,"Edge MCP utilities: DNS/SPF/DMARC audits, HTTP security headers, URL-to-Markdown, RSS & balances."
+2026-11-29T03:39:39.553582Z,io.github.clytjpgemini/domain-security-audit,"DomainCheck — DNS, Email & HTTP Security Auditor",1.2.0,https://github.com/clytjpgemini/domain-security-audit,streamable-http,"Live 100-point SPF, DMARC, MX, CAA, DNSSEC and HTTP security headers auditor plus README badges."
+2026-11-29T03:40:53.787894Z,io.github.clytjpgemini/llms-txt-auditor,LLMsReady — AI-Readiness & llms.txt Auditor,1.1.0,https://github.com/clytjpgemini/llms-txt-auditor,streamable-http,"GEO & AI-readiness auditor: /llms.txt, robots.txt AI bots, JSON-LD & llms.txt generator."
+2026-11-29T03:51:49.239414Z,io.github.danchev/openmarkets,Open Markets,0.1.0b2,https://github.com/danchev/openmarkets,,"Financial market data, SEC filings, macroeconomic telemetry, and portfolio analytics through MCP."
+2026-11-29T03:54:40.508078Z,art.pixelark/pixelark,像素方舟 PixelArk,1.0.0,,streamable-http,中文 AI 出图：GPT Image、Nano Banana、Seedream，按张付费，新用户送 10 点。
+2026-11-29T04:02:31.482709Z,io.github.writerslogic/scrivener-mcp,,0.15.0,https://github.com/writerslogic/scrivener-mcp,,"MCP server for Scrivener: read, write, analyze, and search your manuscripts with AI assistants."
+2026-11-29T04:06:08.145729Z,ai.rateful/creator-sponsorship-benchmarks,Rateful Sponsorship Benchmarks,1.0.0,,streamable-http,"Benchmark creator sponsorship rates across YouTube, TikTok, IG, newsletters & podcasts."
+2026-11-29T04:07:58.269438Z,com.arostime/arostime,ArosTime,1.2.0,,streamable-http,"Read-only film & TV MCP: live penalty radar, loaded costs, budgets, POs, DPRs, and 41 CBAs."
+2026-11-29T04:07:58.438379Z,com.arostime/union-rules,ArosTime Film Union Rules,1.2.0,,streamable-http,"Free film & TV overtime, meal penalty, turnaround, and gross pay calculator across 41 union CBAs."
+2026-11-29T04:08:15.852406Z,io.github.hush-hca/toolradar,,1.0.0,,streamable-http,"Search a directory of trading tools: charts, derivatives data, on-chain, bots and indie tools."
+2026-11-29T04:08:46.093391Z,app.meaningfull/rewards,Meaningfull Rewards,1.0.0,,streamable-http,"Set up your family's chores, paid jobs and rewards, and manage them by chat. For parents."
+2026-11-29T04:11:00.239126Z,com.healthrx/reference-calculators,,1.0.0,,streamable-http,"Public BMI, GLP-1 dosing, peptide reconstitution, and TRT reference calculators from HealthRX.com."
+2026-11-29T04:11:40.985063Z,ai.circuittwin/circuittwin,CircuitTwin,0.0.1,https://github.com/CircuitTwin/mcp,streamable-http,Run unmodified embedded firmware on digital twins of MCU boards; read the console and verdict.
+2026-11-29T04:13:15.721444Z,com.usesideways/sideways,Sideways,1.9.0,,streamable-http,Use Sideways for unexpected questions and lateral thinking prompts to break through mental blocks.
+2026-11-29T04:13:25.554888Z,com.slabwise/fabrication-dxf-templates,,1.0.0,,streamable-http,"Countertop slab waste calculator, CNC DXF template categories, and stone fabrication reference."
+2026-11-29T04:14:46.643373Z,io.github.sujalkumar1029-gif/pocketdex-mcp,PocketDex,0.2.3,https://github.com/sujalkumar1029-gif/pocketdex-mcp,,"Dependency-free local code index over MCP: FTS5 search, ranked snippets, per-project DBs."
+2026-11-29T04:15:07.974493Z,io.github.alexsorokoletov/bopbop,bopbop,0.3.4,https://github.com/alexsorokoletov/bopbop,,"Give any AI agent your real Chrome, with your sign-ins: small text snapshots, few tokens."
