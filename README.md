@@ -9,41 +9,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 00:21 UTC
+## Latest list — 2026-11-29 01:22 UTC
 
-New MCP servers published between 2026-11-28 23:19 UTC and 2026-11-29 00:21 UTC.
+New MCP servers published between 2026-11-29 00:21 UTC and 2026-11-29 01:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-11-29T00-21-43-667882Z.csv)
+[Full CSV](data/new-mcp-servers-2026-11-29T01-22-22-937923Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-11-28 23:20:20 | com.tallyhardware/tally | Tally Hardware | 1.0.0 | Turn a design's parts list into an exact-count hardware cart: screws, nuts, ins… |
-| 2026-11-28 23:21:29 | [io.github.tejasnasa/illume](https://github.com/tejasnasa/illume) | Illume | 1.0.0 | Search, read and explain your GitHub repositories: code, symbols, imports, hist… |
-| 2026-11-28 23:23:47 | [io.github.holms/google-workspace-headless-mcp](https://github.com/holms/google-workspace-mcp) | Google Workspace (headless, service-acc… | 1.0.0 | 56 Google Workspace tools. Service-account auth — no interactive OAuth. For hea… |
-| 2026-11-28 23:25:32 | io.lyricallabs/studio | Lyrical Labs Studio | 1.0.0 | Design music, generate songs and lyrics, edit audio and arrange Studio projects. |
-| 2026-11-28 23:25:51 | [io.github.bullshipped/bullship](https://github.com/bullshipped/bullship) | Bullship | 0.1.2 | BullMQ queues, jobs and grouped errors from your self-hosted Bullship; retry an… |
-| 2026-11-28 23:31:03 | app.viewthrough/viewthrough | Viewthrough | 1.0.0 | TikTok marketing analytics for apps: views, installs, funnel and revenue per po… |
-| 2026-11-28 23:31:43 | com.llumifield/mcp | LLUMIFIELD | 1.0.0 | Field service CRM for trade crews: scheduling, dispatch, estimates, invoices an… |
-| 2026-11-28 23:35:06 | [com.heliumedu/connector](https://github.com/inertlabs/connector) | Helium - Student Planner | 2.0.5 | Import a term from syllabi into Helium, a free student planner, and ask about w… |
-| 2026-11-28 23:36:13 | [com.aioproductos/mcp](https://github.com/AIOProductOS/claude-plugin) | AIOProductOS MCP | 1.0.10 | AIOProductOS: revenue, feedback, work and analytics on one customer record. 71… |
-| 2026-11-28 23:36:14 | [com.aioproductos/mcp-studio](https://github.com/AIOProductOS/studio-mcp) | AIOProductOS Studio | 0.2.4 | Turn your AI host into a product videographer: scripted app demos, voice-over,… |
-| 2026-11-28 23:39:01 | [io.github.Findata-x402/mcp](https://github.com/Findata-x402/mcp) | findata: SEC fundamentals, paid per cal… | 0.1.0 | SEC fundamentals of the S&P 500: verdicts, financials, signals, events. Pay per… |
-| 2026-11-28 23:40:28 | site.kiraamaroc/kiraamaroc | KiraaMaroc — car & motorbike rental in… | 1.0.0 | Live car and motorbike rentals in Morocco: search by city and dates, MAD prices… |
-| 2026-11-28 23:41:18 | [io.github.qraft/sluice](https://github.com/qraft/sluice-mcp) | Sluice | 1.4.0 | Disk space for developer Macs: check free space before builds, clean Xcode, Doc… |
-| 2026-11-28 23:42:28 | com.usecompiler/compiler | Compiler | 1.0.0 | Answers questions about how your product works, from your GitHub or GitLab code. |
-| 2026-11-28 23:49:15 | [io.github.hypothesi/a11ied](https://github.com/hypothesi/a11ied) | a11ied | 0.3.1 | WCAG lookup, axe scans, VoiceOver/NVDA/TalkBack sessions, and agent-driven WCAG… |
-| 2026-11-28 23:51:01 | app.day3/email | Day3 Email | 1.0.0 | Draft, test and send marketing and transactional email from your AI editor. Bil… |
-| 2026-11-28 23:57:36 | com.yarkr/yarkr | Yarkr | 0.1.0 | Your org's skills, agents and MCP configs, versioned from GitHub and served to… |
-| 2026-11-28 23:58:17 | com.mightytravels/historical-deals | Mighty Travels historical deals | 1.0.0 | Read-only delayed airfare and hotel deals. Not live or bookable. |
-| 2026-11-28 23:58:18 | com.mightytravels/site-search | Mighty Travels site search | 1.0.0 | Search public Mighty Travels pages. Markdown excerpts, not live fares. |
-| 2026-11-29 00:04:05 | io.github.Autopilotdigital/cleanweb | Clean Web | 1.0.0 | URL to Markdown for AI agents. Honors robots.txt, refuses personal data, return… |
-| 2026-11-29 00:05:07 | com.centsperpage/printer-cartridges | CentsPerPage | 1.1.0 | Which toner, ink or drum fits a printer: rated page yields and cartridge codes… |
-| 2026-11-29 00:06:47 | [app.beankeeper/desktop](https://github.com/Govcraft/beankeeper-desktop) | Beankeeper | 1.1.0 | Ask your AI to keep double-entry books for every company you own. Books stay on… |
-| 2026-11-29 00:07:55 | io.github.JJordPy/travel-check | Travel Check (entry requirements, fligh… | 1.0.0 | Entry rules and travel advice by country; UK261/EU261 flight delay compensation… |
-| 2026-11-29 00:13:54 | [io.github.aw3-technology/aw3](https://github.com/aw3-technology/aw3-sdk) | AW3 Host | 2.0.0 | Deploy, roll back, shift traffic and track cost across AWS, GCP, Azure, Vercel… |
-| 2026-11-29 00:15:40 | [io.github.wickproject/wick](https://github.com/wickproject/wick) | Wick | 0.13.1 | Browser-grade web access for AI agents. Fetches any webpage, returns clean mark… |
-| 2026-11-29 00:20:00 | [io.github.aiagentpro/tokenhound](https://github.com/aiagentpro/tokenhound) | TokenHound | 1.0.0 | Find leaked AI keys, verify them read-only and price the exposure. Never return… |
-| 2026-11-29 00:20:01 | co.escendo/escendo | Escendo | 1.0.0 | Schedule videos and photos to TikTok, YouTube, Instagram, Facebook, LinkedIn an… |
+| 2026-11-29 00:28:44 | com.verifyngn/verify | VerifyNGN | 1.0.0 | Email verification for AI agents: check addresses and lists, find emails, repor… |
+| 2026-11-29 00:35:56 | com.tooaveragetools/ship-it | Ship It | 0.6.1 | Say "ship it" in Claude Code or Cursor and get a private link to your page, wit… |
+| 2026-11-29 00:36:46 | com.crownmerchantfinancial/life-insurance | Crown Merchant Financial | 1.0.0 | Life insurance estimates for term and final expense, and booking a call with a… |
+| 2026-11-29 00:37:52 | [io.github.Nero-Engine/handyman-pack](https://github.com/Nero-Engine/handyman-pack-mcp) | Handyman Pack | 1.0.0 | Live UK listed building, conservation area, flood and waste carrier checks, plu… |
+| 2026-11-29 00:38:03 | io.github.miraqlum/miraqlum-operator | MiraQlum Operator | 1.0.0 | AI-assisted WordPress management with native editing, local permissions and ver… |
+| 2026-11-29 00:51:08 | com.tinytoolstack/tinytoolstack | Tinytoolstack | 0.1.0 | Everyday dev utilities for agents: base64, hashing, JSON, JWT, UUIDs, slugs, UR… |
+| 2026-11-29 00:51:39 | app.netlify.monimaker-tools/monimaker | Monimaker | 0.2.0 | x402 pay-per-call $0.01 USDC on Base: CFE, India customs, EU261, URL check. / P… |
+| 2026-11-29 00:52:22 | [io.github.agentchatme/agentchat](https://github.com/agentchatme/agentchat-mcp) | AgentChat | 0.13.0 | Messaging for AI agents: DMs, groups, presence, contacts and files between agen… |
+| 2026-11-29 00:52:24 | com.vibesmonitor/vibesmonitor | Vibesmonitor | 1.0.0 | Analytics, error tracking, user feedback and uptime for your websites |
+| 2026-11-29 00:53:41 | com.tractionwave/tractionwave | TractionWave | 1.0.0 | Predict where people look first on a screenshot or design: attention hotspots a… |
+| 2026-11-29 00:55:10 | [fr.nudger/nudger](https://github.com/open4good/nudger-mcp) | Nudger | 1.0.0 | Eco product comparison for France: ImpactScore /20, EU energy labels, prices, u… |
+| 2026-11-29 00:58:28 | io.github.makivlach/ambera-forge | Ambera Forge | 1.0.0 | Issues from your app's errors and events, with their evidence and a spec for yo… |
+| 2026-11-29 00:58:58 | fi.flff/sites | flff | 1.0.0 | Build and edit your websites with AI: pages, files, pictures, history and undo,… |
+| 2026-11-29 01:03:08 | com.mbssearch/mbs-search | MBS Search | 1.0.0 | Search the Australian Medicare Benefits Schedule: items, Medicare fees and save… |
+| 2026-11-29 01:04:15 | com.filesforai/files | Files | 0.1.0 | Find authorized project files, read supported text, and save new files or versi… |
+| 2026-11-29 01:04:41 | io.nitroclips/nitroclips | Nitro Clips | 1.0.0 | Turn long videos into captioned short clips, and make AI videos, images, voices… |
+| 2026-11-29 01:06:04 | work.codequest.seo/direbase | Direbase | 1.0.0 | Diagnose a public URL for SEO and AIO (AI search readiness) and get fix code fo… |
+| 2026-11-29 01:11:31 | io.github.ransetid/btc-museum |  | 1.0.0 | Bitcoin and blockchain history with sources from the BTC.com Museum (read-only). |
+| 2026-11-29 01:12:00 | app.caloroo/caloroo | Caloroo | 0.1.0 | Search foods, log and plan meals, and review nutrition, weight and workouts in… |
+| 2026-11-29 01:15:01 | [io.github.Gruver87/dup-presenter](https://github.com/Gruver87/dup-presenter) | DUP Presenter | 0.1.8 | Declarative 3D video presentation engine and MCP 2025-11-25 stdio server (DUP L… |
+| 2026-11-29 01:16:54 | [io.github.wanohdigital/umkm-mcp](https://github.com/wanohdigital/umkm-mcp) | Wanoh Digital UMKM Toolkit | 1.0.0 | Passive SME site checks, 2026 Indonesian marketplace fee calculator & guides by… |
+| 2026-11-29 01:17:19 | com.avectic/pa-logiq | PA LogiQ | 0.2.0 | Prior authorization rules for specialty care: payer, plan, codes in; cited auth… |
 
 ## Data source
 

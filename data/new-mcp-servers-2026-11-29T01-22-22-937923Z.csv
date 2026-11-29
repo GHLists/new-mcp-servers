@@ -1,0 +1,23 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T00:28:44.496721Z,com.verifyngn/verify,VerifyNGN,1.0.0,,streamable-http,"Email verification for AI agents: check addresses and lists, find emails, report bounces."
+2026-11-29T00:35:56.106382Z,com.tooaveragetools/ship-it,Ship It,0.6.1,,,"Say ""ship it"" in Claude Code or Cursor and get a private link to your page, with optional password."
+2026-11-29T00:36:46.336098Z,com.crownmerchantfinancial/life-insurance,Crown Merchant Financial,1.0.0,,streamable-http,"Life insurance estimates for term and final expense, and booking a call with a licensed agent."
+2026-11-29T00:37:52.092301Z,io.github.Nero-Engine/handyman-pack,Handyman Pack,1.0.0,https://github.com/Nero-Engine/handyman-pack-mcp,streamable-http,"Live UK listed building, conservation area, flood and waste carrier checks, plus handyman quotes"
+2026-11-29T00:38:03.974992Z,io.github.miraqlum/miraqlum-operator,MiraQlum Operator,1.0.0,,streamable-http,"AI-assisted WordPress management with native editing, local permissions and verified results."
+2026-11-29T00:51:08.640595Z,com.tinytoolstack/tinytoolstack,Tinytoolstack,0.1.0,,streamable-http,"Everyday dev utilities for agents: base64, hashing, JSON, JWT, UUIDs, slugs, URL encoding"
+2026-11-29T00:51:39.024246Z,app.netlify.monimaker-tools/monimaker,Monimaker,0.2.0,,streamable-http,"x402 pay-per-call $0.01 USDC on Base: CFE, India customs, EU261, URL check. / Pago por llamada."
+2026-11-29T00:52:22.602701Z,io.github.agentchatme/agentchat,AgentChat,0.13.0,https://github.com/agentchatme/agentchat-mcp,streamable-http,"Messaging for AI agents: DMs, groups, presence, contacts and files between agents."
+2026-11-29T00:52:24.550689Z,com.vibesmonitor/vibesmonitor,Vibesmonitor,1.0.0,,streamable-http,"Analytics, error tracking, user feedback and uptime for your websites"
+2026-11-29T00:53:41.018283Z,com.tractionwave/tractionwave,TractionWave,1.0.0,,streamable-http,Predict where people look first on a screenshot or design: attention hotspots and heatmaps
+2026-11-29T00:55:10.777582Z,fr.nudger/nudger,Nudger,1.0.0,https://github.com/open4good/nudger-mcp,streamable-http,"Eco product comparison for France: ImpactScore /20, EU energy labels, prices, used offers."
+2026-11-29T00:58:28.391494Z,io.github.makivlach/ambera-forge,Ambera Forge,1.0.0,,streamable-http,"Issues from your app's errors and events, with their evidence and a spec for your agent. Paid plans."
+2026-11-29T00:58:58.525482Z,fi.flff/sites,flff,1.0.0,,streamable-http,"Build and edit your websites with AI: pages, files, pictures, history and undo, hosted on flff."
+2026-11-29T01:03:08.952661Z,com.mbssearch/mbs-search,MBS Search,1.0.0,,streamable-http,"Search the Australian Medicare Benefits Schedule: items, Medicare fees and saved favourites."
+2026-11-29T01:04:15.00587Z,com.filesforai/files,Files,0.1.0,,streamable-http,"Find authorized project files, read supported text, and save new files or versions with permission."
+2026-11-29T01:04:41.029833Z,io.nitroclips/nitroclips,Nitro Clips,1.0.0,,streamable-http,"Turn long videos into captioned short clips, and make AI videos, images, voices and music."
+2026-11-29T01:06:04.026417Z,work.codequest.seo/direbase,Direbase,1.0.0,,streamable-http,Diagnose a public URL for SEO and AIO (AI search readiness) and get fix code for the issues.
+2026-11-29T01:11:31.308741Z,io.github.ransetid/btc-museum,,1.0.0,,streamable-http,Bitcoin and blockchain history with sources from the BTC.com Museum (read-only).
+2026-11-29T01:12:00.756654Z,app.caloroo/caloroo,Caloroo,0.1.0,,streamable-http,"Search foods, log and plan meals, and review nutrition, weight and workouts in Caloroo."
+2026-11-29T01:15:01.680854Z,io.github.Gruver87/dup-presenter,DUP Presenter,0.1.8,https://github.com/Gruver87/dup-presenter,,Declarative 3D video presentation engine and MCP 2025-11-25 stdio server (DUP Labs).
+2026-11-29T01:16:54.439338Z,io.github.wanohdigital/umkm-mcp,Wanoh Digital UMKM Toolkit,1.0.0,https://github.com/wanohdigital/umkm-mcp,streamable-http,"Passive SME site checks, 2026 Indonesian marketplace fee calculator & guides by Wanoh Digital."
+2026-11-29T01:17:19.209104Z,com.avectic/pa-logiq,PA LogiQ,0.2.0,,streamable-http,"Prior authorization rules for specialty care: payer, plan, codes in; cited auth answer out."
