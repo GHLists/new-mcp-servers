@@ -1,0 +1,25 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T21:25:34.157093Z,io.github.pagecraftAPI/food-hygiene-ratings,UK Food Hygiene Ratings Checker,1.0.0,,streamable-http,"Look up official UK food hygiene ratings (FSA) for any business, in bulk."
+2026-11-29T21:25:34.350744Z,io.github.pagecraftAPI/uk-new-companies-finder,UK New Companies Finder,1.0.0,,streamable-http,"Find newly incorporated UK companies by industry and area, with directors and owners."
+2026-11-29T21:27:16.0893Z,com.dayflit/dayflit,Dayflit,1.0.0,,streamable-http,"Calendar planner: plan your day around meetings, schedule tasks, turn meeting notes into tasks."
+2026-11-29T21:31:10.646528Z,com.sheetyield/dtf-planning,SheetYield DTF Planning,1.0.0,,streamable-http,"Compare delivered DTF gang sheet quotes, check print DPI, and share a checked layout."
+2026-11-29T21:34:29.904328Z,com.listenyun.networking/ccna-practice,NetPractice CCNA,1.0.0,,streamable-http,"Free CCNA 200-301 practice questions with explanations, graded on the server, with study guides"
+2026-11-29T21:35:58.664921Z,co.gookit/label-api,Gookit Label API,1.0.0,,streamable-http,Generate print-ready barcode label PDFs from JSON with reusable templates.
+2026-11-29T21:36:44.383759Z,io.github.Sharp-API/sharpapi-mcp,SharpAPI,0.2.1,https://github.com/Sharp-API/SharpAPI-MCP,streamable-http,"Live sports betting odds, +EV, arbitrage, middles and betting splits from SharpAPI."
+2026-11-29T21:38:31.36869Z,io.github.UmbertoBiz/pinin,,1.0.0,https://github.com/UmbertoBiz/pinin-mcp,streamable-http,"Restore, colorize and upscale old photos. Repairs damage, adds colour, sharpens soft scans."
+2026-11-29T21:41:45.575686Z,io.github.naqashafzal/nullpk-mcp-server,,1.0.1,https://github.com/naqashafzal/Nullpktools,,"Deterministic AI agent utilities: HTML-to-Markdown (NULL Read), ephemeral state & local relay."
+2026-11-29T21:42:17.754229Z,io.github.Aruon-AI/receptionist,ARUON Receptionist,0.1.0,,streamable-http,Sign a business up for an AI phone receptionist. Card only; a person checks each first sign-up.
+2026-11-29T21:49:42.077802Z,io.github.autafyai-code/autafy-n8n-mcp,n8n Webhook Trigger,1.0.0,https://github.com/autafyai-code/autafy-n8n-mcp,,Trigger n8n workflows by sending a JSON payload to a webhook URL and returning the response.
+2026-11-29T21:49:59.601509Z,io.github.MaxV16/prysm-note,Prysm Note,1.69.20,https://github.com/MaxV16/PrysmNoteCommunity,streamable-http,"Tasks, notes, habits, finance, watchlists and focus for your AI assistant, over MCP."
+2026-11-29T21:53:17.531465Z,net.shawarmacapital/research,Shawarma Capital Equity Research,1.0.0,,streamable-http,"Read-only SEC filings, USASpending awards, Form 4 signals, and 96 equity memos. CC BY 4.0."
+2026-11-29T22:00:50.515445Z,io.github.skillmerc/threadkeep-mcp,Threadkeep Memory,0.1.0,https://github.com/skillmerc/threadkeep-mcp,,"Search and read the AI chats you saved with Threadkeep. Local, read-only, no network."
+2026-11-29T22:03:56.537108Z,app.youxai/youxai,YouxAI,1.0.0,https://github.com/Ar5en1c/youxai-mcp,streamable-http; streamable-http,"Fresh roles from employers' own sites, an H-1B filing lookup, and your job search in one place."
+2026-11-29T22:07:41.468873Z,io.github.jaylenmareko/clipsdoneforyou-mcp,,1.2.0,https://github.com/jaylenmareko/clipsdoneforyou-mcp,,Let your AI agent turn your long videos into daily short clips. First 10 clips free.
+2026-11-29T22:08:32.583912Z,dev.cliquet/cliquet,Cliquet,2026.11.29,https://github.com/etiennecrb/cliquet,streamable-http,"Every app you build or share, and the tools to build more, over one MCP server."
+2026-11-29T22:11:35.882514Z,com.dhcphoto/photography,David Christensen Photography,1.0.0,,streamable-http,"Atlanta interior & architectural photographer: portfolio, credentials, licensing, inquiries."
+2026-11-29T22:13:54.753346Z,com.sellercomps/sellercomps,SellerComps,1.0.0,,streamable-http,"Sold listings and live listings from eBay and 16 more marketplaces, with 3 years of eBay history."
+2026-11-29T22:14:04.955505Z,com.cherrybookcoffee/shop,Cherrybook Coffee,1.1.0,,streamable-http,"Search US specialty coffees and brewing gear, get Brew Lab grinder settings, and build cart links."
+2026-11-29T22:15:40.543464Z,io.github.jimbotasks/jimbo,Jimbo,1.0.1,https://github.com/jimbotasks/jimbo-plugin,streamable-http,"Your Jimbo to-do list: what's on your plate, to-dos to take on, and work to report back."
+2026-11-29T22:17:44.697282Z,com.thedocdealer/docdealer,DocDealer,0.1.0,,streamable-http,Create documents from DocDealer templates and export reviewed versions as Word or PDF.
+2026-11-29T22:19:21.328358Z,eu.ecopir.www/content-catalog,Ecopir,1.0.0,,streamable-http,Search and read public articles and pages from the Ecopir website.
+2026-11-29T22:19:45.6979Z,io.github.cshipleygit/switchboard,switchboard,1.0.0,https://github.com/cshipleygit/switchboard,,"Open-source MCP server for ServiceNow: permission-tiered tools for ITSM, catalog, CMDB and more."
