@@ -9,64 +9,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 13:20 UTC
+## Latest list — 2026-11-29 14:21 UTC
 
-New MCP servers published between 2026-11-29 12:19 UTC and 2026-11-29 13:20 UTC.
+New MCP servers published between 2026-11-29 13:20 UTC and 2026-11-29 14:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-11-29T13-20-04-049478Z.csv)
+[Full CSV](data/new-mcp-servers-2026-11-29T14-21-05-866325Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-11-29 12:20:44 | com.caniape/caniape | CanIApe | 1.0.0 | Pre-trade crypto token risk checks on 11 chains. 3 free/day, then $0.01 via x40… |
-| 2026-11-29 12:21:48 | [br.ia.politicai/vereador-2024](https://github.com/bonometti7/dados-vereador-2024) | Vereador 2024 (TSE, by PoliticAI) | 1.1.0 | Official 2024 Brazilian city council election data per municipality: votes, quo… |
-| 2026-11-29 12:22:50 | [io.usefulapi/poeditor](https://github.com/m190/usefulapi-mcp) | POEditor MCP by usefulapi | 1.0.0 | Read projects, languages and terms; export translations; add terms and translat… |
-| 2026-11-29 12:22:50 | [io.usefulapi/qminder](https://github.com/m190/usefulapi-mcp) | Qminder MCP by usefulapi | 1.0.0 | Read locations, lines and tickets; add visitors, call and finish tickets in Qmi… |
-| 2026-11-29 12:22:50 | [io.usefulapi/qdrant](https://github.com/m190/usefulapi-mcp) | Qdrant MCP by usefulapi | 1.0.0 | Search vectors and read points; create collections and write points and payload… |
-| 2026-11-29 12:22:50 | [io.usefulapi/ordergroove](https://github.com/m190/usefulapi-mcp) | Ordergroove MCP by usefulapi | 1.0.0 | Read subscriptions and orders; move next order dates or skip a subscription's i… |
-| 2026-11-29 12:22:51 | [io.usefulapi/skio](https://github.com/m190/usefulapi-mcp) | Skio MCP by usefulapi | 1.0.0 | Read subscriptions, orders and customers; pause, resume, cancel or move next bi… |
-| 2026-11-29 12:22:51 | [io.usefulapi/rentvine](https://github.com/m190/usefulapi-mcp) | Rentvine MCP by usefulapi | 1.0.0 | Read properties, leases, tenants, work orders, bills and ledger transactions in… |
-| 2026-11-29 12:22:51 | [io.usefulapi/respond-io](https://github.com/m190/usefulapi-mcp) | respond.io MCP by usefulapi | 1.0.0 | Read contacts, messages and channels; update contacts, tags and conversations i… |
-| 2026-11-29 12:22:51 | [io.usefulapi/snowflake](https://github.com/m190/usefulapi-mcp) | Snowflake MCP by usefulapi | 1.0.0 | List databases and tables, describe columns and run SQL statements in Snowflake. |
-| 2026-11-29 12:22:51 | [io.usefulapi/storeganise](https://github.com/m190/usefulapi-mcp) | Storeganise MCP by usefulapi | 1.0.0 | Read sites, storage units, customers and invoices in Storeganise. |
-| 2026-11-29 12:22:51 | [io.usefulapi/statusgator](https://github.com/m190/usefulapi-mcp) | StatusGator MCP by usefulapi | 1.0.0 | Read boards, monitors and incidents; create incidents and pause website monitor… |
-| 2026-11-29 12:22:51 | [io.usefulapi/streak](https://github.com/m190/usefulapi-mcp) | Streak MCP by usefulapi | 1.0.0 | Read pipelines, boxes and tasks; create boxes, comments and tasks in Streak. |
-| 2026-11-29 12:22:51 | [io.usefulapi/stripe](https://github.com/m190/usefulapi-mcp) | Stripe MCP by usefulapi | 1.0.0 | Read customers, payments, subscriptions, invoices and payouts in Stripe. |
-| 2026-11-29 12:22:52 | [io.usefulapi/tally-so](https://github.com/m190/usefulapi-mcp) | Tally MCP by usefulapi | 1.0.0 | Read forms, responses and analytics; create forms and publish drafts in Tally. |
-| 2026-11-29 12:22:52 | [io.usefulapi/tmetric](https://github.com/m190/usefulapi-mcp) | TMetric MCP by usefulapi | 1.0.0 | Read time entries, projects and reports; create time entries, clients and proje… |
-| 2026-11-29 12:24:19 | com.morawp/morawp | MoraWP | 1.0.0 | Connect AI agents to WordPress, WooCommerce & 10 page builders with OAuth, appr… |
-| 2026-11-29 12:25:08 | com.anonymousanalysts/website-checker | Anonymous Analysts | 1.1.0 | Check public website readiness for AI agents and read evidence-based correction… |
-| 2026-11-29 12:25:17 | com.huddleqr/huddle | Huddle | 1.0.0 | Group scheduling polls from your AI chat: share one link, respondents answer wi… |
-| 2026-11-29 12:26:24 | [io.github.IndigoProtocol/indigo-mcp](https://github.com/IndigoProtocol/indigo-mcp) |  | 0.5.0 | Indigo Protocol MCP — iAsset prices, CDP analytics, stability pools, staking &… |
-| 2026-11-29 12:28:53 | com.decidestay/decidestay | DecideStay | 1.0.0 | Track and compare the rental flats in your DecideStay home search. |
-| 2026-11-29 12:29:25 | io.github.elevenjo00-wq/perp-funding-arb-mcp | Perp Funding Rate Arbitrage & Carry MCP… | 1.0.0 | Cross-exchange perpetual funding rate arbitrage and carry scanner across 8 cryp… |
-| 2026-11-29 12:29:25 | io.github.elevenjo00-wq/defi-yield-tvl-mcp | DeFi Yields, TVL & Protocol Revenue MCP | 1.0.0 | Token-efficient DeFiLlama yield pool screener, protocol revenue, and 7d TVL inf… |
-| 2026-11-29 12:29:26 | io.github.elevenjo00-wq/polymarket-intel-mcp | Polymarket Odds, Movers & Yield-to-Reso… | 1.0.0 | Live Polymarket prediction market screener for volume, 24h swings, and yield-to… |
-| 2026-11-29 12:29:26 | io.github.elevenjo00-wq/sec-edgar-filings-mcp | SEC EDGAR Filings, XBRL Financials & In… | 1.0.0 | Official SEC EDGAR 10-K/10-Q/8-K filings, XBRL US-GAAP financials, Form 4/144,… |
-| 2026-11-29 12:29:27 | io.github.elevenjo00-wq/us-gov-contracts-regulations-mcp | US Federal Contracts & Regulations MCP | 1.0.0 | Live USASpending.gov prime federal contract awards, Federal Register rules, and… |
-| 2026-11-29 12:33:15 | dev.agentsverify/mcp | AgentsVerify | 1.4.0 | Verify emails and bulk lists, including catch-all addresses, with reason codes… |
-| 2026-11-29 12:33:28 | io.github.chahwa00/dtpack | 대한테크 포장자재 (DAEHANTECH) | 1.0.0 | Korean packaging supplies (Cheonan): product prices, stock box finder, quote re… |
-| 2026-11-29 12:36:03 | com.ideiqo/ideiqo | Ideiqo | 1.0.0 | Your agent knows how to build. Ideiqo tells it what: your startup's reviewed pl… |
-| 2026-11-29 12:37:24 | [io.usefulapi/speechify](https://github.com/m190/usefulapi-mcp) | Speechify MCP by usefulapi | 1.0.1 | List voices and models, check workspace limits, and create speech from text in… |
-| 2026-11-29 12:41:16 | com.websitescreenshotworld/instant-snap | Website Screenshot World | 1.0.0 | Capture web pages as screenshots or PDFs, or read them as Markdown, with the In… |
-| 2026-11-29 12:48:51 | dev.call402/call402 |  | 1.0.0 | Pay-per-call data tools for AI agents. USDC via x402, signed receipts, no API k… |
-| 2026-11-29 12:51:16 | [io.github.Liber1917/bilibili-watch-mcp](https://github.com/Liber1917/bilibili-watch-mcp) |  | 0.1.0 | Turns Bilibili videos into agent-readable materials: subtitles, danmaku, keyfra… |
-| 2026-11-29 12:52:26 | [io.github.fireaideveloper/github-ai-mcp](https://github.com/fireaideveloper/GitHub-AI-MCP) | GitHub-AI-MCP | 1.0.2 | Local GitHub workflows with human review, repository policies and protected cre… |
-| 2026-11-29 12:53:30 | sh.socialapi/socialapi | SocialAPI | 1.0.0 | Public social media data from TikTok, Instagram, YouTube, X, Reddit and more, i… |
-| 2026-11-29 12:54:33 | com.orbellegal/orbel | ORBEL | 0.2.0 | Short answers to Southeast Asian investment law questions, with laws relied on… |
-| 2026-11-29 12:57:15 | deals.warm/warmdeals-agent | Warm.deals — Find B2B Leads | 1.0.0 | Discover and qualify companies with source-backed evidence, directly in your AI… |
-| 2026-11-29 12:57:28 | deals.warm/warmdeals | Warm.Deals | 1.0.0 | B2B lead finder and sales CRM: find companies anywhere, save leads, draft and s… |
-| 2026-11-29 12:58:34 | [org.pecule/pecule](https://github.com/Enki-Engineer/pecule) | Pécule | 1.65.0 | MCP server of Pécule, a self-hosted household finance tracker: accounts, budget… |
-| 2026-11-29 12:58:58 | team.overlord/overlord-god | Overlord God | 1.1.1 | Overlord team hub: skills, MCP catalog, team memory and vault. overlord.team ad… |
-| 2026-11-29 12:59:01 | com.ticketwhistle/ticketwhistle | TicketWhistle | 1.2.1 | When football tickets go on sale for 300+ clubs, from official club sources, pl… |
-| 2026-11-29 13:03:45 | [io.github.Umutoku/ev-interneti-fatura-karsilastirma](https://github.com/Umutoku/ev-interneti-fatura-karsilastirma) | Ev İnterneti Fatura Karşılaştırma | 0.4.3 | Compare Turkish internet bills and contracts locally on Windows. Python 3.11+. |
-| 2026-11-29 13:06:21 | br.com.mailbase/mailbase | Mailbase | 1.1.0 | Search real brand marketing emails, then create new emails with copy and images… |
-| 2026-11-29 13:08:41 | com.flightwingman/wingman | Wingman | 1.0.0 | Track flights with live status, gates, delays, inbound aircraft and connection… |
-| 2026-11-29 13:10:20 | [io.github.Umutoku/ev-teslim-dosyasi](https://github.com/Umutoku/ev-teslim-dosyasi) | Ev Teslim Dosyası | 0.1.0 | Local read-only MCP for completed rental handover records and source-linked com… |
-| 2026-11-29 13:11:30 | io.github.samkit/cubeyay | Cubeyay Cube Solver | 1.0.0 | Solve a 3x3 puzzle cube: short solution, moves in plain words, 3D replay link.… |
-| 2026-11-29 13:12:15 | com.installtally/installtally | InstallTally | 0.1.0 | Free, SDK-free app acquisition reports with shared campaign links and aggregate… |
-| 2026-11-29 13:17:25 | au.com.parkways/ndis | Parkways NDIS Price Guide | 1.0.0 | Free NDIS 2026-27 price limits, price guide search and ABN checks. No sign-in. |
-| 2026-11-29 13:17:26 | io.github.therealkimc/homelan | 홈랜 인터넷 요금 비교 | 1.0.0 | Compare Korean home, business and multi-room internet and TV prices, setup fees… |
-| 2026-11-29 13:18:45 | [com.gripmcp/gripmcp](https://github.com/gripmcphq/gripmcp) | GripMCP: MCP server for WordPress | 1.0.2 | WordPress plugin: AI assistants manage your site as a real WordPress user, with… |
+| 2026-11-29 13:20:43 | com.stratrix/stratrix | Stratrix | 1.0.0 | How large listed companies decided: precedents, decision filings and their own… |
+| 2026-11-29 13:23:03 | [io.github.wr275/onside-football-mcp](https://github.com/wr275/onside-football-mcp) |  | 1.0.0 | Fantasy Premier League: projected points, captains, differentials, set-piece ta… |
+| 2026-11-29 13:34:14 | com.sofiastage/events | SofiaStage Events | 1.1.0 | Find Bulgarian cultural events by category, city, performer, date and suitabili… |
+| 2026-11-29 13:36:19 | pl.paczkowalizka/paczkowalizka | Paczkowalizka: walizka przez Paczkomat | 1.1.0 | Ship luggage via InPost Paczkomat lockers in Poland and 7 EU countries: size, p… |
+| 2026-11-29 13:38:38 | io.github.thoufeekx/growthrouter | GrowthRouter | 0.3.0 | Find people asking for what you built on Reddit, X, HN and more; drafts replies… |
+| 2026-11-29 13:38:42 | [io.github.gorokhovdenis/yandex-disk-mcp](https://github.com/gorokhovdenis/yandex-disk-mcp) | Yandex.Disk (unofficial) | 0.4.2 | Unofficial Yandex.Disk server: manage files, resumable folder upload/download w… |
+| 2026-11-29 13:38:52 | [io.github.Umutoku/mesken-fatura-mcp](https://github.com/Umutoku/mesken-fatura-mcp) | Mesken Fatura MCP | 0.1.0 | Compare Turkish residential electricity bills locally on Windows, with document… |
+| 2026-11-29 13:40:04 | [kr.intrix/geo-mcp](https://github.com/intrix-geo/intrix-claude-plugin) | Intrix GEO MCP | 1.0.0 | GEO (AI search optimization) tasks from Intrix AI-answer measurement, drafted i… |
+| 2026-11-29 13:41:12 | in.weeple/logistics | Weeple Logistics Tools | 1.0.0 | 201 logistics calculators (CFT, CBM, freight, customs), India pincode search, t… |
+| 2026-11-29 13:42:45 | io.github.chahwa00/bearbus | 베어버스 주문제작 티셔츠 (BEARBUS) | 1.0.0 | Korean custom T-shirt printing (Cheonan): products, prices, quote calculator, q… |
+| 2026-11-29 13:46:58 | com.westorangelabs/public-record | West Orange Labs public record | 1.0.0 | Free, read-only, sourced facts on GPU-backed loans, their lenders and nuclear p… |
+| 2026-11-29 13:49:37 | com.spawndra/genesis-tools | Genesis tools | 1.0.0 | Live lookups by AI agents: packages, domains, email, papers, holidays, cat meme… |
+| 2026-11-29 13:56:31 | [dev.workers.pomlabs.pom-data-api/douyin-scraper](https://github.com/pomexplica/douyin-scraper) | Douyin Scraper - Profiles, Videos, Comm… | 1.0.1 | Douyin (Chinese TikTok) without login or cookies: creator profiles with their l… |
+| 2026-11-29 13:56:40 | [dev.workers.pomlabs.pom-data-api/linkedin-full-profile](https://github.com/pomexplica/linkedin-full-profile) | LinkedIn Full Profile Scraper + Company… | 1.0.1 | Full LinkedIn profiles in the field names of the biggest profile scrapers, plus… |
+| 2026-11-29 13:56:49 | [dev.workers.pomlabs.pom-data-api/reclame-aqui-scraper](https://github.com/pomexplica/reclame-aqui-scraper) | Reclame Aqui Scraper - Complaints, Repu… | 1.0.1 | Reclame Aqui complaints with full text and replies, company reputation in all 5… |
+| 2026-11-29 13:56:52 | ai.hio/hio | HiO | 1.0.0 | HiO knows your small business. Ask about its conversations, drafts, knowledge a… |
+| 2026-11-29 14:06:07 | [io.github.open-us-data/school-choice-compass-mcp](https://github.com/open-us-data/school-choice-compass-mcp) | School Choice Compass | 0.1.0 | U.S. private school choice programs by state, participating private schools, fe… |
+| 2026-11-29 14:07:23 | com.tendoer/tendoer | Tendoer | 1.0.0 | Search public tenders in the EU/EEA (TED) and US federal opportunities (SAM.gov… |
+| 2026-11-29 14:09:58 | [io.github.rkZ-10/india-flights-mcp](https://github.com/rkZ-10/travel-assistant) |  | 0.1.0 | Indian domestic flights: live fares, flight status, fare rules and DGCA rights,… |
+| 2026-11-29 14:11:20 | sg.nicework/reservations | Nice Work Reservations | 1.0.0 | Book restaurant tables in Singapore and Malaysia: real availability, then book,… |
+| 2026-11-29 14:13:42 | com.parlacall/parlacall | Parlacall Phone Calls | 1.1.0 | Phone calls abroad from Claude and other MCP clients: check the rate, open the… |
+| 2026-11-29 14:15:15 | io.nearia/shilpa | Shilpa | 1.0.0 | Specs, client approvals, tasks and invoices for software agencies, from your AI… |
+| 2026-11-29 14:17:47 | [io.github.laughedelic/koreader](https://github.com/laughedelic/mcp.koplugin) | KOReader | 0.10.0 | Read, search and annotate the book open in KOReader on your e-reader, paired wi… |
+| 2026-11-29 14:18:28 | [io.github.lucaslhj/feiqo](https://github.com/lucaslhj/feiqo-mcp) | Feiqo — Autonomous SEO, GEO & Organic G… | 1.0.1 | 34 SEO, GEO & growth tools (28 free): site audits, AI visibility, GitHub PRs &… |
+| 2026-11-29 14:19:35 | website.pensionresource/law-library | Pension Law Library | 1.0.0 | Read-only pension law research, citations, redlines, and recent changes. |
+| 2026-11-29 14:19:35 | website.pensionresource/efast | Pension Resource EFAST | 1.0.0 | Form 5500, 5500-EZ, and 5558 tools for retirement plan filing workflows. |
+| 2026-11-29 14:19:35 | website.pensionresource/pbgc | Pension Resource PBGC Premium | 1.0.0 | PBGC premium validation, XML generation, and review-draft tools. |
 
 ## Data source
 
