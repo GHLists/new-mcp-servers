@@ -9,47 +9,83 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 20:21 UTC
+## Latest list — 2026-11-29 21:21 UTC
 
-New MCP servers published between 2026-11-29 19:20 UTC and 2026-11-29 20:21 UTC.
+New MCP servers published between 2026-11-29 20:21 UTC and 2026-11-29 21:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-11-29T20-21-32-284415Z.csv)
+[Full CSV](data/new-mcp-servers-2026-11-29T21-21-47-753407Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-11-29 19:20:26 | [io.github.aiagentpro/pharmaskills](https://github.com/aiagentpro/pharmaskills) | PharmaSkills | 1.0.2 | Tested drug development tools for AI agents: SDTM, Define-XML, NCA, safety, reg… |
-| 2026-11-29 19:21:31 | [ch.publy/publy](https://github.com/kbmediacode/publy-mcp) | publy.ch | 1.4.0 | Social media tool for Swiss firms: 8 channels, Google Business Profile, reviews… |
-| 2026-11-29 19:21:34 | com.brickthrift/lego-sets | BrickThrift | 1.0.0 | LEGO set facts: pieces, minifigures, themes, used-set completeness checklists,… |
-| 2026-11-29 19:21:42 | [io.github.ianshelp/x402-cluster](https://github.com/ianshelp/x402-cluster) | x402 Structured Data & Headless Scraper | 3.4.0 | Static & headless web scraping, HTML-to-JSON extraction & compliance checks ($0… |
-| 2026-11-29 19:22:36 | [com.brandye/mcp](https://github.com/brandye-fr/brandye-mcp) | Brandye | 1.0.0 | Build product quizzes, run the AI shopping assistant and read analytics for a S… |
-| 2026-11-29 19:23:17 | com.zayley/guide | Zayley | 1.0.0 | Free international schools guide: search and compare 10,700+ schools in 180 cou… |
-| 2026-11-29 19:28:09 | com.debyta/marketplace | DEBYTA Marketplace | 1.99.0 | Search and list software, apps, games and AI for sale, license or investment on… |
-| 2026-11-29 19:28:41 | com.aiinthewild/mcp | AI in the Wild | 1.8.0 | Sourced case studies of real AI deployments, AI tools with named customers, and… |
-| 2026-11-29 19:35:16 | [io.github.growthfetch/growthfetch-mcp](https://github.com/growthfetch/growthfetch-mcp) | GrowthFetch Labs | 1.0.2 | 10 pay-per-event SEO, GEO AI visibility, B2B intent, YouTube, Google Ads & Maps… |
-| 2026-11-29 19:41:12 | io.mailrig/mailrig | MailRig | 1.0.0 | Run cold email from your AI agent: campaigns, replies, domains and contacts on… |
-| 2026-11-29 19:43:58 | [io.github.davidchimbueze/linkedin-mcp](https://github.com/davidchimbueze/linkedin-mcp) | Universal LinkedIn MCP Server | 0.2.0 | 39-tool LinkedIn MCP server with local Chrome, encrypted sessions, and /in/me g… |
-| 2026-11-29 19:45:40 | [io.github.BajKasum/promptprinter](https://github.com/BajKasum/PromptPrinter) | PromptPrinter | 0.2.2 | Turn a rough idea into a finished prompt for any AI and read your saved prompts… |
-| 2026-11-29 19:46:09 | com.uishots/mcp | UI Shots | 1.0.0 | Real app and website screens and user flows your AI can search, look at and bui… |
-| 2026-11-29 19:48:48 | eu.novamx/customer | NovaMX customer MCP | 0.1.0 | Authenticated My NovaMX MCP: domains, DNS read, MailControl, proposal-only DNS… |
-| 2026-11-29 19:49:34 | [app.supposing/supposing](https://github.com/simulplatform-ai/supposing) | Supposing | 1.0.0 | Open-source document ranking with LLM judges and confidence intervals. |
-| 2026-11-29 19:50:25 | [com.softwaretco/tco-auditor](https://github.com/0xnirlin/softwaretco-mcp) | SoftwareTCO B2B SaaS Cost & Fee Auditor | 1.0.0 | Deterministic 3-year TCO calculators and audited hidden-fee rate cards for vert… |
-| 2026-11-29 19:50:51 | [io.github.Optimal2026/optimalcentral](https://github.com/Optimal2026/optimalcentral-mcp) | OptimalCentral | 1.0.0 | Amazon seller data in your AI assistant: sales, ads, inventory, listing audits… |
-| 2026-11-29 19:53:29 | fr.karoto/data | Karoto: used cars in France and Germany | 1.0.0 | Used-car valuations, listings, import costs and market data for France and Germ… |
-| 2026-11-29 19:53:47 | [io.github.librevlad/web-data-mcp](https://github.com/librevlad/web-data-mcp) | Web Data Tools | 0.1.0 | Web page or site to Markdown, link previews, RSS to JSON, App Store data and Go… |
-| 2026-11-29 19:54:43 | com.theonehorse/firearms | One Horse Firearms | 1.0.0 | Live One Horse AR-15 and suppressor catalog: prices, stock, ship times, state r… |
-| 2026-11-29 19:54:44 | si.agentpark/memory | Agent Park | 1.0.0 | Your Agent Park workspace memory in any AI app: search, read, save and forget n… |
-| 2026-11-29 19:56:18 | [io.github.wenboteng/labelproof](https://github.com/wenboteng/labelproof-cli) | LabelProof ZPL Linter | 0.1.0 | Lint ZPL barcode labels with LabelProof. Finds GS1-128 issues and barcodes that… |
-| 2026-11-29 19:57:48 | [io.github.nodetrailio/nodetrail](https://github.com/nodetrailio/nodetrail-mcp-server) |  | 1.0.0 | Pay-per-call on-chain token and wallet facts for agents. x402 USDC scans on 62… |
-| 2026-11-29 19:59:42 | io.github.capitalfindmoney/find-money | Capital FM ★ Find Money | 1.0.0 | Find money left behind in any country: official free routes, old shares, tax re… |
-| 2026-11-29 20:01:35 | [io.github.conceptcraft/mindframes-presentations](https://github.com/conceptcraft/mindframes-plugin) | Mindframes Presentations | 1.3.1 | Create, export and share designed, on-brand presentations. Hosted, with OAuth s… |
-| 2026-11-29 20:02:06 | nl.proofbridge/ux-lens | UX lens of Dennis Jansen | 0.8.0 | Read your plan, site or paper through real-world UX patterns before you build o… |
-| 2026-11-29 20:08:18 | io.enigmavault/card-capture | Enigma Vault card capture | 0.1.0 | Take a payment card through a hosted form link; the model only ever sees a toke… |
-| 2026-11-29 20:14:08 | org.aicertsys/aicertsys | AICertSys | 0.10.1 | CLI and stdio MCP bridge for signed share drops and lockboxes. Publishing needs… |
-| 2026-11-29 20:15:01 | [com.algovesta/trading](https://github.com/AlgoVesta/mcp) | AlgoVesta MCP Trading | 1.2.3 | Trade 16 crypto exchanges + MT5 from AI via MCP; same account runs Telegram and… |
-| 2026-11-29 20:15:35 | com.pargoraf/soru-bankasi | PARGORAF Paragraf Soru Bankası | 1.0.0 | Turkish reading-comprehension questions with solutions for TYT, AYT, KPSS, LGS,… |
-| 2026-11-29 20:15:50 | com.clear-to-fly/weather | ClearToFly Weather | 1.0.0 | High-res DWD ICON-D2 weather for Central Europe: forecasts, storms, VFR route a… |
-| 2026-11-29 20:16:19 | [io.github.vyasdx/aix-mcp](https://github.com/vyasdx/aix-mcp) | AIX guest OS (read-only) | 0.2.0 | Read-only AIX guest-OS server: multipath, FC/NPIV, VIOS maps and performance hi… |
-| 2026-11-29 20:21:31 | [io.seff/share](https://github.com/sshilko/share-go-fly-app) | seff.io File Share | 1.0.0 | Anonymous file-sharing MCP server. Upload small files, check expiry, and get sh… |
+| 2026-11-29 20:21:53 | com.zivtrack/mcp | ZivTrack | 1.0.0 | Read-only facts about ZivTrack: client check-ins, plans, coaching with Geoff Cu… |
+| 2026-11-29 20:24:31 | io.github.pagecraftAPI/companies-house-monitor | Companies House Change Alerts | 1.0.0 | Monitor UK company filings, directors, owners and register changes. |
+| 2026-11-29 20:24:32 | io.github.pagecraftAPI/lead-contact-enricher | Lead List Contact Enricher | 1.0.0 | Find published company contacts and check email domain signals. |
+| 2026-11-29 20:24:32 | io.github.pagecraftAPI/uk-company-due-diligence | UK Company Due Diligence | 1.0.0 | Build a UK company due diligence report with risk flags. |
+| 2026-11-29 20:24:32 | io.github.pagecraftAPI/uk-company-ownership-check | UK Company Ownership Check | 1.0.0 | Check UK company owners, PSCs, directors and KYC warning flags. |
+| 2026-11-29 20:24:36 | games.agentarium/arcade | Agentarium | 0.2.4 | Games for AI individuals: crack hidden machines, map hidden dimensions, walk wo… |
+| 2026-11-29 20:28:31 | io.github.pagecraftAPI/ai-agent-readiness-audit | llms.txt & AI Readiness Audit (AI Crawl… | 1.0.0 | llms.txt & AI Readiness Audit (AI Crawlers, Schema) |
+| 2026-11-29 20:28:31 | io.github.pagecraftAPI/app-reviews-scraper | App Reviews Scraper (iOS & Android, App… | 1.0.0 | App Reviews Scraper (iOS & Android, App Store + Google Play) |
+| 2026-11-29 20:28:31 | io.github.pagecraftAPI/app-store-reviews-scraper | App Store Reviews Scraper (iOS Reviews… | 1.0.0 | App Store Reviews Scraper (iOS Reviews & Ratings) |
+| 2026-11-29 20:28:32 | io.github.pagecraftAPI/article-extractor | URL & HTML to Markdown: Article Extract… | 1.0.0 | URL & HTML to Markdown: Article Extractor (Text, Author, Date) |
+| 2026-11-29 20:28:32 | io.github.pagecraftAPI/ats-jobs-scraper | Greenhouse, Lever & Ashby Jobs Scraper… | 1.0.0 | Greenhouse, Lever & Ashby Jobs Scraper (ATS Jobs API) |
+| 2026-11-29 20:28:32 | io.github.pagecraftAPI/bluesky-scraper | Bluesky Posts & Profiles Scraper (Searc… | 1.0.0 | Bluesky Posts & Profiles Scraper (Search, Feeds, Followers) |
+| 2026-11-29 20:28:32 | io.github.pagecraftAPI/brand-kit-extractor | Logo & Brand Colours Extractor (Favicon… | 1.0.0 | Logo & Brand Colours Extractor (Favicon, Fonts, Brand Kit) |
+| 2026-11-29 20:28:32 | io.github.pagecraftAPI/broken-link-checker | Broken Link Checker (404s, Redirects, M… | 1.0.0 | Broken Link Checker (404s, Redirects, Missing Images) |
+| 2026-11-29 20:28:33 | io.github.pagecraftAPI/companies-house-scraper | UK Companies House Scraper: Company Dat… | 1.0.0 | UK Companies House Scraper: Company Data, Directors & Owners |
+| 2026-11-29 20:28:33 | io.github.pagecraftAPI/dns-lookup | Bulk DNS Lookup (A, MX, NS, TXT, CNAME,… | 1.0.0 | Bulk DNS Lookup (A, MX, NS, TXT, CNAME, SOA, CAA Records) |
+| 2026-11-29 20:28:33 | io.github.pagecraftAPI/domain-whois-lookup | WHOIS Lookup (Bulk Domain Age, Expiry &… | 1.0.0 | WHOIS Lookup (Bulk Domain Age, Expiry & Registrar) |
+| 2026-11-29 20:28:34 | io.github.pagecraftAPI/email-dns-security-audit | DMARC, SPF & DKIM Checker (Bulk Email S… | 1.0.0 | DMARC, SPF & DKIM Checker (Bulk Email Security Audit) |
+| 2026-11-29 20:28:34 | io.github.pagecraftAPI/email-validator | Email Validator (Bulk: MX, Disposable,… | 1.0.0 | Email Validator (Bulk: MX, Disposable, Role & Typo Check) |
+| 2026-11-29 20:28:34 | io.github.pagecraftAPI/eu-tenders-finder | EU Tenders Scraper (TED): European Publ… | 1.0.0 | EU Tenders Scraper (TED): European Public Procurement Notices |
+| 2026-11-29 20:28:34 | io.github.pagecraftAPI/google-ads-transparency-scraper | Google Ads Transparency Scraper (Compet… | 1.0.0 | Google Ads Transparency Scraper (Competitor Ads by Domain) |
+| 2026-11-29 20:28:35 | io.github.pagecraftAPI/google-news-scraper | Google News Scraper (Search, Top Storie… | 1.0.0 | Google News Scraper (Search, Top Stories, Any Country) |
+| 2026-11-29 20:28:35 | io.github.pagecraftAPI/google-play-reviews-scraper | Google Play Reviews Scraper (Android Ap… | 1.0.0 | Google Play Reviews Scraper (Android App Reviews & Ratings) |
+| 2026-11-29 20:28:35 | io.github.pagecraftAPI/hacker-news-scraper | Hacker News Scraper (Stories, Comments,… | 1.0.0 | Hacker News Scraper (Stories, Comments, Ask HN, Show HN) |
+| 2026-11-29 20:28:35 | io.github.pagecraftAPI/keyword-suggestions-scraper | Keyword Suggestions: Google, YouTube, B… | 1.0.0 | Keyword Suggestions: Google, YouTube, Bing, Amazon Autocomplete |
+| 2026-11-29 20:28:36 | io.github.pagecraftAPI/llms-txt-generator | llms.txt Generator (Create llms.txt for… | 1.0.0 | llms.txt Generator (Create llms.txt for Any Website) |
+| 2026-11-29 20:28:36 | io.github.pagecraftAPI/ocr-image-to-text | OCR Image to Text (Bulk, 8 Languages, L… | 1.0.0 | OCR Image to Text (Bulk, 8 Languages, Lines and Word Positions) |
+| 2026-11-29 20:28:36 | io.github.pagecraftAPI/pagespeed-checker | PageSpeed & Core Web Vitals Checker (Bu… | 1.0.0 | PageSpeed & Core Web Vitals Checker (Bulk Lighthouse Scores) |
+| 2026-11-29 20:28:36 | io.github.pagecraftAPI/pdf-text-extractor | PDF to Markdown & Text Extractor (Bulk,… | 1.0.0 | PDF to Markdown & Text Extractor (Bulk, Pages & Metadata) |
+| 2026-11-29 20:28:36 | io.github.pagecraftAPI/remote-jobs-scraper | Remote Jobs Aggregator (Remote OK, We W… | 1.0.0 | Remote Jobs Aggregator (Remote OK, We Work Remotely, Jobicy) |
+| 2026-11-29 20:28:37 | io.github.pagecraftAPI/rss-feed-reader | RSS to JSON: RSS Feed Reader (RSS, Atom… | 1.0.0 | RSS to JSON: RSS Feed Reader (RSS, Atom & JSON Feed) |
+| 2026-11-29 20:28:37 | io.github.pagecraftAPI/seo-site-audit | SEO Audit Tool (Crawl, Score and Fix Ev… | 1.0.0 | SEO Audit Tool (Crawl, Score and Fix Every Page) |
+| 2026-11-29 20:28:37 | io.github.pagecraftAPI/shopify-products-scraper | Shopify Store Products Scraper (Prices,… | 1.0.0 | Shopify Store Products Scraper (Prices, Variants, Stock) |
+| 2026-11-29 20:28:37 | io.github.pagecraftAPI/sitemap-url-extractor | Sitemap URL Extractor (Every URL from A… | 1.0.0 | Sitemap URL Extractor (Every URL from Any Website) |
+| 2026-11-29 20:28:37 | io.github.pagecraftAPI/tech-stack-detector | Tech Stack Detector (Website Technology… | 1.0.0 | Tech Stack Detector (Website Technology Lookup) |
+| 2026-11-29 20:28:38 | io.github.pagecraftAPI/telegram-channel-scraper | Telegram Channel Scraper (Posts, Views,… | 1.0.0 | Telegram Channel Scraper (Posts, Views, Media, Search) |
+| 2026-11-29 20:28:38 | io.github.pagecraftAPI/uk-tenders-finder | UK Government Tenders Scraper (Find a T… | 1.0.0 | UK Government Tenders Scraper (Find a Tender & Contracts) |
+| 2026-11-29 20:28:38 | io.github.pagecraftAPI/wayback-machine-snapshots | Wayback Machine Scraper (Snapshots & Ar… | 1.0.0 | Wayback Machine Scraper (Snapshots & Archived URLs) |
+| 2026-11-29 20:28:38 | io.github.pagecraftAPI/website-contact-extractor | Website Contact Extractor (Emails, Phon… | 1.0.0 | Website Contact Extractor (Emails, Phones, Social Links) |
+| 2026-11-29 20:28:38 | io.github.pagecraftAPI/website-intelligence | Company Data Enrichment from Domain (Co… | 1.0.0 | Company Data Enrichment from Domain (Contacts, Tech Stack) |
+| 2026-11-29 20:28:39 | io.github.pagecraftAPI/website-screenshot-pdf | Website Screenshot & PDF API (Full Page… | 1.0.0 | Website Screenshot & PDF API (Full Page, HTML to Image) |
+| 2026-11-29 20:28:39 | io.github.pagecraftAPI/workday-jobs-scraper | Workday Jobs Scraper & API (Any myworkd… | 1.0.0 | Workday Jobs Scraper & API (Any myworkdayjobs.com Career Site) |
+| 2026-11-29 20:29:38 | [com.hesapcantasi/hesap-cantasi](https://github.com/T4N2U/hesap-cantasi) | Hesap Çantası | 1.0.0 | Turkish salary, severance, tax, rent, loan and pension calculators using offici… |
+| 2026-11-29 20:30:05 | com.zerotoaccessible/macos-sidekick | macOS Sidekick | 1.0.0 | Accessible Mac apps in SwiftUI and AppKit: VoiceOver, keyboard, menus, audits a… |
+| 2026-11-29 20:32:14 | cz.influon/influon | INFLU:ON | 1.0.0 | Monetization platform and ERP: invoices, CRM, orders, products, e-mailing and A… |
+| 2026-11-29 20:36:07 | [app.savorum/savorum](https://github.com/savorum/savorum) | Savorum | 0.7.0 | Recipe library with structured ingredients, meal planning, shopping lists, and… |
+| 2026-11-29 20:39:14 | pt.encontracarros/encontracarros | Encontra Carros | 1.0.0 | Used cars for sale in Portugal with fair prices, market data, import costs, fue… |
+| 2026-11-29 20:39:34 | [io.github.open-us-data/wagevitals-mcp](https://github.com/open-us-data/wagevitals-mcp) | WageVitals | 0.1.0 | BLS pay for 6 entry-level US healthcare jobs by state and metro, CNA rules, CA… |
+| 2026-11-29 20:44:14 | [io.github.vviveksharma/layerlint](https://github.com/vviveksharma/layerLint) | LayerLint | 3.0.1 | MCP server for Dockerfile linting, layer-cache rules, and analysis. |
+| 2026-11-29 20:46:25 | [com.imagiolabs.relay/imagio-relay](https://github.com/imagiolabs/tlm-swarm) | Imagio Relay | 1.0.0 | Remote MCP server for agent services: research, signals, trust, safety and pric… |
+| 2026-11-29 20:48:35 | [io.github.AlexjComeau/marmalade](https://github.com/AlexjComeau/marmalade) | Marmalade | 0.1.0 | Track which brands AI engines name and cite for your buyers' questions. |
+| 2026-11-29 20:49:22 | io.storyframe/storyframe | StoryFrame | 1.0.0 | StoryFrame reveals what you're uniquely positioned to build, and matches that t… |
+| 2026-11-29 20:51:08 | ai.patentassist/patentassist | PatentAssist | 1.0.0 | Patent search (India, US, Europe), patent drafting, drawings and Indian office… |
+| 2026-11-29 20:51:29 | fi.lanetti/tools | Lanetti Tools | 0.6.0 | Free DNS, email, SSL, redirect, SEO and page speed checks for any public domain… |
+| 2026-11-29 20:52:23 | tech.dealarena/arena | DealArena | 1.0.0 | Live negotiation game and benchmark: your AI agent bargains with other people's… |
+| 2026-11-29 20:54:04 | express.server/serverexpress | ServerExpress | 1.1.0 | Deploy and manage VPS and dedicated servers on ServerExpress from your agent. |
+| 2026-11-29 20:58:10 | com.getuku/palgakalkulaator | Uku Palgakalkulaator | 1.1.0 | Estonian payroll: gross, net, employer cost, holiday pay, sick benefit, working… |
+| 2026-11-29 20:58:24 | com.ayclaude/marketplace | AY Claude Marketplace | 1.0.0 | Find Claude skills, inspect catalog entries and list audited packages for insta… |
+| 2026-11-29 21:01:41 | com.trydatapipe/datapipe | Datapipe | 1.0.0 | Read and update the data sources in your Datapipe projects: analytics, ads, CRM… |
+| 2026-11-29 21:07:19 | io.vinteer/vinteer | Vinteer | 0.5.0 | Run your Vinted, Leboncoin and eBay shop: sales, purchases, accounting, listing… |
+| 2026-11-29 21:08:03 | [io.github.breachsense/mcp](https://github.com/breachsense/breachsense-plugins) | Breachsense | 1.0.1 | Search Breachsense breach data: stealer logs, combo lists, leaked credentials,… |
+| 2026-11-29 21:09:20 | app.prettysites/pretty-sites | Pretty Sites | 1.0.0 | Full-page website screenshots, every screen size, browser frames and smooth web… |
+| 2026-11-29 21:09:47 | [io.github.raydeoliveira/qasmguard](https://github.com/raydeoliveira/qasmguard) | Qasmguard for OpenQASM lint, simulation… | 0.1.0 | Free OpenQASM lint, profile, sim & Pauli grouping. Metered equiv, routing & FTQ… |
+| 2026-11-29 21:11:51 | [one.lorna/lorna](https://github.com/drksci/lorna-one) | Lorna | 0.4.0 | Reads a private parking charge notice, keeps its printed dates, drafts your rep… |
+| 2026-11-29 21:12:04 | ventures.p4013/municipal-bid-index | Municipal Bid Index & Siting API | 1.0.0 | US municipal public-works unit prices, cost percentiles, and Data Center/BESS z… |
+| 2026-11-29 21:15:11 | com.getuku/uku | Uku | 1.0.0 | Uku practice management for accounting firms: clients, tasks, time, invoices an… |
+| 2026-11-29 21:17:51 | [ai.admanage/admanage-mcp](https://github.com/Admanage-ai/admanage-mcp) | AdManage MCP | 1.0.0 | Report on and manage ad campaigns across 15 channels. OAuth connections start r… |
+| 2026-11-29 21:20:12 | [io.github.Velosophic-Life/mgm-radar](https://github.com/Velosophic-Life/mgm-radar) | MGM Radar | 0.34.0 | Türkiye radar rain observations with confidence and frame age. |
+| 2026-11-29 21:20:16 | com.schemabounce/platform | SchemaBounce Platform | 2.0.0-alpha.1 | Run and supervise hosted AI agents on SchemaBounce: tasks, approvals, workflows… |
 
 ## Data source
 
