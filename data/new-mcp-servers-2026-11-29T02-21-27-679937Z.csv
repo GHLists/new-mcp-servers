@@ -1,0 +1,21 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T01:28:06.937252Z,com.ohmyproduct/mcp,Oh My Product,1.0.0,,streamable-http,"Oh My Product launch status, launch list, product review, Test Drives and products Omi discovered."
+2026-11-29T01:28:07.135349Z,com.ohmyproduct/docs,Oh My Product docs,1.0.0,,streamable-http,"Read and search the public Oh My Product guides, legal pages and developer docs."
+2026-11-29T01:29:18.381504Z,pro.thesentinel/sentinel,Sentinel,1.0.0,,streamable-http,Grades of AI projects on Elysium: does each one do what it says? Read-only. Not advice.
+2026-11-29T01:34:42.706677Z,io.github.slicevm/mcp,Slice,0.15.1,https://github.com/slicevm/sdk,streamable-http,Sandboxed TypeScript and JavaScript for AI agents: run locally with npx or hosted on Slice Cloud.
+2026-11-29T01:34:43.524305Z,build.turf/turf,Turf,1.5.1,,,"Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Proprietary; terms apply."
+2026-11-29T01:37:26.265641Z,io.tinyworks/tinyworks,Tinyworks,1.0.0,https://github.com/christophersherman/tinyworks-gemini-extension,streamable-http,"Build, preview, host, and run business websites with forms, bookings, live data, and Stripe."
+2026-11-29T01:38:32.919165Z,dev.groundnote/groundnote,Groundnote,0.1.0,https://github.com/groundnote/groundnote,,"Keeps the rules from your meetings and mail with quote, source and date, on your own server."
+2026-11-29T01:41:38.298143Z,com.80call/80call-voice-agent,80call Voice Agent MCP,1.0.0,,streamable-http,"AI voice agent operations: outbound campaigns, CDRs, transcripts and reports from your MCP client."
+2026-11-29T01:43:05.871786Z,dev.supamail/supamail,SupaMail,1.0.0,,streamable-http,"Connect Rackspace Email and other IMAP mailboxes to Claude or ChatGPT: search, read, draft, send."
+2026-11-29T01:44:47.583874Z,io.github.schne324/baycheck,BayCheck,0.1.2,,streamable-http,"NOAA tide predictions for any US coastal station, with an interactive tide chart."
+2026-11-29T01:47:11.253443Z,com.80call/80call-vos,80call VOS,0.0.1,,,80call VOS — reserved entry for an upcoming 80call service.
+2026-11-29T01:47:47.819558Z,dev.wirecat/files-cli,WireCat files,0.2.0,https://github.com/WireCatLabs/files-cli,,files for agents over MCP. Set up a profile with the files CLI first.
+2026-11-29T01:49:02.47944Z,ca.weatherradar/canada-weather,WeatherRadar.ca Canada Weather & Radar,1.0.0,https://github.com/browoz/weatherradar-mcp,streamable-http,"Live 1 km Canada Doppler weather radar, ECCC alerts, forecasts, Bill 118 logs & climate data"
+2026-11-29T01:50:54.23076Z,com.metricstab/mcp,Metricstab,1.0.0,,streamable-http,"Read-only access to your Metricstab SEO reports, recommendations and SEO test results."
+2026-11-29T01:53:41.385915Z,com.snuhy.agent/snuhy-agent,Snuhy Agent by Hassan Essam,1.0.0,,streamable-http,Licensed SEO scan planning and access to the Snuhy Agent toolkit by Hassan Essam.
+2026-11-29T01:59:50.327632Z,co.braiv/mcp,Braiv,1.0.0,,streamable-http,"Import, dub, clip and package videos from an AI assistant. Sign in with OAuth."
+2026-11-29T02:11:32.599691Z,app.gunzu/gunzu,Gunzu,0.5.0,,streamable-http,"Coordinate agent work in Gunzu: claim tasks, post updates, and submit work for review."
+2026-11-29T02:12:38.878696Z,io.github.FeraTerra/feraterra-mcp,FeraTerra Sovereign CLOB & Quant Execution MCP,4.9.5,https://github.com/FeraTerra/feraterra-mcp,streamable-http,"Sovereign CLOB perpetuals, spot, basis spreads, zero-key order preview, and solvency audit MCP."
+2026-11-29T02:14:56.458431Z,com.werepairsubzero/booking,WeRepairSubZero,1.0.0,,streamable-http,"Sub-Zero appliance repair in the Houston, TX area: ZIP check, pricing and repair requests."
+2026-11-29T02:19:33.051162Z,io.github.boy-offi9-inc/hexforge-gateway,HexForge Gateway,1.16.1,https://github.com/boy-offi9-inc/hexforge-gateway,,"Reverse-engineering workspace: dispatch analysis tools, build a knowledge graph, verify evidence."

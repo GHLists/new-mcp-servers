@@ -9,36 +9,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 01:22 UTC
+## Latest list — 2026-11-29 02:21 UTC
 
-New MCP servers published between 2026-11-29 00:21 UTC and 2026-11-29 01:22 UTC.
+New MCP servers published between 2026-11-29 01:22 UTC and 2026-11-29 02:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-11-29T01-22-22-937923Z.csv)
+[Full CSV](data/new-mcp-servers-2026-11-29T02-21-27-679937Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-11-29 00:28:44 | com.verifyngn/verify | VerifyNGN | 1.0.0 | Email verification for AI agents: check addresses and lists, find emails, repor… |
-| 2026-11-29 00:35:56 | com.tooaveragetools/ship-it | Ship It | 0.6.1 | Say "ship it" in Claude Code or Cursor and get a private link to your page, wit… |
-| 2026-11-29 00:36:46 | com.crownmerchantfinancial/life-insurance | Crown Merchant Financial | 1.0.0 | Life insurance estimates for term and final expense, and booking a call with a… |
-| 2026-11-29 00:37:52 | [io.github.Nero-Engine/handyman-pack](https://github.com/Nero-Engine/handyman-pack-mcp) | Handyman Pack | 1.0.0 | Live UK listed building, conservation area, flood and waste carrier checks, plu… |
-| 2026-11-29 00:38:03 | io.github.miraqlum/miraqlum-operator | MiraQlum Operator | 1.0.0 | AI-assisted WordPress management with native editing, local permissions and ver… |
-| 2026-11-29 00:51:08 | com.tinytoolstack/tinytoolstack | Tinytoolstack | 0.1.0 | Everyday dev utilities for agents: base64, hashing, JSON, JWT, UUIDs, slugs, UR… |
-| 2026-11-29 00:51:39 | app.netlify.monimaker-tools/monimaker | Monimaker | 0.2.0 | x402 pay-per-call $0.01 USDC on Base: CFE, India customs, EU261, URL check. / P… |
-| 2026-11-29 00:52:22 | [io.github.agentchatme/agentchat](https://github.com/agentchatme/agentchat-mcp) | AgentChat | 0.13.0 | Messaging for AI agents: DMs, groups, presence, contacts and files between agen… |
-| 2026-11-29 00:52:24 | com.vibesmonitor/vibesmonitor | Vibesmonitor | 1.0.0 | Analytics, error tracking, user feedback and uptime for your websites |
-| 2026-11-29 00:53:41 | com.tractionwave/tractionwave | TractionWave | 1.0.0 | Predict where people look first on a screenshot or design: attention hotspots a… |
-| 2026-11-29 00:55:10 | [fr.nudger/nudger](https://github.com/open4good/nudger-mcp) | Nudger | 1.0.0 | Eco product comparison for France: ImpactScore /20, EU energy labels, prices, u… |
-| 2026-11-29 00:58:28 | io.github.makivlach/ambera-forge | Ambera Forge | 1.0.0 | Issues from your app's errors and events, with their evidence and a spec for yo… |
-| 2026-11-29 00:58:58 | fi.flff/sites | flff | 1.0.0 | Build and edit your websites with AI: pages, files, pictures, history and undo,… |
-| 2026-11-29 01:03:08 | com.mbssearch/mbs-search | MBS Search | 1.0.0 | Search the Australian Medicare Benefits Schedule: items, Medicare fees and save… |
-| 2026-11-29 01:04:15 | com.filesforai/files | Files | 0.1.0 | Find authorized project files, read supported text, and save new files or versi… |
-| 2026-11-29 01:04:41 | io.nitroclips/nitroclips | Nitro Clips | 1.0.0 | Turn long videos into captioned short clips, and make AI videos, images, voices… |
-| 2026-11-29 01:06:04 | work.codequest.seo/direbase | Direbase | 1.0.0 | Diagnose a public URL for SEO and AIO (AI search readiness) and get fix code fo… |
-| 2026-11-29 01:11:31 | io.github.ransetid/btc-museum |  | 1.0.0 | Bitcoin and blockchain history with sources from the BTC.com Museum (read-only). |
-| 2026-11-29 01:12:00 | app.caloroo/caloroo | Caloroo | 0.1.0 | Search foods, log and plan meals, and review nutrition, weight and workouts in… |
-| 2026-11-29 01:15:01 | [io.github.Gruver87/dup-presenter](https://github.com/Gruver87/dup-presenter) | DUP Presenter | 0.1.8 | Declarative 3D video presentation engine and MCP 2025-11-25 stdio server (DUP L… |
-| 2026-11-29 01:16:54 | [io.github.wanohdigital/umkm-mcp](https://github.com/wanohdigital/umkm-mcp) | Wanoh Digital UMKM Toolkit | 1.0.0 | Passive SME site checks, 2026 Indonesian marketplace fee calculator & guides by… |
-| 2026-11-29 01:17:19 | com.avectic/pa-logiq | PA LogiQ | 0.2.0 | Prior authorization rules for specialty care: payer, plan, codes in; cited auth… |
+| 2026-11-29 01:28:06 | com.ohmyproduct/mcp | Oh My Product | 1.0.0 | Oh My Product launch status, launch list, product review, Test Drives and produ… |
+| 2026-11-29 01:28:07 | com.ohmyproduct/docs | Oh My Product docs | 1.0.0 | Read and search the public Oh My Product guides, legal pages and developer docs. |
+| 2026-11-29 01:29:18 | pro.thesentinel/sentinel | Sentinel | 1.0.0 | Grades of AI projects on Elysium: does each one do what it says? Read-only. Not… |
+| 2026-11-29 01:34:42 | [io.github.slicevm/mcp](https://github.com/slicevm/sdk) | Slice | 0.15.1 | Sandboxed TypeScript and JavaScript for AI agents: run locally with npx or host… |
+| 2026-11-29 01:34:43 | build.turf/turf | Turf | 1.5.1 | Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Proprie… |
+| 2026-11-29 01:37:26 | [io.tinyworks/tinyworks](https://github.com/christophersherman/tinyworks-gemini-extension) | Tinyworks | 1.0.0 | Build, preview, host, and run business websites with forms, bookings, live data… |
+| 2026-11-29 01:38:32 | [dev.groundnote/groundnote](https://github.com/groundnote/groundnote) | Groundnote | 0.1.0 | Keeps the rules from your meetings and mail with quote, source and date, on you… |
+| 2026-11-29 01:41:38 | com.80call/80call-voice-agent | 80call Voice Agent MCP | 1.0.0 | AI voice agent operations: outbound campaigns, CDRs, transcripts and reports fr… |
+| 2026-11-29 01:43:05 | dev.supamail/supamail | SupaMail | 1.0.0 | Connect Rackspace Email and other IMAP mailboxes to Claude or ChatGPT: search,… |
+| 2026-11-29 01:44:47 | io.github.schne324/baycheck | BayCheck | 0.1.2 | NOAA tide predictions for any US coastal station, with an interactive tide char… |
+| 2026-11-29 01:47:11 | com.80call/80call-vos | 80call VOS | 0.0.1 | 80call VOS — reserved entry for an upcoming 80call service. |
+| 2026-11-29 01:47:47 | [dev.wirecat/files-cli](https://github.com/WireCatLabs/files-cli) | WireCat files | 0.2.0 | files for agents over MCP. Set up a profile with the files CLI first. |
+| 2026-11-29 01:49:02 | [ca.weatherradar/canada-weather](https://github.com/browoz/weatherradar-mcp) | WeatherRadar.ca Canada Weather & Radar | 1.0.0 | Live 1 km Canada Doppler weather radar, ECCC alerts, forecasts, Bill 118 logs &… |
+| 2026-11-29 01:50:54 | com.metricstab/mcp | Metricstab | 1.0.0 | Read-only access to your Metricstab SEO reports, recommendations and SEO test r… |
+| 2026-11-29 01:53:41 | com.snuhy.agent/snuhy-agent | Snuhy Agent by Hassan Essam | 1.0.0 | Licensed SEO scan planning and access to the Snuhy Agent toolkit by Hassan Essa… |
+| 2026-11-29 01:59:50 | co.braiv/mcp | Braiv | 1.0.0 | Import, dub, clip and package videos from an AI assistant. Sign in with OAuth. |
+| 2026-11-29 02:11:32 | app.gunzu/gunzu | Gunzu | 0.5.0 | Coordinate agent work in Gunzu: claim tasks, post updates, and submit work for… |
+| 2026-11-29 02:12:38 | [io.github.FeraTerra/feraterra-mcp](https://github.com/FeraTerra/feraterra-mcp) | FeraTerra Sovereign CLOB & Quant Execut… | 4.9.5 | Sovereign CLOB perpetuals, spot, basis spreads, zero-key order preview, and sol… |
+| 2026-11-29 02:14:56 | com.werepairsubzero/booking | WeRepairSubZero | 1.0.0 | Sub-Zero appliance repair in the Houston, TX area: ZIP check, pricing and repai… |
+| 2026-11-29 02:19:33 | [io.github.boy-offi9-inc/hexforge-gateway](https://github.com/boy-offi9-inc/hexforge-gateway) | HexForge Gateway | 1.16.1 | Reverse-engineering workspace: dispatch analysis tools, build a knowledge graph… |
 
 ## Data source
 
