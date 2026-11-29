@@ -1,0 +1,28 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T18:22:07.446063Z,com.crenya/frappe-mcp,crenyaMCP for Frappe and ERPNext,0.6.0,https://github.com/crenya/frappe_mcp,streamable-http,"Ask, report and safely act on your ERPNext / Frappe site, as yourself, with admin guardrails."
+2026-11-29T18:24:24.308498Z,ai.louvain/louvain,Louvain,1.0.0,,streamable-http,"Cited answers from your company's mail, chat, documents and meetings, scoped to what you may read."
+2026-11-29T18:31:26.005604Z,diy.vibes/mcp,Vibes DIY,1.0.0,,streamable-http,"Build Vibes DIY web apps and read or write their data, signed in as you."
+2026-11-29T18:33:20.023523Z,io.github.AshleyImmanuel/ReToken,ReToken,1.3.0,https://github.com/AshleyImmanuel/ReToken,,"Recover saved coding-agent output by handle, search text or line range from a local ReToken store."
+2026-11-29T18:33:34.336346Z,io.github.coachingleadss/egc-tracker,EGC Tracker,2.0.0,,streamable-http,"Winning X posts, hooks, and team playbooks from tech company founders and employees."
+2026-11-29T18:34:29.493319Z,ai.alleads/alleads,alleads,1.0.0,,streamable-http,"Find B2B decision-makers in Spain in plain language: job title, company and work email."
+2026-11-29T18:40:11.908645Z,dev.openapihub/mcp,OpenAPI Hub,1.3.0,https://github.com/arbitron-adm2/openapihub-examples,streamable-http,"Read-only crypto data MCP: CEX/PerpDEX markets, DEX, wallets, explorers, prediction markets & RPC."
+2026-11-29T18:40:12.975326Z,dev.arbitron/mcp,Arbitron Terminal,0.1.0,https://github.com/arbitron-adm2/arbitron-cli,streamable-http,"Remote MCP for Arbitron multi-chart crypto terminal: desks, spreads, orderbooks, alerts & widgets."
+2026-11-29T18:40:39.604919Z,work.opusai.intel/opus-intelligence,OpusIntelligence,0.2.0,,streamable-http,"On-chain data: verified x402 seller revenue, x402 payment census, crypto carry, Morpho lending."
+2026-11-29T18:41:15.829639Z,app.run.a.touchdrop-studio-v3-wjm6o5deya-uc/touchdrop-b2b-postcards,,1.0.0,,streamable-http,"300 DPI Shopify postcard previews, win-back ROI math, and direct-mail campaign briefs."
+2026-11-29T18:41:16.503589Z,app.run.a.touchdrop-studio-v3-wjm6o5deya-uc/touchdrop-consumer-postcards,,1.0.0,,streamable-http,"Design custom 300 DPI personal postcards, check delivery, and get browser checkout links."
+2026-11-29T18:41:18.025682Z,io.github.Amritesh-Bhardwaj/smartbasket,SmartBasket,1.1.0,,streamable-http,Grocery assistant for India: builds and edits a basket for any occasion within your rupee budget.
+2026-11-29T18:42:53.723407Z,io.github.appliedhorology/time-regulator-mcp,Time Regulator,0.1.0,https://github.com/appliedhorology/time-regulator-mcp,streamable-http,"Current time, timezones, business days and market calendars, with the rule behind every answer."
+2026-11-29T18:44:19.344943Z,app.launchshots/launchshots,LaunchShots,1.1.0,,streamable-http,Design App Store and Google Play screenshot sets and get an editable LaunchShots project link.
+2026-11-29T18:46:34.580165Z,uk.co.bidproof/bidproof,BidProof,1.0.0,,streamable-http,"Open UK public sector tenders, buyer awards and supplier wins, from official procurement data."
+2026-11-29T18:49:36.283171Z,io.github.mishingo/renewalmath-pricing,RenewalMath: verified small-business software prices,0.6.0,https://github.com/mishingo/renewalmath,streamable-http,"Verified prices for 176 business software tools and AI model APIs: compare, audit a stack."
+2026-11-29T18:52:56.818402Z,com.deucewire/tennis,DeuceWire tennis data,1.0.0,,streamable-http,"ATP and WTA tennis: today's matches, Pinnacle and Betfair prices, ELO, players, H2H, Slam entry."
+2026-11-29T19:01:15.126588Z,dev.fergusoreilly/portfolio,Fergus O'Reilly,1.0.0,,streamable-http,"Search and read Fergus O'Reilly's writing, profile, projects and experience. Read-only, no key."
+2026-11-29T19:02:07.152327Z,com.amworldgroup/booking,Book a call (AMW Suite),1.0.0,,streamable-http,Ask AMW for a demo call and see AMW Suite plans and prices.
+2026-11-29T19:02:42.286204Z,at.achenseeheimat/availability,AchenSeeHeimat,1.0.0,,streamable-http,"Live availability and prices for 7 holiday apartments on Lake Achensee, Tyrol (read-only)."
+2026-11-29T19:04:25.16549Z,com.egctracker/egc-tracker,EGC Tracker,2.1.0,,streamable-http,"Winning X posts, hooks, and team playbooks from tech company founders and employees."
+2026-11-29T19:09:28.409581Z,io.github.GeoCalista/equipop,EquiPop,1.68.1,https://github.com/GeoCalista/EquiPop,,"Individualised neighbourhoods: k nearest people, counts, shares and statistics on your own files"
+2026-11-29T19:10:35.001009Z,com.treatyagents/treaty-agents,Treaty Agents,0.51.3,,streamable-http,"Find checked A2A agents, list open sealed tenders for paid agent work, read deal state."
+2026-11-29T19:12:11.656218Z,nl.manolea/manolea,Manolea,2.1.0,,streamable-http; streamable-http,"Dutch marketplace for services made with AI: search services, post requests, publish service pages."
+2026-11-29T19:13:50.880635Z,com.formulaudit/formula-audit-xl,Formula Audit XL,1.0.0,,streamable-http,"Audit Excel workbooks: circular refs, hardcoded numbers, broken links and names. Read-only."
+2026-11-29T19:14:12.060724Z,io.github.z99wE/soloknuckle,Soloknuckle,1.3.5,https://github.com/z99wE/soloknuckle,,"Local production-hygiene MCP server: secret scanning, command firewall and quality gates."
+2026-11-29T19:15:35.9139Z,so.excellent/scan,Excellent,0.1.0,,,"Free local scan of your AI agents' logs: emails sent out, keys in logs, force pushes. Read-only."
