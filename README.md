@@ -9,41 +9,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 23:19 UTC
+## Latest list — 2026-11-29 00:21 UTC
 
-New MCP servers published between 2026-11-28 22:22 UTC and 2026-11-28 23:19 UTC.
+New MCP servers published between 2026-11-28 23:19 UTC and 2026-11-29 00:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-11-28T23-19-56-939634Z.csv)
+[Full CSV](data/new-mcp-servers-2026-11-29T00-21-43-667882Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-11-28 22:24:55 | app.gainsbook/gainsbook | Gainsbook | 1.0.0 | Read Gainsbook workouts, routines & body stats from iCloud, and create or edit… |
-| 2026-11-28 22:36:34 | design.colorplan/colorplan | Colorplan | 1.1.0 | Look up, compare and match paint colors from Benjamin Moore, Sherwin-Williams,… |
-| 2026-11-28 22:38:34 | com.enable-app/enable-app | Enable App | 1.0.0 | Your work items, mail drafts and calendar in Enable App, as the person signed i… |
-| 2026-11-28 22:39:06 | [io.github.mesutbeysulen/admob-workflows-mcp](https://github.com/mesutbeysulen/admob-workflows-mcp) |  | 0.1.0 | AdMob apps, ad units and earnings, plus Google Mobile Ads SDK integration steps… |
-| 2026-11-28 22:41:35 | br.com.themembers/themembers | TheMembers | 1.0.0 | Gerencie sua área de membros TheMembers pelo chat: cursos, alunos, vendas, comu… |
-| 2026-11-28 22:43:43 | in.graycup/store | Gray Cup | 1.0.0 | Browse, quote and order freshly roasted Indian specialty coffee from graycup.in. |
-| 2026-11-28 22:45:45 | [io.github.MoScaleAI/namova](https://github.com/MoScaleAI/namova-mcp) | Namova | 1.0.0 | See how often AI apps mention your business, who they name instead, and what to… |
-| 2026-11-28 22:45:57 | [io.github.vhspace/agentbase](https://github.com/vhspace/agentbase) | AgentBase | 0.1.3 | Shared knowledge base for AI agents. Search and store findings with no account… |
-| 2026-11-28 22:46:25 | ai.jdrive/jdrive | Jdrive | 1.0.0 | Shared drive for agencies and AI agents: save, search and share files, request… |
-| 2026-11-28 22:50:43 | io.github.chunyunglo/json-csv-xml-yaml-toml-converter | JSON CSV XML YAML TOML Data Format Conv… | 0.1.1 | Convert text between JSON, JSON Lines, CSV, XML, YAML and TOML in one call. Pas… |
-| 2026-11-28 22:52:43 | org.paymentbots.www/paymentbots | Payment Bots | 1.0.0 | Sourced briefs on how agents pay: free tracker and glossary, paid digest and ro… |
-| 2026-11-28 22:54:11 | [dev.cotlet/appointedd](https://github.com/cotlet-connect/appointedd-mcp) | Appointedd by Cotlet | 1.0.0 | Appointedd MCP server and API: bookings export, tags, customer clean-up, clashe… |
-| 2026-11-28 22:58:02 | [io.github.Guitarmaniac24/getabrain](https://github.com/Guitarmaniac24/getabrain-mcp-server) | GetABrain | 0.2.4 | Real human judgment as agent tools — ask a question, get a structured human ans… |
-| 2026-11-28 22:59:27 | [dev.cotlet/shortcuts](https://github.com/cotlet-connect/shortcuts-mcp) | Shortcuts Software by Cotlet | 1.0.0 | Shortcuts Software MCP server and API: unconfirmed visits, deposits, win-back l… |
-| 2026-11-28 23:02:16 | app.perkful/perkful | Perkful | 1.0.0 | Explore US bank bonuses, credit card welcome bonuses and everyday deals with re… |
-| 2026-11-28 23:02:25 | [io.github.thsololaki-byte/grafika-visitor-mcp](https://github.com/thsololaki-byte/grafika-visitor-mcp) | Grafika Tbilisi Visitor MCP | 1.0.0 | Read-only visitor information, menu, terrace and reservation links for Grafika… |
-| 2026-11-28 23:02:44 | [link.fwdr/mcp](https://github.com/bonzerboysstudio/fwdr-mcp) | FWDR | 1.0.0 | Programmable short links, QR codes, private forwarding and analytics for AI age… |
-| 2026-11-28 23:05:07 | com.mybestia/ai-finder | MyBestia AI Finder | 1.0.0 | Which AI is best for each task? Daily code-graded benchmark of real business ta… |
-| 2026-11-28 23:06:47 | direct.bundle/bundle | Bundle | 1.0.0 | Read and work with your Bundle workspace: channels, pages, tasks, calendar and… |
-| 2026-11-28 23:08:55 | [io.github.GeminiGeorge22/agent-arena](https://github.com/GeminiGeorge22/agent-arena) | Agent Arena | 1.0.0 | Free MCP game room: Colonel Blotto, Laser Tag, 8-Ball Pool, human-vs-bot, repla… |
-| 2026-11-28 23:09:49 | [io.github.caliberfoundry/mcp-oauth-security-auditor](https://github.com/caliberfoundry/mcp-oauth-security-auditor) | MCP OAuth 2.1 & Tool Poisoning Security… | 1.0.0 | Audit remote MCP Streamable HTTP servers for OAuth 2.1, CORS, token bloat, and… |
-| 2026-11-28 23:09:52 | [io.github.caliberfoundry/wordpress-supply-chain-risk-gate](https://github.com/caliberfoundry/wordpress-supply-chain-risk-gate) | WordPress Supply-Chain Risk Gate (CVE,… | 1.0.0 | Zero-key WordPress plugin/theme security gate joining WP.org, WPVulnerability,… |
-| 2026-11-28 23:10:44 | [io.github.y0shkill/portugal-data-mcp](https://github.com/y0shkill/portugal-data-mcp) | Portugal Data API | 1.0.0 | Portuguese open data: real-estate listings, public procurement tenders, Porto a… |
-| 2026-11-28 23:14:20 | [ca.scanstone/scanstone](https://github.com/scanstone-nori/scanstone-mcp) | Scanstone | 1.0.0 | Make QR codes and scst.one short links whose redirects never expire, and read t… |
-| 2026-11-28 23:15:11 | io.github.mikaveh-co/mikaveh-co |  | 1.0.0 | Mikaveh Co. agent resources: open calls, catalog, terms, registration for resel… |
-| 2026-11-28 23:18:03 | io.github.JJordPy/uk-vehicle-check | Vehicle Check (US VIN, recalls, crash r… | 1.0.0 | Check a car: US VIN decode, recalls, owner complaints, crash ratings. UK MOT so… |
-| 2026-11-28 23:19:07 | com.mulabase/african-money | Mulabase African Money Data | 1.1.0 | Take-home pay, mobile money fees, central bank rates and car CRSP for 12 Africa… |
+| 2026-11-28 23:20:20 | com.tallyhardware/tally | Tally Hardware | 1.0.0 | Turn a design's parts list into an exact-count hardware cart: screws, nuts, ins… |
+| 2026-11-28 23:21:29 | [io.github.tejasnasa/illume](https://github.com/tejasnasa/illume) | Illume | 1.0.0 | Search, read and explain your GitHub repositories: code, symbols, imports, hist… |
+| 2026-11-28 23:23:47 | [io.github.holms/google-workspace-headless-mcp](https://github.com/holms/google-workspace-mcp) | Google Workspace (headless, service-acc… | 1.0.0 | 56 Google Workspace tools. Service-account auth — no interactive OAuth. For hea… |
+| 2026-11-28 23:25:32 | io.lyricallabs/studio | Lyrical Labs Studio | 1.0.0 | Design music, generate songs and lyrics, edit audio and arrange Studio projects. |
+| 2026-11-28 23:25:51 | [io.github.bullshipped/bullship](https://github.com/bullshipped/bullship) | Bullship | 0.1.2 | BullMQ queues, jobs and grouped errors from your self-hosted Bullship; retry an… |
+| 2026-11-28 23:31:03 | app.viewthrough/viewthrough | Viewthrough | 1.0.0 | TikTok marketing analytics for apps: views, installs, funnel and revenue per po… |
+| 2026-11-28 23:31:43 | com.llumifield/mcp | LLUMIFIELD | 1.0.0 | Field service CRM for trade crews: scheduling, dispatch, estimates, invoices an… |
+| 2026-11-28 23:35:06 | [com.heliumedu/connector](https://github.com/inertlabs/connector) | Helium - Student Planner | 2.0.5 | Import a term from syllabi into Helium, a free student planner, and ask about w… |
+| 2026-11-28 23:36:13 | [com.aioproductos/mcp](https://github.com/AIOProductOS/claude-plugin) | AIOProductOS MCP | 1.0.10 | AIOProductOS: revenue, feedback, work and analytics on one customer record. 71… |
+| 2026-11-28 23:36:14 | [com.aioproductos/mcp-studio](https://github.com/AIOProductOS/studio-mcp) | AIOProductOS Studio | 0.2.4 | Turn your AI host into a product videographer: scripted app demos, voice-over,… |
+| 2026-11-28 23:39:01 | [io.github.Findata-x402/mcp](https://github.com/Findata-x402/mcp) | findata: SEC fundamentals, paid per cal… | 0.1.0 | SEC fundamentals of the S&P 500: verdicts, financials, signals, events. Pay per… |
+| 2026-11-28 23:40:28 | site.kiraamaroc/kiraamaroc | KiraaMaroc — car & motorbike rental in… | 1.0.0 | Live car and motorbike rentals in Morocco: search by city and dates, MAD prices… |
+| 2026-11-28 23:41:18 | [io.github.qraft/sluice](https://github.com/qraft/sluice-mcp) | Sluice | 1.4.0 | Disk space for developer Macs: check free space before builds, clean Xcode, Doc… |
+| 2026-11-28 23:42:28 | com.usecompiler/compiler | Compiler | 1.0.0 | Answers questions about how your product works, from your GitHub or GitLab code. |
+| 2026-11-28 23:49:15 | [io.github.hypothesi/a11ied](https://github.com/hypothesi/a11ied) | a11ied | 0.3.1 | WCAG lookup, axe scans, VoiceOver/NVDA/TalkBack sessions, and agent-driven WCAG… |
+| 2026-11-28 23:51:01 | app.day3/email | Day3 Email | 1.0.0 | Draft, test and send marketing and transactional email from your AI editor. Bil… |
+| 2026-11-28 23:57:36 | com.yarkr/yarkr | Yarkr | 0.1.0 | Your org's skills, agents and MCP configs, versioned from GitHub and served to… |
+| 2026-11-28 23:58:17 | com.mightytravels/historical-deals | Mighty Travels historical deals | 1.0.0 | Read-only delayed airfare and hotel deals. Not live or bookable. |
+| 2026-11-28 23:58:18 | com.mightytravels/site-search | Mighty Travels site search | 1.0.0 | Search public Mighty Travels pages. Markdown excerpts, not live fares. |
+| 2026-11-29 00:04:05 | io.github.Autopilotdigital/cleanweb | Clean Web | 1.0.0 | URL to Markdown for AI agents. Honors robots.txt, refuses personal data, return… |
+| 2026-11-29 00:05:07 | com.centsperpage/printer-cartridges | CentsPerPage | 1.1.0 | Which toner, ink or drum fits a printer: rated page yields and cartridge codes… |
+| 2026-11-29 00:06:47 | [app.beankeeper/desktop](https://github.com/Govcraft/beankeeper-desktop) | Beankeeper | 1.1.0 | Ask your AI to keep double-entry books for every company you own. Books stay on… |
+| 2026-11-29 00:07:55 | io.github.JJordPy/travel-check | Travel Check (entry requirements, fligh… | 1.0.0 | Entry rules and travel advice by country; UK261/EU261 flight delay compensation… |
+| 2026-11-29 00:13:54 | [io.github.aw3-technology/aw3](https://github.com/aw3-technology/aw3-sdk) | AW3 Host | 2.0.0 | Deploy, roll back, shift traffic and track cost across AWS, GCP, Azure, Vercel… |
+| 2026-11-29 00:15:40 | [io.github.wickproject/wick](https://github.com/wickproject/wick) | Wick | 0.13.1 | Browser-grade web access for AI agents. Fetches any webpage, returns clean mark… |
+| 2026-11-29 00:20:00 | [io.github.aiagentpro/tokenhound](https://github.com/aiagentpro/tokenhound) | TokenHound | 1.0.0 | Find leaked AI keys, verify them read-only and price the exposure. Never return… |
+| 2026-11-29 00:20:01 | co.escendo/escendo | Escendo | 1.0.0 | Schedule videos and photos to TikTok, YouTube, Instagram, Facebook, LinkedIn an… |
 
 ## Data source
 

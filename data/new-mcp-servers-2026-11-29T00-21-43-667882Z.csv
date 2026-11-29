@@ -1,0 +1,28 @@
+created_at,server,title,version,repository,transports,description
+2026-11-28T23:20:20.855302Z,com.tallyhardware/tally,Tally Hardware,1.0.0,,streamable-http,"Turn a design's parts list into an exact-count hardware cart: screws, nuts, inserts, bearings."
+2026-11-28T23:21:29.510479Z,io.github.tejasnasa/illume,Illume,1.0.0,https://github.com/tejasnasa/illume,streamable-http,"Search, read and explain your GitHub repositories: code, symbols, imports, history and ownership."
+2026-11-28T23:23:47.439219Z,io.github.holms/google-workspace-headless-mcp,"Google Workspace (headless, service-account auth)",1.0.0,https://github.com/holms/google-workspace-mcp,,56 Google Workspace tools. Service-account auth — no interactive OAuth. For headless agents.
+2026-11-28T23:25:32.25084Z,io.lyricallabs/studio,Lyrical Labs Studio,1.0.0,,streamable-http,"Design music, generate songs and lyrics, edit audio and arrange Studio projects."
+2026-11-28T23:25:51.470414Z,io.github.bullshipped/bullship,Bullship,0.1.2,https://github.com/bullshipped/bullship,streamable-http,"BullMQ queues, jobs and grouped errors from your self-hosted Bullship; retry and pause by role"
+2026-11-28T23:31:03.310308Z,app.viewthrough/viewthrough,Viewthrough,1.0.0,,streamable-http,"TikTok marketing analytics for apps: views, installs, funnel and revenue per post, format, country."
+2026-11-28T23:31:43.621139Z,com.llumifield/mcp,LLUMIFIELD,1.0.0,,streamable-http,"Field service CRM for trade crews: scheduling, dispatch, estimates, invoices and customer records."
+2026-11-28T23:35:06.662388Z,com.heliumedu/connector,Helium - Student Planner,2.0.5,https://github.com/inertlabs/connector,streamable-http,"Import a term from syllabi into Helium, a free student planner, and ask about what's due and grades."
+2026-11-28T23:36:13.867935Z,com.aioproductos/mcp,AIOProductOS MCP,1.0.10,https://github.com/AIOProductOS/claude-plugin,streamable-http,"AIOProductOS: revenue, feedback, work and analytics on one customer record. 71 tools, 3 apps."
+2026-11-28T23:36:14.455153Z,com.aioproductos/mcp-studio,AIOProductOS Studio,0.2.4,https://github.com/AIOProductOS/studio-mcp,,"Turn your AI host into a product videographer: scripted app demos, voice-over, captions, MP4/GIF."
+2026-11-28T23:39:01.618878Z,io.github.Findata-x402/mcp,"findata: SEC fundamentals, paid per call (x402)",0.1.0,https://github.com/Findata-x402/mcp,,"SEC fundamentals of the S&P 500: verdicts, financials, signals, events. Pay per call in USDC."
+2026-11-28T23:40:28.839899Z,site.kiraamaroc/kiraamaroc,KiraaMaroc — car & motorbike rental in Morocco,1.0.0,,streamable-http,"Live car and motorbike rentals in Morocco: search by city and dates, MAD prices, booking links."
+2026-11-28T23:41:18.127261Z,io.github.qraft/sluice,Sluice,1.4.0,https://github.com/qraft/sluice-mcp,,"Disk space for developer Macs: check free space before builds, clean Xcode, Docker, Gradle caches."
+2026-11-28T23:42:28.655535Z,com.usecompiler/compiler,Compiler,1.0.0,,streamable-http,"Answers questions about how your product works, from your GitHub or GitLab code."
+2026-11-28T23:49:15.223858Z,io.github.hypothesi/a11ied,a11ied,0.3.1,https://github.com/hypothesi/a11ied,,"WCAG lookup, axe scans, VoiceOver/NVDA/TalkBack sessions, and agent-driven WCAG audits"
+2026-11-28T23:51:01.641321Z,app.day3/email,Day3 Email,1.0.0,,streamable-http,"Draft, test and send marketing and transactional email from your AI editor. Billed per send."
+2026-11-28T23:57:36.864917Z,com.yarkr/yarkr,Yarkr,0.1.0,,streamable-http,"Your org's skills, agents and MCP configs, versioned from GitHub and served to any agent."
+2026-11-28T23:58:17.83977Z,com.mightytravels/historical-deals,Mighty Travels historical deals,1.0.0,,streamable-http,Read-only delayed airfare and hotel deals. Not live or bookable.
+2026-11-28T23:58:18.232806Z,com.mightytravels/site-search,Mighty Travels site search,1.0.0,,streamable-http,"Search public Mighty Travels pages. Markdown excerpts, not live fares."
+2026-11-29T00:04:05.662478Z,io.github.Autopilotdigital/cleanweb,Clean Web,1.0.0,,streamable-http,"URL to Markdown for AI agents. Honors robots.txt, refuses personal data, returns provenance. No key."
+2026-11-29T00:05:07.812317Z,com.centsperpage/printer-cartridges,CentsPerPage,1.1.0,,streamable-http,"Which toner, ink or drum fits a printer: rated page yields and cartridge codes (US, UK, CA, AU)."
+2026-11-29T00:06:47.017879Z,app.beankeeper/desktop,Beankeeper,1.1.0,https://github.com/Govcraft/beankeeper-desktop,,Ask your AI to keep double-entry books for every company you own. Books stay on your computer.
+2026-11-29T00:07:55.775166Z,io.github.JJordPy/travel-check,"Travel Check (entry requirements, flight delay compensation)",1.0.0,,streamable-http,Entry rules and travel advice by country; UK261/EU261 flight delay compensation. Pay per call.
+2026-11-29T00:13:54.956841Z,io.github.aw3-technology/aw3,AW3 Host,2.0.0,https://github.com/aw3-technology/aw3-sdk,streamable-http,"Deploy, roll back, shift traffic and track cost across AWS, GCP, Azure, Vercel and 13 more clouds."
+2026-11-29T00:15:40.031809Z,io.github.wickproject/wick,Wick,0.13.1,https://github.com/wickproject/wick,,"Browser-grade web access for AI agents. Fetches any webpage, returns clean markdown."
+2026-11-29T00:20:00.719972Z,io.github.aiagentpro/tokenhound,TokenHound,1.0.0,https://github.com/aiagentpro/tokenhound,,"Find leaked AI keys, verify them read-only and price the exposure. Never returns a full key."
+2026-11-29T00:20:01.418299Z,co.escendo/escendo,Escendo,1.0.0,,streamable-http,"Schedule videos and photos to TikTok, YouTube, Instagram, Facebook, LinkedIn and more, free."
