@@ -1,0 +1,58 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T16:23:14.525724Z,com.gamemarketcopilot/game-market-copilot,Game Market Copilot,0.1.0,,streamable-http,"Steam market research for game developers and publishers, built on observed Steam data."
+2026-11-29T16:24:37.537374Z,io.github.simon-ai-labs/minimum-tax-api,Pillar Two & CbC Reporting Service,4.0.0,https://github.com/simon-ai-labs/minimum-tax-api,streamable-http,"Generate, read and validate OECD Pillar Two GIR XML (EU-27 packs) and OECD CbC XML reports."
+2026-11-29T16:25:35.613886Z,com.benchfleet/cloud-phones,BenchFleet cloud phones,1.0.0,,streamable-http,"Start an Android phone in the cloud and let your AI assistant see, tap and type on it."
+2026-11-29T16:25:40.618782Z,com.runcolors.mcp/shop,RunColors,1.3.0,,streamable-http,"Search the RunColors international sneaker shop: products, EUR prices, sizes in stock. Read-only."
+2026-11-29T16:25:49.934203Z,de.runcolors.mcp/shop,RunColors,1.3.0,,streamable-http,"Search the RunColors Germany sneaker shop: products, EUR prices, sizes in stock. Read-only."
+2026-11-29T16:25:51.496636Z,ua.com.runcolors.mcp/shop,RunColors,1.3.0,,streamable-http,"Search the RunColors Ukraine sneaker shop: products, UAH prices, sizes in stock. Read-only."
+2026-11-29T16:26:17.712733Z,io.github.IMALI-DEFI/imali-commander,,1.2.2,https://github.com/IMALI-DEFI/imali-commander,,"Safe, scoped folder access for AI assistants: one folder, no shell, audit log, read-only mode."
+2026-11-29T16:27:02.302425Z,io.github.gussdior/robotsforthat,Robotsforthat,1.3.0,,streamable-http,"Find, compare, price and fix home and business robots. Daily US prices and free dealer quotes."
+2026-11-29T16:27:49.355418Z,io.github.kondratjev/fitdays-mcp-go,FitDays,0.2.0,https://github.com/kondratjev/fitdays-mcp-go,,"Read-only FitDays MCP server: 19 tools for weight, body composition, nutrition, water and trends."
+2026-11-29T16:27:57.60317Z,io.brightlanding/brightlanding,BrightLanding,1.0.0,,streamable-http,"AI visibility of a brand in ChatGPT, Gemini and Google: figures, full answers, sources and actions."
+2026-11-29T16:28:26.903011Z,com.getvovo/vovo,VoVo,1.2.0,,streamable-http,"Run your VoVo website from your AI agent: pages, blog, shop, events, members and more."
+2026-11-29T16:29:09.749852Z,pet.simkah/dog-sitting,SimKah dog sitting,1.0.0,,streamable-http,"Quote and book dog sitting in Boca Raton, FL. $60/day or $250 for 5 days, confirmed instantly."
+2026-11-29T16:30:34.345737Z,eu.fachweb/fachweb-mcp,"Fachweb.eu Websites, Shops & AI Readiness MCP (DE/PL)",1.0.0,,streamable-http,"Read-only MCP for DACH firms (DE/PL): website/shop/WaaS pricing, AI & DE legal audit, package match"
+2026-11-29T16:32:14.286921Z,com.mambabuilt/mcp-remote-job-boards-feed,,1.0.0,https://github.com/mambalabsdev/mcp-remote-job-boards-feed,,"Remote jobs from Remote OK, Himalayas, and We Work Remotely by keyword."
+2026-11-29T16:32:57.225485Z,io.github.kyu7002/korea-egroup-mcp,Korea Enterprise Group MCP,0.1.0,https://github.com/kyu7002/korea-egroup-mcp,,Korean FTC enterprise group disclosures and OpenDART legal-ID joins; read-only Rust MCP.
+2026-11-29T16:34:21.917977Z,io.github.89rat/code402,Code402 Non-Custodial Financial Verification MCP,1.0.2,https://github.com/89rat/openfang-rail,streamable-http,"Deterministic IBAN, LEI, EU VAT, UK CRN & ISO 20022 checks over MCP with verifiable XDR-1 receipts."
+2026-11-29T16:34:30.376975Z,com.mambabuilt/mcp-dailymotion-video-search,,1.0.0,https://github.com/mambalabsdev/mcp-dailymotion-video-search,,"Search Dailymotion videos by keyword, channel, or URL with views and channel data"
+2026-11-29T16:37:34.778391Z,com.qtppro/trade-relay,QTP Trade Relay,1.0.0,,streamable-http,"Trade Tradovate prop firm accounts from Claude or ChatGPT, every order checked against your rules."
+2026-11-29T16:38:42.252452Z,net.losya/subscriber,Лося нет — subscriber MOEX analytics,1.0.0,,streamable-http,"Read-only MOEX analytics for Losya subscribers. OAuth consent, current plan enforcement, no trading."
+2026-11-29T16:39:00.164148Z,com.dinescores/dinescores,DineScores,1.0.0,,streamable-http,US restaurant health inspection grades (A/B/C/F) from official health department records.
+2026-11-29T16:41:07.995028Z,io.github.FOOR-tech/livewiki,LiveWiki MCP,1.1.2,https://github.com/FOOR-tech/livewiki-mcp,,Semantic search and cited RAG Q&A over your team's LiveWiki workspace.
+2026-11-29T16:42:45.708102Z,io.github.edmarsantosai/us-govcon-financial-mcp-suite,,0.1.0,https://github.com/edmarsantosai/us-govcon-financial-mcp-suite,streamable-http,"Search US federal RFPs, contract awards, and SEC EDGAR filings via Apify MCP tools"
+2026-11-29T16:43:21.172315Z,uk.mnemos/memory,Mnemos: memory for AI agents,1.0.0,,streamable-http,"Private, bi-temporal long-term memory for AI agents: what is true now and what was true then."
+2026-11-29T16:43:22.28078Z,uk.mnemos/graveyard,Strategy Graveyard (mnemos.uk),1.0.0,,streamable-http,"Has this trading idea been tried? Our own tests that found no edge, each with its conditions."
+2026-11-29T16:43:27.299738Z,com.clonna/clonna,Clonna,1.0.0,,streamable-http,"Website migration between WordPress, Webflow, Framer, Shopify, Wix, Squarespace and Joomla."
+2026-11-29T16:43:58.419894Z,io.github.dtrn2048/talk-to-my-shop-woocommerce,Talk To My Shop for WooCommerce,0.4.3,,streamable-http,"Manage WooCommerce products, orders and stock, and analyze sales through your AI assistant."
+2026-11-29T16:43:58.864297Z,io.github.dtrn2048/talk-to-my-shop-prestashop,Talk To My Shop for PrestaShop,0.4.3,,streamable-http,"Manage PrestaShop products and orders, check stock, and analyze sales through your AI assistant."
+2026-11-29T16:43:59.305167Z,io.github.dtrn2048/talk-to-my-shop-shopware,Talk To My Shop for Shopware,0.4.3,,streamable-http,"Manage Shopware products and orders, check stock, and analyze sales through your AI assistant."
+2026-11-29T16:43:59.708321Z,io.github.dtrn2048/talk-to-my-shop-square,Talk To My Shop for Square,0.4.3,,streamable-http,"Manage Square catalog and inventory, review orders, and analyze sales through your AI assistant."
+2026-11-29T16:45:08.960406Z,app.agenticpost/agenticpost,AgenticPost,1.0.0,https://github.com/JosiMou/agenticpost-plugin,streamable-http,"Schedule Instagram reels from your agent: upload a video, post at the next free slot."
+2026-11-29T16:46:50.791327Z,com.formblends/peptide-glp1-reference,,1.0.0,,streamable-http,"Public GLP-1 dosing calculators, peptide math, Europe PMC search, and 14 tools from FormBlends."
+2026-11-29T16:48:34.242323Z,com.youmoir/mcp,Youmoir,1.0.0,,streamable-http,"Custom video games about one real person as a gift: samples, prices, gift certificate, order start."
+2026-11-29T16:49:32.875659Z,io.github.MUGIWARA95D/sainhe,SAINHE,1.0.0,https://github.com/MUGIWARA95D/sainhe-v4,streamable-http,"Investment facts: reverse DCF, ROIC vs WACC, macro, rates, sectors — each dated and sourced."
+2026-11-29T16:49:40.355347Z,app.cookandrepeat/connector,Cook & Repeat,1.0.0,,streamable-http,"Save, version and scale recipes in your Cook & Repeat library straight from an AI chat."
+2026-11-29T16:50:51.860078Z,io.github.mikemorakis/dogy-gr,dogy.gr,1.0.0,,streamable-http,"Greek pet portal: dog and cat breeds, care guides, news from Greece and a pet taxi directory."
+2026-11-29T16:52:13.243135Z,io.appsium/appsium,Appsium,1.0.0,,streamable-http,"Read-only App Store data for AI assistants: keyword ranks, reviews, competitors, Apple Ads"
+2026-11-29T16:53:54.179737Z,cloud.0x/mcp,0x.cloud,0.2.0,https://github.com/0xcloud-dev/mcp,streamable-http,"VPS an AI agent buys and runs itself: exact quotes, servers, root shell without SSH, spend limits"
+2026-11-29T16:55:02.617154Z,com.reactivesheets/calculators,,1.0.0,,streamable-http,Call a spreadsheet's real formulas from AI: ReactiveSheets turns workbooks into apps with MCP tools.
+2026-11-29T16:55:51.078391Z,com.qrlanza/free-qr,QRlanza Free QR,1.0.0,,streamable-http,Create static QR codes as PNG or SVG from a link or text. No account or API key.
+2026-11-29T16:57:22.164887Z,com.condoredge/mcp,CondorEdge Financial Intelligence,1.0.0,https://github.com/CondorEdge/condoredge-mcp,streamable-http; streamable-http,"Live macro, central bank OIS, options GEX/Vanna/Charm & Kalshi/Polymarket +EV arbitrage MCP server."
+2026-11-29T16:58:21.271884Z,org.dtelecom/docs,dTelecom Cloud Docs,1.0.0,,streamable-http,"Search and read the dTelecom Cloud docs: real-time rooms (WebRTC), speech AI, SDKs, billing."
+2026-11-29T16:58:26.06681Z,org.dtelecom/cloud,dTelecom Cloud,1.0.0,,streamable-http,"Call dTelecom Cloud from a coding agent: room tokens, sessions and costs, translation, speech."
+2026-11-29T17:00:05.76242Z,com.steyble/mcp-server,Steyble Global API,2.0.0,https://github.com/steyble/steyble-mcp,,"Crypto APIs as agent tools: swaps, bridges, Polymarket, Hyperliquid, staking, ramps, wallet data."
+2026-11-29T17:00:06.092255Z,com.steyble/mcp-developer,Steyble Developer,0.2.0,https://github.com/steyble/steyble-mcp,,"Working curl/TS/Python examples, request validation and webhook code for the Steyble crypto API."
+2026-11-29T17:00:06.523599Z,com.steyble/mcp-public,Steyble Public,0.2.0,https://github.com/steyble/steyble-mcp,,"What Steyble offers, pricing and FAQ, plus Web3 and custody education. No key needed."
+2026-11-29T17:03:18.270774Z,com.zerotoaccessible/ios-sidekick,iOS Sidekick,1.0.0,,streamable-http,"Accessible iOS and iPadOS apps in SwiftUI and UIKit: VoiceOver, Dynamic Type, audits, WCAG 2.2."
+2026-11-29T17:03:18.696768Z,com.zerotoaccessible/web-sidekick,Web Sidekick,1.0.0,,streamable-http,"Accessible websites and web apps: build and audit against WCAG 2.2 AA, with checks and a report."
+2026-11-29T17:07:14.189467Z,io.github.firacloudtech/enki,enki AI Configuration & Exposure,0.5.4,https://github.com/firacloudtech/enki,,Scan AI configuration and exposure locally; fix safely.
+2026-11-29T17:07:32.17059Z,com.repocanvas/repocanvas,RepoCanvas,0.1.0,,,Local visual workspace & MCP App launcher for AI coding tools. Runs locally on 127.0.0.1.
+2026-11-29T17:07:45.644014Z,app.memofeed/memofeed,Memofeed,1.0.0,,streamable-http,"Ask about the posts you saved from Instagram, TikTok, YouTube, LinkedIn and the web."
+2026-11-29T17:10:20.726723Z,com.rockystonelabs.stillwater/mcp,Stillwater,0.6.21,,,Live Mac state for coding agents: check memory and disk before test runs or model loads. Read-only.
+2026-11-29T17:10:57.217519Z,io.github.JuicyKebab/dealoco-mcp,,1.0.0,https://github.com/JuicyKebab/dealoco-mcp,streamable-http,"Live Belgian supermarket promotions + price history across 35+ stores, searchable via MCP."
+2026-11-29T17:16:13.469937Z,io.github.oyasimuiux/glibiq,Glibiq Icons,1.0.0,,streamable-http,"Search 78,000+ original icons in 23 styles and get SVG, JSX, Vue or Svelte."
+2026-11-29T17:16:33.794205Z,io.github.olk/blockchain-pattern-mcp,Blockchain Pattern MCP,1.2.0,https://github.com/olk/blockchain-pattern-mcp,,MCP server that provides blockchain design expertise to AI coding agents
+2026-11-29T17:18:24.631341Z,com.upstackdata/upstack-data,Upstack Data,1.0.0,,streamable-http,Ad tracking and attribution for online commerce.
+2026-11-29T17:21:21.398162Z,io.github.dajieyang2019-hub/aimapio,AIMapio,1.0.0,,streamable-http,"Verified AI-tool facts: prices, free tiers, plans and commercial use, each with its official source."
+2026-11-29T17:21:32.494638Z,io.github.trialwatch-api/trialwatch,TrialWatch,0.1.0,https://github.com/trialwatch-api/trialwatch,,"Daily clinical-trial changes for AI agents: status, results and label updates for 50 drugs."
