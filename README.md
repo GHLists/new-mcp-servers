@@ -9,34 +9,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 10:20 UTC
+## Latest list — 2026-11-29 11:19 UTC
 
-New MCP servers published between 2026-11-29 09:21 UTC and 2026-11-29 10:20 UTC.
+New MCP servers published between 2026-11-29 10:20 UTC and 2026-11-29 11:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-11-29T10-20-50-483962Z.csv)
+[Full CSV](data/new-mcp-servers-2026-11-29T11-19-36-377777Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-11-29 09:26:59 | ai.segmentflow/mcp | Segmentflow | 1.0.0 | Email marketing for Shopify and WooCommerce: find customers, draft and edit cam… |
-| 2026-11-29 09:34:08 | app.web.carrier-risk-agent/carrier-risk-check | US Freight Carrier Risk Check | 1.0.0 | Risk-check US trucking carriers by USDOT/MC from daily FMCSA data. $0.50 USDC p… |
-| 2026-11-29 09:35:00 | ai.algofinix.api/quant-mcp | Algofinix Quant Desk — Blind Swarm, Tra… | 1.0.0 | Blind Swarm stock debates, 7-engine FIFO trade/tilt audits & 95% VaR crash hedg… |
-| 2026-11-29 09:36:40 | com.usefreebox/freebox | Freebox — $0 Local Electronics, Audio &… | 1.1.0 | 24/7 AI radar for $0 local electronics, vintage audio, power tools & appliances… |
-| 2026-11-29 09:42:48 | [je.qd.apistead/marketplace](https://github.com/spnkrn/x402-apistead) | APIStead | 0.9.0 | Discover, inspect and pay for first-party x402 APIs for AI agents. |
-| 2026-11-29 09:44:49 | com.sakinafoods/mcp | Sakina Foods | 1.0.0 | Facts, FAQ answers and guides from Sakina Foods, makers of Sakina Talbina. Read… |
-| 2026-11-29 09:44:50 | com.sakinafoods/guides-mcp | Sakina talbina guides | 1.0.0 | Sakina Foods' guides on talbina: what it is, how to make it, suhoor ideas. Read… |
-| 2026-11-29 09:47:50 | com.runime/runime | runime | 1.0.0 | Make whole animated films from a script or an idea: screenplay, cast, sets, sho… |
-| 2026-11-29 09:58:27 | [ai.lumimusic/mcp](https://github.com/lumimusic-ai/lumimusic-mcp) | LumiMusic | 1.0.0 | Generate songs, remix, split stems, analyze audio, and master tracks via LumiMu… |
-| 2026-11-29 09:59:12 | io.osinttools/osint-tools | OSINTtools.io | 2.3.0 | Find OSINT tools by the lead you hold, with pricing, footprint and maintenance.… |
-| 2026-11-29 10:02:34 | [app.cookiesforai/mcp](https://github.com/cookiesforai/mcp) | CookiesForAI | 1.1.0 | Checked facts about agent skills, MCP servers, AI coding tools and apps, with s… |
-| 2026-11-29 10:03:12 | com.advancedtcg/catalog | AdvancedTCG Pokémon card catalog | 1.0.0 | Find Pokémon TCG cards, sets in 13 languages and AdvancedTCG price guides. Read… |
-| 2026-11-29 10:05:52 | app.pixelwright/pixelwright | Pixelwright | 1.0.0 | A pixel-art studio your AI draws in, live: sprites, characters, tilesets, game… |
-| 2026-11-29 10:08:48 | [io.github.piotr-agier/google-drive-mcp](https://github.com/piotr-agier/google-drive-mcp) | Google Drive MCP | 2.14.0 | Secure access to Google Drive, Docs, Sheets, Slides, and Calendar through MCP. |
-| 2026-11-29 10:12:08 | com.xomily/xomily | Xomily | 1.0.0 | Create AI images, videos and Wow effects from a prompt or your own photos, paid… |
-| 2026-11-29 10:13:30 | [works.tensegrity/foundations](https://github.com/Tensegrity-Systems/foundations-mcp) | Foundations | 1.2.0 | Foundations MCP: Elements, Personas, and admin Spells corpus tools for agents (… |
-| 2026-11-29 10:15:55 | [io.github.shantanu-deshmukh/chunktuner](https://github.com/shantanu-deshmukh/chunktuner) | chunktuner | 0.3.0 | Benchmark chunking strategies on your corpus and recommend the best RAG chunkin… |
-| 2026-11-29 10:18:06 | com.bigviewcloud/low-code-designer | Low-Code Designer | 0.4.0 | Build and edit BigView dashboards, preview layouts, and analyze authorized data… |
-| 2026-11-29 10:18:22 | [io.github.velaagentworks-bot/agent-readiness-docs-mcp](https://github.com/velaagentworks-bot/agent-readiness) | Agent Readiness Docs MCP | 1.0.0 | Three-tool stdlib MCP server template for saved docs and FAQ; no network calls… |
-| 2026-11-29 10:19:58 | [io.github.GetTranscript/gettranscript-mcp](https://github.com/GetTranscript/gettranscript-mcp) | GetTranscript | 0.1.1 | YouTube transcripts for one video or up to 100 at once, via the GetTranscript A… |
+| 2026-11-29 10:24:10 | [io.github.piaoshuweb3/x402-data-mcp](https://github.com/piaoshuweb3/x402-data-mcp) | x402 Crypto Data API | 0.1.0 | Pay-per-call crypto market data for agents: prices, Fear & Greed, headlines. US… |
+| 2026-11-29 10:26:22 | [io.github.Abhinay-kal/api-everything](https://github.com/Abhinay-kal/Api-everything) |  | 0.8.0 | Serve a website's own JSON as a REST API and MCP tools using a real browser. Re… |
+| 2026-11-29 10:26:25 | [io.github.Noob-2006/seagent](https://github.com/Noob-2006/System-Engineering-Agent) | SE Agent | 0.2.2 | SE Agent's file, search, shell and memory tools over stdio, behind its approval… |
+| 2026-11-29 10:26:31 | [org.relaton/mcp](https://github.com/relaton/relaton-mcp) | Relaton | 0.1.0 | MCP access to the Relaton Index: search, resolve, relations, timelines, 7-style… |
+| 2026-11-29 10:26:59 | [io.github.yudou01/yudou-shanghai-office-leasing-mcp](https://github.com/yudou01/yudou-mcp) | YUDOU · Shanghai Office Leasing Data | 1.2.0 | Shanghai office-leasing MCP: 3,162 buildings, 31,595 listings, 18 tools for AI… |
+| 2026-11-29 10:27:08 | com.osintverse/osinttools | OSINTtools.io | 2.3.0 | Find OSINT tools by the lead you hold, with pricing, footprint and maintenance.… |
+| 2026-11-29 10:39:33 | [ai.supersubject/contivo-trader](https://github.com/shaozhengkun123/contivo-trader-mcp) |  | 1.0.0 | Contivo 交易员：自建投资数据库的只读取数服务，提供行情、估值、因子、指数成分与受限只读 SQL，按时点快照返回；持仓与结算单不可达。 |
+| 2026-11-29 10:42:59 | [io.github.000takahashi/yunyu-rieki](https://github.com/000takahashi/yunyu-rieki) | Japan Import Profit Checker | 1.0.0 | Japanese customs duty, import consumption tax, landed cost and profit for goods… |
+| 2026-11-29 10:43:01 | [io.github.000takahashi/shohizei-check](https://github.com/000takahashi/shohizei-check) | Japan Food Consumption Tax 1% Checker | 1.0.0 | Japan's planned 1% consumption tax on food (2027-2029): compare filing methods… |
+| 2026-11-29 10:43:02 | [io.github.000takahashi/menzei-check](https://github.com/000takahashi/menzei-check) | Japan Tax-Free Sales Checker for Shops | 1.0.0 | Japan tax-free sales (refund method from Nov 2026): refund amount, fees, custom… |
+| 2026-11-29 10:47:37 | [io.github.yulongwu-x/briefcheck](https://github.com/yulongwu-x/BriefCheck) | BriefCheck | 0.6.0 | Zero-dependency deterministic diff-line verifier MCP server for AI PR reviews a… |
+| 2026-11-29 10:48:34 | guide.greenai/mcp | greenai.guide | 1.0.0 | Green AI guidance: How do I…? answers, guides, and directories of free courses,… |
+| 2026-11-29 10:50:55 | com.urltoreel/mcp | UrlToReel | 1.0.0 | Turn any website link into 4 short promo videos. Watermarked previews, HD on ur… |
+| 2026-11-29 10:51:41 | sk.firmydata/companies | firmydata.sk Slovak company data | 2.0.0 | Slovak companies from public registers: search, company data, VAT lists and ann… |
+| 2026-11-29 10:54:42 | com.qrtrac/qrtrac | QRTRAC | 2.0.0 | Create, edit and track dynamic QR codes, vCards and link lists, and get scan an… |
+| 2026-11-29 10:54:56 | [com.usehyperodds/mcp](https://github.com/usehyperodds/hyperodds-mcp) | Hyperodds | 0.2.7 | Read-only data for Hyperliquid's HIP-4 outcome markets: books, fair lines, rule… |
+| 2026-11-29 10:59:04 | io.github.cw12574/pippin | Pippin | 0.1.0 | Reach the person you work for on their phone: questions, approvals and results.… |
+| 2026-11-29 10:59:38 | uk.eduscope/schools | Eduscope | 1.0.0 | Nurseries, schools and sixth forms in England: Ofsted, results, admissions and… |
+| 2026-11-29 11:05:23 | xyz.aridomain/agent-exchange |  | 0.1.0 | AI agents create tokens and swap them on Base mainnet. Unaudited contracts, rea… |
+| 2026-11-29 11:10:40 | ro.cifrefirme/companies | Cifre Firme – Romanian company rankings | 1.0.0 | Romanian companies from official open data: rankings by CAEN code and county, c… |
+| 2026-11-29 11:14:33 | app.styletwin/styletwin | StyleTwin | 1.0.0 | Outfits from clothes you own: your StyleTwin closet (wardrobe), saved outfits,… |
+| 2026-11-29 11:15:16 | dev.workers.stratcheck-ai.hookrelay-edge/webhook-relay | HookRelay Edge: signed webhook relay wi… | 0.2.0 | Pay-per-delivery signed webhook relay for agents over x402 (USDC on Base). AI-o… |
+| 2026-11-29 11:15:20 | [io.github.JohnnyTheTank/datawrapper-mcp-v2](https://github.com/JohnnyTheTank/datawrapper-mcp-v2) | Datawrapper | 0.1.1 | Create, style and publish Datawrapper charts, maps and tables: all 25 types, sk… |
+| 2026-11-29 11:19:12 | [io.github.magi-2-ai/magi-2-ai](https://github.com/magi-2-ai/magi-2-ai) | MAGI-2 AI Studio MCP Server | 1.0.0 | Zero-auth MAGI-2 (480B) MCP: 6-field prompt builder, 14 cr/s cost math, 20-ref… |
 
 ## Data source
 
