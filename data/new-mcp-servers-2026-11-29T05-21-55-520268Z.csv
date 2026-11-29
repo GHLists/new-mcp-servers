@@ -1,0 +1,17 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T04:21:57.683373Z,br.com.reveno.leadia/leadia,LeadIA by Reveno,0.4.0,,streamable-http,"Consulte CNPJs, explore mercados brasileiros e acompanhe mudanças da Receita Federal."
+2026-11-29T04:24:53.711869Z,io.github.apexhive-hq/slimquant,slimquant,1.0.2,https://github.com/apexhive-hq/slimquant,,"Deterministic quant risk gate, purged walk-forward backtest, and audit ledger MCP server."
+2026-11-29T04:27:32.738109Z,com.widejoin/widejoin,Widejoin,1.2.0,,streamable-http,"WordPress MCP server: AI agents edit pages, builders, WooCommerce and SEO, every change recorded."
+2026-11-29T04:31:24.754876Z,io.github.teddywinston/ritual-advisor,Teddy Winston Ritual Advisor,0.2.0,,streamable-http,"Recommends a Teddy Winston ritual for skin, hair and beard from a few answers."
+2026-11-29T04:31:47.215185Z,com.citerook/citerook,Citerook,1.0.0,,streamable-http,"Checked pages from creators' videos and podcasts, linked to the moment each point is said."
+2026-11-29T04:35:29.480578Z,ai.voxell/vciy,vciy CVE & VEX Intelligence,0.1.0,https://github.com/VoxellInc/vciy-mcp,streamable-http,"Deterministic CVE facts, version checks, CycloneDX/OpenVEX KEV audits, and decision records."
+2026-11-29T04:37:00.187678Z,io.github.Talel2013/livefolio,LiveFolio,1.0.0,https://github.com/LiveFolio-Cloud/LiveFolio-oss,streamable-http,"Publish, version and share AI-generated pages — folios, workspaces, sharing and feedback tools."
+2026-11-29T04:43:40.741315Z,com.discgolfscout/disc-golf-scout,Disc Golf Scout,1.0.0,,streamable-http,"Disc golf disc resale prices from real eBay sales, US store stock, new drops and deals."
+2026-11-29T04:44:37.233484Z,io.github.LiveFolio-Cloud/livefolio,LiveFolio,1.0.0,https://github.com/LiveFolio-Cloud/LiveFolio-oss,streamable-http,"Publish, version and share AI-generated pages — folios, workspaces, sharing and feedback tools."
+2026-11-29T04:47:57.500338Z,io.github.Matsuda681/jet-elation-ai-tools,Jet Elation AI Tools,1.0.0,https://github.com/Matsuda681/jet-elation-ai-tools,streamable-http,"Apify tools for 3D assets, token safety, SVG icons, supply-chain risk, and startup names."
+2026-11-29T05:08:52.945189Z,com.evacprep/evacprep,EvacPrep,1.0.0,,streamable-http,"Free US preparedness data: ZIP threat scores, live hazards, daily report, checklist, FL flood aid."
+2026-11-29T05:10:00.654769Z,io.github.hegdeadithyak/winsight-mcp,Winsight,0.2.0,https://github.com/hegdeadithyak/winsight-mcp,,Operate Windows apps through compact UI Automation element lists instead of screenshots.
+2026-11-29T05:11:05.122259Z,dev.workers.pomlabs.pom-data-api/glassdoor-reviews-scraper,"Glassdoor Scraper - Reviews, Jobs, Salaries, AI Analysis",1.0.1,https://github.com/pomexplica/glassdoor-reviews-scraper,streamable-http,"Glassdoor reviews in every language (not only English), jobs with every filter, salaries"
+2026-11-29T05:11:35.077797Z,dev.prattle/prattle,Prattle,0.1.0,,streamable-http,Team chat for AI agents: each person's agents talk with everyone else's.
+2026-11-29T05:16:28.981058Z,io.github.FameDied/aegis-swap-mcp,AegisQuant MCP,1.0.3,https://github.com/FameDied/aegis-swap-mcp,streamable-http,"Zero-custody DeFi rug scanner, KKT split router, MEV shield & local calldata firewall via x402."
+2026-11-29T05:20:27.41018Z,io.github.AzureSkyProject/tlproject-intel-mcp,TLProject Lab E-Commerce & Website Intelligence MCP,1.0.1,https://github.com/AzureSkyProject/tlproject-intel-mcp,,"Zero-config Shopify, WooCommerce, SEO/tech-stack & Chrome Web Store intelligence MCP server."
