@@ -1,0 +1,19 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T06:21:36.392232Z,io.github.karany97/destiny,Destiny by Nandai Jewels — Verification & Provenance MCP,2.0.0,https://github.com/karany97/destiny,,"Zero-upload citation, CycloneDX 1.6 SBOM, SEO/AEO schema & C2PA verification by Nandai Jewels."
+2026-11-29T06:25:47.30544Z,app.runwhere/runwhere,RunWhere 润哪儿,1.0.0,,streamable-http,"Residency, PR and citizenship pathways for Chinese passport holders, with official sources."
+2026-11-29T06:27:50.009366Z,io.github.mqfarooqi1/agentic-rag-mcp,Agentic RAG,0.1.0,https://github.com/mqfarooqi1/agentic-rag-mcp,,"Semantic search over your own Markdown and text files, for agents that search more than once"
+2026-11-29T06:31:48.520461Z,com.slotdropapp/slotdrop,SlotDrop,1.0.0,,streamable-http,"Read-only casino maths: published slot RTP and max win, blackjack basic strategy, roulette bet odds."
+2026-11-29T06:35:45.56836Z,au.com.numbra/numbra,Numbra,1.0.0,,streamable-http,"Official Australian statistics (ABS, RBA, Cotality) with sources and release pages to cite."
+2026-11-29T06:36:18.163299Z,com.breaker1/scheduling,Breaker1 Scheduling,0.1.0,,streamable-http,"Find mutually free times and book meetings on Breaker1 calendars, within each host's rules."
+2026-11-29T06:38:32.278263Z,com.shothue/mockups,ShotHue Mockups,1.0.0,,streamable-http,Turn screenshots and title cards into branded device mockup PNGs using 43 ShotHue templates.
+2026-11-29T06:39:45.597248Z,app.tevm/base-explorer,Base Explorer (tevm.app),1.1.0,,streamable-http,"Base & EVM block explorer, Sourcify contract intel, tx debugger, and stateful WASM fork sessions."
+2026-11-29T06:42:21.59994Z,com.cenaly/account,Cenaly business account,1.0.0,,streamable-http; streamable-http,"Your AI on your Cenaly business: accounting, bank, CRM, documents, tasks, mail, site, operations."
+2026-11-29T06:46:49.207453Z,io.github.hirendhola/tesselith,Tesselith,1.0.0,,streamable-http,"Schedule, queue and publish social posts, check analytics and reply to comments."
+2026-11-29T06:50:02.831339Z,com.startupbuffer/startupbuffer,Startup Buffer,1.0.0,,streamable-http,"Search 33,000+ startups, open-source tools, MCP servers, AI agents and iOS apps, with alternatives."
+2026-11-29T06:50:08.498478Z,com.tindica/assistant,Tindica,1.1.0,,streamable-http,"Search public tools, draft photo text, split KRW bills, and reconcile delivery payouts."
+2026-11-29T06:50:22.028565Z,io.github.SamKo88927/fdmguard,fdmguard,0.3.0,https://github.com/SamKo88927/fdmguard,,"Function-first checks for 3D-printed parts: insertion path, thin necks, holes, bed stability."
+2026-11-29T06:54:19.382807Z,com.jorjarlabs/jorjar,Jorjar,1.0.0,,streamable-http,"Ask your Jorjar assistant to answer or get things done across email, calendar, chats and files."
+2026-11-29T06:57:14.145108Z,io.github.tanbopiao/zifu-memory,,0.1.0,,,"Zifu Memory: verifiable, replayable, scope-aware memory service for AI agents via MCP"
+2026-11-29T06:59:00.776615Z,com.lewdpose/studio,LewdPose Studio,1.0.0,,streamable-http,Search pose references and generate AI images and videos in LewdPose Studio for adults.
+2026-11-29T07:04:24.642983Z,io.github.umutgokbayrak/statsraven,StatsRaven,1.0.0,,streamable-http,Self-hosted analytics in one binary with no database. Ask questions in plain words in chat or from C
+2026-11-29T07:10:53.028091Z,io.github.mrheo3010/amlichvietnam-tu-vi-mcp,AmLichVietNam MCP,1.0.0,https://github.com/mrheo3010/amlichvietnam-tu-vi-mcp,streamable-http,"Vietnamese lunar calendar, auspicious days, Zi Wei, BaZi, compatibility, and knowledge MCP tools."
