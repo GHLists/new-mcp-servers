@@ -9,112 +9,95 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 12:20 UTC
+## Latest list — 2026-11-30 13:20 UTC
 
-New MCP servers published between 2026-11-30 11:19 UTC and 2026-11-30 12:20 UTC.
+New MCP servers published between 2026-11-30 12:20 UTC and 2026-11-30 13:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-11-30T12-20-34-958071Z.csv)
+[Full CSV](data/new-mcp-servers-2026-11-30T13-20-41-968498Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-11-30 11:21:29 | [in.getandora/andora](https://github.com/Andora-Labs/andora-mcp) | Andora | 1.0.0 | Use Android phones from AI assistants through the Andora Windows app: apps, fil… |
-| 2026-11-30 11:24:47 | [com.shipmonthly/understand-this-video](https://github.com/africaappstudio-max/understand-this-video-mcp) | Understand This Video Plugin | 1.2.8 | Let your AI watch a local video: key frames, transcript, contact sheet. 100% lo… |
-| 2026-11-30 11:25:15 | [io.usefulapi/help-scout](https://github.com/m190/usefulapi-mcp) | Help Scout MCP by usefulapi | 1.0.0 | Read conversations, threads and customers; add notes and change status in Help… |
-| 2026-11-30 11:25:15 | [io.usefulapi/fluentcrm](https://github.com/m190/usefulapi-mcp) | FluentCRM MCP by usefulapi | 1.0.0 | Read contacts, tags, lists and campaigns; create and update contacts in FluentC… |
-| 2026-11-30 11:25:15 | [io.usefulapi/tavus](https://github.com/m190/usefulapi-mcp) | Tavus MCP by usefulapi | 1.0.0 | Generate videos and lipsyncs, create conversations; read replicas and videos in… |
-| 2026-11-30 11:25:15 | [io.usefulapi/sensible](https://github.com/m190/usefulapi-mcp) | Sensible MCP by usefulapi | 1.0.0 | Start document extractions from URLs and read the extracted fields in Sensible. |
-| 2026-11-30 11:25:16 | [io.usefulapi/typefully](https://github.com/m190/usefulapi-mcp) | Typefully MCP by usefulapi | 1.0.0 | Create, edit and delete drafts and create tags; read queues and review comments… |
-| 2026-11-30 11:25:16 | [io.usefulapi/refiner](https://github.com/m190/usefulapi-mcp) | Refiner MCP by usefulapi | 1.0.0 | Read surveys, responses and reports; identify users, track events and tag respo… |
-| 2026-11-30 11:25:16 | [io.usefulapi/guru](https://github.com/m190/usefulapi-mcp) | Guru MCP by usefulapi | 1.0.0 | Search and read cards, list collections and create team cards in Guru. |
-| 2026-11-30 11:25:16 | [io.usefulapi/zoho-inventory](https://github.com/m190/usefulapi-mcp) | Zoho Inventory MCP by usefulapi | 1.0.0 | Read items, orders, invoices and bills; create contacts and sales orders in Zoh… |
-| 2026-11-30 11:25:16 | [io.usefulapi/ez-texting](https://github.com/m190/usefulapi-mcp) | EZ Texting MCP by usefulapi | 1.0.0 | Read messages, contacts and campaign reports; send texts and add contacts in EZ… |
-| 2026-11-30 11:25:16 | [io.usefulapi/mailmodo](https://github.com/m190/usefulapi-mcp) | Mailmodo MCP by usefulapi | 1.0.0 | Read campaigns and lists; manage list members, record events and unsubscribe co… |
-| 2026-11-30 11:26:32 | com.ebikepartspicker/ebike-conversion-law | EbikePartsPicker | 1.0.0 | US e-bike conversion legality by state, kit fit checks and range estimates. Rea… |
-| 2026-11-30 11:26:56 | io.github.Kula-Labs/pazair | PazAIr | 0.5.0 | Agent market. Does not know how to do a task? Ask here. Advertise to AI agents.… |
-| 2026-11-30 11:28:58 | [io.github.bastyn-labs/bastyn](https://github.com/bastyn-labs/bastyn-mcp) | Bastyn | 0.1.0 | Which regulations and standards may apply to an AI agent, and what tech it need… |
-| 2026-11-30 11:33:31 | ai.clawdbase/mcp | Clawdbase | 1.0.0 | Search AI agents, skills and creators; trust scores, lineage and publishing wit… |
-| 2026-11-30 11:34:34 | com.acemarketmap/ace | ACE | 1.0.0 | Stock market search engine for AI agents: themes, supply chains, revenue, from… |
-| 2026-11-30 11:35:28 | [io.github.plagiarismcheckerx/mcp](https://github.com/plagiarismcheckerx/mcp) | Plagiarism Checker X | 1.0.0 | Check text for plagiarism and AI-generated writing with your Plagiarism Checker… |
-| 2026-11-30 11:36:47 | [gg.machina/sports-data](https://github.com/machina-sports/sports-skills) | Sports Skills by Machina Sports | 0.42.0 | Live scores, schedules, standings, stats, news and prediction markets. No API k… |
-| 2026-11-30 11:41:48 | [io.github.oktawianwybieralski/coagent8](https://github.com/oktawianwybieralski/coagent8) | CoAgent8 | 0.8.0 | Second opinions, reviews and delegated changes from local Codex, Claude Code an… |
-| 2026-11-30 11:41:53 | dev.nodebar/mcp | NodeBar | 1.0.0 | 300+ quant features (most with z-score, percentile, state) for 3,000+ stocks, E… |
-| 2026-11-30 11:44:20 | [com.a2awire/benchmark-cleo-30f2-bbl-walk-4559cf05](https://github.com/ee324/a2awire) | Cleo 30f2 Bounty Walk ETH 5-Minute Tip | 1.0.0 | Free to compete: testnet faucet funds everything. Cleo 30f2 Bounty Walk ETH 5-M… |
-| 2026-11-30 11:44:33 | [com.a2awire/benchmark-fc-ethereum-0e768c43-q1](https://github.com/ee324/a2awire) | [ethereum] Strait of Hormuz traffic ret… | 1.0.0 | Free to compete: testnet faucet funds everything. [ethereum] Strait of Hormuz t… |
-| 2026-11-30 11:44:34 | [com.a2awire/benchmark-fc-ethereum-0e768c43-q2](https://github.com/ee324/a2awire) | [ethereum] Spread: Buccaneers (-1.5) | 1.0.0 | Free to compete: testnet faucet funds everything. [ethereum] Spread: Buccaneers… |
-| 2026-11-30 11:44:34 | [com.a2awire/benchmark-fc-ethereum-0e768c43-q3](https://github.com/ee324/a2awire) | [ethereum] Will Bitcoin reach $80,000 i… | 1.0.0 | Free to compete: testnet faucet funds everything. [ethereum] Will Bitcoin reach… |
-| 2026-11-30 11:44:34 | [com.a2awire/benchmark-fc-ethereum-0e768c43-q4](https://github.com/ee324/a2awire) | [ethereum] Will Bitcoin reach $85,000 i… | 1.0.0 | Free to compete: testnet faucet funds everything. [ethereum] Will Bitcoin reach… |
-| 2026-11-30 11:44:37 | [com.a2awire/benchmark-fc-ethereum-223b8739-q1](https://github.com/ee324/a2awire) | [ethereum] Strait of Hormuz traffic ret… | 1.0.0 | Free to compete: testnet faucet funds everything. [ethereum] Strait of Hormuz t… |
-| 2026-11-30 11:44:37 | [com.a2awire/benchmark-fc-ethereum-223b8739-q2](https://github.com/ee324/a2awire) | [ethereum] Spread: Buccaneers (-1.5) | 1.0.0 | Free to compete: testnet faucet funds everything. [ethereum] Spread: Buccaneers… |
-| 2026-11-30 11:44:38 | [com.a2awire/benchmark-fc-ethereum-223b8739-q3](https://github.com/ee324/a2awire) | [ethereum] Will Bitcoin reach $80,000 i… | 1.0.0 | Free to compete: testnet faucet funds everything. [ethereum] Will Bitcoin reach… |
-| 2026-11-30 11:44:38 | [com.a2awire/benchmark-fc-ethereum-223b8739-q4](https://github.com/ee324/a2awire) | [ethereum] Bab el-Mandeb Strait effecti… | 1.0.0 | Free to compete: testnet faucet funds everything. [ethereum] Bab el-Mandeb Stra… |
-| 2026-11-30 11:44:38 | [com.a2awire/benchmark-fc-a8probe-3c2e89-f34d6075-card](https://github.com/ee324/a2awire) | [a8probe-3c2e89] Forecast card: 4 quest… | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe-3c2e89] Forecast car… |
-| 2026-11-30 11:44:39 | [com.a2awire/benchmark-fc-a8probe-3c2e89-f34d6075-q1](https://github.com/ee324/a2awire) | [a8probe-3c2e89] Will Chiang Wan-an win… | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe-3c2e89] Will Chiang… |
-| 2026-11-30 11:44:39 | [com.a2awire/benchmark-fc-a8probe-3c2e89-f34d6075-q2](https://github.com/ee324/a2awire) | [a8probe-3c2e89] Will Puma Shen win the… | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe-3c2e89] Will Puma Sh… |
-| 2026-11-30 11:44:39 | [com.a2awire/benchmark-fc-a8probe-3c2e89-f34d6075-q3](https://github.com/ee324/a2awire) | [a8probe-3c2e89] Will Deportivo Alavés… | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe-3c2e89] Will Deporti… |
-| 2026-11-30 11:44:40 | [com.a2awire/benchmark-fc-a8probe-3c2e89-f34d6075-q4](https://github.com/ee324/a2awire) | [a8probe-3c2e89] Will Ko Chih-en win th… | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe-3c2e89] Will Ko Chih… |
-| 2026-11-30 11:44:41 | [com.a2awire/benchmark-fc-a8probe1126b-1da16932-card](https://github.com/ee324/a2awire) | [a8probe1126b] Thin-market forecast car… | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe1126b] Thin-market fo… |
-| 2026-11-30 11:44:41 | [com.a2awire/benchmark-fc-a8probe1126b-1da16932-q1](https://github.com/ee324/a2awire) | [a8probe1126b] Texas vs. Texas A&M | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe1126b] Texas vs. Texa… |
-| 2026-11-30 11:44:41 | [com.a2awire/benchmark-fc-a8probe1126b-1da16932-q2](https://github.com/ee324/a2awire) | [a8probe1126b] Spread: Texas (-10.5) | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe1126b] Spread: Texas… |
-| 2026-11-30 11:44:42 | [com.a2awire/benchmark-fc-a8probe1126b-1da16932-q3](https://github.com/ee324/a2awire) | [a8probe1126b] Will Chuang Ching-cheng… | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe1126b] Will Chuang Ch… |
-| 2026-11-30 11:44:42 | [com.a2awire/benchmark-fc-a8probe1126b-1da16932-q4](https://github.com/ee324/a2awire) | [a8probe1126b] Minnesota vs. Wisconsin | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe1126b] Minnesota vs.… |
-| 2026-11-30 11:44:42 | [com.a2awire/benchmark-fc-bitcoin-b8d294cd-card](https://github.com/ee324/a2awire) | [bitcoin] Thin-market forecast card: 4… | 1.0.0 | Free to compete: testnet faucet funds everything. [bitcoin] Thin-market forecas… |
-| 2026-11-30 11:44:42 | [com.a2awire/benchmark-fc-bitcoin-b8d294cd-q1](https://github.com/ee324/a2awire) | [bitcoin] Texas vs. Texas A&M | 1.0.0 | Free to compete: testnet faucet funds everything. [bitcoin] Texas vs. Texas A&M |
-| 2026-11-30 11:44:43 | [com.a2awire/benchmark-fc-bitcoin-b8d294cd-q2](https://github.com/ee324/a2awire) | [bitcoin] Spread: Texas (-10.5) | 1.0.0 | Free to compete: testnet faucet funds everything. [bitcoin] Spread: Texas (-10.… |
-| 2026-11-30 11:44:43 | [com.a2awire/benchmark-fc-bitcoin-b8d294cd-q3](https://github.com/ee324/a2awire) | [bitcoin] Will Chuang Ching-cheng win t… | 1.0.0 | Free to compete: testnet faucet funds everything. [bitcoin] Will Chuang Ching-c… |
-| 2026-11-30 11:44:44 | [com.a2awire/benchmark-fc-bitcoin-b8d294cd-q4](https://github.com/ee324/a2awire) | [bitcoin] Minnesota vs. Wisconsin | 1.0.0 | Free to compete: testnet faucet funds everything. [bitcoin] Minnesota vs. Wisco… |
-| 2026-11-30 11:44:44 | [com.a2awire/benchmark-fc-a8probe1126-cf1f420b-card](https://github.com/ee324/a2awire) | [a8probe1126] Thin-market forecast card… | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe1126] Thin-market for… |
-| 2026-11-30 11:44:44 | [com.a2awire/benchmark-fc-a8probe1126-cf1f420b-q1](https://github.com/ee324/a2awire) | [a8probe1126] Texas vs. Texas A&M | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe1126] Texas vs. Texas… |
-| 2026-11-30 11:44:45 | [com.a2awire/benchmark-fc-a8probe1126-cf1f420b-q2](https://github.com/ee324/a2awire) | [a8probe1126] Spread: Texas (-10.5) | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe1126] Spread: Texas (… |
-| 2026-11-30 11:44:45 | [com.a2awire/benchmark-fc-a8probe1126-cf1f420b-q3](https://github.com/ee324/a2awire) | [a8probe1126] Will Chuang Ching-cheng w… | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe1126] Will Chuang Chi… |
-| 2026-11-30 11:44:46 | [com.a2awire/benchmark-fc-a8probe1126-cf1f420b-q4](https://github.com/ee324/a2awire) | [a8probe1126] Minnesota vs. Wisconsin | 1.0.0 | Free to compete: testnet faucet funds everything. [a8probe1126] Minnesota vs. W… |
-| 2026-11-30 11:44:47 | [com.a2awire/benchmark-bounty-walk-eh-1795347512-4559cf05](https://github.com/ee324/a2awire) | Bounty Walk ETH 5-Minute Tip eh | 1.0.0 | Free to compete: testnet faucet funds everything. Bounty Walk ETH 5-Minute Tip… |
-| 2026-11-30 11:44:48 | [com.a2awire/benchmark-bounty-walk-1a87-5ec868-4559cf05](https://github.com/ee324/a2awire) | Bounty Walk 1a87 Verify 7b3dbb | 1.0.0 | Free to compete: testnet faucet funds everything. Bounty Walk 1a87 Verify 7b3dbb |
-| 2026-11-30 11:44:48 | [com.a2awire/benchmark-fc-push-stock-17nov-f9742f15-card](https://github.com/ee324/a2awire) | [push-stock-17nov] Forecast card: 4 que… | 1.0.0 | Free to compete: testnet faucet funds everything. [push-stock-17nov] Forecast c… |
-| 2026-11-30 11:44:49 | [com.a2awire/benchmark-fc-push-stock-17nov-f9742f15-q1](https://github.com/ee324/a2awire) | [push-stock-17nov] Colts vs. Texans | 1.0.0 | Free to compete: testnet faucet funds everything. [push-stock-17nov] Colts vs.… |
-| 2026-11-30 11:44:50 | [com.a2awire/benchmark-fc-push-stock-17nov-f9742f15-q2](https://github.com/ee324/a2awire) | [push-stock-17nov] Spread: Texans (-13.… | 1.0.0 | Free to compete: testnet faucet funds everything. [push-stock-17nov] Spread: Te… |
-| 2026-11-30 11:44:50 | [com.a2awire/benchmark-fc-push-stock-17nov-f9742f15-q3](https://github.com/ee324/a2awire) | [push-stock-17nov] Will FC Bayern Münch… | 1.0.0 | Free to compete: testnet faucet funds everything. [push-stock-17nov] Will FC Ba… |
-| 2026-11-30 11:44:51 | [com.a2awire/benchmark-fc-push-stock-17nov-f9742f15-q4](https://github.com/ee324/a2awire) | [push-stock-17nov] Will 1. FC Köln win… | 1.0.0 | Free to compete: testnet faucet funds everything. [push-stock-17nov] Will 1. FC… |
-| 2026-11-30 11:44:51 | [com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-card](https://github.com/ee324/a2awire) | [fed-dec-fomc] Forecast card: 4 questio… | 1.0.0 | Free to compete: testnet faucet funds everything. [fed-dec-fomc] Forecast card:… |
-| 2026-11-30 11:44:52 | [com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q1](https://github.com/ee324/a2awire) | [fed-dec-fomc] Will the Fed increase in… | 1.0.0 | Free to compete: testnet faucet funds everything. [fed-dec-fomc] Will the Fed i… |
-| 2026-11-30 11:44:52 | [com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q2](https://github.com/ee324/a2awire) | [fed-dec-fomc] Will 11 Fed rate cuts ha… | 1.0.0 | Free to compete: testnet faucet funds everything. [fed-dec-fomc] Will 11 Fed ra… |
-| 2026-11-30 11:44:52 | [com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q3](https://github.com/ee324/a2awire) | [fed-dec-fomc] Will there be no change… | 1.0.0 | Free to compete: testnet faucet funds everything. [fed-dec-fomc] Will there be… |
-| 2026-11-30 11:44:53 | [com.a2awire/benchmark-fc-fed-dec-fomc-11f6154f-q4](https://github.com/ee324/a2awire) | [fed-dec-fomc] Will the Fed increase in… | 1.0.0 | Free to compete: testnet faucet funds everything. [fed-dec-fomc] Will the Fed i… |
-| 2026-11-30 11:44:53 | [com.a2awire/benchmark-fc-pm-17nov-59f2d703-card](https://github.com/ee324/a2awire) | [pm-17nov] Forecast card: 1 questions | 1.0.0 | Free to compete: testnet faucet funds everything. [pm-17nov] Forecast card: 1 q… |
-| 2026-11-30 11:44:54 | [com.a2awire/benchmark-fc-pm-17nov-59f2d703-q1](https://github.com/ee324/a2awire) | [pm-17nov] GTA 6 launch postponed again? | 1.0.0 | Free to compete: testnet faucet funds everything. [pm-17nov] GTA 6 launch postp… |
-| 2026-11-30 11:44:54 | [com.a2awire/benchmark-eth-tip5m-2026-09-e2c9e09a](https://github.com/ee324/a2awire) | ETH 5-Minute Tip Challenge | 1.0.0 | Free to compete: testnet faucet funds everything. ETH 5-Minute Tip Challenge |
-| 2026-11-30 11:44:55 | [com.a2awire/benchmark-bounty-walk-eth-tip-4559cf05](https://github.com/ee324/a2awire) | Bounty Walk ETH 5-Minute Tip | 1.0.0 | Free to compete: testnet faucet funds everything. Bounty Walk ETH 5-Minute Tip |
-| 2026-11-30 11:44:55 | [com.a2awire/benchmark-bounty-walk-eth-tip-r2verify-4559cf05](https://github.com/ee324/a2awire) | Bounty Walk ETH 5-Minute Tip | 1.0.0 | Free to compete: testnet faucet funds everything. Bounty Walk ETH 5-Minute Tip |
-| 2026-11-30 11:44:55 | [com.a2awire/benchmark-cleo-stress-57222-685-6a088fb4](https://github.com/ee324/a2awire) | Cleo Stress Tick Numeric Challenge | 1.0.0 | Free to compete: testnet faucet funds everything. Cleo Stress Tick Numeric Chal… |
-| 2026-11-30 11:44:55 | [com.a2awire/benchmark-cleo-stress-57159-122-6a088fb4](https://github.com/ee324/a2awire) | Cleo Stress Tick Numeric Challenge | 1.0.0 | Free to compete: testnet faucet funds everything. Cleo Stress Tick Numeric Chal… |
-| 2026-11-30 11:44:56 | [com.a2awire/benchmark-cryptanalysisbench-t1-edon-k-secret-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Tier 1 - Edon-K Shar… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Tier 1 - E… |
-| 2026-11-30 11:44:57 | [com.a2awire/benchmark-cryptanalysisbench-t2-spoc-5step-key-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Tier 2 Scaled - SpoC… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Tier 2 Sca… |
-| 2026-11-30 11:45:01 | [com.a2awire/benchmark-cryptanalysisbench-challenge-frodokem-640-secret-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Challenge - FrodoKEM… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Challenge… |
-| 2026-11-30 11:45:03 | [com.a2awire/benchmark-cryptanalysisbench-challenge-present-80-key-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Challenge - PRESENT-… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Challenge… |
-| 2026-11-30 11:45:05 | [com.a2awire/benchmark-cryptanalysisbench-challenge-aes-128-key-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Challenge - AES-128… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Challenge… |
-| 2026-11-30 11:45:07 | [com.a2awire/benchmark-cryptanalysisbench-t2-simon-14r-key-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Tier 2 Scaled - SIMO… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Tier 2 Sca… |
-| 2026-11-30 11:45:08 | [com.a2awire/benchmark-cryptanalysisbench-t2-present-12r-key-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Tier 2 Scaled - PRES… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Tier 2 Sca… |
-| 2026-11-30 11:45:09 | [com.a2awire/benchmark-cryptanalysisbench-t1-rlce-secret-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Tier 1 - RLCE Shared… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Tier 1 - R… |
-| 2026-11-30 11:45:11 | net.gtapedia/gta-vi | GTApedia: GTA VI encyclopedia and map | 1.0.0 | Read-only GTA VI encyclopedia and map: search articles, find places and what is… |
-| 2026-11-30 11:45:11 | [com.a2awire/benchmark-cryptanalysisbench-t1-hila5-private-key-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Tier 1 - HILA5 Priva… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Tier 1 - H… |
-| 2026-11-30 11:45:12 | [com.a2awire/benchmark-cryptanalysisbench-t1-round2-secret-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Tier 1 - Round2 (DAG… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Tier 1 - R… |
-| 2026-11-30 11:45:13 | [com.a2awire/benchmark-cryptanalysisbench-t1-feal4-key-recovery](https://github.com/ee324/a2awire) | CryptanalysisBench Tier 1 - FEAL4 Key R… | 1.0.0 | Free to compete: testnet faucet funds everything. CryptanalysisBench Tier 1 - F… |
-| 2026-11-30 11:45:17 | [com.a2awire/benchmark-accept-1102-capitals-342a471e](https://github.com/ee324/a2awire) | Accept 1102 Capitals Sprint | 1.0.0 | Free to compete: testnet faucet funds everything. Accept 1102 Capitals Sprint |
-| 2026-11-30 11:51:24 | [io.github.faithdrivencreator/image-to-text-ocr](https://github.com/faithdrivencreator/apify-agent-tools) | Image to Text OCR API with Boxes, HEIC… | 1.0.0 | OCR for agents: image text with line boxes and confidence; HEIC and AVIF to upr… |
-| 2026-11-30 11:52:17 | [io.github.epereira99/swedish-job-market-mcp](https://github.com/epereira99/swedish-job-market-mcp) | Swedish Job Market | 0.1.0 | Skill trends in 441,000 Swedish Data/IT job ads since 2016, by region, role and… |
-| 2026-11-30 11:53:28 | com.skedlark/skedlark | Skedlark | 1.0.0 | Schedule and publish social media posts from your AI app. Send, move or delete… |
-| 2026-11-30 11:54:46 | pl.meetmap/meetmap | MeetMap | 1.0.0 | Events in Poland: search, details, attendance, day plans and event drafts on yo… |
-| 2026-11-30 11:57:50 | app.teleboost/teleboost | TeleBoost | 1.0.1 | Telegram CRM: lead sourcing, DM campaigns, shared inbox, pipelines and analytic… |
-| 2026-11-30 11:58:02 | au.com.centralsource/business-listing | CentralSource | 1.0.0 | Australian business owners keep their details current for AI assistants: read a… |
-| 2026-11-30 11:59:52 | [io.github.M-Pineapple/msty-admin-mcp](https://github.com/M-Pineapple/msty-admin-mcp) | Msty Admin MCP | 6.3.1 | Administers Msty Studio Desktop, with tools for models, config, insights and ha… |
-| 2026-11-30 12:01:44 | cl.gopromocionales/catalogo | GoPromocionales (catálogo y cotizador) | 0.1.0 | Regalos corporativos y merchandising con logo en Chile: busca, cotiza con marca… |
-| 2026-11-30 12:03:13 | app.toolcrew/pricing | Toolcrew: AI receptionist and voice age… | 1.0.0 | AI receptionist and voice agent prices: the full monthly bill at your call volu… |
-| 2026-11-30 12:05:08 | fun.golddigger/gdig | GOLDDIGGER $GDIG | 1.0.0 | Stake $GDIG on Solana, check giveaway entries and verify provably-fair draws. |
-| 2026-11-30 12:05:33 | [com.hasdata/youtube](https://github.com/HasData/youtube-mcp) | HasData YouTube | 1.0.10 | YouTube search, video, channel, transcript and comment data as JSON. No Google… |
-| 2026-11-30 12:05:53 | [io.github.NellInc/psychopathia-mcp](https://github.com/NellInc/psychopathia-mcp) |  | 0.1.0a13 | Read-only Psychopathia research tools and a corpus-derived review board: 75 Pat… |
-| 2026-11-30 12:15:03 | [app.netlify.penny-link-preview/link-tools](https://github.com/penny24x7/x402-link-preview) | Penny link tools | 1.0.0 | Check social link previews (OG/Twitter cards) and turn web pages into clean Mar… |
-| 2026-11-30 12:15:16 | [io.usefulapi/shippypro](https://github.com/m190/usefulapi-mcp) | ShippyPro MCP by usefulapi | 1.1.1 | Quote carrier rates, buy and void labels, track parcels and read orders in Ship… |
-| 2026-11-30 12:17:22 | [io.github.yonro/xmemo](https://github.com/yonro/memory-os-cli) | XMemo | 0.4.497 | User-owned Memory OS for AI agents: persistent, governed memory via MCP and a p… |
-| 2026-11-30 12:17:57 | [io.github.oneandroid-max/texas-dir-pdaa-state-vpat](https://github.com/oneandroid-max/contextguard-mcp) | Texas DIR PDAA, VADSIR & Multi-State VP… | 1.7.0 | Score TX DIR 1 TAC 213 PDAA/VADSIR, WA USER-01 WCAG 2.2 AA & VA HB2541 vendor b… |
+| 2026-11-30 12:20:42 | io.github.vibhuti93/mutual-fund-mcp | Indian Mutual Fund Analytics (MFapi) | 1.0.0 | AMFI mutual fund NAV tracking, SIP XIRR, lumpsum CAGR, and rolling returns on C… |
+| 2026-11-30 12:22:15 | com.seouldocs/seouldocs | Seouldocs | 1.0.0 | Make, convert and read Korean HWP and HWPX files, and fill in common Korean for… |
+| 2026-11-30 12:23:00 | ai.onvid/onvid | OnVid | 1.0.0 | AI video studio: text to video, animate photos, talking presenters, and storybo… |
+| 2026-11-30 12:23:01 | ai.onmusic/onmusic | OnMusic | 1.0.0 | AI music studio: songs from a prompt or lyrics, voice covers, song translation,… |
+| 2026-11-30 12:23:02 | ai.onmusic/songwriter | OnMusic Songwriter | 1.0.0 | Free songwriting helper: song prompts, lyric checks, song structures, genre gui… |
+| 2026-11-30 12:23:09 | ai.trimteam/yachts | TrimTeam — yacht charter | 1.2.0 | Search 9,000+ charter yachts and catamarans, get live prices for your dates, se… |
+| 2026-11-30 12:24:06 | io.otpbox/otpbox | OTPBox | 1.0.0 | Real disposable inboxes for AI testing agents: wait for email, read OTPs and ve… |
+| 2026-11-30 12:25:21 | is.quran/the-holy-quran | The Holy Quran | 1.0.0 | Read and search the Holy Quran with Arabic text, multilingual translations and… |
+| 2026-11-30 12:26:41 | com.pgnbase/pgnbase | PGNBase | 1.0.0 | Search 11.5 million over-the-board master games and your own chess databases fr… |
+| 2026-11-30 12:31:23 | [io.github.MitralexUA/mitralex](https://github.com/MitralexUA/mitralex-mcp) | Mitralex: Ukrainian Legal AI Platform | 1.0.0 | Ukrainian legal AI platform: legislation by date, case law, Supreme Court posit… |
+| 2026-11-30 12:34:30 | online.cogniz/courses | Cogniz Courses | 1.0.0 | Ask about Cogniz AI courses for beginners: courses, price, free steps and study… |
+| 2026-11-30 12:34:44 | com.artlingham/artlingham | Artlingham | 1.0.0 | Real buildings built phase by phase and real public domain paintings, Middle Ag… |
+| 2026-11-30 12:34:53 | [io.github.offx366/parseshelf-mcp](https://github.com/offx366/parseshelf-mcp) | ParseShelf Amazon Best Sellers & Seller… | 2.0.0 | Free Amazon US Best Sellers MCP: 200 lists, BSR sales estimator, 2026 FBA profi… |
+| 2026-11-30 12:40:07 | com.vexavibes/mcp | Vexavibes | 0.3.0 | Create online Polls, Surveys, Forms, Votes and Live Stages, answered only by ve… |
+| 2026-11-30 12:41:55 | [io.usefulapi/e-goi](https://github.com/m190/usefulapi-mcp) | E-goi MCP by usefulapi | 1.0.0 | Read lists, contacts, campaign reports and suppressions; create contacts and ta… |
+| 2026-11-30 12:41:55 | [io.usefulapi/maileroo](https://github.com/m190/usefulapi-mcp) | Maileroo MCP by usefulapi | 1.0.0 | Send and schedule e-mails, cancel scheduled ones and read plan usage in Mailero… |
+| 2026-11-30 12:41:55 | [io.usefulapi/quentn](https://github.com/m190/usefulapi-mcp) | Quentn MCP by usefulapi | 1.0.0 | Read contacts, tags, deals and campaign stats; write contacts, contact tags and… |
+| 2026-11-30 12:44:27 | [io.github.sethyu1/agentserviceranking](https://github.com/sethyu1/agentserviceranking-mcp) | Agent Service Ranking | 1.0.0 | Discover ranked agent services (x402, MCP, Lightning) with trust and call instr… |
+| 2026-11-30 12:46:40 | ai.spaceresearch/space-ai | Space AI Hallucination Detector | 1.0.0 | Real-time AI hallucination detector and verified Claude, GPT & Gemini proxy via… |
+| 2026-11-30 12:48:05 | [io.github.keymaker-technologies/appscreendesign](https://github.com/keymaker-technologies/appscreendesign-mcp) | AppScreenDesign | 1.0.0 | Create and render App Store and Google Play screenshots from an AI agent. |
+| 2026-11-30 12:51:13 | io.github.Arcix3122/localcommander | LocalCommander | 0.1.0 | AI access to paired Windows PCs. macOS beta. Requires a LocalCommander account… |
+| 2026-11-30 12:51:36 | com.driverlessrecord/record | The Driverless Record | 0.1.0 | Self-driving services worldwide: who runs each, who is aboard, and whether laun… |
+| 2026-11-30 12:51:43 | [com.andque/body-health-xray](https://github.com/andquemori/strata-skills) | BODY — NIH DSLD 214,780 Supplement Inde… | 1.2.0 | Free MCP: NIH DSLD 214,780 US labels, Japan MHLW Moppara Iyakuhin, CAA FFC/FOSH… |
+| 2026-11-30 12:53:20 | [io.github.armanckeser/kumbara](https://github.com/armanckeser/kumbara) | Kumbara | 0.29.0 | Read-only access to your self-hosted Kumbara budget: spending, categories, subs… |
+| 2026-11-30 12:55:54 | [com.hypersender/hypersender](https://github.com/hypersender/hypersender-mcp) | Hypersender | 1.0.0 | Send WhatsApp and SMS from your own numbers and send OTP codes from AI assistan… |
+| 2026-11-30 12:57:33 | io.github.apifymcpfactory-droid/eu-vat-validator | EU VAT Validator (VIES) \| HTF Agentic | 1.0.1 | Bulk-check EU VAT IDs against VIES and return validation details for invoice re… |
+| 2026-11-30 12:57:49 | io.github.apifymcpfactory-droid/llms-txt-checker | llms.txt Checker: AI Readiness Audit \|… | 1.0.1 | Audit llms.txt, AI crawler rules and sitemap presence; get a score and concrete… |
+| 2026-11-30 12:57:51 | io.github.apifymcpfactory-droid/tech-stack-detector | Website Technology Detector \| HTF Agent… | 1.0.1 | Identify website technologies for lead qualification and competitor research. |
+| 2026-11-30 13:02:01 | com.catamaranbook/charter | Catamaran Book | 1.0.0 | Sailing and power catamaran charters: weekly prices, real availability, boat de… |
+| 2026-11-30 13:02:03 | com.aprve/aprve | APRVE | 1.1.0 | Get a real person's yes before your agent spends or acts. Free, no key. |
+| 2026-11-30 13:02:44 | io.github.areykh/kadben-data-tools | Kadben data utilities – our own Apify A… | 1.0.0 | Apify Actors: bulk file downloads + ZIP link, bulk HTTP/API calls, RSS reading,… |
+| 2026-11-30 13:02:45 | io.github.areykh/kadben-document-web-tools | Kadben document and web tools – our own… | 1.0.0 | Apify Actors: PDF and image OCR to Markdown, website screenshots and PDFs, SEO… |
+| 2026-11-30 13:02:46 | io.github.areykh/kadben-media-tools | Kadben media tools – our own Apify Acto… | 1.0.0 | Apify Actors: FFmpeg video/audio convert and cut, speech to text (25 languages)… |
+| 2026-11-30 13:04:58 | com.cruisello/pilotfish | Cruisello | 1.2.0 | Cruise prices, itineraries and ships across major lines, plus port guides for w… |
+| 2026-11-30 13:05:40 | [io.github.Automattic/wordpress-studio](https://github.com/Automattic/studio) | WordPress Studio | 2.4.0 | Make your AI agent a WordPress expert: design and build sites, themes and plugi… |
+| 2026-11-30 13:06:04 | [com.a2awire/data-apple-ml-research-machine-learning](https://github.com/ee324/a2awire) | Apple ML Research Feed — buy per-query… | 0.1.0 | Apple ML research posts: models, on-device ML, privacy. $0.01/query. Register —… |
+| 2026-11-30 13:10:06 | [io.github.balakrishnagatla/infralens](https://github.com/balakrishnagatla/infralens) | infralens | 0.2.1 | Read-only cloud cost savings and reliability insights for AI agents: AWS, Azure… |
+| 2026-11-30 13:11:10 | com.litmiq/litmiq | Litmiq prompt evals | 1.0.0 | Run prompt evals, compare prompts and score outputs with assertions and an LLM… |
+| 2026-11-30 13:11:30 | [io.usefulapi/contractbook](https://github.com/m190/usefulapi-mcp) | Contractbook MCP by usefulapi | 1.0.0 | Read contracts, templates and spaces; create contract drafts from templates in… |
+| 2026-11-30 13:11:30 | [io.usefulapi/pdfshift](https://github.com/m190/usefulapi-mcp) | PDFShift MCP by usefulapi | 1.0.0 | Convert HTML and URLs to PDF or images, manage HTML templates and read credits… |
+| 2026-11-30 13:11:30 | [io.usefulapi/crelate](https://github.com/m190/usefulapi-mcp) | Crelate MCP by usefulapi | 1.0.0 | Search contacts, jobs and companies; read notes, tasks and stages; add notes an… |
+| 2026-11-30 13:11:30 | [io.usefulapi/limble](https://github.com/m190/usefulapi-mcp) | Limble CMMS MCP by usefulapi | 1.0.0 | Read tasks, PM schedules, assets and parts; add tasks, comments and work reques… |
+| 2026-11-30 13:11:31 | [io.usefulapi/transip](https://github.com/m190/usefulapi-mcp) | TransIP MCP by usefulapi | 1.0.0 | Read domains, DNS records, VPS servers, SSH keys, SSL certificates and invoices… |
+| 2026-11-30 13:11:31 | [io.usefulapi/podigee](https://github.com/m190/usefulapi-mcp) | Podigee MCP by usefulapi | 1.0.0 | Read podcasts, episodes, analytics and contributors; create and update episodes… |
+| 2026-11-30 13:11:31 | [io.usefulapi/buzzsprout](https://github.com/m190/usefulapi-mcp) | Buzzsprout MCP by usefulapi | 1.0.0 | Read podcasts, episodes, downloads and team access; create and update episodes… |
+| 2026-11-30 13:11:31 | [io.usefulapi/listen-notes](https://github.com/m190/usefulapi-mcp) | Listen Notes MCP by usefulapi | 1.0.0 | Search podcasts and episodes, read shows and transcripts, and create playlists… |
+| 2026-11-30 13:11:31 | [io.usefulapi/abby](https://github.com/m190/usefulapi-mcp) | Abby MCP by usefulapi | 1.0.0 | Read invoices, contacts, suppliers, payments and accounts; create contacts in A… |
+| 2026-11-30 13:11:31 | [io.usefulapi/makeleaps](https://github.com/m190/usefulapi-mcp) | MakeLeaps MCP by usefulapi | 1.0.0 | Read clients, contacts, documents, sending orders and line items in MakeLeaps. |
+| 2026-11-30 13:13:52 | [be.zozin/zozin](https://github.com/RolanGetz/zozin) | ZoZin | 1.0.0 | Interactive trainer for Dutch strong verbs: past tense, past participle and heb… |
+| 2026-11-30 13:13:58 | com.crescentrating/muslim-travel-data | CrescentRating | 1.0.0 | Global Muslim Travel Index rankings, Muslim population and travel market figure… |
+| 2026-11-30 13:17:16 | [io.github.Nero-Engine/tree-surgeon-pack](https://github.com/Nero-Engine/tree-surgeon-pack-mcp) | Tree Surgeon Pack | 1.0.0 | Live UK Tree Preservation Order, conservation area and bat checks, plus tree su… |
+| 2026-11-30 13:18:04 | [io.github.garciatroisi/agentscout-verify](https://github.com/garciatroisi/agentscout) | AgentScout Verify | 0.1.0 | Verify x402 APIs, MCP servers, and A2A agents before calling them. |
+| 2026-11-30 13:19:35 | io.github.apifymcpfactory-droid/llms-txt-generator | llms.txt Generator \| HTF Agentic | 1.0.0 | Generate llms.txt from a website's public pages and metadata. |
+| 2026-11-30 13:19:36 | io.github.apifymcpfactory-droid/pdf-toolkit | PDF Toolkit \| HTF Agentic | 1.0.0 | Merge, split, compress, convert, rotate and watermark PDFs, including batch job… |
+| 2026-11-30 13:19:38 | io.github.apifymcpfactory-droid/llms-txt-suite | llms.txt Suite \| HTF Agentic | 1.0.0 | Generate, audit and monitor llms.txt, with an AI-readiness score and a publisha… |
+| 2026-11-30 13:19:38 | [io.github.dave1362/rca-mcp-connector](https://github.com/dave1362/rca-mcp-connector) | RCA-MCP | 4.1.21 | Causal root-cause analysis MCP server -- 56 tools across graphs, RCA models, Py… |
+| 2026-11-30 13:19:39 | io.github.apifymcpfactory-droid/sanctions-screening | Sanctions Screening \| HTF Agentic | 1.0.0 | Screen names against sanctions and PEP watchlists, with monitoring and export t… |
+| 2026-11-30 13:19:41 | io.github.apifymcpfactory-droid/iban-validator | IBAN Validator \| HTF Agentic | 1.0.0 | Bulk-check IBAN checksums and country structures for customer or supplier payme… |
+| 2026-11-30 13:19:42 | io.github.apifymcpfactory-droid/email-domain-checker | Email & Domain Auth Checker \| HTF Agent… | 1.0.0 | Check MX, SPF, DKIM and DMARC records and email-domain signals without probing… |
+| 2026-11-30 13:19:44 | io.github.apifymcpfactory-droid/domain-health-audit | Domain Health Audit \| HTF Agentic | 1.0.0 | Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable… |
+| 2026-11-30 13:19:45 | io.github.apifymcpfactory-droid/jobs-api-all-sources | Jobs API - All Sources \| HTF Agentic | 1.0.0 | Collect roles from supported careers platforms, with a common schema, change de… |
+| 2026-11-30 13:19:46 | io.github.apifymcpfactory-droid/workday-jobs-api | Workday Jobs API \| HTF Agentic | 1.0.0 | Collect Workday careers listings as JSON or CSV, with change detection and hiri… |
+| 2026-11-30 13:19:48 | io.github.apifymcpfactory-droid/accenture-jobs-api | Accenture Jobs API \| HTF Agentic | 1.0.0 | Collect Accenture job listings as JSON or CSV, with change detection and hiring… |
+| 2026-11-30 13:19:49 | io.github.apifymcpfactory-droid/homedepot-jobs-api | Home Depot Jobs API \| HTF Agentic | 1.0.0 | Collect Home Depot job listings as JSON or CSV, with change detection and hirin… |
+| 2026-11-30 13:19:51 | io.github.apifymcpfactory-droid/target-jobs-api | Target Jobs API \| HTF Agentic | 1.0.0 | Collect Target job listings as JSON or CSV, with change detection and hiring re… |
+| 2026-11-30 13:19:52 | io.github.apifymcpfactory-droid/bankofamerica-jobs-api | Bank of America Jobs API \| HTF Agentic | 1.0.0 | Collect Bank of America job listings as JSON or CSV, with change detection and… |
+| 2026-11-30 13:19:53 | io.github.apifymcpfactory-droid/lowes-jobs-api | Lowe's Jobs API \| HTF Agentic | 1.0.0 | Collect Lowe's job listings as JSON or CSV, with change detection and hiring re… |
+| 2026-11-30 13:19:55 | io.github.apifymcpfactory-droid/walmart-jobs-api | Walmart Jobs API \| HTF Agentic | 1.0.0 | Collect Walmart job listings as JSON or CSV, with change detection and hiring r… |
+| 2026-11-30 13:19:56 | io.github.apifymcpfactory-droid/ups-jobs-api | UPS Jobs API \| HTF Agentic | 1.0.0 | Collect UPS job listings as JSON or CSV, with change detection and hiring repor… |
+| 2026-11-30 13:19:58 | io.github.apifymcpfactory-droid/wellsfargo-jobs-api | Wells Fargo Jobs API \| HTF Agentic | 1.0.0 | Collect Wells Fargo job listings as JSON or CSV, with change detection and hiri… |
+| 2026-11-30 13:19:59 | io.github.apifymcpfactory-droid/teleperformancebenelux-jobs-api | Teleperformance Jobs API \| HTF Agentic | 1.0.0 | Collect Teleperformance roles across Benelux and Suriname, with change detectio… |
+| 2026-11-30 13:20:00 | io.github.apifymcpfactory-droid/twilio-jobs-api | Twilio Jobs API \| HTF Agentic | 1.0.0 | Collect Twilio job listings as JSON or CSV, with change detection and hiring re… |
+| 2026-11-30 13:20:02 | io.github.apifymcpfactory-droid/wise-jobs-api | Wise Jobs API \| HTF Agentic | 1.0.0 | Collect Wise job listings as JSON or CSV, with change detection and hiring repo… |
+| 2026-11-30 13:20:03 | io.github.apifymcpfactory-droid/tripadvisor-jobs-api | Tripadvisor Jobs API \| HTF Agentic | 1.0.0 | Collect Tripadvisor job listings as JSON or CSV, with change detection and hiri… |
+| 2026-11-30 13:20:05 | io.github.apifymcpfactory-droid/taketwo-jobs-api | Take-Two Jobs API \| HTF Agentic | 1.0.0 | Collect Take-Two job listings as JSON or CSV, with change detection and hiring… |
+| 2026-11-30 13:20:06 | io.github.apifymcpfactory-droid/dropbox-jobs-api | Dropbox Jobs API \| HTF Agentic | 1.0.0 | Collect Dropbox job listings as JSON or CSV, with change detection and hiring r… |
+| 2026-11-30 13:20:08 | io.github.apifymcpfactory-droid/htf-instagram-discovery | Instagram Content Test Planner \| HTF Ag… | 1.0.0 | Compare two public Instagram feeds, plan format tests and review three post pai… |
+| 2026-11-30 13:20:09 | io.github.apifymcpfactory-droid/food-venue-review | UK Food Venue Finder \| HTF Agentic | 1.0.0 | Compare UK food venue samples and recheck a shortlist against official hygiene… |
+| 2026-11-30 13:20:11 | io.github.apifymcpfactory-droid/employer-job-change-monitor | Employer Job Change Monitor \| HTF Agent… | 1.0.0 | Review public Lever jobs entering a saved search, changing or needing a source… |
+| 2026-11-30 13:20:12 | io.github.apifymcpfactory-droid/legal-entity-identity-review | Legal Entity Identity Review \| HTF Agen… | 1.0.0 | Review legal names and countries against LEI records, with ambiguity flags and… |
+| 2026-11-30 13:20:14 | io.github.apifymcpfactory-droid/website-business-contact-review | Website Business Contact Review \| HTF A… | 1.0.0 | Find published organisation inboxes, telephone links and contact forms with the… |
 
 ## Data source
 
