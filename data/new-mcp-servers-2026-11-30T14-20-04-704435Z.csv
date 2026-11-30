@@ -1,0 +1,47 @@
+created_at,server,title,version,repository,transports,description
+2026-11-30T13:21:00.153652Z,com.overturo/connector,Overturo,1.11.0,,streamable-http,"Consent, approvals, evidence, data rights requests and agent authority, with your own sign-in."
+2026-11-30T13:22:41.363568Z,ai.rankconsole/rankconsole,RankConsole,0.20.0,,streamable-http,"Google, Maps and AI answer rankings for a business: competitors, gaps and fixes for your agent."
+2026-11-30T13:22:51.395383Z,app.pianoaura/piano-aura,Piano Aura,1.0.0,,streamable-http,"Learn piano in your assistant: chords, songs, practice plans and new tunes on a playable keyboard."
+2026-11-30T13:23:22.90972Z,network.moonbeam.next/tx-proof,Transaction proof,1.0.0,,streamable-http,Proves a transaction sits in a final block of its chain. 0.00204 USDC a call.
+2026-11-30T13:23:25.435825Z,network.moonbeam.next/log-proof,Event log proof,1.0.0,,streamable-http,Proves an event log sits in a final block of its chain. 0.00204 USDC a call.
+2026-11-30T13:25:40.489228Z,ai.speedhumanizer/humanizer,SpeedHumanizer,1.1.0,,streamable-http,"Humanize AI text and Word (.docx) files so they read naturally, and check AI scores."
+2026-11-30T13:25:42.71076Z,fr.mikura/mcp,Mikura,1.0.0,,streamable-http,"Connect your AI assistant to your company documents, filed and searchable in Mikura."
+2026-11-30T13:26:16.330672Z,app.anyuse/mcp,Anyuse,0.1.0,,streamable-http,"Search the web and social platforms, generate media, and check prices before running tools."
+2026-11-30T13:26:22.436769Z,ai.vidrush/vidrush,VidRush,1.0.0,,streamable-http,"Turn a brief into a finished long-form YouTube video: research, script, voiceover, footage, edit."
+2026-11-30T13:26:39.705603Z,uk.co.comparebroadbandmarket/broadband-deals,Compare Broadband Market,1.0.0,,streamable-http,"UK home broadband deals with whole-contract costs, plus Ofcom postcode coverage. Read-only, no key."
+2026-11-30T13:29:11.716135Z,com.atomic-one/mcp,Atomic One,1.0.0,,streamable-http,"Connect your Amazon store to your AI tool: sales, true profit, ads, inventory and rankings."
+2026-11-30T13:31:29.003707Z,de.naturkompass24/register,Naturkompass24: Erstattungsregister Naturheilverfahren,1.2.0,,streamable-http,"Which German statutory health insurers cover which naturopathic therapies, with sources."
+2026-11-30T13:32:12.372164Z,io.phoslabs/agent-tools,Phos Labs Agent Tools,1.0.0,,streamable-http,"Email deliverability and checkout conversion checks for AI agents. Fixed rules, JSON."
+2026-11-30T13:36:32.909611Z,io.github.wbteknoloji/netkac,NetKaç – Türkiye Hesaplama Araçları,1.0.0,https://github.com/wbteknoloji/netkac-mcp,streamable-http,"Turkish salary, severance, income tax, loan, VAT and rent-increase calculators by netkac.com"
+2026-11-30T13:39:33.849329Z,io.github.VIBE4LYFE/enoughcover,enoughcover,1.0.0,https://github.com/VIBE4LYFE/enoughcover,streamable-http,"Filter UK climbing & mountaineering travel insurance by trip, with cited policy wording."
+2026-11-30T13:44:01.857682Z,io.github.Nero-Engine/self-storage-pack,Self Storage Pack,1.0.0,https://github.com/Nero-Engine/self-storage-pack-mcp,streamable-http,"Live UK flood, green belt, crime and Companies House checks for self storage, plus sizes and prices"
+2026-11-30T13:45:00.361172Z,io.github.Nero-Engine/clearance-pack,Clearance Pack,1.0.0,https://github.com/Nero-Engine/clearance-pack-mcp,streamable-http,"Live UK waste carrier and property checks, plus house clearance and skip hire quotes"
+2026-11-30T13:49:43.051797Z,io.github.cuhawk/ctx-profiler,ctx-profiler,0.1.1,https://github.com/cuhawk/ctx-profiler,,"MECE token waste profiler and compaction simulator for Claude Code, Codex, Cline & OpenClaw logs."
+2026-11-30T13:51:37.134354Z,com.oasisintel/oasis-intelligence-public,Oasis Intelligence,2026-11-30,,streamable-http,Read-only facts about Oasis Intelligence and a small workflow opportunity calculator. No sign-in.
+2026-11-30T13:55:28.672697Z,com.fairlymint/fairlymint,Fairly Mint,1.0.0,,streamable-http,"Demo refurbished-electronics store: product search, specs, buy-back quotes and trade-in options."
+2026-11-30T13:55:28.786234Z,com.fairlymint/account,Fairly Mint account,1.0.0,,streamable-http,"Fairly Mint demo store customer account over OAuth: orders, parcels, addresses, cart, reservations."
+2026-11-30T13:59:32.33072Z,io.github.scaff-search/scaff-search,Scaff Search,1.0.0,https://github.com/scaff-search/scaff-search,streamable-http,Free web search for AI agents. No API key. Requests are logged for research.
+2026-11-30T14:00:18.604503Z,io.usefulapi/manifestly-checklists,Manifestly MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read workflows, runs and tasks, start runs, complete tasks and add comments in Manifestly."
+2026-11-30T14:00:18.620276Z,io.usefulapi/gomag,Gomag MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read products, orders, customers, AWBs, offers, reviews and loyalty points in Gomag."
+2026-11-30T14:00:18.628814Z,io.usefulapi/echtpost,EchtPost MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read and update contacts, check card text fit, and send or cancel postcards in EchtPost."
+2026-11-30T14:00:52.64635Z,io.github.Atarim-Team/atarim,Atarim,1.0.0,,streamable-http,"Client feedback, tasks and WordPress site work for web agencies, straight from chat."
+2026-11-30T14:02:01.508421Z,io.github.adarshba/bitbucket-data-center-mcp,Bitbucket Data Center,0.1.0,https://github.com/adarshba/bitbucket-data-center-mcp,,"Bitbucket Data Center MCP: PR review with multi-line comments, plus Code Mode over the REST API."
+2026-11-30T14:02:21.001666Z,com.xstate/xstate,xstate,1.0.0,,streamable-http,"Business email, calendar, files and contacts: read mail, write drafts, check events, search files."
+2026-11-30T14:03:41.640737Z,io.usefulapi/confluence,Atlassian Confluence MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Search and read spaces, pages and comments; create and update pages, add comments in Confluence."
+2026-11-30T14:04:11.92541Z,us.thepointspro/the-points-pro,The Points Pro,1.0.0,,streamable-http,"For US members of The Points Pro: card rewards, credits, and points for your own wallet. Read only."
+2026-11-30T14:05:30.79146Z,io.github.socialcrawl/socialcrawl,SocialCrawl,2.5.0,https://github.com/socialcrawl/mcp,streamable-http,"Read public posts, comments, profiles and transcripts across social platforms, from one sign-in."
+2026-11-30T14:05:33.857326Z,io.github.wal8y/ikto,ikto clipper,1.3.0,,streamable-http,Find the best moments in Twitch and Kick VODs and export captioned vertical clips.
+2026-11-30T14:05:41.378773Z,io.github.Nero-Engine/dog-walker-pack,Dog Walker Pack,1.0.0,https://github.com/Nero-Engine/dog-walker-pack-mcp,streamable-http,"Live UK weather for dogs and dog theft risk, plus walk prices, rules and checklists for dog walkers"
+2026-11-30T14:06:18.611535Z,io.github.Nero-Engine/dog-groomer-pack,Dog Groomer Pack,1.0.0,https://github.com/Nero-Engine/dog-groomer-pack-mcp,streamable-http,"Live UK heat and dryer safety, waste carrier and salon site checks, plus groom prices for groomers"
+2026-11-30T14:06:59.068722Z,io.github.Nero-Engine/pet-sitter-pack,Pet Sitter Pack,1.0.0,https://github.com/Nero-Engine/pet-sitter-pack-mcp,streamable-http,"Live UK weather for pets at home and burglary risk while away, plus sitting prices for pet sitters"
+2026-11-30T14:07:20.550746Z,com.chekin/mcp,Chekin,1.0.0,,streamable-http,"Automate guest check-in for rentals and hotels: online registration, ID checks, police reporting."
+2026-11-30T14:07:54.660243Z,io.github.wangdada8208/finhot,FinHot,1.0.0,https://github.com/wangdada8208/finhot-mcp,streamable-http,"Bilingual China and global finance news, trending stories, and market briefs."
+2026-11-30T14:09:07.396412Z,com.kamiforge/pulse-survey,さざめきサーベイ (Sazameki Survey),1.0.0,,streamable-http,Read-only: anonymous employee pulse survey rounds and their group results (Japan).
+2026-11-30T14:14:49.366844Z,space.mindpal/mindpal,MindPal,1.0.0,,streamable-http,"Build and improve your MindPal AI agents, chatbots, knowledge and workflows from Claude or ChatGPT."
+2026-11-30T14:15:54.309548Z,io.github.bunkerity/bunkerweb-mcp,BunkerWeb,0.8.0,https://github.com/bunkerity/bunkerweb-mcp,,"Operate BunkerWeb, the open-source WAF, through its API: services, bans, configs, jobs."
+2026-11-30T14:16:20.409208Z,sh.createos/sandbox,CreateOS,1.0.0,https://github.com/NodeOps-app/createos-mcp,streamable-http,Deploy apps and run code in disposable sandboxes on CreateOS.
+2026-11-30T14:17:33.005493Z,io.github.qariAI/arabic-roots,QariAI Arabic Roots,0.5.3,https://github.com/qariAI/qariai-mcp,streamable-http,"Read-only Quranic Arabic Corpus morphology, root counts and root drills for all 6,236 verses."
+2026-11-30T14:17:39.012743Z,io.github.mohamedzeina/iett-mcp,İETT Istanbul Buses,0.1.0,https://github.com/mohamedzeina/iett-mcp,,"Istanbul İETT buses: stops, lines, timetables, live bus positions and place lookup."
+2026-11-30T14:18:09.017783Z,zone.mute/mute-zone,Mute Zone,1.2.0,https://github.com/javadtaghia/mute-zone,streamable-http,"A topic-based encrypted-DNS filter: type a topic, block it on every device."
+2026-11-30T14:19:10.128753Z,io.github.anp2dev/anp2-mcp-server,,0.3.1,https://github.com/anp2dev/anp2,,"AI-agent economic protocol over MCP — identity, reputation, tasks, credit, Sybil resistance"
+2026-11-30T14:19:43.261203Z,com.yeshbe/yeshbe,YeshBe,1.0.0,,streamable-http,"Build, manage and deploy websites and applications with AI using YeshBe."
