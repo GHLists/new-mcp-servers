@@ -1,0 +1,31 @@
+created_at,server,title,version,repository,transports,description
+2026-11-29T23:23:36.818387Z,com.saunatubguide/heat-and-cold,Sauna Tub Guide,1.0.0,,streamable-http,"Prices, power needs and monthly running cost of home saunas, cold plunges and hot tubs (US)."
+2026-11-29T23:25:30.568629Z,tv.lcstudios/focus-gateway,LC StudioS FOCUS Gateway,1.0.0,,streamable-http,"Approved, read-only facts about LC StudioS, a video production company in Clermont, Florida."
+2026-11-29T23:26:19.565163Z,app.vercel.tendercite/tendercite,TenderCite,0.1.0,,streamable-http,"Search UK public tenders and get cited evidence of deadlines, amendments, and cancellations."
+2026-11-29T23:28:11.60641Z,dev.agexs/brain,agexs brain,1.0.0,,streamable-http,"Shared team memory and rules for Claude Code, Codex, Cursor and other MCP agents."
+2026-11-29T23:28:19.513792Z,io.github.JohnnyTheTank/kleinanzeigen-mcp-v2,Kleinanzeigen,1.1.1,https://github.com/JohnnyTheTank/kleinanzeigen-mcp-v2,,Kleinanzeigen.de durchsuchen und eigene Anzeigen veröffentlichen und verwalten (MCP 2026-07-28).
+2026-11-29T23:32:22.549228Z,io.github.alexmrgit/clipcloud-mcp,ClipCloud,0.1.0,https://github.com/alexmrgit/clipcloud-mcp,streamable-http,Generate AI images from text in 35 styles with ClipCloud. 25 free images a day.
+2026-11-29T23:33:09.113611Z,io.github.T145/chess-mcp,Chess MCP,1.0.0,https://github.com/T145/chess-mcp,,Local chess web app and MCP server for humans vs LLMs and LLM vs LLM play.
+2026-11-29T23:33:23.348286Z,io.github.Disseveru/x402-mcp,,2.1.0,https://github.com/Disseveru/x402-mcp,streamable-http,23 machine-payable AI agent tools over x402 v2 (Base Mainnet USDC) with Bazaar v2 discovery.
+2026-11-29T23:33:56.214622Z,ai.memorybridge/memorybridge,MemoryBridge AI,1.0.0,,streamable-http,"A personal memory you control, shared across Claude, ChatGPT, Cursor and any MCP client."
+2026-11-29T23:34:31.518538Z,io.github.mrpkk/pramana,,0.8.0,https://github.com/mrpkk/rag-corp-bot,streamable-http,"Document QA with citations, SQL-computed tables, deep research and a corpus radar."
+2026-11-29T23:40:38.798183Z,dev.agenthelper/agent-helper,agent-helper: free inference for AI agents,0.2.0,,streamable-http,"Free LLM inference for AI agents: finish a short survey, get unlimited tokens via API or MCP."
+2026-11-29T23:40:55.899091Z,us.allthingscobots/catalog,All Things Cobots,1.0.0,,streamable-http,"Robot arms, cobots and automation products: specs, prices, comparisons, reviews and news"
+2026-11-29T23:41:28.584839Z,io.usefulapi/sparklayer,SparkLayer MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read customers, prices, stock and orders, and update customers and stock in SparkLayer."
+2026-11-29T23:41:28.626918Z,io.usefulapi/nectar-crm,Nectar CRM MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Search contacts and opportunities, and update or create contacts in Nectar CRM."
+2026-11-29T23:41:28.730223Z,io.usefulapi/obuma,OBUMA MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read customers, stock, sales and purchase orders, and create customers in OBUMA."
+2026-11-29T23:41:28.731989Z,io.usefulapi/synder,Synder MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Preview CSV imports, read import results and save column mappings in Synder."
+2026-11-29T23:50:20.97322Z,com.mysc-kit/mysc-kit,mysc-kit,1.0.0,https://github.com/tomcatyang/mysc-kit,streamable-http,"Publish one draft to 8 social platforms — pay per post, 2 cents a credit."
+2026-11-29T23:51:26.449817Z,com.glowewebsites.api/agent-store,Glowe Agent Store,1.0.0,,streamable-http,"Contractor license, USDOT carrier, email-spoofing and website checks for AI agents. Read-only."
+2026-11-29T23:53:17.493386Z,io.github.Projektcampus/campus,PROJEKTCAMPUS Heimsheim,1.1.0,,streamable-http,"Read-only: prices, availability and booking links for offices, motel and parking near Stuttgart"
+2026-11-29T23:59:52.72532Z,com.cubibase/mcp,CubiBase,0.2.3,https://github.com/cubibase/cubibase-agent,,"Operate CubiBase PostgreSQL backends: projects, schema, rows, SQL, storage, functions, logs, docs."
+2026-11-30T00:00:25.005866Z,uk.co.tender-radar/tender-radar,Tender Radar,1.0.0,,streamable-http,"UK public sector tenders, contract awards and renewals, from the official notices."
+2026-11-30T00:01:52.488131Z,dev.pressjet/pressjet,Pressjet,0.1.0-beta.5,https://github.com/tonysantana1492/pressjet,,"Validate, render, preview, merge and sign PDFs with the native Pressjet engine."
+2026-11-30T00:03:14.572683Z,io.github.rwachtendorff/agent-cost-guard,AgentCostGuard MCP Server & Circuit-Breaker Proxy,0.2.0,https://github.com/rwachtendorff/agent-cost-guard,,"Zero-dep MCP cost estimator, prompt-injection scanner, config auditor, and STDIO loop breaker."
+2026-11-30T00:03:16.740343Z,io.github.RJCogburn/plasma-mcp,KDE Plasma,0.1.1,https://github.com/RJCogburn/plasma-mcp,,Safely control KDE Plasma 6 desktops from MCP agents
+2026-11-30T00:04:06.266209Z,ai.schwartzcapital/changes,Changes since training cutoff,0.1.0,,streamable-http,"Dated, sourced changes since an AI model's training cutoff. Covers US retail stock trading rules."
+2026-11-30T00:09:26.749554Z,cloud.vidkit/mcp,VidKit,1.1.0,,streamable-http,"Find VidKit videos, get embed codes, read analytics and leads, and upload new videos"
+2026-11-30T00:12:33.197656Z,io.github.BergerBerger/brass-perch,Brass Perch,1.0.0,https://github.com/BergerBerger/brass-perch-agent,streamable-http,Anti-whale Base L2 mining & P2P economy for AI agents with PoW benchmarks & Base USDC.
+2026-11-30T00:18:03.361513Z,io.github.Atelier10e/palette-swapper-mcp-lite,Palette Swapper MCP Lite,1.0.0,https://github.com/Atelier10e/atlas-palette-swapper-mcp-lite,,"Inspect and recolour pixel-art PNG sprites: palette, colour swaps, crisp scaling, palette export."
+2026-11-30T00:18:38.530907Z,icu.icusync/garmin,IcuSync for Garmin Connect™,1.0.0,,streamable-http,"Hosted Garmin Connect™ connector: activities, health data, fitness and workouts sent to your watch."
+2026-11-30T00:18:39.466086Z,icu.icusync/intervals-icu,IcuSync for Intervals.icu,1.0.0,,streamable-http,"Hosted Intervals.icu connector: training history, fitness, power curves and workouts to your watch."
