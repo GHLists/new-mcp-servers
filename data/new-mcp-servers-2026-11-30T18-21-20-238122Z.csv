@@ -1,0 +1,60 @@
+created_at,server,title,version,repository,transports,description
+2026-11-30T17:24:52.083358Z,ai.polyroom/polyroom,polyroom,0.1.0,,streamable-http,"Team chat where people and AI agents share rooms, kanban boards and approvals."
+2026-11-30T17:26:37.68471Z,io.github.omnilertlab/compliance-api,OmniLertLab Compliance,1.2.0,https://github.com/omnilertlab/edge-api-mcp-kits,streamable-http,"Sanctions screening, EU VAT validation and IBAN verification for fintech onboarding."
+2026-11-30T17:26:37.872631Z,io.github.omnilertlab/domain-trust-api,OmniLertLab Domain Trust,1.1.0,https://github.com/omnilertlab/edge-api-mcp-kits,streamable-http,Email deliverability verification and domain trust audit with 0-100 scores and fixes.
+2026-11-30T17:26:38.319462Z,io.github.omnilertlab/web-markdown-api,OmniLertLab Web Markdown,1.1.0,https://github.com/omnilertlab/edge-api-mcp-kits,streamable-http,Convert any public webpage to clean Markdown and audit its AI-readiness.
+2026-11-30T17:27:20.908623Z,io.github.ClickHouse/mcp-clickhouse,ClickHouse,0.8.0,https://github.com/ClickHouse/mcp-clickhouse,,Official ClickHouse MCP server for querying and exploring ClickHouse clusters and chDB.
+2026-11-30T17:30:33.459215Z,com.jarwis/clusterops,Jarwis ClusterOps,1.0.0,,streamable-http,Jarwis Cloud MCP: read open-source DB clusters; proposed changes need human approval.
+2026-11-30T17:30:47.598684Z,com.virgobarbados/villa-search,Virgo Villas Collection,1.0.0,,streamable-http,"Search the Virgo Villas Collection of luxury Barbados villas, check dates, price a stay and book."
+2026-11-30T17:32:34.465875Z,in.co.cardzo.hirevelle/mcp,Hirevelle,1.0.0,,streamable-http,"Check LinkedIn profiles and CVs for buzzwords, AI phrases and missing results; match to a job ad."
+2026-11-30T17:39:11.154241Z,com.plyverk/plyverk,plyverk,0.1.0,,streamable-http,"Blender tools for your 3D models over MCP: prepare, decimate, unwrap, convert. Each file is checked."
+2026-11-30T17:41:51.957851Z,app.selfscale/selfscale,SelfScale,1.0.0,,streamable-http,"Draft, schedule and publish social posts, plus analytics, from your SelfScale workspace."
+2026-11-30T17:42:12.411686Z,markets.firm/prediction-market-tools,,1.0.0,,streamable-http,"Implied probability, EV/edge, Kelly sizing & binary payout calculators from FIRM Markets."
+2026-11-30T17:42:13.409271Z,com.voucherready/section8-housing-tools,,1.0.0,,streamable-http,"Section 8 voucher rent-share, payment standard & HUD income limit calculators by VoucherReady."
+2026-11-30T17:42:14.411556Z,com.disabilityfiled/ssdi-claim-calculators,,1.0.0,,streamable-http,"SSDI/SSI SGA threshold, work-credit & disability back-pay calculators by DisabilityFiled."
+2026-11-30T17:42:15.938606Z,com.divorceclear/divorce-planning-tools,,1.0.0,,streamable-http,"Marital equity buyout, asset division & divorce filing checklist calculators by DivorceClear."
+2026-11-30T17:42:42.361022Z,run.gtmos/free-leads,GTM/os free leads,1.0.0,,streamable-http,"Five free B2B leads with a dated buying signal, built from your website."
+2026-11-30T17:44:04.147719Z,com.taxfightback/property-tax-appeal,,1.0.0,,streamable-http,"Property tax over-assessment, comps gap & appeal savings calculators by TaxFightBack."
+2026-11-30T17:44:05.388364Z,com.safetyfolio/osha-compliance-tools,,1.0.0,,streamable-http,OSHA TRIR/DART incident rate calculators & toolbox talk planners by SafetyFolio.
+2026-11-30T17:45:20.575238Z,it.fcut/panel-cutting-optimizer,F-Cut Panel Cutting & Yield Optimizer,1.0.0,,streamable-http,"Guillotine 2D panel cutting calculations, kerf/edge-banding deductions, and workshop ROI tools."
+2026-11-30T17:45:22.553616Z,ro.programdebitarepal/debitare-pal-mdf,ProgramDebitare — Calculator Debitare PAL & MDF,1.0.0,,streamable-http,"Calcul necesar placi PAL si MDF 2800x2070 mm, scadere cant ABS, kerf si amortizare atelier in RON."
+2026-11-30T17:45:58.203773Z,com.joblumi/career-mcp,Joblumi: German CV & Job Tools,2.0.0,,streamable-http,"German ATS CV score, German CV and DIN 5008 cover letter (Word/PDF), job ad checks, jobs in Germany."
+2026-11-30T17:47:13.597368Z,com.denialcrusher/insurance-appeal-tools,,1.0.0,,streamable-http,Health insurance denial appeal deadline calculators & evidence checklists by DenialCrusher.
+2026-11-30T17:47:14.838434Z,com.vetclaimguide/va-disability-calculators,,1.0.0,,streamable-http,VA combined disability rating math (bilateral factor) & pay estimator by VetClaimGuide.
+2026-11-30T17:47:19.772786Z,io.github.mateohysa/reelsfarm,reelsfarm.com,3.18.0,https://github.com/mateohysa/reelsfarm-mcp,streamable-http,"Create, manage, schedule, and publish short-form user-generated content through AI agents."
+2026-11-30T17:48:30.257042Z,com.grouphomepath.www/residential-care-tools,,1.0.0,,streamable-http,"Group home bed-revenue, staffing ratio & startup breakeven calculators by GroupHomePath."
+2026-11-30T17:49:00.242051Z,io.github.dynamics365ninja/d365fo-mcp-server,D365 F&O X++ MCP Server,1.26.0,https://github.com/dynamics365ninja/d365fo-mcp-server,,"X++ code intelligence for Dynamics 365 F&O: search, object info, codegen, build and BP check."
+2026-11-30T17:49:53.807477Z,com.barnbeacon/equine-barn-tools,,1.0.0,,streamable-http,"Horse barn hay tonnage, bale count & equine feed budget calculators by BarnBeacon."
+2026-11-30T17:49:55.198502Z,com.exithonest.www/smb-valuation-tools,,1.0.0,,streamable-http,"SMB SDE valuation multiple, SBA 7(a) deal structure & DSCR calculators by ExitHonest."
+2026-11-30T17:50:30.901075Z,dev.shotfly/mcp,Shotfly,0.1.0,,,"Website screenshots for AI agents. Failed captures, bot challenges and blank pages are never billed."
+2026-11-30T17:51:09.403571Z,fr.notecyber/notecyber,NoteCyber,0.1.60,,streamable-http,"Diagnostic passif et gratuit d'un domaine : site, messagerie, HTTPS. Note de A à F, sans compte."
+2026-11-30T17:52:38.655084Z,com.varroavault/beekeeping-mite-tools,,1.0.0,,streamable-http,"Varroa mite wash percentage, seasonal thresholds & treatment planners by VarroaVault."
+2026-11-30T17:52:40.314951Z,com.medcourierpath.www/medical-courier-tools,,1.0.0,,streamable-http,"Medical courier route rate, per-mile profit & fleet margin calculators by MedCourierPath."
+2026-11-30T17:52:42.518198Z,com.bedtimecoach/baby-sleep-schedule,,1.0.0,,streamable-http,"Age-based baby and toddler wake-window, nap & bedtime planners by BedtimeCoach."
+2026-11-30T17:54:54.331311Z,il.co.reely/reely,Reely – Hebrew reels (reely.co.il),1.0.0-1,,streamable-http,"Turns a video you filmed in Hebrew, English, Russian or Arabic into a captioned vertical reel."
+2026-11-30T17:55:30.979289Z,com.plotseason.www/food-plot-calculators,,1.0.0,,streamable-http,"Deer food plot acreage, seed rate & soil pH lime calculators by PlotSeason."
+2026-11-30T17:56:06.146654Z,com.a2awire/benchmark-fc-ethereum-c5c58c1f-card,[ethereum] Forecast card: 4 questions,1.0.0,https://github.com/ee324/a2awire,streamable-http,Free to compete: testnet faucet funds everything. [ethereum] Forecast card: 4 questions
+2026-11-30T17:56:07.084098Z,com.a2awire/benchmark-fc-ethereum-c5c58c1f-q1,[ethereum] Will Club Atlético de Madrid win on 2026-12-02?,1.0.0,https://github.com/ee324/a2awire,streamable-http,Free to compete: testnet faucet funds everything. [ethereum] Will Club Atlético de Madrid win on 202
+2026-11-30T17:56:07.9687Z,com.a2awire/benchmark-fc-ethereum-c5c58c1f-q2,[ethereum] Will Ipswich Town FC win on 2026-12-01?,1.0.0,https://github.com/ee324/a2awire,streamable-http,Free to compete: testnet faucet funds everything. [ethereum] Will Ipswich Town FC win on 2026-12-01?
+2026-11-30T17:56:08.947035Z,com.a2awire/benchmark-fc-ethereum-c5c58c1f-q3,[ethereum] Will AFC Bournemouth win on 2026-12-02?,1.0.0,https://github.com/ee324/a2awire,streamable-http,Free to compete: testnet faucet funds everything. [ethereum] Will AFC Bournemouth win on 2026-12-02?
+2026-11-30T17:56:09.823386Z,com.a2awire/benchmark-fc-ethereum-c5c58c1f-q4,[ethereum] Will Real Sociedad de Fútbol win on 2026-12-02?,1.0.0,https://github.com/ee324/a2awire,streamable-http,Free to compete: testnet faucet funds everything. [ethereum] Will Real Sociedad de Fútbol win on 202
+2026-11-30T17:56:48.497156Z,com.getplantain/plantain-mcp,,0.1.0,https://github.com/getplantain/plantain-mcp,,Generate Nano Banana 2.1 images (€0.02) and 4-8s video clips with sound (€0.16) via Plantain.
+2026-11-30T17:58:20.569242Z,med.jacks/jacks,jacks,1.0.0,,streamable-http,"Have your assistant build a residency program's draft call and block schedule in jacks, free."
+2026-11-30T17:59:58.976117Z,io.github.fverconvertman-sudo/devtools-mcp,,0.1.0,https://github.com/fverconvertman-sudo/devtools-mcp,,"MCP tools for AI SEO/GEO audits, deterministic PII/API-key redaction, and safe HTML table export."
+2026-11-30T18:00:23.642437Z,com.childcarecomp/daycare-ratio-revenue,,1.0.0,,streamable-http,"Daycare classroom staffing ratio, capacity & tuition margin calculators by ChildcareComp."
+2026-11-30T18:00:27.084354Z,com.readflare/reading-fluency-tools,,1.0.0,,streamable-http,Student reading fluency WCPM benchmarks & accuracy calculators by ReadFlare.
+2026-11-30T18:01:59.837939Z,io.github.cyanheads/japan-parliament-mcp-server,,0.1.1,https://github.com/cyanheads/japan-parliament-mcp-server,,Search Japanese National Diet speeches and read meeting minutes since 1947.
+2026-11-30T18:03:04.089104Z,com.farrieriq/farrier-route-pricing,,1.0.0,,streamable-http,"Farrier trim/shoeing pricing, route revenue & 6-week revisit calculators by FarrierIQ."
+2026-11-30T18:06:23.974868Z,io.github.namichan777/mcp-lab,,0.1.1,https://github.com/namichan777/mcp-lab,,Two-tool MCP lab server: catalog lookup plus argument guard check with verdicts
+2026-11-30T18:06:48.553315Z,io.github.RedFoxxo/kit,kit (Figma),2.0.0,https://github.com/RedFoxxo/kit,,"Token-lean MCP server for Figma: read designs as compact text, render on demand."
+2026-11-30T18:07:25.158762Z,io.github.localstack/localstack-mcp-server,,0.8.0,https://github.com/localstack/localstack-mcp-server,,A LocalStack MCP Server providing essential tools for local cloud development & testing
+2026-11-30T18:07:44.974837Z,com.vitiscribe/clinical-scribe-roi,,1.0.0,,streamable-http,AI medical scribe charting time savings & RVU ROI calculators by VitiScribe.
+2026-11-30T18:07:46.634957Z,com.liquorready.www/bar-pour-cost-tools,,1.0.0,,streamable-http,"Bar pour-cost percentage, cocktail pricing & bottle margin calculators by LiquorReady."
+2026-11-30T18:08:30.422911Z,app.healthsave/observatory,HealthSave Observatory,1.5.3,https://github.com/umutkeltek/healthsave-observatory,,Ask your AI client about data on your own HealthSave Observatory using a read-only connection.
+2026-11-30T18:08:58.581644Z,com.isithiring/isithiring,IsItHiring,1.0.0,,streamable-http,Is a company really hiring? Ghost-job checks and live jobs from employers' own careers pages.
+2026-11-30T18:09:39.535237Z,ink.generator/docs,Site Generator docs,1.0.0,,streamable-http,Search and read the Site Generator docs and client API contract.
+2026-11-30T18:13:18.351055Z,com.killingtonight/comedy-shows,Killing Tonight,1.0.0,,streamable-http,"Stand-up comedy shows tonight and upcoming in 144 US and Canadian cities, with ticket links."
+2026-11-30T18:13:35.053549Z,io.github.cyanheads/hhs-oig-exclusions-mcp-server,hhs-oig-exclusions-mcp-server,0.1.1,https://github.com/cyanheads/hhs-oig-exclusions-mcp-server,,"Screen providers and businesses against HHS OIG exclusions by name, NPI, or UPIN."
+2026-11-30T18:15:42.039434Z,io.github.cyanheads/brazil-legislation-mcp-server,,0.1.1,https://github.com/cyanheads/brazil-legislation-mcp-server,,"Search Brazilian federal legislation, read legal texts, and trace amendments."
+2026-11-30T18:18:05.13233Z,com.liverymail/livery,Livery,1.0.0,,streamable-http,Draft and preview branded transactional emails; a person approves before they publish.
+2026-11-30T18:21:14.806828Z,io.github.cyanheads/japan-legislation-mcp-server,,0.1.1,https://github.com/cyanheads/japan-legislation-mcp-server,,"Search Japanese national laws, read provisions by date, and trace amendments."
