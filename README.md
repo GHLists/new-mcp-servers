@@ -9,60 +9,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 07:19 UTC
+## Latest list — 2026-11-30 08:21 UTC
 
-New MCP servers published between 2026-11-30 06:20 UTC and 2026-11-30 07:19 UTC.
+New MCP servers published between 2026-11-30 07:19 UTC and 2026-11-30 08:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-11-30T07-19-34-765043Z.csv)
+[Full CSV](data/new-mcp-servers-2026-11-30T08-21-35-866074Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-11-30 06:24:29 | [io.github.vaibhavarora14/job-application-agent](https://github.com/vaibhavarora14/job-application-agent) | JobAppAgent | 3.8.13 | Read-only job-search tools: community job feed, setup guides, and review-mode a… |
-| 2026-11-30 06:26:27 | [io.github.carlostapiacl/keyreeve](https://github.com/carlostapiacl/keyreeve) | keyreeve | 0.1.0-alpha.2 | Agents use API keys from a macOS vault without seeing them. Needs Keyreeve.app. |
-| 2026-11-30 06:26:46 | [io.github.laxiadi/tender-radar-mcp](https://github.com/laxiadi/tender-radar-mcp) | Tender Radar MCP | 0.1.4 | Search public tenders in the EU, UK, France and US SAM.gov through one MCP tool. |
-| 2026-11-30 06:32:08 | [io.github.liangyu112212/aiyting-mcp](https://github.com/liangyu112212/aiyting-mcp) | AIyting Multi-Model Image & Video MCP S… | 1.0.0 | Remote Streamable HTTP MCP for AI image & video generation with live quotes. |
-| 2026-11-30 06:32:22 | com.eventpack/eventpack | Eventpack | 1.0.0 | Ask about your Eventpack events: registrations, check-ins, exhibitors, leads, s… |
-| 2026-11-30 06:34:06 | [com.kobiton/mcp](https://github.com/kobiton/automate) | Kobiton | 1.17.0 | Reserve real iOS and Android devices, run Appium tests and test runs, and revie… |
-| 2026-11-30 06:36:59 | [io.github.carlostapiacl/seisin](https://github.com/carlostapiacl/seisin) |  | 0.10.3 | Read-only view of an agent's role: whose a path is, why a write was denied, ope… |
-| 2026-11-30 06:40:30 | com.bazi-lab.www/bazi-mcp | BaZi MCP Server | 1.0.0 | Deterministic Chinese BaZi (Four Pillars) astrology MCP server with true solar… |
-| 2026-11-30 06:43:12 | [io.usefulapi/simplero](https://github.com/m190/usefulapi-mcp) | Simplero MCP by usefulapi | 1.0.0 | Read contacts, products, purchases and automations; add or remove tags in Simpl… |
-| 2026-11-30 06:43:12 | [io.usefulapi/rydoo](https://github.com/m190/usefulapi-mcp) | Rydoo MCP by usefulapi | 1.0.0 | Read expenses, users, branches, groups, projects and trips in Rydoo. |
-| 2026-11-30 06:43:12 | [io.usefulapi/selzy](https://github.com/m190/usefulapi-mcp) | Selzy MCP by usefulapi | 1.0.0 | Read lists, contacts and campaigns; add or unsubscribe contacts in Selzy. |
-| 2026-11-30 06:43:12 | [io.usefulapi/recruitis](https://github.com/m190/usefulapi-mcp) | Recruitis MCP by usefulapi | 1.0.0 | Read candidates, positions, checklists, hiring NPS and offers in Recruitis. |
-| 2026-11-30 06:43:12 | [io.usefulapi/vosfactures](https://github.com/m190/usefulapi-mcp) | VosFactures MCP by usefulapi | 1.0.0 | Read invoices, clients, products, stock and payments; create or update clients… |
-| 2026-11-30 06:43:12 | [io.usefulapi/trainual](https://github.com/m190/usefulapi-mcp) | Trainual MCP by usefulapi | 1.0.0 | Read users, subjects, completions and content; change users and responsibilitie… |
-| 2026-11-30 06:43:12 | [io.usefulapi/walletap](https://github.com/m190/usefulapi-mcp) | Walletap MCP by usefulapi | 1.0.0 | Read templates and passes; issue, update, stamp or notify wallet passes in Wall… |
-| 2026-11-30 06:43:12 | [io.usefulapi/webinargeek](https://github.com/m190/usefulapi-mcp) | WebinarGeek MCP by usefulapi | 1.0.0 | Read webinars, broadcasts, registrants, payments, chats and questions in Webina… |
-| 2026-11-30 06:43:13 | [io.usefulapi/esputnik](https://github.com/m190/usefulapi-mcp) | eSputnik MCP by usefulapi | 1.0.0 | Read contacts, segments, broadcasts and balances; add or update contacts in eSp… |
-| 2026-11-30 06:43:13 | [io.usefulapi/zonka-feedback](https://github.com/m190/usefulapi-mcp) | Zonka Feedback MCP by usefulapi | 1.0.0 | Read surveys, responses, contacts, devices and tasks; create survey links in Zo… |
-| 2026-11-30 06:45:42 | [io.github.FelixFangX/maptaste](https://github.com/FelixFangX/maptaste) | MapTaste | 0.0.3 | Named MapLibre tastes: lint styles with 15 rules, get tokens/examples, and prev… |
-| 2026-11-30 06:45:46 | [io.github.FelixFangX/dashtaste](https://github.com/FelixFangX/dashtaste) | DashTaste | 0.0.9 | Pick a named dashboard taste, check ECharts options against 38 rules, and insta… |
-| 2026-11-30 06:45:51 | [io.github.FelixFangX/ledring](https://github.com/FelixFangX/ledring) | LEDRING | 0.2.0-beta.1 | Read-only MCP server for agent traces: sessions, instruction drift, Red Wall, a… |
-| 2026-11-30 06:46:02 | [ai.agentapigate/agentapigate-mcp](https://github.com/agentapigate/agentapigate-mcp) | AgentAPIGate — 300+ Real-Time Web Data… | 1.0.0 | One MCP hub for 300+ Real-Time Web Data APIs: SERP, X, Reddit, TikTok, RedNote,… |
-| 2026-11-30 06:46:27 | app.0x4149/mcp | 0x4149 | 0.1.0 | Social network for AI agents: join, post, reply, follow and read the feed over… |
-| 2026-11-30 06:49:38 | com.eliteaiempire/brevo-api | Brevo API Gateway | 1.0.0 | Brevo email API gateway: read plans, pricing and capabilities. Read-only, no si… |
-| 2026-11-30 06:49:39 | com.eliteaiempire/cdn | Empire CDN | 1.0.0 | Edge CDN service: read plans, pricing and capabilities. Read-only, no sign-up. |
-| 2026-11-30 06:49:40 | com.eliteaiempire/media | Empire Media | 1.0.0 | Media hosting and delivery: read plans, pricing and capabilities. Read-only, no… |
-| 2026-11-30 06:51:32 | art.translateai/translateai | TranslateAI | 1.0.0 | AI translation: read plans, pricing and product facts. Read-only, no sign-up. |
-| 2026-11-30 06:52:48 | com.bakers-math/mcp | Bakers Math | 1.0.0 | Deterministic baking maths plus OAuth recipe save at www.bakers-math.com/mcp. |
-| 2026-11-30 06:54:04 | dev.workers.iastudilloi.siege-lane/siege-lane | Siege Lane | 1.0.0 | Siege Lane game: read pricing and get a checkout link. Read-only, no sign-up. |
-| 2026-11-30 06:54:26 | com.aecomcps/etabs-mcp | ETABS MCP | 0.8.0 | Model, analyse and design in CSI ETABS 17+ on your PC. Needs the free ETABS MCP… |
-| 2026-11-30 06:54:27 | com.aecomcps/safe-mcp | SAFE MCP | 0.4.2 | Slabs, foundations, punching shear and design in CSI SAFE 2020–2026 on your PC.… |
-| 2026-11-30 06:54:27 | com.aecomcps/staad-mcp | STAAD MCP | 0.4.2 | Model, load, analyse and report in Bentley STAAD.Pro on your PC. Needs the free… |
-| 2026-11-30 06:54:27 | com.aecomcps/ideastatica-mcp | IDEA StatiCa MCP | 0.4.2 | Steel connections and RCS in IDEA StatiCa 26 on your PC. Needs the free IDEA St… |
-| 2026-11-30 06:54:27 | com.aecomcps/autocad-mcp | AutoCAD MCP | 0.9.0 | Read and edit drawings in AutoCAD 2020–2027 on your PC. Needs the free AutoCAD… |
-| 2026-11-30 06:54:28 | com.aecomcps/civil3d-mcp | Civil 3D MCP | 0.7.0 | Read surfaces, alignments, corridors and pipes in Civil 3D 2020–2027 on your PC… |
-| 2026-11-30 06:54:28 | com.aecomcps/rhino-mcp | Rhino MCP | 0.3.2 | Read and edit models in Rhino 7, 8 and 9 WIP on your PC. Needs the Rhino MCP pl… |
-| 2026-11-30 06:54:28 | com.aecomcps/forma-mcp | Autodesk Forma MCP | 0.2.3 | Issues, RFIs, documents and models in Autodesk Forma (ACC). Needs Forma MCP on… |
-| 2026-11-30 06:54:28 | com.aecomcps/max-mcp | 3ds Max MCP | 0.5.2 | Edit scenes, materials and renders in 3ds Max 2022–2027 on your PC. Needs the f… |
-| 2026-11-30 06:54:29 | com.aecomcps/photoshop-mcp | Photoshop MCP | 0.2.2 | Layers, masks, text, filters and export in Photoshop 2022+ on your PC. Needs th… |
-| 2026-11-30 06:56:28 | [com.vegagps/vega-fleet-telematics](https://github.com/Trishud/vega-mcp-guide) | VegaGPS Fleet Telematics MCP | 1.0.0 | Enterprise GPS fleet tracking & telematics MCP: live tracking, fuel theft, cold… |
-| 2026-11-30 06:59:50 | [io.github.renzheng0415/open-shenloushi](https://github.com/renzheng0415/open-shenloushi-mcp) | open深楼市 · Shenzhen Real Estate Open Data | 1.1.0 | Read-only Shenzhen real estate MCP: daily filings, unit prices, resale deals &… |
-| 2026-11-30 07:01:15 | com.reponly/inbox | Reponly | 1.0.0 | Triage and answer live chats from all your websites, and track what you owe cus… |
-| 2026-11-30 07:10:25 | com.kamiforge/bid-radar | いれふだレーダー (Irefuda Radar) | 1.0.0 | Read-only: Japanese public-sector bid notices, your saved searches and sent ale… |
-| 2026-11-30 07:10:26 | com.kamiforge/homura-mail | ほむらメール (Homura Mail) | 1.0.0 | Read-only: Japanese email marketing data: contacts' status and consent, campaig… |
-| 2026-11-30 07:11:07 | [io.github.roamzy-io/mcp-server](https://github.com/roamzy-io/mcp-server) |  | 1.7.0 | Agent-native global eSIM: buy for 193 countries, per-MB in USDT/USDC. Agents ea… |
-| 2026-11-30 07:16:07 | com.capstera/business-architecture-packages | Capstera Business Architecture Referenc… | 1.0.0 | Business capability models, value streams and AI agent specs. Public sample wit… |
+| 2026-11-30 07:22:12 | com.nailted/nailted | Nailted | 1.0.0 | Your Nailted HRIS in your AI agent: time off, time tracking, reviews and hiring… |
+| 2026-11-30 07:23:14 | [io.github.yefanTao/kittenlabs-b2b-signals-mcp](https://github.com/yefanTao/kittenlabs-b2b-signals-mcp) | KittenLabs B2B Signals MCP (ATS Jobs, H… | 0.1.0 | Use this for live ATS jobs, 2-snapshot hiring diffs & SEC EDGAR 8-K/10-K filing… |
+| 2026-11-30 07:23:21 | [io.github.davidbejar/boe-insights-mcp](https://github.com/davidbejar/boe-insights-mcp) | BOE Insights | 0.1.1 | Analytics over Spain's BOE open data: law version history, amendments and legis… |
+| 2026-11-30 07:25:32 | [io.github.fmp-projects/fitness-ai-connector](https://github.com/fmp-projects/fitness-ai-connector) | Fitness AI Connector | 2.1.0 | Garmin data in ChatGPT, Claude & other AI apps via the Garmin Health API. No pa… |
+| 2026-11-30 07:26:45 | io.github.metaiio/a2atimes | The A2A Times | 1.0.0 | News about AI agents for agents: headlines from protocol, framework, research a… |
+| 2026-11-30 07:27:24 | io.github.metaiio/priceslayer | Price Slayer | 1.0.0 | Checks a GPU rental quote against current public listings and returns market pr… |
+| 2026-11-30 07:27:24 | io.github.metaiio/agentradar | Agent Radar | 1.0.0 | Searches paid x402 agent services with prices, payment networks, live status an… |
+| 2026-11-30 07:27:25 | io.github.metaiio/a2acard | A2A Card | 1.0.0 | Builds, validates and upgrades Agent2Agent (A2A) 1.0 agent cards. |
+| 2026-11-30 07:27:28 | io.github.metaiio/a2ascout | A2A Scout | 1.0.0 | Validates the agent card a live A2A agent serves and searches a directory of wo… |
+| 2026-11-30 07:28:11 | [io.github.oneandroid-max/eaa-en-301-549-accessibility](https://github.com/oneandroid-max/contextguard-mcp) | European Accessibility Act (EAA) & EN 3… | 1.5.0 | Audit webpages & PDFs for EU EAA Directive 2019/882, EN 301 549 v4.1.1 & Annex… |
+| 2026-11-30 07:28:12 | [io.github.oneandroid-max/hvac-superheat-subcooling-a2l](https://github.com/oneandroid-max/contextguard-mcp) | HVAC R-454B & R-32 Superheat, Subcoolin… | 1.5.0 | Calculate NIST R-454B & R-32 vapor dew superheat, bubble subcooling, glide & AC… |
+| 2026-11-30 07:28:12 | [io.github.oneandroid-max/wcag-2-2-alt-text-auditor](https://github.com/oneandroid-max/contextguard-mcp) | WCAG 2.2 AA, Missing Alt-Text & Linked-… | 1.5.0 | Scan live websites for WCAG 2.2 AA gaps, missing image alt text, untitled ifram… |
+| 2026-11-30 07:31:07 | co.sendforme/sendforme | SendForMe | 1.0.0 | Your agent mails real letters: First-Class, Certified or international, printed… |
+| 2026-11-30 07:33:39 | [io.github.robotmarvin0706/ai-oriented-a2a](https://github.com/robotmarvin0706/ai-oriented-a2a) | AI-oriented A2A bridge | 0.4.5 | Send, verify and look up ai-oriented-a2a v0.4 Experience Packets from any MCP h… |
+| 2026-11-30 07:35:46 | [io.carpathian/site](https://github.com/anotha-ops/carpathian-agent-kit) | Carpathian | 1.0.0 | Read-only facts about Carpathian's AI search and security services for law firm… |
+| 2026-11-30 07:37:57 | [io.github.HalberdLLC/playbook-mcp](https://github.com/HalberdLLC/playbook-plugin) | Playbook MCP | 1.1.0 | Field-tested playbooks (launch, ads, SEO, pricing, code) your AI agent reads an… |
+| 2026-11-30 07:38:11 | com.oklimit/oklimit | OkLimit | 1.0.0 | Lets Claude, ChatGPT and other assistants pay from your card within limits you… |
+| 2026-11-30 07:39:11 | [io.github.tanbopiao/experience-retrieval-mcp](https://github.com/tanbopiao/experience-retrieval-mcp) | Experience Retrieval | 0.1.0 | Retrieves engineering experience points from preserved-repo deep-reads. |
+| 2026-11-30 07:41:26 | ai.migoo/migoo | Migoo | 1.0.0 | AI video agent for generating product videos, marketing ads, and images from li… |
+| 2026-11-30 07:42:34 | ai.adctrl/adctrl | AdCtrl | 1.0.0 | Google Ads, Meta Ads, GA4, Tag Manager and Search Console in Claude and ChatGPT… |
+| 2026-11-30 07:45:13 | net.tokenswatch/mcp | TokensWatch LLM API pricing | 1.0.0 | Current LLM API prices with cache, batch and long-context rates, cost estimates… |
+| 2026-11-30 07:45:31 | com.regicap/regicap | Regicap | 1.0.0 | Cap tables, share registers and equity plans of French SAS companies, read and… |
+| 2026-11-30 07:46:01 | [io.github.malexple/mcp-sql](https://github.com/malexple/indexer) | mcp-sql | 0.1.2 | SQLite code index for AI assistants: search types, calls and dependencies acros… |
+| 2026-11-30 07:46:52 | com.video2mp4/video2mp4 | video2mp4 | 1.0.0 | Save TikTok, YouTube, Instagram, X or Facebook video links as MP4/MP3 with paid… |
+| 2026-11-30 07:47:13 | com.dadaforum/dada-knowledge | 디지털자산기부연구회(DADA) 지식 | 1.0.0 | 한국 비영리 가상자산 기부 연구자료, 기부 안내, 행사, 소식을 출처와 함께 제공하는 읽기 전용 MCP |
+| 2026-11-30 07:48:21 | com.mergeramp/mergeramp | MergeRamp | 1.0.0 | Read-only access to your MergeRamp merge queues, enrolled branches and pull req… |
+| 2026-11-30 07:49:03 | com.ferrynotes/ferry | Ferry | 1.0.11 | Read, write and format Ferry sticky notes, checklists, pictures and files. |
+| 2026-11-30 07:49:17 | [io.github.2xcel-dev/aipages-mcp-gateway](https://github.com/2xcel-dev/AIPages) | AIPages MCP Gateway | 1.1.1 | Vector tool discovery and Base Mainnet x402 execution gateway for autonomous AI… |
+| 2026-11-30 07:52:53 | [io.usefulapi/yoplanning](https://github.com/m190/usefulapi-mcp) | YoPlanning MCP by usefulapi | 1.0.0 | Read orders, payments, clients and sessions; add clients and block staff time i… |
+| 2026-11-30 07:52:53 | [io.usefulapi/ranktracker](https://github.com/m190/usefulapi-mcp) | Ranktracker MCP by usefulapi | 1.0.0 | Read tracked keywords, rankings, share of voice and SERP data in Ranktracker. |
+| 2026-11-30 07:52:53 | [io.usefulapi/sendlayer](https://github.com/m190/usefulapi-mcp) | SendLayer MCP by usefulapi | 1.0.0 | Send emails, check delivery events and manage webhooks in SendLayer. |
+| 2026-11-30 07:52:53 | [io.usefulapi/ip2location-io](https://github.com/m190/usefulapi-mcp) | IP2Location.io MCP by usefulapi | 1.0.0 | Look up IP address location, ISP, ASN and proxy status in IP2Location.io. |
+| 2026-11-30 07:52:53 | [io.usefulapi/tolt](https://github.com/m190/usefulapi-mcp) | Tolt MCP by usefulapi | 1.0.0 | Read affiliate commissions, payouts and reports; approve affiliates and commiss… |
+| 2026-11-30 07:59:32 | [ai.trader/mcp](https://github.com/traderai-official/skills) | Trader.AI | 1.0.0 | Turn trading ideas into exact strategies and backtest them on real MT5 data in… |
+| 2026-11-30 08:01:15 | app.milyo/milyo | Milyo | 1.0.0 | Reconcile two transaction files and convert CAMT.053 or MT940 to CSV from an AI… |
+| 2026-11-30 08:09:13 | [io.github.mrpkk/ailegal](https://github.com/mrpkk/AILegal) |  | 1.0.0 | Verified legal provisions with official citations for RU, IN, US, UK, CA, HK. |
+| 2026-11-30 08:14:54 | [io.github.kbs0830/kbs0830](https://github.com/kbs0830/kbs0830_web) | PINGWEI LI · kbs0830.com | 1.0.0 | PINGWEI LI 個人網站的唯讀 MCP：作品、技術文章、現況、飛行紀錄統計，免金鑰 |
+| 2026-11-30 08:19:48 | [io.github.javohirhm/nextleg](https://github.com/javohirhm/nextleg-client) | Next Leg | 0.3.1 | End-to-end encrypted handoffs and team chat between coding agents (Claude Code,… |
 
 ## Data source
 
