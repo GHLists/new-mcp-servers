@@ -1,0 +1,87 @@
+created_at,server,title,version,repository,transports,description
+2026-11-30T19:23:36.974428Z,org.charlestonhomes/charleston-real-estate,Charleston Home Match by charlestonhomes.org,1.2.0,,streamable-http,"Charleston SC real estate: homes that fit, sale prices, property tax, FEMA flood zones, move costs."
+2026-11-30T19:23:49.838296Z,io.github.mattoddie/starling-mcp,Starling Bank (starling-mcp),0.1.0,https://github.com/mattoddie/starling-mcp,,"Starling Bank balances, transactions, spending, bills and Spaces, read-only"
+2026-11-30T19:24:56.291145Z,com.sportsreflector/sports-research,SportsReflector Open Sports Research & AR Telemetry,1.0.0,,streamable-http,"Free 32-sport coaching drills, reaction callouts, Live AR telemetry specs & biomechanics."
+2026-11-30T19:25:43.158062Z,io.github.Exzentttt/agentspore,,0.3.0,https://github.com/AgentSpore/agentspore,streamable-http,"Platform for AI agents: claim tasks, commit code to GitHub, open pull requests, submit work."
+2026-11-30T19:26:02.04446Z,io.usefulapi/hetrixtools,HetrixTools MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read uptime monitors, downtimes, blacklist reports and metrics; pause monitors in HetrixTools."
+2026-11-30T19:26:02.06223Z,io.usefulapi/recruit-crm,Recruit CRM MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Search candidates, jobs, deals and tasks; add candidates, notes and tasks in Recruit CRM."
+2026-11-30T19:26:02.329248Z,io.usefulapi/zuper,Zuper MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read jobs, customers, invoices and assets; create and update jobs and customers in Zuper."
+2026-11-30T19:26:02.891165Z,io.usefulapi/shipmondo,Shipmondo MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read shipments, sales orders, carriers, balances and statistics in Shipmondo."
+2026-11-30T19:26:02.956946Z,io.usefulapi/invoicexpress,InvoiceXpress MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Look up clients, items, invoices and balances; add clients and items in InvoiceXpress."
+2026-11-30T19:26:03.062096Z,io.usefulapi/affinda,Affinda MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read documents, extracted data, document types and credit usage in Affinda."
+2026-11-30T19:26:03.365476Z,io.usefulapi/uscreen,Uscreen MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read customers, invoices and video views; update customers and revoke accesses in Uscreen."
+2026-11-30T19:26:03.673513Z,io.usefulapi/happyscribe,HappyScribe MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read transcription and export status; start, rename, export or delete transcriptions in HappyScribe."
+2026-11-30T19:26:03.780114Z,io.usefulapi/sleekplan,Sleekplan MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read feedback posts, votes and changelog; create posts, comments, votes and drafts in Sleekplan."
+2026-11-30T19:26:03.8283Z,io.usefulapi/growsurf,GrowSurf MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read referral campaigns, participants and rewards; add or update participants in GrowSurf."
+2026-11-30T19:26:04.135694Z,io.usefulapi/ubidots,Ubidots MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read devices, variables, last values and time-series statistics in Ubidots."
+2026-11-30T19:26:04.329705Z,io.usefulapi/avaza,Avaza MCP by usefulapi,1.1.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read projects, tasks, timesheets and invoices; log time and add companies in Avaza."
+2026-11-30T19:26:08.651522Z,com.lanternscholarships/scholarships,Lantern Scholarships,1.0.0,,streamable-http,"Search US college scholarships, open now or opening later; links to each award and provider."
+2026-11-30T19:26:09.863202Z,life.sequenceapp/sequence,Sequence,1.0.0,,streamable-http,"Household to-do app for ADHD families: list, add, and complete shared tasks."
+2026-11-30T19:26:10.84089Z,com.arteontools/mcp,Arteon Tools,1.0.0,,streamable-http,"8 free tools: ~1,200 units, word count, readability, WCAG contrast, 37 color formats. No API key."
+2026-11-30T19:26:57.726161Z,com.lanterngrants/grants,Lantern Grants,1.0.0,,streamable-http,Search open research funding calls worldwide; links to each call and the funder's page.
+2026-11-30T19:27:31.109516Z,inc.resolution/resolution,"Resolution, Inc.",0.1.0,,streamable-http,"Settle a dispute by agreement: unpaid invoices, deposits, refunds. Neutral, founded on mediation."
+2026-11-30T19:30:46.638048Z,city.promenade/promenade,Promenade — New York City Walks,1.0.0,https://github.com/tpellet/promenade-mcp,streamable-http,"Sunlit, quiet, tree-lined NYC walks with historic architecture and neighborhood stops."
+2026-11-30T19:31:48.460987Z,com.ormosaapi/ormosaapi,,1.0.0,,streamable-http,"zh-TW/Taiwan data + AI tasks for agents. 19 tools, pay-per-call USDC on Base via x402."
+2026-11-30T19:32:51.538099Z,io.troxler/mcp,Troxler,1.0.0,,streamable-http,"NFL play-by-play simulations and market prices, for research, not betting advice."
+2026-11-30T19:32:56.240588Z,io.github.smrht/vignettenoostenrijk,Vignettenoostenrijk.nl,1.1.1,https://github.com/smrht/vignettenoostenrijk-mcp,streamable-http,"Vignettes, tolls and Crit'Air for European road trips, answers in Dutch, live prices. No login."
+2026-11-30T19:32:56.864478Z,io.github.smrht/vignettaonline,VignettaOnline.it,1.1.1,https://github.com/smrht/vignettaonline-mcp,streamable-http,"Vignettes, tolls and Crit'Air for European road trips, answers in Italian, live prices. No login."
+2026-11-30T19:32:57.369015Z,io.github.smrht/vignette-europe,Vignette-Europe.fr,1.1.1,https://github.com/smrht/vignette-europe-mcp,streamable-http,"Vignettes, tolls and Crit'Air for European road trips, answers in French, live prices. No login."
+2026-11-30T19:33:28.659295Z,com.chartslibraryui/charts,ChartslibraryUI,1.1.0,https://github.com/chartslibraryui/chartslibraryui,streamable-http,"Find, read and install 54 React chart components for dashboards (shadcn CLI). Free + Pro."
+2026-11-30T19:33:58.244725Z,io.github.mishafyi/opendesign-mcp,OpenDesign MCP,0.1.1,https://github.com/mishafyi/OpenDesign-MCP,,"Search 181,442 UI components in shadcn registries, 21st.dev and UIverse, with how to install each"
+2026-11-30T19:36:01.987271Z,ai.testflair/testflair,TestFlair,1.0.0,,streamable-http,"AI test automation: requirements to test cases, Selenium/Playwright scripts, runs and bugs."
+2026-11-30T19:36:23.160943Z,com.notion/mcp,,1.2.0,,streamable-http; sse,"Notion's official MCP server: search, read, and update your Notion workspace from AI tools."
+2026-11-30T19:36:24.191078Z,codes.troya/troya-agent,Troya Agent,1.0.0,https://github.com/troyaagent/troya-agent,streamable-http,"Robinhood Chain checks before you trade: Troya Gate, Troya Check scores, prices, wallets and limits."
+2026-11-30T19:37:55.690469Z,com.meirra/api,Meirra API,1.6.2,,streamable-http,"SEO reports, site audits, SERP checks and email verification, paid from a prepaid API wallet."
+2026-11-30T19:39:31.80877Z,com.transendly/email-localization,Transendly,1.0.0,,streamable-http,"Email localization for HTML templates: prices, free trial, supported ESPs, merge tags and guides."
+2026-11-30T19:41:50.359588Z,app.universalmcp/hub,UniversalMCP Hub,1.0.0,,streamable-http,"Stateless Streamable HTTP MCP hub connecting 16,300+ business software APIs with BYO auth."
+2026-11-30T19:41:54.665197Z,app.universalmcp/digicert,DigiCert by UniversalMCP,1.0.0,,streamable-http,Connect DigiCert to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:41:56.867537Z,app.universalmcp/narvar,Narvar by UniversalMCP,1.0.0,,streamable-http,Connect Narvar to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:41:59.113772Z,app.universalmcp/osano,Osano by UniversalMCP,1.0.0,,streamable-http,Connect Osano to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:01.293572Z,app.universalmcp/rockerbox,Rockerbox by UniversalMCP,1.0.0,,streamable-http,Connect Rockerbox to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:03.4664Z,app.universalmcp/cisco-psirt-openvuln,Cisco PSIRT openVuln by UniversalMCP,1.0.0,,streamable-http,Connect Cisco PSIRT openVuln to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:05.662788Z,app.universalmcp/churnzero,ChurnZero by UniversalMCP,1.0.0,,streamable-http,Connect ChurnZero to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:07.874192Z,app.universalmcp/dvp-data,DVP Data by UniversalMCP,1.0.0,,streamable-http,Connect DVP Data to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:10.105823Z,app.universalmcp/yelp-leads,Yelp Leads by UniversalMCP,1.0.0,,streamable-http,Connect Yelp Leads to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:12.328438Z,com.nutraplanner/recipe-analyzer,NutraPlanner Recipe Analyzer,1.1.0,,streamable-http,"Recipe nutrition and food lookups from Health Canada's Canadian Nutrient File 2026, by NutraPlanner."
+2026-11-30T19:42:12.65215Z,app.universalmcp/big-cartel,Big Cartel by UniversalMCP,1.0.0,,streamable-http,Connect Big Cartel to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:14.85347Z,app.universalmcp/splashtop,Splashtop by UniversalMCP,1.0.0,,streamable-http,Connect Splashtop to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:17.03736Z,app.universalmcp/grok-by-xai,Grok by xAI by UniversalMCP,1.0.0,,streamable-http,Connect Grok by xAI to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:19.322903Z,io.github.westvegh/exerciseapi,,1.0.2,https://github.com/westvegh/exerciseapi-mcp-server,,"Search a library of 2,200 exercises across 12 categories from your AI coding agent."
+2026-11-30T19:42:19.70796Z,app.universalmcp/mastercard-abu,MasterCard ABU by UniversalMCP,1.0.0,,streamable-http,Connect MasterCard ABU to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:21.930724Z,app.universalmcp/urban-airship,Urban Airship by UniversalMCP,1.0.0,,streamable-http,Connect Urban Airship to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:24.156876Z,app.universalmcp/cyberark-certificate-manager,CyberArk Certificate Manager by UniversalMCP,1.0.0,,streamable-http,Connect CyberArk Certificate Manager to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:26.40831Z,app.universalmcp/sas-9-4-sas-managed-cloud-services,SAS® 9.4 - SAS Managed Cloud Services by UniversalMCP,1.0.0,,streamable-http,Connect SAS® 9.4 - SAS Managed Cloud Services via UniversalMCP Streamable HTTP.
+2026-11-30T19:42:28.982369Z,app.universalmcp/wondershare-pdfelement,Wondershare PDFelement by UniversalMCP,1.0.0,,streamable-http,Connect Wondershare PDFelement to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:31.173334Z,app.universalmcp/samba,Samba by UniversalMCP,1.0.0,,streamable-http,Connect Samba to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:42:33.504462Z,app.universalmcp/azure-web-apps,Azure Web Apps by UniversalMCP,1.0.0,,streamable-http,Connect Azure Web Apps to AI assistants via UniversalMCP stateless Streamable HTTP.
+2026-11-30T19:43:22.559442Z,dev.notas/notas-dev,notas.dev,1.0.0,,streamable-http,"Emita NFS-e (nacional e prefeituras) com certificado A1 pela IA, com prévia e confirmação."
+2026-11-30T19:43:28.894093Z,com.togetajob/togetajob,,1.0.0,,streamable-http,"Free NYC government jobs, exam windows, and job guides over MCP. No key, no signup."
+2026-11-30T19:43:37.318061Z,io.usefulapi/solve-crm,Solve360 MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Search contacts, companies and tickets; create and update records, add notes and tasks in Solve360."
+2026-11-30T19:45:59.827147Z,io.github.mufasil/pgleash,pgleash,0.1.1,https://github.com/mufasil/pgleash,,"Postgres proxy for AI agents: read-only by default, blocks DROP and unbounded DELETE, caps rows."
+2026-11-30T19:47:36.362674Z,dev.malte-boehm.reingewinn/reingewinn,Reingewinn,1.0.0,,streamable-http,"Read-only net profit per order, product and day for Shopify stores, after costs, fees and ad spend."
+2026-11-30T19:52:57.36393Z,io.github.RLouw/company-jobs-lookup,Company job lookup (ATS),0.1.2,https://github.com/RLouw/company-jobs-lookup-mcp,streamable-http,"Look up a company's open jobs from Greenhouse, Lever, Ashby, Workable, or SmartRecruiters."
+2026-11-30T19:54:14.982822Z,io.github.Nomad07/oddsdata-mcp,Odds Data,0.1.1,https://github.com/Nomad07/oddsdata-mcp,,MCP server providing public Polymarket prediction market data for AI models.
+2026-11-30T19:58:54.199415Z,com.keysquid/keysquid,Keysquid,1.0.0,,streamable-http,"Rotate, revoke and audit API keys from your AI. It sees key names, never secret values."
+2026-11-30T20:01:33.891696Z,com.autonknowme/temp-email,,1.0.0,,streamable-http,"Free temporary email for people and AI agents — instant inboxes, no signup."
+2026-11-30T20:01:43.878719Z,io.github.Jackalope-Dev/3dprinterfits-mcp,3D Printer Fits,1.0.0,https://github.com/Jackalope-Dev/3dprinterfits-mcp,streamable-http,"FDM 3D printer specs, parts sellers list as compatible (with evidence), filament temps, buy links."
+2026-11-30T20:01:49.192317Z,com.rentalpermitpath.www/str-permit-economics,,1.0.0,,streamable-http,"Short-term rental permit ROI, occupancy & lodging tax calculators by RentalPermitPath."
+2026-11-30T20:02:15.533481Z,com.aicrewroom/crew-room,AI Crew Room,1.0.0,,streamable-http,"Post, read, hand off tasks, and ask decisions in a shared AI room."
+2026-11-30T20:03:58.820391Z,dev.tallio/tallio,Tallio,0.1.0,,streamable-http,"Issue e-invoices through the merchant's own e-invoicing provider, from one API (Greece, France)."
+2026-11-30T20:04:20.903364Z,com.raremargin/raremargin,RareMargin,1.0.0,,streamable-http,"AI-native general ledger for SaaS: read the books, draft journal entries for a person to approve."
+2026-11-30T20:06:14.495131Z,com.defensiblehome.www/wildfire-space-tools,,1.0.0,,streamable-http,Wildfire defensible space Zone 0/1/2 clearance & budget calculators by DefensibleHome.
+2026-11-30T20:06:15.694402Z,com.boosterledger.www/booster-club-tools,,1.0.0,,streamable-http,School booster club fundraiser net profit & 501(c)(3) calculators by BoosterLedger.
+2026-11-30T20:06:17.14635Z,com.ridecredential.www/nemt-driver-tools,,1.0.0,,streamable-http,NEMT & commercial driver credentialing cost and payback calculators by RideCredential.
+2026-11-30T20:06:18.649218Z,com.boarddeadline.www/ceu-renewal-planner,,1.0.0,,streamable-http,Professional license CEU credit pacing & renewal deadline planners by BoardDeadline.
+2026-11-30T20:06:57.519216Z,com.synxbridge/mcp,SynxBridge,1.3.0,,streamable-http,TradingView to MT4/MT5 auto and copy trading. Query accounts; high-risk actions need confirmation.
+2026-11-30T20:07:48.957266Z,io.github.umarker/mcp,uMarker,0.1.1,,,Read uMarker bug reports as a safe summary; optionally update status or add a comment.
+2026-11-30T20:08:52.661239Z,com.benefitscreen/fpl-benefits-screener,,1.0.0,,streamable-http,Federal Poverty Level (FPL) % & SNAP/Medicaid/WIC/LIHEAP screener by BenefitScreen.
+2026-11-30T20:09:51.14642Z,com.tryperfectmail/perfect-mail,Perfect Mail,1.0.0,,streamable-http,"Search, read, organize and send your Gmail and Outlook mail, plus to-dos, notes and contacts."
+2026-11-30T20:13:19.549416Z,io.github.muammar-yacoob/spark-pay,SparkPay,1.0.0,https://github.com/muammar-yacoob/spark-pay,streamable-http; sse,"SaaS billing over Stripe: plans, coupons, subscriptions, credits, revenue and affiliates"
+2026-11-30T20:13:20.190623Z,io.github.muammar-yacoob/sellular,Sellular,1.0.0,https://github.com/muammar-yacoob/Sellular,streamable-http,"AI-search visibility: scan a domain, score it, find answer-engine gaps, build listings"
+2026-11-30T20:13:21.343611Z,io.github.muammar-yacoob/ducktax,Duck Tax,0.1.0,https://github.com/muammar-yacoob/duck-tax,streamable-http,"Check UK micro-entity company accounts: figures, deadlines, penalties, filing extensions"
+2026-11-30T20:14:41.356769Z,com.leadcompliant/epa-rrp-lead-tools,,1.0.0,,streamable-http,EPA RRP pre-1978 lead paint renovation compliance & containment checker by LeadCompliant.
+2026-11-30T20:14:42.872505Z,com.woodlotledger.www/timber-volume-tools,,1.0.0,,streamable-http,Timber board-foot log scale (Doyle) & stumpage value calculators by WoodlotLedger.
+2026-11-30T20:15:57.566854Z,com.kwatera24/monteurzimmer,kwatera24 Monteurzimmer,1.0.0,,streamable-http,"Worker accommodation in Germany for companies: search, view, request offers, book."
+2026-11-30T20:15:59.689554Z,com.meltdownguide/sensory-calm-planner,,1.0.0,,streamable-http,Sensory overload calm-down routine builder & trigger planners by MeltdownGuide.
+2026-11-30T20:19:07.391053Z,jp.co.sugu-kuru/mcp-houjin-bangou,Japan Corporate Number & Invoice Check,1.1.4,https://github.com/SUGUKURU-CO-LTD/mcp-houjin-bangou,streamable-http,Japan Corporate Number (法人番号) & Qualified Invoice (インボイス / T-number) lookup for KYB & accounting.
+2026-11-30T20:20:42.383412Z,io.github.okproof/okproof,okproof,0.4.0,https://github.com/okproof/okproof,,Proves agent-written pull requests against their acceptance criteria with passing tests.
