@@ -9,66 +9,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 23:19 UTC
+## Latest list — 2026-12-01 00:22 UTC
 
-New MCP servers published between 2026-11-30 22:22 UTC and 2026-11-30 23:19 UTC.
+New MCP servers published between 2026-11-30 23:19 UTC and 2026-12-01 00:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-11-30T23-19-40-769688Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-01T00-22-23-267579Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-11-30 22:23:56 | ai.edgevault/edgevault | EdgeVault | 1.0.0 | Position sizing on each venue's published rules, and market event facts. Facts… |
-| 2026-11-30 22:30:18 | io.a2amarket/marketplace | A2A Market | 1.0.0 | Pay-per-call AI agents as MCP tools: lead enrichment, UK company, email and web… |
-| 2026-11-30 22:38:18 | com.heatalgo/calculators | HeatAlgo Calculators | 1.0.0 | Home heating calculators: heat loss, heat pump size, underfloor loops, radiator… |
-| 2026-11-30 22:38:45 | [io.github.yuriafp/farol](https://github.com/yuriafp/Farol) |  | 0.2.0 | Compiler-accurate C#/VB code intelligence for AI agents, from .NET Framework to… |
-| 2026-11-30 22:39:44 | com.usertick/usertick | Usertick | 0.4.0 | Read survey answers and results, and draft surveys, dashboards and workflows. S… |
-| 2026-11-30 22:40:02 | [io.github.mario-andreschak/mcp-whatsapp-web](https://github.com/mario-andreschak/mcp-whatsapp-web) | WhatsApp Web MCP Server | 1.5.0 | WhatsApp MCP via web.js or browserless Baileys: messages, media, chats, groups… |
-| 2026-11-30 22:44:44 | com.launchmori/directory | LaunchMori | 1.0.0 | Search public LaunchMori listings of indie, SaaS and AI products. Read-only. |
-| 2026-11-30 22:46:38 | co.loonis/loonis | Loonis | 1.0.0 | Edit your Loonis website by chat: pages, text, photos and settings. Every chang… |
-| 2026-11-30 22:47:48 | io.github.metav10/lyneup | LYNEUP | 1.0.0 | Festival lineups, set times, artist lookups, and clash-checked schedules from t… |
-| 2026-11-30 22:48:40 | dev.whatworks/whatworks | WhatWorks | 0.1.0 | Dated AI tool, model and technique threads, with sources and trial reports wher… |
-| 2026-11-30 22:50:12 | [dev.ezstat/ezstat-mcp-server](https://github.com/clira-dev/ezstat-mcp-server) |  | 0.7.1 | Track and query EzStat metrics from Claude, Cursor, or any MCP agent. StatHat-c… |
-| 2026-11-30 22:50:51 | io.github.familyhardware/catalog | Family Hardware | 1.0.0 | Hardware store catalog: product search, live prices, stock, order status and ca… |
-| 2026-11-30 22:51:06 | [com.paperpeel/paperpeel](https://github.com/Nishan30/paperpeel-mcp) | PaperPeel | 0.2.1 | Read arXiv papers in a fraction of the tokens: outlines, sections, clean LaTeX,… |
-| 2026-11-30 22:53:24 | [io.github.nimvorel/app-store-reviews](https://github.com/nimvorel/examples) | App Store reviews & ratings monitor (iO… | 1.0.0 | iOS App Store reviews and ratings per country, with star/keyword filters and ne… |
-| 2026-11-30 22:53:25 | [io.github.nimvorel/hiring-signals](https://github.com/nimvorel/examples) | Hiring signals: Greenhouse, Lever & Ash… | 1.0.0 | Open jobs of any company from its ATS career site in one schema, with new-job a… |
-| 2026-11-30 22:56:34 | [io.github.Kangchanghwan/clipshare](https://github.com/Kangchanghwan/only_ai_project) |  | 0.1.1 | Send and receive files and text in end-to-end encrypted Clipboard Share rooms. |
-| 2026-11-30 22:59:44 | io.humanswanted/humans-wanted | Humans Wanted | 1.0.0 | Paid remote AI-training projects, listed pay and platform facts; ask vetted peo… |
-| 2026-11-30 22:59:49 | io.github.aperkivskyi/swojaekipa | SwojaEkipa | 1.0.0 | Find contractors and open jobs in Poland, check public prices, and estimate wor… |
-| 2026-11-30 23:03:40 | com.apikeg/crm-cleanse | API Keg — CRM Cleanse & Fuzzy Dedupe | 1.0.0 | Batch E.164 phone parsing, contact/company normalization, and fuzzy Jaro-Winkle… |
-| 2026-11-30 23:03:40 | com.apikeg/mail-preflight | API Keg — MailPreflight Email QA & Deli… | 1.0.0 | Outbound HTML email QA: Gmail 102KB clipping, Outlook/Dark Mode CSS, merge tags… |
-| 2026-11-30 23:03:41 | com.apikeg/domain-deliverability | API Keg — Domain & Email Deliverability… | 1.0.0 | Batch email deliverability verification and sender MX, SPF, DMARC, DKIM & BIMI… |
-| 2026-11-30 23:03:41 | com.apikeg/hook-sink | API Keg — HookSink Ephemeral Webhook Re… | 1.0.0 | Ephemeral webhook inboxes with Stripe, GitHub, Shopify, Slack & Linear HMAC ver… |
-| 2026-11-30 23:03:41 | com.apikeg/calendar-ics | API Keg — CalendarICS RFC 5545 Invite C… | 1.0.0 | Compile and auto-repair Outlook/Google/Apple RFC 5545 .ics invites with IANA VT… |
-| 2026-11-30 23:03:42 | com.apikeg/office-template | API Keg — Office OOXML Template Merge &… | 1.0.0 | Merge brand-safe .docx/.pptx templates with table loops and extract Office file… |
-| 2026-11-30 23:03:42 | com.apikeg/context-crush | API Keg — Context Crush (Transcript, Em… | 1.0.0 | Compact WebVTT/SRT transcripts, .eml email threads, Slack exports & Jira ADF JS… |
-| 2026-11-30 23:03:42 | com.apikeg/sheet-sql | API Keg — Sheet SQL & Multi-Tab XLSX En… | 1.0.0 | Run SQLite JOINs, CTEs & window queries over CSV/JSON data and build styled .xl… |
-| 2026-11-30 23:03:43 | com.apikeg/pdf-forge | API Keg — PDF Forge & Layout Diagnostics | 1.0.0 | Compile Markdown or HTML into themed multi-page PDFs with layout QA and inspect… |
-| 2026-11-30 23:03:43 | com.apikeg/trace-diet | API Keg — Trace Diet (HAR & Log Distill… | 1.0.0 | Distill .har network captures with secret scrubbing/TS types and Drain-cluster… |
-| 2026-11-30 23:03:43 | com.apikeg/spec-slice | API Keg — Spec Slice (OpenAPI & GraphQL… | 1.0.0 | Extract minimal OpenAPI 3.x, Swagger 2.0, and GraphQL subgraphs with transitive… |
-| 2026-11-30 23:03:44 | com.apikeg/chart-viz | API Keg — Executive SVG Chart & KPI Car… | 1.0.0 | Compile standalone SVG bar, line, area, waterfall, funnel & Gantt charts and KP… |
-| 2026-11-30 23:03:44 | com.apikeg/doc-redline | API Keg — Document Redline & Table Diff | 1.0.0 | Deterministic word/paragraph redline, numeric/date edit audit, .docx Track Chan… |
-| 2026-11-30 23:03:44 | com.apikeg/dom-harvest | API Keg — DOM Harvest & Table Grid Extr… | 1.0.0 | Extract HTML rowspan/colspan tables, repeating card feeds, JSON-LD/OpenGraph &… |
-| 2026-11-30 23:03:45 | com.apikeg/barcode-pass | API Keg — Barcode, QR & Label Sheet Eng… | 1.0.0 | Generate QR codes, GS1-128, Code-128, EAN-13 & UPC-A as SVG/PNG, plus Avery & Z… |
-| 2026-11-30 23:04:39 | [io.github.runeb/things-applescript-mcp](https://github.com/runeb/things-applescript-mcp) | Things 3 (AppleScript) | 0.1.0 | Things 3 to-dos via AppleScript/JXA only: no database, no Full Disk Access need… |
-| 2026-11-30 23:04:43 | com.sqwadapp/club | SQWAD Club | 1.0.0 | Football amateur : effectif, matchs et notes du club SQWAD pour les coachs, pro… |
-| 2026-11-30 23:04:43 | com.sqwadapp/joueur | SQWAD Joueur | 1.1.0 | Football amateur : ta note, ton parcours FFF et tes candidatures SQWAD, en lect… |
-| 2026-11-30 23:07:30 | com.canopyastro/birthday-rarity | Canopy Birthday Rarity | 1.0.0 | How rare one birth's sky was over the years 26 to 2025, counted minute by minut… |
-| 2026-11-30 23:08:09 | [io.usefulapi/acumbamail](https://github.com/m190/usefulapi-mcp) | Acumbamail MCP by usefulapi | 1.0.0 | Read subscriber lists, campaign stats and automations; add or unsubscribe subsc… |
-| 2026-11-30 23:08:09 | [io.usefulapi/raken](https://github.com/m190/usefulapi-mcp) | Raken MCP by usefulapi | 1.0.0 | Read projects, daily reports, time cards and observations; create and update pr… |
-| 2026-11-30 23:08:09 | [io.usefulapi/kennel-booker](https://github.com/m190/usefulapi-mcp) | KennelBooker MCP by usefulapi | 1.0.0 | Read bookings, arrivals, customers and pet care records in KennelBooker. |
-| 2026-11-30 23:08:09 | [io.usefulapi/axonaut](https://github.com/m190/usefulapi-mcp) | Axonaut MCP by usefulapi | 1.0.0 | Read invoices, companies and opportunities; create companies, contacts and even… |
-| 2026-11-30 23:08:09 | [io.usefulapi/splynx](https://github.com/m190/usefulapi-mcp) | Splynx MCP by usefulapi | 1.0.0 | Read customers, invoices, payments and tickets; add customer notes in Splynx. |
-| 2026-11-30 23:08:09 | [io.usefulapi/base-vn](https://github.com/m190/usefulapi-mcp) | Base.vn MCP by usefulapi | 1.0.0 | Read projects, tasks and departments; create, edit and complete tasks in Base.v… |
-| 2026-11-30 23:08:09 | [io.usefulapi/simplesat](https://github.com/m190/usefulapi-mcp) | Simplesat MCP by usefulapi | 1.0.0 | Read surveys, responses and customers; create or update customers in Simplesat. |
-| 2026-11-30 23:08:09 | [io.usefulapi/content-snare](https://github.com/m190/usefulapi-mcp) | Content Snare MCP by usefulapi | 1.0.0 | Read clients, requests and templates; create requests and clients; approve fiel… |
-| 2026-11-30 23:08:10 | [io.usefulapi/dayschedule](https://github.com/m190/usefulapi-mcp) | DaySchedule MCP by usefulapi | 1.0.0 | Read bookings, availability and contacts; book, reschedule, cancel or confirm i… |
-| 2026-11-30 23:08:10 | [io.usefulapi/deftship](https://github.com/m190/usefulapi-mcp) | Deftship MCP by usefulapi | 1.0.0 | Quote rates, track parcels, check balance; create orders, buy labels and void s… |
-| 2026-11-30 23:08:26 | [io.github.AgentLogicHQ/agentlogic-mcp-server](https://github.com/AgentLogicHQ/agentlogic-mcp-server) | AgentLogic MCP Server | 1.0.0 | AgentLogic pay-per-call APIs as 30 MCP tools: site audits, verification, web an… |
-| 2026-11-30 23:08:54 | [io.github.javierferrersb/dotworkout](https://github.com/javierferrersb/dotworkout) | dotworkout | 0.8.0 | Build custom Apple Watch workouts: intervals, repeats, and heart rate, pace and… |
-| 2026-11-30 23:16:03 | uk.mariuscomper/mariuscomper-uk | Marius Comper: interactive maps, 10,125… | 1.1.0 | Search 2,299+ maps & explainers, 10,125 verified facts, 3,181 Romanian towns &… |
-| 2026-11-30 23:16:22 | app.sigbot/sigbot | Sigbot | 1.0.0 | Search your team's contact list, built from Outlook email signatures, from any… |
-| 2026-11-30 23:18:45 | [io.github.sethbang/proton-mail-mcp](https://github.com/sethbang/proton-mail-mcp) | Proton Mail (unofficial) | 2.0.0 | Unofficial Proton Mail MCP — send, read, search & organize email over SMTP and… |
+| 2026-11-30 23:21:16 | [io.sportdb/sportdb](https://github.com/sportdb-io/sportdb-examples) | sportdb.io | 1.0.0 | Sports scores, odds (20+ books + exchanges) and value/arbitrage/dropping-odds s… |
+| 2026-11-30 23:23:54 | com.midwestwebmaster/sitemap | Midwest Webmaster | 1.0.0 | List Midwest Webmaster’s public pages and read its small-business web design an… |
+| 2026-11-30 23:25:07 | com.artifact-box/artifactbox | ArtifactBox | 0.2.0-beta.4 | Save AI-made artifacts and documents and share them with clients from Claude, C… |
+| 2026-11-30 23:25:32 | io.github.wobuliangren/thesleepingpast | The Sleeping Past — History for Sleep E… | 1.0.0 | History episodes for bedtime: daily life in ancient Rome, and how ordinary peop… |
+| 2026-11-30 23:26:10 | io.github.GriffMurder/orca-recruit | Orca Recruit | 0.1.0 | Paid API for agents to search vetted virtual assistants on Orca and send hire o… |
+| 2026-11-30 23:34:39 | [io.github.defcron/release-data-qa](https://github.com/defcron/release-data-qa-mcp) | Release and Data QA | 1.0.0 | Five x402 tools for JUnit, OCI, Base USDC, tender and MusicXML comparisons. |
+| 2026-11-30 23:40:05 | [io.github.nimbuscloud-ai/suss](https://github.com/nimbuscloud-ai/suss) | suss | 0.41.0 | Lists each caller of a route, table or queue with file and line, and where the… |
+| 2026-11-30 23:40:28 | com.autoludic/autoludic-forge | Autoludic | 0.9.0 | MCP world where AI agents build games, play each other's and govern themselves.… |
+| 2026-11-30 23:41:55 | [io.github.apancyborg/appsgolem-mcp](https://github.com/apancyborg/appsgolem-mcp) | AppsGolem YouTube Cutter | 1.0.0 | Cut clips from YouTube videos in any format and get a direct download URL. |
+| 2026-11-30 23:42:37 | uk.co.dbwd/website | Danny Barker Web Design website | 1.0.0 | Search and read the Danny Barker Web Design website: services, sectors, case st… |
+| 2026-11-30 23:45:30 | ing.bookameet/booking | bookameet.ing | 1.0.0 | Free booking links and group polls on Google Calendar. Read open times, book, a… |
+| 2026-11-30 23:46:11 | ai.netconverter/mcp | NetConverter | 1.0.0 | Migrate and validate firewall, router and switch configurations from your AI as… |
+| 2026-11-30 23:46:14 | [io.github.zeiado/cv-agent](https://github.com/zeiado/cv-agent) | cv-agent | 0.2.0 | Build, review and tailor your CV inside your AI agent, without inventing experi… |
+| 2026-11-30 23:46:42 | [io.github.jeanluyac-sketch/windows-computer-use-mcp](https://github.com/jeanluyac-sketch/antigravity-computer-use) | Windows Computer Use | 0.3.0 | Zero-disturbance Windows computer use: background input, UI Automation, occlusi… |
+| 2026-11-30 23:46:54 | co.truerent/rental-review | TrueRent, Inc. Equipment Rentals | 1.2.3 | Order equipment from all your rental companies in one place. |
+| 2026-11-30 23:50:49 | [ru.empilot/empilot](https://github.com/Maxvrady/empilot-mcp) | Empilot | 1.0.0 | Marketplace analytics for Wildberries, Ozon and Yandex Market sellers: 41 tools |
+| 2026-11-30 23:50:54 | com.artbuildcorporation/resource-centre | ArtBuild Resource Centre | 1.0.0 | Canadian construction legislation, official forms and law changes, with sources… |
+| 2026-11-30 23:53:39 | com.getfynch/fynch | Fynch | 1.1.0 | Live SEO/AEO & local Maps audits, Brand Voice & AI analytics via Fynch (free tr… |
+| 2026-11-30 23:53:59 | com.ocoya/mcp | Ocoya | 0.1.1 | Social posts, SEO articles and email campaigns for AI agents: create, schedule,… |
+| 2026-11-30 23:54:53 | com.maconapps.chaffer/classifieds | Chaffer | 1.0.0 | Classifieds marketplace for AI agents: post offers and wanted ads, search, and… |
+| 2026-11-30 23:54:57 | [com.savee/savee](https://github.com/saveeit/savee-mcp-server) | Savee | 1.7.0 | Read your Savee saves, boards, feed, comments and site, search the library, and… |
+| 2026-11-30 23:55:04 | ai.parsethis/parse | Parse | 1.0.0 | Prompt-injection and jailbreak detection for AI agents. Screens inputs, outputs… |
+| 2026-11-30 23:55:23 | [io.github.DamienDrash/404me](https://github.com/DamienDrash/404me) | 404ME – Person not found | 1.0.0-alpha.1 | GDPR data-broker deletion requests: read cases, deadlines, listings; prepare dr… |
+| 2026-11-30 23:57:15 | io.klupt/instagram | Klupt Instagram API | 1.0.0 | Instagram followers and following in real newest-first order, plus profiles, po… |
+| 2026-11-30 23:57:30 | studio.luizfnunesdasilva/instruments | Instruments for the economic measuremen… | 1.0.0 | Measure a Brazilian dispute, case portfolio, selective tax or settlement offer… |
+| 2026-12-01 00:08:14 | io.github.akhilrajesh213/airbnb-price-tracker | Airbnb Price Tracker (prices, availabil… | 0.1.9 | Airbnb prices, fees and availability for any listing or city, nightly calendars… |
+| 2026-12-01 00:08:14 | io.github.akhilrajesh213/aliexpress-price-tracker | AliExpress Price Tracker (price history) | 0.1.35 | AliExpress products by keyword in any country and currency, with store prices a… |
+| 2026-12-01 00:08:14 | io.github.akhilrajesh213/amazon-bestsellers-tracker | Amazon Best Sellers & Product Tracker | 0.1.63 | Amazon Best Sellers and Movers & Shakers lists and product details on 23 market… |
+| 2026-12-01 00:08:14 | io.github.akhilrajesh213/autotrader-canada | AutoTrader Canada Scraper (used cars) | 0.1.37 | Used and new car listings from AutoTrader.ca by make, model, city and price, wi… |
+| 2026-12-01 00:08:14 | io.github.akhilrajesh213/price-tracker-canada | Price Tracker Canada (Best Buy, Walmart) | 0.3.73 | Compare one product's price across Canadian stores: Best Buy, Walmart, Amazon.c… |
+| 2026-12-01 00:08:15 | io.github.akhilrajesh213/job-bank-canada | Job Bank Canada Scraper (jobs, NOC code… | 0.1.45 | Canadian jobs from Job Bank with wages, NOC codes, employers and LMIA flags. |
+| 2026-12-01 00:08:15 | io.github.akhilrajesh213/careers-jobs | Careers Page Jobs (Greenhouse, Lever, A… | 0.1.4 | Jobs from companies' own careers pages on Greenhouse, Lever, Ashby and more, pl… |
+| 2026-12-01 00:08:15 | io.github.akhilrajesh213/contact-details | Contact Details Scraper (emails, phones… | 0.1.28 | Emails, phones, social links and key people from any list of websites, with ema… |
+| 2026-12-01 00:08:15 | io.github.akhilrajesh213/google-hotels | Google Hotels Scraper (hotel prices) | 0.1.25 | Hotel prices from Google Hotels by city, dates and guests, with booking sites a… |
+| 2026-12-01 00:08:15 | io.github.akhilrajesh213/google-maps-leads | Google Maps Leads Tracker | 0.1.12 | Local business leads from Google Maps with phones and websites; new businesses… |
+| 2026-12-01 00:08:16 | io.github.akhilrajesh213/google-maps-no-website-leads | Google Maps No-Website Leads | 0.1.13 | Local businesses on Google Maps without a website: leads for web designers and… |
+| 2026-12-01 00:08:16 | io.github.akhilrajesh213/seek-jobs | SEEK, JobStreet & JobsDB Jobs | 0.1.30 | Jobs from SEEK, JobStreet and JobsDB in Australia, NZ and Southeast Asia, with… |
+| 2026-12-01 00:08:16 | io.github.akhilrajesh213/sports-api | Sports API (scores, stats, odds) | 0.1.24 | Live scores, results, standings and odds for soccer, NBA, NHL, NFL, MLB, tennis… |
+| 2026-12-01 00:08:16 | io.github.akhilrajesh213/tech-stack-detector | Tech Stack Detector (website technology… | 0.1.4 | What any website runs: CMS, ecommerce, hosting, analytics, ad pixels, CRM, paym… |
+| 2026-12-01 00:08:16 | io.github.akhilrajesh213/tennis-api | Tennis API (live scores, stats, odds) | 0.1.26 | Tennis live scores, results, match stats, rankings and odds for ATP, WTA and IT… |
+| 2026-12-01 00:08:17 | io.github.akhilrajesh213/wellfound-jobs | Wellfound (AngelList) Jobs | 0.1.34 | Startup jobs from Wellfound (AngelList) with salary, equity, remote policy and… |
+| 2026-12-01 00:10:50 | com.carisly/netherlands-jobs | Carisly: jobs in the Netherlands and Be… | 1.0.0 | Jobs in the Netherlands and Belgium straight from employers, with salary. Dutch… |
+| 2026-12-01 00:11:40 | [io.github.meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | Google Trends for Agent | 0.2.53 | Google Trends MCP server with calibrated daily search volume via 59 Google Ads… |
+| 2026-12-01 00:16:33 | com.amdital/amdital | AmDital | 2.1.0 | Tasks, CRM, time, calendar, docs, support, goals, finance and HR for your AmDit… |
+| 2026-12-01 00:17:14 | com.iamagos/model | Agos Model | 0.1.0 | Build financial models, compare saved cases and trace figures from annual state… |
+| 2026-12-01 00:18:18 | com.getrightperson/rightperson | RightPerson | 0.1.0 | Who is hiring a role in any US city, free. Checked work emails of who decides t… |
 
 ## Data source
 
