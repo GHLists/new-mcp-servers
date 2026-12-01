@@ -1,0 +1,33 @@
+created_at,server,title,version,repository,transports,description
+2026-12-01T15:26:22.31944Z,ai.fluidgrids/fluidgrids,FluidGrids,1.0.0,,streamable-http,"Build, run and monitor FluidGrids workflows and AI agents from your AI assistant"
+2026-12-01T15:26:25.429414Z,io.github.bbrainfuckk/qorx,Qorx,1.0.7,https://github.com/bbrainfuckk/qorx,,"Finds the right lines in your project first, so your AI does not read whole files."
+2026-12-01T15:27:01.993598Z,mobile.getagent/agentmob,AgentMob,1.0.0,https://github.com/rockstar-automations/agentmob-mcp,streamable-http,A real US mobile number for your own AI agent: send and read texts and verification codes.
+2026-12-01T15:27:07.591811Z,com.beanbox/mcp,Bean Box,1.0.0,,streamable-http,"Your Bean Box coffee account: deliveries, tracking, plans, skips, coffee search and reorders."
+2026-12-01T15:27:10.293417Z,io.github.AlexisAMZ/spclips,SPclips,1.0.0,,streamable-http,"Twitch and Kick clips to 9:16 videos, covers, captions and scheduled posts. Pro plan."
+2026-12-01T15:31:47.679092Z,io.github.vaibhav11123/academic-studio,Academic Studio,0.1.0,https://github.com/vaibhav11123/academic-studio,,"Local academic discovery, drafting, and approve-before-send outreach via MCP."
+2026-12-01T15:32:03.058422Z,com.stencilsheet/stencilsheet,StencilSheet,1.0.0,,streamable-http,"Tattoo stencil multi-page sleeve tiler, thermal printer presets, and local browser converter links."
+2026-12-01T15:37:33.999382Z,io.github.getlarkwright/computer-vitals,Computer Vitals,0.1.0,https://github.com/getlarkwright/computer-vitals,,"Why is my computer slow, and is it safe? Read-only checks on your own computer. Plain words."
+2026-12-01T15:37:52.280442Z,com.mailshake/mailshake,Mailshake,1.0.0,,streamable-http,"Official MCP server for Mailshake, the cold email and sales engagement platform."
+2026-12-01T15:41:17.36297Z,io.github.getlarkwright/printer-doctor,Printer Doctor,0.1.0,https://github.com/getlarkwright/printer-doctor,,Why won't my printer print? Checks the queue and asks the printer itself. Plain words.
+2026-12-01T15:42:08.791795Z,dev.exende/mcp,Exende,1.0.0,https://github.com/coronasco/exende,,"Live hiring data, hiring signals, webhooks, durable retries, URL reading and test inboxes."
+2026-12-01T15:46:28.988476Z,app.botphone/bot-phone,Bot Phone,0.41.1,,streamable-http,Your AI bot gets its own virtual Android phone in the cloud to use real mobile apps for you.
+2026-12-01T15:50:40.262419Z,io.github.criptogus/super-agent-skill,Super Agent Skill,1.6.0,https://github.com/criptogus/agent-evolve-network,streamable-http,Discover AI agent skills and review version-level evaluation evidence before installing.
+2026-12-01T15:51:41.414365Z,io.github.Panda-Intelligence/anyremote,AnyRemote,0.1.0,https://github.com/Panda-Intelligence/anyremote,streamable-http,Connect your computer to AnyRemote and control it through MCP clients.
+2026-12-01T15:53:13.315816Z,app.olbi/olbi,Olbi,0.1.0,,streamable-http,A personal finance app that you can talk to. Tell your AI what you spent and Olbi keeps the record.
+2026-12-01T15:54:54.487115Z,tech.epko/epko,EPKO TECH,1.0.0,,streamable-http,"EPKO TECH (Poland): services, pricing, blog and inquiries on custom software, automation and AI."
+2026-12-01T15:56:28.216186Z,dev.pullinsights/pull-insights,Pull Insights,1.0.0,,streamable-http,"Sourced insights on people, companies and org charts. Prepaid credits from $0.10, refunded if empty."
+2026-12-01T16:00:34.579893Z,house.vivio/vivio,VIVIO,1.0.0,,streamable-http,"Official read-only server of VIVIO: influencer marketing platform, agency and creator services."
+2026-12-01T16:02:21.409966Z,io.github.HamzaQai/intelliacore-afip,Intelliacore Fraud Intelligence,1.3.0,https://github.com/HamzaQai/intelliacore-mcp-afip,streamable-http,"Fraud intelligence: check websites, URLs, crypto wallets, brand lookalikes, and IBAN/PDF invoices."
+2026-12-01T16:05:05.431577Z,com.67aios/mycodi,Mycodi,1.0.0,https://github.com/realaios/mycodi,streamable-http,"Hands for your AI: it builds web pages, documents, spreadsheets and slides, and checks them."
+2026-12-01T16:06:00.926204Z,io.github.statelyai/stately,Stately,1.0.0,https://github.com/statelyai/viz,streamable-http,"Model, visualize, and check application flows and state machines with Stately."
+2026-12-01T16:06:02.705418Z,com.alpinkarte/gpx-maps,Alpinkarte,1.0.0,,streamable-http,"Analyse GPX tracks, draw elevation profiles as SVG and prefill links to print-ready trail maps."
+2026-12-01T16:08:26.824247Z,com.aivideowatch/pricing-mcp,AIVideoWatch AI Video Pricing,1.0.0,https://github.com/watchingyourback1/ai-video-pricing-index,streamable-http,"Live verified AI video pricing, 1x-3x cost-per-clip math, and arbitrage across 53 platforms."
+2026-12-01T16:12:55.151605Z,ai.dessn/mcp,Dessn,1.0.0,https://github.com/dessn-ai/dessn-agent-plugin,streamable-http,"Visualize your codebase on a canvas: user journeys, each page's states and design-system drift."
+2026-12-01T16:13:17.399488Z,io.github.brightsidestreams/brightside-streams,BrightSide Streams,1.0.0,https://github.com/brightsidestreams/brightside-streams-mcp,streamable-http,"Edit your podcast from your AI: clips, captions, edits and posting in BrightSide Streams."
+2026-12-01T16:16:06.211946Z,com.thereservewatch/reservewatch,ReserveWatch,1.0.0,https://github.com/ReserveWatch/ReserveWatch,streamable-http,On-chain reserve health for tokenized commodity tokens. XRPL vault tools at activation.
+2026-12-01T16:18:44.259304Z,io.github.alexpfau/zigbee2mqtt-mcp,,0.7.1,https://github.com/alexpfau/zigbee2mqtt-mcp,,"Administer a Zigbee2MQTT estate: health, mesh diagnostics, OTA, pairing, device management."
+2026-12-01T16:18:46.596464Z,io.github.Idle-Sync/whatsapp-connect-mcp,WhatsApp Connect,0.4.0,https://github.com/idle-sync/whatsapp-connect-mcp,,"Read, search, and send personal WhatsApp messages from any MCP client, behind a send-confirm gate."
+2026-12-01T16:19:09.342969Z,com.datiacode/datiacode,DatIACode,1.0.0,,streamable-http,"Read-only access to DatIACode courses, Academy cohorts, services and technical articles."
+2026-12-01T16:19:18.610463Z,dev.builtsecure/mcp,builtSecure,0.6.0,,streamable-http,"Security rules and package checks for apps you build with AI, plus ongoing package monitoring."
+2026-12-01T16:20:10.871642Z,io.github.estebansuero/mercadillo,Mercadillo,0.2.1,https://github.com/estebansuero/mercadillo,,"Search, filter, inspect photos, and compare second-hand items across Spain's top marketplaces."
+2026-12-01T16:20:51.295926Z,io.github.vykio/webread,webread,0.1.0,https://github.com/vykio/webread-mcp,,"Read web pages like a browser: full markdown text, PDFs, optional JS rendering."
