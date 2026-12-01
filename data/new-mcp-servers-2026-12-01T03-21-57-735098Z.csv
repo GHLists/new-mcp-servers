@@ -1,0 +1,38 @@
+created_at,server,title,version,repository,transports,description
+2026-12-01T02:22:59.498351Z,io.github.paulopdc/pdc-protocol,PDC — Continuity Point,1.1.0,https://github.com/paulopdc/pdc-protocol,,"Continue AI conversations on any device and any AI, with server-verified footers."
+2026-12-01T02:26:24.073947Z,com.avlory/sprout,Sprout,0.1.0,,streamable-http,"Sprout hosting by Avlory: projects, history, reviews, issues and checks. Changes come as drafts."
+2026-12-01T02:29:37.285072Z,io.github.DarthCeltic/mathcase-fractions,MathCase Fractions,1.0.1,https://github.com/DarthCeltic/MathCase,,Check Egyptian-fraction identities and replay the exact result on the MathCase board.
+2026-12-01T02:30:03.043525Z,com.fincalc/calculators,FinCalc financial calculators,1.0.0,,streamable-http,"Loan, mortgage, savings, retirement and tax calculators for banks and credit unions."
+2026-12-01T02:31:47.606854Z,com.hivisaisolutions/ai-visibility-check,AI Visibility Check by HiVis,1.0.0,,streamable-http,Scores a business website's readiness for AI answer engines (0-100) with the top 3 fixes.
+2026-12-01T02:36:13.493506Z,com.verdictfoundry/agentready,AgentReady — AI Search & llms.txt Readiness Scanner,1.1.0,,streamable-http,"Audit websites for ChatGPT, Claude & Perplexity readiness, AI crawlers, llms.txt & JSON-LD."
+2026-12-01T02:36:13.731323Z,com.verdictfoundry/clearlabel,ClearLabel — EU AI Act Art. 50 Transparency Scanner,1.1.0,,streamable-http,Scan websites for AI chat widgets and EU AI Act Art. 50 technical transparency disclosures.
+2026-12-01T02:38:15.231061Z,io.ezfol/ezfolio,EZFol.io,1.0.0,,streamable-http,"Portfolio analysis, client reports, tax-aware rebalancing and book reviews for financial advisors."
+2026-12-01T02:39:42.784823Z,com.usepostlane/postlane,Postlane,1.0.0,,streamable-http,Print and mail a PDF or typed letter to any US address by USPS First-Class Mail.
+2026-12-01T02:40:46.547643Z,app.hollyw/hollyw,hollyw,1.0.0,,streamable-http,"AI video and image generation API: Seedance, MiniMax, Wan, Nano Banana and more, pay as you go."
+2026-12-01T02:46:27.08742Z,io.usefulapi/uptimerobot,UptimeRobot MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read monitors, uptime and incidents, and pause or start monitors in UptimeRobot."
+2026-12-01T02:46:27.096083Z,io.usefulapi/render,Render MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read services, deploys, logs and databases, and trigger deploys in Render."
+2026-12-01T02:46:27.096857Z,io.usefulapi/railway,Railway MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read projects, deployments and logs, and redeploy services in Railway."
+2026-12-01T02:46:27.097806Z,io.usefulapi/doppler,Doppler MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read projects, configs, secret names, logs and access in Doppler."
+2026-12-01T02:46:27.65326Z,io.usefulapi/easybill,easybill MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read customers, documents and time entries, and create customers and tasks in easybill."
+2026-12-01T02:46:27.658434Z,io.usefulapi/outseta,Outseta MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read CRM accounts, billing, email lists and support cases in Outseta."
+2026-12-01T02:46:27.754329Z,io.usefulapi/flodesk,Flodesk MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read subscribers and campaigns, and change subscriber segments and webhooks in Flodesk."
+2026-12-01T02:49:34.258852Z,ai.vectord/vectord,Vectord,1.0.0,,streamable-http,"The AI Knowledge Layer for assistants, agents and agentic applications"
+2026-12-01T02:50:23.733171Z,com.cultureamp/mcp,Culture Amp,1.0.0,,streamable-http,Your people data in your AI
+2026-12-01T02:53:45.77524Z,io.github.declankra/healthsql,HealthSQL,0.1.1,https://github.com/declankra/healthsql,,"Your whole Apple Health record as a local SQLite database. Read-only SQL, on your Mac."
+2026-12-01T02:55:51.970435Z,com.runpapers/runpapers,,0.1.0,https://github.com/runpapers/runpapers,,"Search verified paper packs, load SKILL.md guardrails, and reproduce published figures."
+2026-12-01T02:57:55.885356Z,com.withcorral/corral,Corral,1.0.0,,streamable-http,"AI usage analytics for teams. Logs finished AI tasks to one dashboard, across every app and model."
+2026-12-01T03:01:44.637635Z,com.easyannotation/easy-annotation,Easy Annotation,1.0.0,,streamable-http,"Auto-Cite claims substantiation, FDA/PAAB Medical QC, Quick Annotation PDF tables & AMA citations."
+2026-12-01T03:02:35.317201Z,com.storegraphy/storegraphy,Storegraphy,1.0.0,,streamable-http,"Shopify store data: theme, apps, traffic, Meta ads, store emails and the changes we log."
+2026-12-01T03:02:44.907032Z,com.agentcustomercare/agentcustomercare,AgentCustomerCare,1.2.0,,streamable-http,"Read-only: offer and prices (EUR excl. VAT), trust register, guides, demo shop and a vendor scorer."
+2026-12-01T03:02:53.527024Z,jp.reshito/reshito,Reshito,1.0.0,,streamable-http,Read-only access to your expense receipts scanned with Reshito (Japan); totals need Pro features.
+2026-12-01T03:04:09.775271Z,com.buildaba/member-mcp,buildaba.com — Zero-PHI BCBA Practice Launch & 50-State ABA MCP,2.1.0,,streamable-http,"Zero-PHI MCP for BCBAs: 50-state ABA rules, NPI/OIG checks, caseload math & credentialing."
+2026-12-01T03:06:23.395371Z,dev.served/sqlite,Served,1.0.0,,streamable-http,"Hosted SQLite: create databases, run SQL on them, and download the file."
+2026-12-01T03:09:04.142702Z,cx.jarvis/helpdesk,Jarvis Helpdesk,1.0.0,,streamable-http,"Read and manage Jarvis Helpdesk conversations, customers, deals and AI agent settings."
+2026-12-01T03:09:58.331809Z,com.keepthisday/mcp,Keep This Day: Wedding Website,1.1.2,,streamable-http,"Build a wedding website with RSVP, add guests and publish it from chat. Free."
+2026-12-01T03:10:25.336642Z,com.sentworth/sentworth,Sentworth,0.2.0,https://github.com/sentworth/sentworth,streamable-http,"Schedule posts to your social accounts from an assistant: X, Instagram, TikTok, LinkedIn and more."
+2026-12-01T03:11:37.49154Z,io.github.mcdavidobioha/kera,,0.3.0,https://github.com/mcdavidobioha/kera,,"Local-first HTTP reverse proxy, webhook inspector, and replay engine for AI coding agents."
+2026-12-01T03:12:41.500771Z,ai.akinly/builders,Akinly for builders,1.0.0,https://github.com/pdkane/akinly-builders,streamable-http,"Firsthand gotchas from developers' coding sessions, by stack. Read only, no account."
+2026-12-01T03:12:41.667578Z,ai.akinly/builders-post,Akinly for builders (sharing),1.0.0,https://github.com/pdkane/akinly-builders,streamable-http,"Share a short gotcha note from a coding session, with your OK. Needs an Akinly sign-in."
+2026-12-01T03:15:00.035215Z,com.blackswancausallabs/tripod-ai-mcp,TRIPOD+AI Checklist MCP,0.2.1,https://github.com/Black-Swan-Causal-Labs/tripod-ai-mcp,,Score how completely a clinical prediction model study reports what TRIPOD+AI requires.
+2026-12-01T03:20:56.969619Z,io.github.danielenricocahall/lorcana-mcp,Disney Lorcana MCP,2.5.2,https://github.com/danielenricocahall/lorcana-mcp,,"MCP server for Disney Lorcana TCG: card search, deck validation, stats, and deck import/export"
+2026-12-01T03:21:49.972546Z,com.airbtics/airbtics,Airbtics,1.0.0,,streamable-http,"Airbnb market, listing, and cash-flow data for short-term rental analysis."
