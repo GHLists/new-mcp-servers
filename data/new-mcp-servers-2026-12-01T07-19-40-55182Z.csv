@@ -1,0 +1,39 @@
+created_at,server,title,version,repository,transports,description
+2026-12-01T06:21:06.854339Z,com.eyrove/image-mcp,EYROVE Image MCP,0.2.1,https://github.com/Eyrove/eyrove-image-mcp,,Generate and edit EYROVE images from a local agent with references and original downloads.
+2026-12-01T06:22:36.709264Z,io.github.VictorLiu0725/pnc-diag-mcp,PNC-Diag MCP (ROS 2 / MCAP / DB3 Bag Diagnostics),0.1.1,https://github.com/VictorLiu0725/pnc-diag-mcp,,"Offline ROS 2/Nav2/Autoware .mcap, .db3 & .bag timing audit and signal mapping (zero ROS install)"
+2026-12-01T06:28:22.28141Z,com.flalingo.ai/flalingo,Flalingo,1.0.0,,streamable-http,Find live English trial tutors with 48h open slots or take Flalingo's adaptive CEFR level test.
+2026-12-01T06:28:36.747843Z,com.ursy/free-tools,URSY.com SEO and AI search checks,1.0.0,,streamable-http,"Check any website for SEO and AI search problems, or ask how to fix one. Free, no sign-in."
+2026-12-01T06:31:08.374573Z,io.github.Sivanesanbalu/vanjar,VANJAR,0.8.3,https://github.com/Sivanesanbalu/vanjar,,"Local AI browser automation: observe, act, verify, recover, with human approval for risky actions."
+2026-12-01T06:33:02.895821Z,io.github.BigBoyWeazle/mailmoose,MailMoose,0.2.0,,streamable-http,"Email inboxes for AI agents: read, search, send and reply on your own domains."
+2026-12-01T06:37:05.25812Z,com.spotbagger/spotbagger,Spotbagger,1.0.0,,streamable-http,"Cancellation availability for booked-out multi-day walks and huts, with links to set a watch."
+2026-12-01T06:39:23.150617Z,io.github.mohamadgarmabi/tanstack-fetch-mcp,tanstack-fetch MCP,0.1.3,https://github.com/mohamadgarmabi/tanstack-fetch,,"MCP server for tanstack-fetch docs, examples, and HTTP client recommendations."
+2026-12-01T06:43:03.168262Z,app.faddy/mcp,Faddy,0.2.0,,streamable-http,"Create, edit and publish Faddy forms, surveys and quizzes, and read their responses."
+2026-12-01T06:43:22.155097Z,com.donewire/donewire,Donewire,0.1.0,,streamable-http,Experimental prototype for coordinating real-world tasks with people.
+2026-12-01T06:45:42.325642Z,ai.saveslot/saveslot,SaveSlot,0.2.0-rc.2,https://github.com/fluxvita/saveslot,streamable-http,"A shared database for AI agents to query and write records, with sources and change history."
+2026-12-01T06:47:11.167907Z,com.notarymockexam/notary-practice,NotaryMockExam — US State Notary Exam Practice,1.0.0,,streamable-http,"Browse NY, CA, and general US notary exam blueprints and grade free diagnostic MCQs."
+2026-12-01T06:47:11.988519Z,io.github.Rinava/pls-touch-grass,,0.3.1,https://github.com/Rinava/pls-touch-grass-mcp,,An MCP server that knows how long it's been since you touched grass
+2026-12-01T06:47:12.985018Z,com.hazardperceptionmock/hazard-perception-practice,HazardPerceptionMock — UK DVSA & AU HPT Practice,1.0.0,,streamable-http,Browse UK DVSA and AU NSW/VIC hazard clips and score reaction timestamps deterministically.
+2026-12-01T06:47:15.287955Z,com.insurancemockexam/insurance-practice,"InsuranceMockExam — US Life, Health & P&C Practice",1.0.0,,streamable-http,"Browse 2026 US insurance licensing rules and grade free Life, Health & P&C diagnostic MCQs."
+2026-12-01T06:48:40.51125Z,io.github.yuvraajnarula/uigateway,UI Gateway,0.1.3,https://github.com/yuvraajnarula/uigateway,,Verified UI component mappings for your app's real UI stack; refuses instead of guessing.
+2026-12-01T06:49:29.96546Z,io.github.Zune2004/diagramsmith,diagramsmith,0.2.3,https://github.com/Zune2004/diagramsmith,,"Draw Mermaid, hand-drawn and interactive HTML diagrams locally. No account, no API key."
+2026-12-01T06:53:27.133543Z,ai.saifs/asc-842-lease-accounting,ASC 842 Lease Accounting: IFRS 16 & Ind AS 116 Schedules,1.0.0,https://github.com/Saify-Technologies/saifs-ai-mcps-docs,streamable-http,"Lease liability, right-of-use asset, schedules and journals under ASC 842, IFRS 16 and Ind AS 116."
+2026-12-01T06:53:28.135581Z,ai.saifs/credit-hold,"Order Credit Hold Decision: Release, Part-Release or Hold",1.0.0,https://github.com/Saify-Technologies/saifs-ai-mcps-docs,streamable-http,"Recommend release, part-release or hold, with the reason and amount safe to ship."
+2026-12-01T06:53:29.088682Z,ai.saifs/stock-count,Stock Count & Inventory Variance Checker,1.0.0,https://github.com/Saify-Technologies/saifs-ai-mcps-docs,streamable-http,"Plan cycle counts, explain shortages and estimate shrinkage so book stock stays true."
+2026-12-01T06:54:02.296454Z,com.amni-scient/cad,Amni-CAD,1.0.0,,streamable-http,"Free browser CAD your AI can drive: parametric parts, stress and flow checks, STEP/STL/3MF export."
+2026-12-01T06:56:27.908473Z,io.github.ayushisnotalive/trata,Trata,0.5.0,https://github.com/ayushisnotalive/trata-mcp,,"Gives coding agents tools instead of secrets: protected files, redacted exec, GitHub read."
+2026-12-01T06:56:59.522413Z,ai.rentest/rentest,RentEst,1.0.0,,streamable-http,Estimate U.S. residential rents by address and review nearby rental comparables.
+2026-12-01T06:57:52.202149Z,com.terndesk/tern-mail,Terndesk,1.0.5,,,Keyboard-first email with a CLI: search and read your local mail; drafts only when you allow.
+2026-12-01T07:00:16.928435Z,com.riseandshinepaper/letterpress,Rise & Shine Letterpress,1.3.0,,streamable-http,"Live letterpress pricing from Rise & Shine Paper, with checkout links for black ink specials."
+2026-12-01T07:02:31.984832Z,com.quillaudits/mcp,QuillShield,0.1.0,,,"Run QuillShield smart contract audits from Cursor or Claude: quote, pay from wallet, read findings."
+2026-12-01T07:05:36.305686Z,io.github.quillreverie/aimodeldb,AI Model DB,1.1.0,,streamable-http,"Free, read-only AI model API pricing, subscription plans, and catalog search. No API key."
+2026-12-01T07:07:45.434355Z,com.ayshasglobal/e-invoicing,UAE and Saudi e-invoicing checker,1.0.0,,streamable-http,Check invoices for UAE and Saudi e-invoicing rules and find UAE accredited e-invoicing providers.
+2026-12-01T07:08:20.454647Z,com.getalomo/alomo,Alomo,0.1.0,,streamable-http,"Cited answers from official sources: home permit rules by US city, and business-name domain checks."
+2026-12-01T07:13:19.150896Z,com.scamminder/scam-check,ScamMinder,1.2.0,,streamable-http,Check website scam risk and retrieve evidence using your ScamMinder developer API credits.
+2026-12-01T07:13:32.591145Z,exchange.scrooge/scrooge,Scrooge,2.0.0,,streamable-http,"Swaps, limit orders, OTC, staking, vaults and bridging on Robinhood Chain. Your wallet signs each tx"
+2026-12-01T07:15:16.449133Z,one.truto/platform,Truto Platform MCP,1.0.0,,streamable-http,"Truto's admin API as MCP tools: integrations, connected accounts, sync jobs, mappings and logs."
+2026-12-01T07:15:33.296246Z,io.github.dannischros-star/apify-data-tools-mcp,Apify Data Tools MCP,0.1.0,https://github.com/dannischros-star/apify-data-tools-mcp,streamable-http,"SEC EDGAR, TradingView screener, Polymarket/Kalshi odds, academic papers, Telegram & dev trends."
+2026-12-01T07:16:01.872609Z,ai.docnexus.mcp/nexusiq,DocNexus nexusIQ,1.0.0,https://github.com/docnexusai/docnexus-mcp-server,streamable-http,"Ask US healthcare claims questions in plain English; get answers with SQL, or reports and decks."
+2026-12-01T07:16:10.615979Z,io.github.awseeley/pixelmcp,PixelMCP,1.0.0,,streamable-http,"Generate AI images in MCP clients with leading image models, brand kits and pay-as-you-go credits."
+2026-12-01T07:16:14.225501Z,io.github.awseeley/sourcelane,Sourcelane,1.0.0,,streamable-http,"Social and web data for AI agents, with pay-per-result pricing and per-agent spending caps."
+2026-12-01T07:18:10.735432Z,com.statusvale/statusvale,Status Vale,1.0.0,,streamable-http,"Public status pages and incidents: read any page, manage your own products, services and probes."
+2026-12-01T07:18:11.524075Z,com.algizian/algizian,Algizian,1.0.0,,streamable-http,"Manage Algizian OAuth tenants, users and sign-in providers; read the docs without signing in."
