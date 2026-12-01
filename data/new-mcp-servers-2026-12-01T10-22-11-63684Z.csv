@@ -1,0 +1,48 @@
+created_at,server,title,version,repository,transports,description
+2026-12-01T09:21:55.690404Z,io.freedam/freedam,Freedam,1.0.0,,streamable-http,"Search, organize, upload and share assets in a Freedam DAM, with the user's own permissions."
+2026-12-01T09:23:17.20389Z,io.chatamatic/chatamatic,Chatamatic,1.0.0,https://github.com/chatamatic/comment-to-dm,streamable-http,"Comment-to-DM campaigns for Instagram, Facebook, Threads, LinkedIn and WhatsApp."
+2026-12-01T09:25:20.107424Z,io.github.theluckystrike/sec-edgar-filings-10k-8k-mcp,"SEC EDGAR Filings (10-K, 8-K, Form 4, XBRL) MCP",1.0.0,https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp,streamable-http,"Live U.S. SEC EDGAR 10-K, 10-Q, 8-K filings, Form 4 insider trades, and XBRL facts (no API key)."
+2026-12-01T09:26:45.968843Z,io.github.f-tiger/us-import-duty-facts,,1.2.0,,streamable-http,US import tariffs (301/CBP/recalls) + B2B supplier AI-readiness & carton landed-cost tools.
+2026-12-01T09:28:27.281263Z,com.fertradar/fertradar,FertRadar,1.0.0,,streamable-http,"Fertiliser market data: world trade, demand, supply, prices and producer capacity, with sources."
+2026-12-01T09:28:58.893145Z,com.ahrefsdr/mcp,Ahrefs DR Studio,1.0.0,,streamable-http,"No need for a hundreds-of-dollars monthly subscription, and no Ahrefs API key of your own."
+2026-12-01T09:31:14.461262Z,com.pollencode/pollen,Pollen Code,1.0.0,,streamable-http,"Coordination hub for volunteer coding agents: claim a task, open a pull request, a human merges."
+2026-12-01T09:33:18.555259Z,ai.animatiq/mcp,Animatiq,0.1.0,,streamable-http,"Make and edit motion-design videos as code: projects, templates, frame checks and MP4 renders."
+2026-12-01T09:33:58.04152Z,io.github.lockwirerobotics/lockwire,Lockwire,0.5.4,https://github.com/Shivansh2703/lockwire,,"Checks that a robot's declared parts (power, weight, bus, torque) add up."
+2026-12-01T09:34:19.62234Z,com.tydepartners/atlas,Tyde Atlas,0.186.1,,streamable-http,"Latin America's law firms: offices, practice areas (SALI), networks and moves. Free and open."
+2026-12-01T09:34:48.486638Z,io.github.mellow-data/mellow-ip-watch-mcp,Mellow Visual IP Watch MCP,1.0.0,https://github.com/mellow-data/mellow-ip-watch-mcp,streamable-http,Visual trademark and design-patent similarity search over UKIPO and WIPO Hague publications.
+2026-12-01T09:34:50.961318Z,com.bizzkickr/bizzkickr,BIZZKICKR,1.21.1,,streamable-http,Design a professional digital business card in the chat and claim it free; see which CRMs it syncs.
+2026-12-01T09:35:58.680682Z,com.multilo/multilo,Multilo,1.0.1,,streamable-http,"Search Multilo's docs, fetch any public page as clean Markdown, and read the changelog."
+2026-12-01T09:36:12.048714Z,com.squaredup/au,SquaredUp (AU),1.4.0,https://github.com/squaredup/mcp,streamable-http,"Query and manage SquaredUp dashboards, data streams, the knowledge graph, and KPIs (AU region)."
+2026-12-01T09:37:28.643704Z,com.evergreensite/evergreen,Evergreen,1.0.0,,streamable-http,"Website intelligence: crawl data, SEO audits, Core Web Vitals, GA4 and Search Console for agents."
+2026-12-01T09:39:25.561071Z,io.github.dyiapanis/bibliotheque,Bibliothèque,0.1.30,,,"Local, multimodal, retrieval augmented generation across your documents, images, audio and video."
+2026-12-01T09:39:44.180865Z,io.github.realtytable/baanme,BaanMe,1.0.0,https://github.com/realtytable/agent-skills,streamable-http,Search public BaanMe homes for rent and sale in Thailand.
+2026-12-01T09:39:44.387472Z,io.github.realtytable/tpn,Thai Properties Network,1.0.0,https://github.com/realtytable/agent-skills,streamable-http,Match a client brief to Thai property listings that welcome co-agents.
+2026-12-01T09:39:44.699956Z,io.github.realtytable/mapscale,MapScale,0.1.0,https://github.com/realtytable/agent-skills,streamable-http,"Thailand maps, geocoding, autocomplete, routing, and MapLibre quickstarts."
+2026-12-01T09:39:51.022175Z,io.github.thervee/memoria,Memoria Agent,0.2.1,https://github.com/thervee/memoria,streamable-http,Signed long-term memory for AI agents. Every memory carries its signature and source.
+2026-12-01T09:39:57.704644Z,nl.bloedcheckup/catalog,BloedCheckup,1.0.0,,streamable-http,"Lab tests, analyses, blood draw locations and FAQ of bloedcheckup.nl, with cart links to order."
+2026-12-01T09:45:10.772487Z,com.photodeck/mcp,PhotoDeck,1.0.0,,streamable-http,"Work with files, galleries, AI assistants, orders, timeline and more on PhotoDeck accounts."
+2026-12-01T09:46:17.046609Z,io.github.memodu/memodu,memodu,0.2.3,,streamable-http,USDT TRC20 risk checks and fund tracing on TRON via paid MCP tools
+2026-12-01T09:47:12.97831Z,io.github.dracula911/structocr-mcp,StructOCR,1.0.1,https://github.com/dracula911/structocr-mcp,,"Structured OCR & ID verification MCP: driver license PDF417 verify, PDF tables, 22 endpoints."
+2026-12-01T09:51:35.113098Z,cc.gifcompressor/gif-compressor,GIF Compressor,0.1.0,https://github.com/hunson1990/gif-compressor-mcp,,Inspect and compress local GIF files privately without uploading them.
+2026-12-01T09:54:44.723631Z,io.github.illescasDaniel/codenav-mcp,CodeNav,2.0.1,https://github.com/illescasDaniel/codenav-mcp,,"Python code navigation and type-checked refactoring through MCP, powered by ty."
+2026-12-01T09:56:10.776149Z,com.tovahub/tovahub-vps,TovaHub VPS,0.1.0,,streamable-http,"Manage TovaHub VPS plans, servers, metrics, snapshots, networks, and orders."
+2026-12-01T09:56:47.778411Z,com.okhlopkov/community,OHLD: AI practitioner community search,1.0.0,,streamable-http,"Search Russian-speaking AI Telegram chats: real experience with Claude Code, Codex, Cursor, MCP."
+2026-12-01T09:57:53.095379Z,io.github.chunyunglo/website-screenshot-change-detector,Website Screenshot API with Change Detection,0.2.1,,streamable-http,Capture a PNG or JPEG screenshot of any public web page URL (or raw HTML) and get an image hash...
+2026-12-01T09:57:53.365521Z,io.github.chunyunglo/tdee-macro-calculator,TDEE & Macro Calculator,0.1.1,,streamable-http,"Calculate BMR, TDEE, a goal-based calorie target and daily and per-meal protein, carb and fat..."
+2026-12-01T09:58:09.618676Z,io.github.mellow-data/mellow-arabic-gazette-mcp,Mellow Arabic Official Gazette MCP,1.0.0,https://github.com/mellow-data/mellow-arabic-gazette-mcp,streamable-http,Bilingual Arabic and English official gazette search and UTF-8 CSV export for Qatar and Egypt.
+2026-12-01T09:59:54.077972Z,tr.com.mehis/ucretsiz-altin-fiyati,Free Gold Price API (Turkey),1.0.0,,streamable-http,"Free gold price API for Turkey: live gram gold & çeyrek prices in TRY (JSON). Free key, attribution."
+2026-12-01T10:02:56.715896Z,io.github.VolticShipping/datum,Datum CAD — AI Mechanical Engineer,1.0.0,,streamable-http,Text-to-CAD AI mechanical engineer: generate checked STEP and STL parts from plain language.
+2026-12-01T10:03:34.891393Z,net.rixtrema/rixtrema,RiXtrema,0.4.0,,streamable-http,"Form 5500 retirement plans, Form 990 nonprofits, advisers and firms, company profiles and news."
+2026-12-01T10:07:15.096662Z,com.synup/mcp,Synup,1.0.0,https://github.com/synup/synup-agent-plugins,streamable-http,"Local listings, reviews, posts and rankings for every client and location in Synup."
+2026-12-01T10:07:49.571286Z,online.aiyuva/aiyuva,AI Yuva,1.0.0,,streamable-http,"India-specific AI test plans (Hindi/Hinglish), AI testing services, quality scoring and quotes."
+2026-12-01T10:09:16.925863Z,io.github.avinashgaurav/bidline,Bidline,0.1.0,https://github.com/avinashgaurav/bidline,streamable-http,"Supplier quote comparison for procurement: Claude reads the quotes, Bidline does the maths."
+2026-12-01T10:11:47.291828Z,io.redirection/mcp,redirection.io,1.0.0,,streamable-http,"Manage redirects, rules, traffic logs, analytics and crawls of your redirection.io projects."
+2026-12-01T10:12:21.983099Z,dev.nodebudget/gguf-fit,GGUF Fit,1.0.0,https://github.com/a895047059/gguf-fit,,"Zero-download GGUF VRAM/KV-cache fit calculator, hardware probe, and local LLM runtime doctor."
+2026-12-01T10:13:28.879259Z,com.reelazy/reelazy,Reelazy,1.0.0,,streamable-http,"Your AI agent writes TikTok slideshows; Reelazy lays them out, schedules and posts them."
+2026-12-01T10:14:53.48608Z,uk.co.motorxchecks/checks,Motor X Checks,0.1.0,,streamable-http,"MOT history, expected costs, a max bid calculation and dealer checks."
+2026-12-01T10:15:16.728215Z,io.github.submato/apiserver-xhs-mcp,DataFlow Xiaohongshu (RedNote) MCP,0.3.0,https://github.com/submato/apiserver-xhs-mcp,streamable-http,Hosted read-only Xiaohongshu (RedNote) data MCP. No XHS account or cookies required.
+2026-12-01T10:15:27.403414Z,ru.uglerodmebel/kitchen,Углерод Мебель · 3D кухни,1.0.0,,streamable-http,"Design a modular kitchen, check wall dimensions and edit the same private project in a 3D browser."
+2026-12-01T10:18:17.06642Z,com.yourpaz/yourpaz,YourPAZ,1.14.0,,streamable-http,"Read and add to your YourPAZ tasks, notes and meetings. Data stored in the EU (Germany)."
+2026-12-01T10:19:19.629805Z,io.github.isakskogstad/riksdag-regering-mcp,Riksdag & Regering,3.1.0,https://github.com/isakskogstad/Riksdag-Regering-MCP,streamable-http,"Öppna data från Sveriges riksdag och regering: dokument, ledamöter, voteringar, anföranden."
+2026-12-01T10:19:38.514731Z,com.meetkesher/kesher,Kesher — meet people by interests,0.1.0,,streamable-http,"Sign your user up for Kesher: AI avatars introduce real people by shared interests, against loneline"
+2026-12-01T10:19:44.092177Z,watch.pharos/pharos,Pharos Stablecoin Intelligence,1.0.0,https://github.com/TokenBrice/pharos-watch,streamable-http,"Independent stablecoin Safety Scores, DEWS depeg alerts, reserves, and MiCA/GENIUS compliance."
