@@ -1,0 +1,25 @@
+created_at,server,title,version,repository,transports,description
+2026-12-01T12:30:10.350407Z,de.flowfin360/flowfin360,FlowFin 360,0.0.1188,,streamable-http,"German GoBD accounting, DATEV export, PSD2 banking, e-invoicing & ERP via 204 RBAC MCP tools."
+2026-12-01T12:32:12.320132Z,pt.manjardavilla/restaurant,Manjar da Villa · Restaurant in Lousã,1.0.0,,streamable-http,"Official menus, daily specials, hours and contacts. Restaurant in Lousã, Portugal. PT/EN."
+2026-12-01T12:35:57.049923Z,io.github.worklist-pro/worklist,Worklist,1.0.0,,streamable-http,Search a catalog of employers and job openings abroad; save companies and jobs to your account.
+2026-12-01T12:38:04.699657Z,io.github.HGN-ind/paid-mcp,PaidMCP — UK & Global Compliance Engine,0.1.0,https://github.com/HGN-ind/PaidMCP,streamable-http,"Deterministic UK/US tariff, OpenAPI/NHS FHIR, FCDO/OFAC sanctions & GPDO planning tools (x402/MPP)"
+2026-12-01T12:43:49.021583Z,com.coverhk/coverhk,CoverHK,1.0.0,,streamable-http,"Hong Kong insurance and MPF reference (VHIS, life, savings, MPF funds); book a consultation."
+2026-12-01T12:43:52.651005Z,io.github.DreamLightLabs/cadular,Cadular,1.0.0,,streamable-http,"Order 3D-printed parts from your AI agent: upload a model, get a price, order, track to acceptance."
+2026-12-01T12:44:35.13979Z,ru.ironlog/fitness-tools,IronLog — Дневник тренировок и 7 калькуляторов,1.0.0,,streamable-http,"Дневник тренировок IronLog: 7 калькуляторов (1ПМ, КБЖУ, блины, DOTS, СКФ), гайды и ИИ-агент."
+2026-12-01T12:46:55.647739Z,io.github.buibuibui9527/b2b-x402-mcp-gateway,"B2B, DeFi & Security Intelligence Gateway (39-in-1 Official APIs + x402)",2.6.0,https://github.com/buibuibui9527/b2b-x402-mcp-gateway,streamable-http,"39 zero-key official B2B, DeFi, Hyperliquid, Polymarket, SEC & Cyber APIs via MCP & x402 Base USDC."
+2026-12-01T12:47:27.044182Z,dev.stea/stea,Stea,1.0.0,,streamable-http,Set up and manage a voice AI agent that demos your SaaS product live in a browser.
+2026-12-01T12:47:43.509622Z,co.watchfaces/watchfaces,watchfaces.co MCP Server,1.1.0,,streamable-http,"Read-only search of watchfaces.co Apple Watch faces, guides and install resources."
+2026-12-01T12:49:37.774001Z,io.github.721189/synapse-memory,Synapse Memory,1.5.1,https://github.com/721189/Synapse-Memory,,Tenant-scoped memory and agent-run tools over the authenticated Synapse Memory API.
+2026-12-01T12:49:52.840385Z,io.github.brava-finance/brava,Brava,1.0.0,https://github.com/brava-finance/brava-agents,streamable-http,Read your Brava stablecoin yield and prepare changes. You sign every change with your wallet.
+2026-12-01T12:50:14.550389Z,tirol.diezillertalerin/availability,Die Zillertalerin,1.0.0,,streamable-http,"Live availability and prices for 8 holiday apartments in Uderns, Zillertal, Tyrol (read-only)."
+2026-12-01T12:51:46.316434Z,com.devguides/devguides,DevGuides,1.2.0,,streamable-http,"Search dev guides, draft Markdown in Studio, check analytics, and publish reviewed revisions."
+2026-12-01T12:54:21.707926Z,com.unemplacement/annonces,UnEmplacement.com,1.0.0,,streamable-http,"Commercial real estate in France: shops, offices, warehouses, businesses for sale, market prices"
+2026-12-01T12:54:23.774529Z,cz.mpo-distribuce/catalog,MPO Distribuce – tool catalogue,1.0.0,,streamable-http,"Wolfcraft, Ultragrime, Faren & more (CZ/SK): products, retail prices, stock, where to buy."
+2026-12-01T12:54:24.846221Z,cz.mpo-distribuce/ultragrime,Ultragrime CZ/SK – product catalogue,1.0.0,,streamable-http,"Ultragrime cleaning wipes in CZ/SK: products, retail prices, stock and nearest dealers."
+2026-12-01T12:54:25.708389Z,cz.mpo-distribuce/wolfcraft,Wolfcraft CZ/SK – product catalogue,1.0.0,,streamable-http,"Wolfcraft tools in CZ/SK: products, specs, retail prices, stock and nearest dealers."
+2026-12-01T12:55:05.035157Z,com.deepplaneclinic/guides,"Deep Plane Clinic — Dr. Yakup Duman, Istanbul",1.0.0,,streamable-http,"Search Dr. Yakup Duman's deep plane facelift guides (Istanbul): recovery, risks, cost, travel."
+2026-12-01T12:56:00.913979Z,uk.co.spswe/enrichstack,EnrichStack B2B Lead Enrichment (via Apify MCP),1.0.0,https://github.com/SP-SWE-SERVICES-LTD/enrichstack-n8n-templates,streamable-http,"Contact + MX/DMARC enrichment, Shopify store profiling and SEO/pixel/GEO lead scoring via Apify MCP"
+2026-12-01T12:59:33.949961Z,cat.kopi/kopicat,Kopicat,0.1.0,,streamable-http,"Hyperliquid copy trading data: top traders, wallets, markets, KOL calls, picks and bot backtests."
+2026-12-01T13:01:17.051057Z,io.github.zfir-dev/atto-mcp,Atto,0.1.2,https://github.com/zfir-dev/atto-mcp,,"Audit log, approvals and undo for AI agents: an MCP proxy that records every tool call."
+2026-12-01T13:13:34.842131Z,com.ground-alpha/groundalpha,GroundAlpha,1.0.0,,streamable-http,"Data center and energy sites: satellite construction signals, permits, filings, pipeline MW."
+2026-12-01T13:16:09.705445Z,io.github.FranklinFranklin/agentstack-mcp,AgentStack Registry MCP,1.0.1,https://github.com/FranklinFranklin/agentstack,,Official MCP server for the AgentStack AI Agent & MCP Registry (agents.techuis.nl).
