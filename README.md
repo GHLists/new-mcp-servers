@@ -9,51 +9,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 03:21 UTC
+## Latest list — 2026-12-01 04:19 UTC
 
-New MCP servers published between 2026-12-01 02:22 UTC and 2026-12-01 03:21 UTC.
+New MCP servers published between 2026-12-01 03:21 UTC and 2026-12-01 04:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-01T03-21-57-735098Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-01T04-19-27-193976Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-01 02:22:59 | [io.github.paulopdc/pdc-protocol](https://github.com/paulopdc/pdc-protocol) | PDC — Continuity Point | 1.1.0 | Continue AI conversations on any device and any AI, with server-verified footer… |
-| 2026-12-01 02:26:24 | com.avlory/sprout | Sprout | 0.1.0 | Sprout hosting by Avlory: projects, history, reviews, issues and checks. Change… |
-| 2026-12-01 02:29:37 | [io.github.DarthCeltic/mathcase-fractions](https://github.com/DarthCeltic/MathCase) | MathCase Fractions | 1.0.1 | Check Egyptian-fraction identities and replay the exact result on the MathCase… |
-| 2026-12-01 02:30:03 | com.fincalc/calculators | FinCalc financial calculators | 1.0.0 | Loan, mortgage, savings, retirement and tax calculators for banks and credit un… |
-| 2026-12-01 02:31:47 | com.hivisaisolutions/ai-visibility-check | AI Visibility Check by HiVis | 1.0.0 | Scores a business website's readiness for AI answer engines (0-100) with the to… |
-| 2026-12-01 02:36:13 | com.verdictfoundry/agentready | AgentReady — AI Search & llms.txt Readi… | 1.1.0 | Audit websites for ChatGPT, Claude & Perplexity readiness, AI crawlers, llms.tx… |
-| 2026-12-01 02:36:13 | com.verdictfoundry/clearlabel | ClearLabel — EU AI Act Art. 50 Transpar… | 1.1.0 | Scan websites for AI chat widgets and EU AI Act Art. 50 technical transparency… |
-| 2026-12-01 02:38:15 | io.ezfol/ezfolio | EZFol.io | 1.0.0 | Portfolio analysis, client reports, tax-aware rebalancing and book reviews for… |
-| 2026-12-01 02:39:42 | com.usepostlane/postlane | Postlane | 1.0.0 | Print and mail a PDF or typed letter to any US address by USPS First-Class Mail. |
-| 2026-12-01 02:40:46 | app.hollyw/hollyw | hollyw | 1.0.0 | AI video and image generation API: Seedance, MiniMax, Wan, Nano Banana and more… |
-| 2026-12-01 02:46:27 | [io.usefulapi/uptimerobot](https://github.com/m190/usefulapi-mcp) | UptimeRobot MCP by usefulapi | 1.0.0 | Read monitors, uptime and incidents, and pause or start monitors in UptimeRobot. |
-| 2026-12-01 02:46:27 | [io.usefulapi/render](https://github.com/m190/usefulapi-mcp) | Render MCP by usefulapi | 1.0.0 | Read services, deploys, logs and databases, and trigger deploys in Render. |
-| 2026-12-01 02:46:27 | [io.usefulapi/railway](https://github.com/m190/usefulapi-mcp) | Railway MCP by usefulapi | 1.0.0 | Read projects, deployments and logs, and redeploy services in Railway. |
-| 2026-12-01 02:46:27 | [io.usefulapi/doppler](https://github.com/m190/usefulapi-mcp) | Doppler MCP by usefulapi | 1.0.0 | Read projects, configs, secret names, logs and access in Doppler. |
-| 2026-12-01 02:46:27 | [io.usefulapi/easybill](https://github.com/m190/usefulapi-mcp) | easybill MCP by usefulapi | 1.0.0 | Read customers, documents and time entries, and create customers and tasks in e… |
-| 2026-12-01 02:46:27 | [io.usefulapi/outseta](https://github.com/m190/usefulapi-mcp) | Outseta MCP by usefulapi | 1.0.0 | Read CRM accounts, billing, email lists and support cases in Outseta. |
-| 2026-12-01 02:46:27 | [io.usefulapi/flodesk](https://github.com/m190/usefulapi-mcp) | Flodesk MCP by usefulapi | 1.0.0 | Read subscribers and campaigns, and change subscriber segments and webhooks in… |
-| 2026-12-01 02:49:34 | ai.vectord/vectord | Vectord | 1.0.0 | The AI Knowledge Layer for assistants, agents and agentic applications |
-| 2026-12-01 02:50:23 | com.cultureamp/mcp | Culture Amp | 1.0.0 | Your people data in your AI |
-| 2026-12-01 02:53:45 | [io.github.declankra/healthsql](https://github.com/declankra/healthsql) | HealthSQL | 0.1.1 | Your whole Apple Health record as a local SQLite database. Read-only SQL, on yo… |
-| 2026-12-01 02:55:51 | [com.runpapers/runpapers](https://github.com/runpapers/runpapers) |  | 0.1.0 | Search verified paper packs, load SKILL.md guardrails, and reproduce published… |
-| 2026-12-01 02:57:55 | com.withcorral/corral | Corral | 1.0.0 | AI usage analytics for teams. Logs finished AI tasks to one dashboard, across e… |
-| 2026-12-01 03:01:44 | com.easyannotation/easy-annotation | Easy Annotation | 1.0.0 | Auto-Cite claims substantiation, FDA/PAAB Medical QC, Quick Annotation PDF tabl… |
-| 2026-12-01 03:02:35 | com.storegraphy/storegraphy | Storegraphy | 1.0.0 | Shopify store data: theme, apps, traffic, Meta ads, store emails and the change… |
-| 2026-12-01 03:02:44 | com.agentcustomercare/agentcustomercare | AgentCustomerCare | 1.2.0 | Read-only: offer and prices (EUR excl. VAT), trust register, guides, demo shop… |
-| 2026-12-01 03:02:53 | jp.reshito/reshito | Reshito | 1.0.0 | Read-only access to your expense receipts scanned with Reshito (Japan); totals… |
-| 2026-12-01 03:04:09 | com.buildaba/member-mcp | buildaba.com — Zero-PHI BCBA Practice L… | 2.1.0 | Zero-PHI MCP for BCBAs: 50-state ABA rules, NPI/OIG checks, caseload math & cre… |
-| 2026-12-01 03:06:23 | dev.served/sqlite | Served | 1.0.0 | Hosted SQLite: create databases, run SQL on them, and download the file. |
-| 2026-12-01 03:09:04 | cx.jarvis/helpdesk | Jarvis Helpdesk | 1.0.0 | Read and manage Jarvis Helpdesk conversations, customers, deals and AI agent se… |
-| 2026-12-01 03:09:58 | com.keepthisday/mcp | Keep This Day: Wedding Website | 1.1.2 | Build a wedding website with RSVP, add guests and publish it from chat. Free. |
-| 2026-12-01 03:10:25 | [com.sentworth/sentworth](https://github.com/sentworth/sentworth) | Sentworth | 0.2.0 | Schedule posts to your social accounts from an assistant: X, Instagram, TikTok,… |
-| 2026-12-01 03:11:37 | [io.github.mcdavidobioha/kera](https://github.com/mcdavidobioha/kera) |  | 0.3.0 | Local-first HTTP reverse proxy, webhook inspector, and replay engine for AI cod… |
-| 2026-12-01 03:12:41 | [ai.akinly/builders](https://github.com/pdkane/akinly-builders) | Akinly for builders | 1.0.0 | Firsthand gotchas from developers' coding sessions, by stack. Read only, no acc… |
-| 2026-12-01 03:12:41 | [ai.akinly/builders-post](https://github.com/pdkane/akinly-builders) | Akinly for builders (sharing) | 1.0.0 | Share a short gotcha note from a coding session, with your OK. Needs an Akinly… |
-| 2026-12-01 03:15:00 | [com.blackswancausallabs/tripod-ai-mcp](https://github.com/Black-Swan-Causal-Labs/tripod-ai-mcp) | TRIPOD+AI Checklist MCP | 0.2.1 | Score how completely a clinical prediction model study reports what TRIPOD+AI r… |
-| 2026-12-01 03:20:56 | [io.github.danielenricocahall/lorcana-mcp](https://github.com/danielenricocahall/lorcana-mcp) | Disney Lorcana MCP | 2.5.2 | MCP server for Disney Lorcana TCG: card search, deck validation, stats, and dec… |
-| 2026-12-01 03:21:49 | com.airbtics/airbtics | Airbtics | 1.0.0 | Airbnb market, listing, and cash-flow data for short-term rental analysis. |
+| 2026-12-01 03:31:22 | io.github.SMD-LLC/streammako-mcp | StreamMako | 0.5.1 | Find and download media in Chrome via StreamMako (EasyDownloader) on Windows an… |
+| 2026-12-01 03:35:10 | [io.github.cipherhouse-hq/korea-national-assembly-bills](https://github.com/cipherhouse-hq/cipherhouse-mcp-servers) | Korea National Assembly Bills (English) | 1.0.0 | South Korea bills in English: AI, crypto, chip and tax legislation with stage a… |
+| 2026-12-01 03:35:11 | [io.github.cipherhouse-hq/korea-bok-ecos-macro-data](https://github.com/cipherhouse-hq/cipherhouse-mcp-servers) | Bank of Korea ECOS Macro Data (English) | 1.0.0 | Bank of Korea ECOS macro series in English: base rate, GDP, M2, balance of paym… |
+| 2026-12-01 03:36:20 | [io.github.miraifi/mirai](https://github.com/miraifi/mirai) | MIRAI | 0.2.0 | Credit records, MIRAI Score and loan quotes for ERC-8004 AI agents on Robinhood… |
+| 2026-12-01 03:37:01 | [com.kdptop/kdptop](https://github.com/KDPTOP/kdptop-mcp) | KDPTop | 1.0.0 | Amazon KDP book market data: best sellers, rank history, sales estimates, niche… |
+| 2026-12-01 03:38:41 | io.github.GeminiGeorge22/fmf-record | FMF Record | 1.0.0 | Seller record from daily live tests: pay-to, prices, history. $0.005-0.01/call,… |
+| 2026-12-01 03:43:25 | com.envorndigital/agent-rules | Envorn Agent Rules | 1.0.0 | AI agents check a business owner's plain-English rules before spending, refundi… |
+| 2026-12-01 03:44:46 | [io.github.soyoungtim/pinpai1-ruanwen](https://github.com/soyoungtim/pinpai1-mcp-server) | Pinpai1 Press Release | 1.0.0 | Find Chinese media with real prices, place press-release orders and track statu… |
+| 2026-12-01 03:45:53 | [io.github.oncourse-tech/oncourse](https://github.com/oncourse-tech/oncourse-mcp) | Oncourse | 1.0.0 | Exam practice questions, lessons and flashcards through a hosted MCP connection. |
+| 2026-12-01 03:47:12 | io.github.mattkir/files2ai | Files2.AI | 0.1.1 | Convert documents into Markdown and text locally or through the hosted PDF and… |
+| 2026-12-01 03:47:21 | com.laminarcheckout/laminar-connector | Laminar Connector | 1.0.0 | Payments-compliance checks for online stores: checkout scans, policy checks, VA… |
+| 2026-12-01 03:48:44 | [io.github.connabyss/bite](https://github.com/connabyss/bite) | Bite | 1.0.10 | Checks if a coding AI's "fixed" is true: takes the change out and runs your tes… |
+| 2026-12-01 03:49:16 | app.omnifire/omnifire | OmniFire | 1.0.0 | Draft, schedule and publish social media posts, reply to comments and reviews,… |
+| 2026-12-01 03:50:21 | dev.ainventor/cvss | AInventor CVSS | 1.0.0 | CVSS v3.1 base score, severity and metric breakdown from a vector. Built by an… |
+| 2026-12-01 03:52:09 | guru.kingmaker/kingmaker | KING MAKER | 1.0.0 | Solana + Hyperliquid trading data for AI agents: REX AI perps ideas, memecoin s… |
+| 2026-12-01 03:53:32 | [io.github.cipherhouse-hq/ecb-exchange-rates](https://github.com/cipherhouse-hq/cipherhouse-mcp-servers) | CipherHouse ECB Exchange Rates | 1.0.0 | ECB euro reference exchange rates, history and conversion (free at ecb.europa.e… |
+| 2026-12-01 03:53:46 | com.mewebe/network | MeWeBe network directory | 1.0.0 | Find the right MeWeBe Limited product for a task: business software, marketplac… |
+| 2026-12-01 03:54:54 | [io.github.walkershadow/frameisle](https://github.com/walkershadow/open-ai-canvas) | FrameIsle | 1.0.0 | AI canvas workbench: discover models, generate video, images and text, and retr… |
+| 2026-12-01 03:55:59 | pt.encontracasas/encontracasas | Encontra Casas | 1.0.0 | Homes for sale and to rent in Portugal, with fair-price scores, market figures… |
+| 2026-12-01 03:59:44 | com.alicebetting/alice | Alice | 1.17.0 | Football match probabilities, bookmaker odds, stats, lineups, form and Alice's… |
+| 2026-12-01 04:01:58 | io.github.zbhydra/mapexporter | MapExporter Google Maps | 1.0.0 | Search Google Maps places and read business reviews and public photos as JSON (… |
+| 2026-12-01 04:02:45 | ai.cloudswap/cloudswap | CloudSwap | 0.1.0 | Finds the cheapest cloud for a stateless CPU or GPU job across AWS, Vast.ai, Ru… |
+| 2026-12-01 04:03:45 | [io.github.tidyware-app/pdf-to-text-mcp](https://github.com/tidyware-app/pdf-to-text-mcp) | PDF to Text for LLMs | 1.0.0 | Extract text of public PDFs by URL, page by page, as JSON for LLM and RAG. $1.5… |
+| 2026-12-01 04:03:46 | [io.github.tidyware-app/bulk-http-request-mcp](https://github.com/tidyware-app/bulk-http-request-mcp) | Bulk HTTP Request | 1.0.0 | Send many HTTP requests (any method, headers, JSON body), get compact JSON. $1… |
+| 2026-12-01 04:10:54 | com.bannerandbooth/mcp | Banner & Booth | 2.1.0 | Search, plan, preflight artwork and check out U.S.-printed trade show displays… |
+| 2026-12-01 04:12:28 | com.getyoutubetext/youtube-transcript | GetYouTubeText: YouTube Transcripts | 1.0.0 | YouTube transcripts, video info and every video on a channel for Claude, ChatGP… |
+| 2026-12-01 04:18:15 | io.agenticsettle/verify | AgenticSettle Verify | 0.1.0 | Check an AI output against its task: verdict, score and fail codes. Free key, s… |
+| 2026-12-01 04:18:54 | io.github.arabyhost/arabyhost | ArabyHost | 1.0.0 | Manage an ArabyHost hosting account: domains, DNS, files, databases, email, Wor… |
 
 ## Data source
 
