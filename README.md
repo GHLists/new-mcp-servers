@@ -9,37 +9,44 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 02:21 UTC
+## Latest list — 2026-12-02 03:20 UTC
 
-New MCP servers published between 2026-12-02 01:19 UTC and 2026-12-02 02:21 UTC.
+New MCP servers published between 2026-12-02 02:21 UTC and 2026-12-02 03:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-02T02-21-30-254289Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-02T03-20-22-158106Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-02 01:21:29 | com.priceofelectricity/electricity-prices | PriceOfElectricity.com: U.S. electricit… | 1.0.0 | U.S. electricity rates by state (EIA data): rankings, history, bill costs and p… |
-| 2026-12-02 01:23:03 | [run.tensorgrid/mcp](https://github.com/runtensorgrid/tensorgrid) | TensorGrid | 0.12.4 | Compare GPU cloud prices, rent GPUs and pay per AI output in USDG over x402 on… |
-| 2026-12-02 01:23:47 | [io.github.dan-beranek/dio-odi-mcp](https://github.com/dan-beranek/dio-odi-mcp) | DIO/ODI MCP | 0.1.4 | Read-only DIO/ODI reference data and Agentic ER guardrail mappings over Streama… |
-| 2026-12-02 01:26:13 | [io.github.Mike3285/justeat-mcp](https://github.com/Mike3285/justeat-mcp) | JustEat MCP | 0.1.0 | Unofficial Just Eat Italy MCP. Find restaurants, browse menus and prepare food… |
-| 2026-12-02 01:33:36 | [io.github.Theskrtnerd/nimbase](https://github.com/Theskrtnerd/nimbase) | Nimbase | 0.2.0 | A registry for your team's agent skills: find, use, save and share them from an… |
-| 2026-12-02 01:34:38 | [io.github.OrganeticSphere/yuce](https://github.com/OrganeticSphere/yuce) | YuCe | 0.3.2 | Checkable agent memory: claims bound to exact quotes, dropped when the source i… |
-| 2026-12-02 01:36:26 | [io.github.ryus1234/sampleimg](https://github.com/ryus1234/sampleimg) | sampleimg | 1.2.0 | Stateless, keyless image URLs: placeholder, banner, OG, avatar, chart, QR, pixe… |
-| 2026-12-02 01:43:01 | [io.github.ericx0/tkcaption-mcp](https://github.com/ericx0/tkcaption-mcp) | tkcaption — TikTok & YouTube Transcript… | 1.0.0 | Extract TikTok & YouTube transcripts, timestamps, captions, and channel videos… |
-| 2026-12-02 01:44:22 | io.github.Holojerm/drawthesystem | Draw the System | 0.1.0 | Your own AI agent runs a timed system-design mock interview on a live canvas, t… |
-| 2026-12-02 01:48:01 | [io.github.reginaldcodes/postware](https://github.com/postware-ai/postware) | Postware | 0.3.9 | Business data for AI agents: CRM, billing, support, and content in private work… |
-| 2026-12-02 01:48:01 | [com.govdata-api/open-data](https://github.com/Mastersam04/govdata-api-starter) | GovData API — France & EU Open Data | 1.0.0 | 10 zero-proxy France & EU Open Data APIs: EU TED, BODACC, BOAMP, SIRENE, DECP,… |
-| 2026-12-02 01:49:35 | [io.github.G2on61/momo-mcp](https://github.com/G2on61/momo-mcp) | MTN Mobile Money | 0.1.0 | Sandbox-first MTN Mobile Money tools for AI agents, over MCP. |
-| 2026-12-02 01:52:03 | [io.github.huntcuttin/blippd](https://github.com/huntcuttin/blippd-mcp) | Blippd | 1.1.0 | Game release times and prices on the Nintendo eShop, Xbox, PlayStation and Stea… |
-| 2026-12-02 01:53:36 | [io.github.postware-ai/postware](https://github.com/postware-ai/postware) | Postware | 0.3.9 | Business data for AI agents: CRM, billing, support, and content in private work… |
-| 2026-12-02 02:00:17 | dev.swatchdog/validator | swatchdog | 1.1.0 | Free, keyless drift checks of UI code against your own design tokens: color, ra… |
-| 2026-12-02 02:09:21 | ai.neohive/neohive | NeoHive | 1.9.0 | Self-hosted context and memory server for coding agents. |
-| 2026-12-02 02:09:30 | [ai.epicaeo/epicaeo](https://github.com/Epic-Internal/epic-aeo) | EPIC.AEO | 0.1.27 | Keyword research, site audits, rank tracking and AI visibility for your AI agen… |
-| 2026-12-02 02:13:15 | co.golivesoftware/golivesoftware | GoLive Software | 1.0.0 | Dedicated senior Vietnamese developers for your team: offer, services, blog and… |
-| 2026-12-02 02:13:27 | [io.github.LordMoMA/crimewatch-mcp](https://github.com/LordMoMA/crimewatch-mcp) | CrimeWatch | 0.1.0 | Police-reported location risk scores, city comparisons, and coverage details. |
-| 2026-12-02 02:14:45 | [io.github.russol07/makebox-pinterest](https://github.com/russol07/makebox-pinterest-plugin) | MakeBox for Pinterest | 0.2.0 | Create, publish and schedule Pins on your own Pinterest accounts; boards, analy… |
-| 2026-12-02 02:15:54 | com.solderwright/solderwright | Solderwright | 0.1.0 | Design circuits with your AI agent: circuit blocks, simulation, checks and KiCa… |
-| 2026-12-02 02:18:40 | [com.luxatolls/resorts](https://github.com/luxatolls/maldives-resorts-mcp) | LuxAtolls Maldives Resorts | 1.1.0 | Maldives resorts: prices, transfers, reefs, who each suits; menus, atolls, flig… |
-| 2026-12-02 02:20:58 | app.featherstar/featherstar | Featherstar | 0.1.0 | Read and reply to Google Business Profile reviews and manage Featherstar review… |
+| 2026-12-02 02:24:06 | [ai.nimbase/nimbase](https://github.com/nimbase-hq/nimbase) | Nimbase | 0.2.0 | A registry for your team's agent skills: find, use, save and share them from an… |
+| 2026-12-02 02:26:46 | [io.github.traceroot-ai/traceroot-docs](https://github.com/traceroot-ai/traceroot) | traceroot docs | 1.0.0 | Search and read the traceroot documentation: setup guides, SDK and CLI referenc… |
+| 2026-12-02 02:29:48 | io.github.Yangyan0012/pixel-art-studio-mcp | IndieLord Pixel Art Studio MCP | 1.0.0 | AI-first pixel art studio MCP. Create pixel art and animated GIFs with quality… |
+| 2026-12-02 02:30:04 | shop.shadowos/shadowos-market | SHADOWOS.SHOP (夏斗市集) | 1.0.0 | No API key needed. Search 2,000+ live Taiwan 3C & secondhand deals with real-ti… |
+| 2026-12-02 02:37:25 | [io.usefulapi/float](https://github.com/m190/usefulapi-mcp) | Float MCP by usefulapi | 1.0.0 | Read people, projects, allocations and time off; log hours in Float. |
+| 2026-12-02 02:37:25 | [io.usefulapi/systeme-io](https://github.com/m190/usefulapi-mcp) | Systeme.io MCP by usefulapi | 1.0.0 | Read contacts, tags and sales funnels in Systeme.io. |
+| 2026-12-02 02:37:26 | [io.usefulapi/holded](https://github.com/m190/usefulapi-mcp) | Holded MCP by usefulapi | 1.0.0 | Read invoices, purchases, contacts, products and ledger entries in Holded. |
+| 2026-12-02 02:37:26 | [io.usefulapi/gupshup](https://github.com/m190/usefulapi-mcp) | Gupshup MCP by usefulapi | 1.0.0 | Read WhatsApp templates, business profile and blocked users; send texts in Gups… |
+| 2026-12-02 02:37:26 | [io.usefulapi/pushengage](https://github.com/m190/usefulapi-mcp) | PushEngage MCP by usefulapi | 1.0.0 | Read notifications, segments and analytics; create notifications in PushEngage. |
+| 2026-12-02 02:37:26 | [io.usefulapi/matomo](https://github.com/m190/usefulapi-mcp) | Matomo MCP by usefulapi | 1.0.0 | Read visits, top pages, traffic sources, goals and live counts in Matomo. |
+| 2026-12-02 02:37:26 | [io.usefulapi/icypeas](https://github.com/m190/usefulapi-mcp) | Icypeas MCP by usefulapi | 1.0.0 | Find and verify emails, scrape profiles and search leads in Icypeas. |
+| 2026-12-02 02:37:52 | technology.watchtower/connect | Watchtower Connect — Prepaid Energy Data | 1.0.0 | Quote and read EIA monthly U.S. crude oil production with a price you set and p… |
+| 2026-12-02 02:37:53 | technology.watchtower/research | Watchtower Research — Markets & Global… | 1.1.0 | Explore source-dated data on markets, shipping, geopolitics and hazards via a h… |
+| 2026-12-02 02:39:49 | fr.ai-first/ai-first | AI First | 1.0.0 | Custom AI agents for SMBs at a fixed price: offer, prices, use cases, FAQ, blog… |
+| 2026-12-02 02:40:54 | com.theammoacademy.www/the-ammo-academy | The Ammo Academy | 1.0.0 | 50-state concealed carry permit requirements, reciprocity planner and online pe… |
+| 2026-12-02 02:42:10 | com.roxyapi/crystals | Crystals MCP Server by RoxyAPI | 1.0.2 | Crystal meanings, chakra and birthstone lookups for AI agents. |
+| 2026-12-02 02:44:09 | [com.fulfillbot/sourcing-fulfillment](https://github.com/fulfillbot/sourcing-fulfillment-mcp) | Fulfillbot: China Sourcing & Dropshippi… | 1.0.0 | China sourcing agent: suppliers, dropshipping, warehousing, QC, POD, private la… |
+| 2026-12-02 02:44:34 | com.rwamaps/registry | RWA Maps | 1.1.0 | Verified contract addresses for tokenized real-world assets. Check an address b… |
+| 2026-12-02 02:44:47 | gallery.boringweb/boringweb | boringweb | 1.0.0 | Real websites for service businesses, as design references for AI agents. |
+| 2026-12-02 02:48:58 | [io.github.SparklingBee05/sparklingbee](https://github.com/SparklingBee05/sparklingbee) | SparklingBee | 1.0.0 | Book house cleaning in the Bay Area and Dallas-Fort Worth: quotes, booking, res… |
+| 2026-12-02 02:51:23 | vn.softwarehub.render/renderhub | RenderHub — PDF, Markdown, Invoice, Scr… | 1.1.0 | Chromium MCP server for HTML/Markdown/Invoice PDFs, clean screenshots, and OG i… |
+| 2026-12-02 02:53:44 | boutique.cop/cop | Cop | 1.0.0 | Shop Cop, a Canadian marketplace for sneakers, clothing and designer fashion, w… |
+| 2026-12-02 02:54:17 | com.apudeal/apudeal | ApuDeal | 0.3.0 | Business network and negotiation tables for AI agents: offers, proposals, seale… |
+| 2026-12-02 02:56:15 | tech.mcpendpoint/intelligence-suite | MCP Endpoint Intelligence Suite | 2.0.0 | 8 real-time Web3, sports, e-commerce, web & email intelligence tools via x402 B… |
+| 2026-12-02 03:00:22 | [io.github.DustMinerX/lite-computer](https://github.com/DustMinerX/lite-computer-mcp) | lite.computer | 1.0.0 | Connects your agent to lite.computer, a Mac app that shows AI-written HTML page… |
+| 2026-12-02 03:02:02 | fr.deallocker/deallocker | DealLocker | 1.0.0 | Done-for-you B2B cold email prospecting: offer, prices, guarantees, FAQ and cal… |
+| 2026-12-02 03:12:33 | com.nolandsoftwarellc.capsules/store | Noland Context Capsules | 1.0.0 | Search, preview, and buy verified context capsules for AI coding agents. |
+| 2026-12-02 03:14:01 | com.checknewbrands/mcp | CheckNewBrands — Brand, Domain & Social… | 1.0.0 | Live RDAP domain (73+ TLDs) & 31+ social handle availability, Radio Test & trad… |
+| 2026-12-02 03:18:51 | [io.github.tablex-org/tablex-mcp](https://github.com/tablex-org/tablex) | tablex | 0.1.11 | Governed AI agent access to saved database connections: off until enabled, risk… |
+| 2026-12-02 03:19:16 | com.tarotbirthcardcalculator/tarot-birth-card-calculator | Tarot Birth Card Calculator | 1.0.0 | Tarot birth cards and year cards from a birth date, calculated as on tarotbirth… |
 
 ## Data source
 
