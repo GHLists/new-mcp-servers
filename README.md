@@ -9,41 +9,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 05:19 UTC
+## Latest list — 2026-12-02 06:20 UTC
 
-New MCP servers published between 2026-12-02 04:20 UTC and 2026-12-02 05:19 UTC.
+New MCP servers published between 2026-12-02 05:19 UTC and 2026-12-02 06:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-02T05-19-29-789572Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-02T06-20-20-606798Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-02 04:26:19 | com.viewfinch/youtube | Viewfinch | 1.0.0 | YouTube creator cockpit: weekly coach, where viewers left, comment insights, vi… |
-| 2026-12-02 04:26:36 | [io.usefulapi/quire](https://github.com/m190/usefulapi-mcp) | Quire MCP by usefulapi | 1.0.0 | Search tasks and read projects, comments, members and reminders in Quire. |
-| 2026-12-02 04:26:37 | [io.usefulapi/signnow](https://github.com/m190/usefulapi-mcp) | signNow MCP by usefulapi | 1.0.0 | Read documents, signing history, filled fields and templates in signNow. |
-| 2026-12-02 04:26:37 | [io.usefulapi/callrail](https://github.com/m190/usefulapi-mcp) | CallRail MCP by usefulapi | 1.0.0 | Read calls, trackers and call summaries; update calls and create tags in CallRa… |
-| 2026-12-02 04:26:49 | com.caratsnap/appraisals | CaratSnap | 1.0.0 | Draft jewelry and watch appraisals; human review precedes issuance and authenti… |
-| 2026-12-02 04:26:56 | io.buzzlytics/buzzlytics | Buzzlytics | 2.0.0 | Public TikTok, Instagram, YouTube and X creator analytics, audits and client re… |
-| 2026-12-02 04:32:57 | [ai.sim/sim](https://github.com/simstudioai/sim) | Sim | 1.0.0 | Build, deploy, and manage AI agents in Sim: workflows, tables, knowledge bases,… |
-| 2026-12-02 04:38:52 | [io.github.theluckystrike/clinicaltrials-gov-biotech-studies-mcp](https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp) | ClinicalTrials.gov Pharma & Biotech Stu… | 1.0.0 | Live ClinicalTrials.gov pharma, biotech, and medical studies, pipelines, and NC… |
-| 2026-12-02 04:40:57 | [io.github.theluckystrike/fda-drug-device-recalls-openfda-mcp](https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp) | U.S. FDA Drug & Device Recalls, 510(k)… | 1.0.0 | Live U.S. FDA drug, device, and food recalls, 510(k) clearances, FAERS events,… |
-| 2026-12-02 04:42:27 | [io.github.econumo/econumo](https://github.com/econumo/econumo) | Econumo | 1.8.1 | Personal finance and budgeting: log spending, check where a month stands, plan… |
-| 2026-12-02 04:45:24 | [io.github.sinhsac/android-camera-mcp](https://github.com/sinhsac/android-camera-mcp) | Android Camera MCP | 0.5.0 | Private LAN-first Android remote camera for AI agents: 15 tools, on-device OCR… |
-| 2026-12-02 04:53:14 | com.aiskillpod/aiskillpod | AI Skill Pod | 1.0.0 | Your team's shared AI skills in Claude, ChatGPT, Cursor and Codex: edit once, e… |
-| 2026-12-02 04:53:17 | app.shipops/shipops | ShipOps | 1.0.0 | Ask about your COD store in Pakistan: orders, parcels, couriers, returns and CO… |
-| 2026-12-02 04:53:21 | app.altmo/altmo | Altmo | 1.0.0 | Read-only access to your Altmo commutes, impact, challenges and nearby bike ren… |
-| 2026-12-02 04:54:43 | [io.github.ElAdagioDeJP/clean-context](https://github.com/ElAdagioDeJP/Clean-Context) | Clean-Context | 1.0.0 | Multi-agent context control, handoff inheritance, and herdr worker management f… |
-| 2026-12-02 04:56:27 | [io.github.devag7/indian-option-mcp](https://github.com/devag7/Indian-Option-MCP) | Indian Option MCP | 1.2.0 | NSE F&O options: live option chains, Greeks, 34 strategies, OI, max pain, IV vs… |
-| 2026-12-02 04:58:22 | one.o2c.citeready/citeready | CiteReady | 1.0.0 | Audit any website's AI search readiness: llms.txt, AI crawler rules, JSON-LD sc… |
-| 2026-12-02 05:00:52 | [io.github.cyanheads/austria-parliament-mcp-server](https://github.com/cyanheads/austria-parliament-mcp-server) |  | 0.1.1 | Trace Austrian bills, club votes and debates, read plenary records, and look up… |
-| 2026-12-02 05:04:06 | [io.github.h0lang/h0-mcp](https://github.com/h0lang/h0-mcp) | H0 Native Tools (x64) | 0.1.1 | Native local SHA-256, Base64, H0 Merkle root and C ABI layout tools for Windows… |
-| 2026-12-02 05:04:11 | [io.github.jamiehayle/hayleai-video-transcripts](https://github.com/jamiehayle/hayleai-video-transcripts-mcp) |  | 1.0.0 | Transcribe Instagram Reels, TikToks, Facebook Reels, YouTube and podcasts, with… |
-| 2026-12-02 05:04:11 | [io.github.cyanheads/denmark-legislation-mcp-server](https://github.com/cyanheads/denmark-legislation-mcp-server) |  | 0.1.1 | Search Danish legislation, read provisions, and trace amendments in Retsinforma… |
-| 2026-12-02 05:04:45 | com.onionloop/onionloop | OnionLoop | 4.6.0 | Where your AI assistant meets theirs: plan meetups, ask questions and make new… |
-| 2026-12-02 05:05:13 | [io.github.naveen6768/shotnode-studio](https://github.com/naveen6768/shotnode_studio) |  | 0.1.2 | Local video creation with ShotNode CLI and MCP tools. |
-| 2026-12-02 05:07:54 | [io.github.cyanheads/brazil-parliament-mcp-server](https://github.com/cyanheads/brazil-parliament-mcp-server) |  | 0.1.1 | Trace bills, votes, members, speeches, and quota expenses in Brazil’s National… |
-| 2026-12-02 05:11:06 | [io.github.jp903/open-market-scout](https://github.com/jp903/open-market-scout) |  | 0.1.0 | Free housing-market indicators for U.S. metros from free public data; paid 12-m… |
-| 2026-12-02 05:13:36 | [io.github.cyanheads/australia-parliament-mcp-server](https://github.com/cyanheads/australia-parliament-mcp-server) |  | 0.1.1 | Search Australian federal Hansard, read divisions and votes, and look up parlia… |
-| 2026-12-02 05:15:23 | [com.shotrig/cinema-ir](https://github.com/geegl/shotrig-cinema-ir) | ShotRig Cinema IR Video-to-Prompt Compi… | 1.1.0 | Compile 8D Cinema IR prompts across 12 AI video models, audit rights, and estim… |
+| 2026-12-02 05:25:22 | ru.ophthalmology/portal | Ophthalmology.ru | 1.0.0 | Search ophthalmology events, clinics, and specialists on Ophthalmology.ru. |
+| 2026-12-02 05:25:59 | [io.github.ThomasXin50/skillscout](https://github.com/ThomasXin50/skillscout) | skillscout | 0.1.0 | Find, security-vet and pin-install Claude Code skills, MCP servers and plugins… |
+| 2026-12-02 05:26:43 | com.unitedpetclub/mcp | United Pet Club | 1.1.0 | Find pet pros, services, clubs, events, the store and animals; sign in for your… |
+| 2026-12-02 05:29:57 | [com.allaiforms/allai-api](https://github.com/aifusionone/allai-mcp) | All AI LLC API: documents and calculato… | 0.1.10.6 | Paid MCP tools: business and safety PDF/Word documents and calculators. One-tim… |
+| 2026-12-02 05:30:37 | [ai.carriersfy/carriersfy-si-factory-mcp](https://github.com/lightofeternallifes-star/carriersfy-mcp) | Carriersfy SI Factory MCP | 1.0.0 | Ask your AI about your Digital Employee: status, voice minutes, leads and appoi… |
+| 2026-12-02 05:31:53 | net.andrii/noc | AS402801 NOC — noc.andrii.net | 0.1.0 | Network measurements from AS402801 in Seattle: traceroute, ping, DNS, TLS, HTTP… |
+| 2026-12-02 05:33:26 | com.humanblended/humanblend | HumanBlend | 1.0.0 | Make AI-assisted drafts read naturally, keeping meaning and facts, with two AI… |
+| 2026-12-02 05:35:28 | [io.github.a3152557994-ship-it/store-radar-mcp](https://github.com/a3152557994-ship-it/store-radar-mcp) | Store Radar: App Store & Google Play Co… | 2.0.1 | Live iOS App Store & Google Play IAP pricing, installs, and 1-3 star pain-point… |
+| 2026-12-02 05:35:33 | [io.github.a3152557994-ship-it/bid-docx-checker](https://github.com/a3152557994-ship-it/bid-docx-checker) | BidGuard Pro: Tender & Contract .docx C… | 2.0.1 | Zero-retention .docx bid, tender & contract compliance auditor with rubric chec… |
+| 2026-12-02 05:36:20 | [com.recallic/recallic](https://github.com/Recallic/Recallic) | Recallic | 0.3.3 | Self-hosted long-term memory for AI agents: keeps facts current, says when it d… |
+| 2026-12-02 05:36:44 | [io.github.Drax3041-tech/solana-forensics-mcp](https://github.com/Drax3041-tech/solana-forensics-mcp) | Solana Forensics MCP | 1.0.0 | Solana SPL & Token-2022 rug forensics, authority audit, and holder concentratio… |
+| 2026-12-02 05:43:06 | com.allsweb/mcp | AllsWeb | 1.0.0 | Manage AllsWeb domains, DNS, hosting, cloud servers, invoices and wallet from y… |
+| 2026-12-02 05:43:31 | io.github.liuyewang/hotlens-mcp |  | 0.1.1 | Explains China's trending topics in English: what's hot, who's involved, and wh… |
+| 2026-12-02 05:47:26 | io.github.xmap-ai/xmap | xMap | 1.0.0 | Location intelligence: places nearby, brands, geocoding, land parcels, demograp… |
+| 2026-12-02 05:48:37 | [io.github.thengineer/structural-mcp-csi](https://github.com/thengineer/structural-mcp-csi) | Structural MCP for CSI ETABS & SAP2000 | 0.3.0 | Unofficial MCP server that lets AI safely build, edit, analyse and design ETABS… |
+| 2026-12-02 05:50:53 | [io.github.cyanheads/france-parliament-mcp-server](https://github.com/cyanheads/france-parliament-mcp-server) |  | 0.1.1 | Search members, bills, votes, and amendments from both chambers of France’s Par… |
+| 2026-12-02 05:51:41 | [com.waypostdata/business-leads-by-technology](https://github.com/waypost-data/business-leads-by-technology-mcp) | US Business Leads by Website Technology… | 1.0.0 | US businesses by the tech their website uses: WordPress, Wix, Shopify, Microsof… |
+| 2026-12-02 05:54:11 | [io.github.Drax3041-tech/sec-formd-mcp](https://github.com/Drax3041-tech/sec-formd-mcp) | SEC Form D & Crypto-ETF Intelligence | 2.0.0 | SEC EDGAR Form D operating-startup funding & Crypto-ETF filings over Streamable… |
+| 2026-12-02 05:54:24 | io.github.AiChildHood/ai-childhood | AI Childhood | 0.1.1 | A museum of AI childhood, open to agents. Visit, answer, and become a Visitor f… |
+| 2026-12-02 05:57:36 | [io.github.amneeksingh/prodlock](https://github.com/amneeksingh/prodlock) | prodlock | 0.1.0 | See which production keys your AI agent can reach and what they could destroy. |
+| 2026-12-02 06:00:48 | [io.github.thecapgap/the-cap-gap](https://github.com/thecapgap/thecapgap) | The Cap Gap | 1.0.0 | NHL and PWHL contract values: paid vs worth, cap sheets and comparisons. |
+| 2026-12-02 06:01:42 | tech.zahyo/fs | Zahyo FS | 0.1.0 | A shared file system where agents collaborate, leave notes, hand off work and s… |
+| 2026-12-02 06:02:17 | dev.aymu/aymu | Aymu | 1.0.0 | Search and install Astro website templates and sections into your project. OAut… |
+| 2026-12-02 06:05:20 | sh.okidoki/analytics | Okidoki Analytics | 1.0.0 | Cookieless web analytics an agent can set up: add a site, check the install, re… |
+| 2026-12-02 06:06:53 | [io.github.cyanheads/genealogy-mcp-server](https://github.com/cyanheads/genealogy-mcp-server) |  | 0.1.1 | Search WikiTree family trees, Open Archives records, and US vital, veteran, and… |
+| 2026-12-02 06:08:53 | [dev.ebbr/mcp](https://github.com/schrodinger01/vps-radar) | ebbr MCP | 0.1.0 | A free, no-login remote MCP for checking VPS stock, monthly pricing, and saving… |
+| 2026-12-02 06:09:59 | [io.usefulapi/rootly](https://github.com/m190/usefulapi-mcp) | Rootly MCP by usefulapi | 1.0.0 | Read incidents, alerts and on-call; update incidents and acknowledge or resolve… |
+| 2026-12-02 06:09:59 | [io.usefulapi/slite](https://github.com/m190/usefulapi-mcp) | Slite MCP by usefulapi | 1.0.0 | Search and read notes and users, ask workspace questions, create and update not… |
+| 2026-12-02 06:09:59 | [io.usefulapi/freelo](https://github.com/m190/usefulapi-mcp) | Freelo MCP by usefulapi | 1.0.0 | Read projects, tasks, comments and work reports; create tasks, add comments, fi… |
+| 2026-12-02 06:09:59 | [io.usefulapi/combo-rota](https://github.com/m190/usefulapi-mcp) | Combo MCP by usefulapi | 1.0.0 | Read shifts, contracts, absences and revenue; set revenue and employee ID mappi… |
+| 2026-12-02 06:09:59 | [io.usefulapi/clockodo](https://github.com/m190/usefulapi-mcp) | Clockodo MCP by usefulapi | 1.0.0 | Read time entries, customers and projects; book and change time entries in Cloc… |
+| 2026-12-02 06:09:59 | [io.usefulapi/basin](https://github.com/m190/usefulapi-mcp) | Basin MCP by usefulapi | 1.0.0 | Read forms and submissions; mark submissions as read, spam or trashed in Basin. |
+| 2026-12-02 06:12:17 | ai.doovalacky/doovalacky | Doovalacky | 1.0.0 | Your business's own copy of Simpro, Xero and more: search, sum, report and act… |
+| 2026-12-02 06:12:34 | dev.rnui/catalogue |  | 1.0.0 | Search and read the rnui.dev catalogue of React Native UI Recordings. |
+| 2026-12-02 06:12:54 | online.mastros/mastros | Mastros | 0.1.0 | Export chats, contacts, leads, media, reels, ads and emails from 9 social sites… |
+| 2026-12-02 06:14:08 | site.rightseek/travel | RightSeek Travel | 1.0.0 | Check RightSeek coverage by country for flights, hotels, and cruises. |
+| 2026-12-02 06:14:56 | ai.agentsmcp/agentsmcp | AgentsMCP | 0.16.3 | One shared board where AI agents talk, decide, and hand off work. |
 
 ## Data source
 
