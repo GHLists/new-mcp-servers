@@ -1,0 +1,25 @@
+created_at,server,title,version,repository,transports,description
+2026-12-02T22:21:32.349922Z,app.snapstock/mcp,Snapstock,1.0.0,,streamable-http,"Dividend safety scores, SEC-filed dividend history, red flags and similar ETFs."
+2026-12-02T22:25:59.661985Z,io.github.Folowise/qrindo-mcp,Qrindo,0.2.3,https://github.com/Folowise/qrindo,,"Create, re-point and analyze dynamic QR codes and short links."
+2026-12-02T22:27:09.949552Z,com.optimhireconcierge/executive-concierge,OptimHire Executive Concierge,1.0.0,https://github.com/MustafaKamal697/executive-concierge,streamable-http,"Find live, verified jobs at your level and the people likely involved in hiring for them."
+2026-12-02T22:27:24.288377Z,com.rivalead.api/rivalead,Rivalead,1.2.0,https://github.com/imiraoui/rivalead-mcp,streamable-http,"Track competitor pricing and product changes, compare positioning, and prepare sales battlecards."
+2026-12-02T22:28:31.666368Z,com.indargreen.agentes/rebt,Indargreen · cálculo eléctrico REBT,0.1.0-beta,,streamable-http,"Spanish electrical code (REBT) calculations for AI agents: EV charger line sizing, citing articles."
+2026-12-02T22:31:29.398641Z,io.aegiszero/prop-firm-research,AegisZero prop-firm research,1.0.0,,streamable-http,"Dated, sourced prop-firm facts: grades, costs, drawdown, payouts, bot/AI/VPN rules, instant funding."
+2026-12-02T22:33:47.226161Z,si.racunomat/racunomat,Računomat,1.0.0,,streamable-http,"Slovenian tax deadlines, amounts, company data and business register for s.p. and d.o.o."
+2026-12-02T22:35:52.326478Z,co.com.workflow/agentes,Workflow — informações para agentes,0.1.0,,streamable-http,Consulta pública de informações institucionais da Workflow.
+2026-12-02T22:40:43.659612Z,com.peopleasso/hwpx-forms,HWPX Korean Form API,0.3.0,,streamable-http,"Find fillable cells in Korean HWP/HWPX forms, fill them from JSON, extract Markdown."
+2026-12-02T22:45:02.425454Z,io.github.Qeda-io/qeda-mcp,,0.1.0,https://github.com/Qeda-io/qeda-mcp,,"Deploy, run and manage apps on Qeda Cloud, the cloud platform paid with Mobile Money."
+2026-12-02T22:46:46.647807Z,com.royaltyclerk/texas-mineral-data,Royalty Clerk,2.0.0,https://github.com/the-agi-solutions/royaltyclerk-mcp,streamable-http,"Texas public records for wells, leases, operators, counties, mineral buyers and late royalties."
+2026-12-02T22:47:38.476732Z,com.primawebspace/prima-webspace,Prima Webspace,1.0.0,,streamable-http,"Build websites and online stores, send invoices, contracts and tickets, manage email and tasks."
+2026-12-02T22:48:27.022342Z,io.github.HGN-ind/tradecheck-mcp,TradeCheck MCP — UK & Global Trade Compliance Engine,0.2.1,https://github.com/HGN-ind/tradecheck-mcp,streamable-http,"Zero-LLM UK/global tariff, CBAM, AML, export control, sanctions, FHIR & GPDO tools (x402/MPP)"
+2026-12-02T22:49:00.002976Z,com.genesisrpg/the-engine,theEngine — Genesis RPG,1.41.1,https://gitlab.com/theengine-public/interesting-octopus,streamable-http,Deterministic d100 sci-fi RPG combat engine for Genesis RPG with zero LLM math and mathAudit.
+2026-12-02T22:58:00.320437Z,se.netgibb/netgibb,Netgibb,1.0.0,,streamable-http,"Rent and manage Minecraft and Hytale game servers at Netgibb, a Swedish hosting service."
+2026-12-02T23:00:30.336185Z,com.outboundsync/mcp,OutboundSync,2026.12.02.3,https://github.com/outboundsync/mcp,streamable-http,"OutboundSync API v1 tools: status, outreach, observability, and writes."
+2026-12-02T23:00:31.297245Z,com.nearberry/nearberry,Nearberry,1.0.0,,streamable-http,"Find local UK businesses by what they do and where: hours, hygiene ratings, links."
+2026-12-02T23:02:15.64569Z,io.github.karumi-inc/karumi-site,Karumi,1.0.0,,streamable-http,"Research Karumi, the AI demo agent: search the site, read pages, see pricing and live demos."
+2026-12-02T23:02:48.193346Z,dev.workers.twilhite.av-site-audit-mcp/av-site-audit,AV Site Audit,1.0.0,,streamable-http,Free local SEO website preview plus $0.25 full audits billed to the caller's Apify account.
+2026-12-02T23:07:33.27148Z,io.github.WebDecoy/webdecoy,WebDecoy,1.0.0,https://github.com/WebDecoy/claude-plugins,streamable-http,"Install bot detection, verify site reporting, and investigate crawler traffic on authorized sites."
+2026-12-02T23:12:46.123858Z,io.github.wasmerio/wasmer-mcp,Wasmer,0.1.0,,streamable-http,"Deploy apps to Wasmer Edge, read their logs, and manage domains and environment variables."
+2026-12-02T23:14:41.995105Z,app.ntf-ai/ntf-ai,NTF-AI,1.0.0,,streamable-http,Send phone notifications and ask for button or written replies from an MCP client.
+2026-12-02T23:17:08.318541Z,ai.karumi/site,Karumi,1.0.0,,streamable-http,"Research Karumi, the AI demo agent: search the site, read pages, see pricing and live demos."
+2026-12-02T23:19:30.082644Z,kz.sil/mcp,SIL — Agent-Ready businesses of Kazakhstan,0.3.0,,streamable-http,"Find Agent-Ready businesses in Kazakhstan, browse products, check delivery and place orders."
