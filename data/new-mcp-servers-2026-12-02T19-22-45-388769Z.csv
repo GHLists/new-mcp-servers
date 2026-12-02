@@ -1,0 +1,38 @@
+created_at,server,title,version,repository,transports,description
+2026-12-02T18:24:13.224838Z,com.bluecat/liveassurancemcp,,26.3.1,,,BlueCat LiveAssurance MCP Server
+2026-12-02T18:25:03.179803Z,com.evenroo/evenroo,Evenroo,0.1.0,,streamable-http,"Split group expenses: add, read balances, settle up. Revocable agent keys for chosen groups."
+2026-12-02T18:28:08.250404Z,com.trendmule/trendmule,Trendmule,1.1.0,https://github.com/trendmule/trendmule-mcp,streamable-http,"Rising Google and YouTube searches by country and topic, daily. Sign in with Trendmule."
+2026-12-02T18:32:00.125811Z,dev.putcode/putcode,Putcode,1.0.0,https://github.com/putcodedotdev/agent-plugin,streamable-http,"Your code snippet library. Save, find, fork and reuse HTML, CSS and JS snippets from any agent."
+2026-12-02T18:33:04.258249Z,com.dropinblog/dropinblog,DropInBlog,1.0.0,,streamable-http,"Write, edit, schedule and publish blog posts, and manage authors, categories and SEO in DropInBlog."
+2026-12-02T18:33:40.954627Z,org.muskmind/muskmind,Musk’s Mind,2.0.0,,streamable-http,"Unofficial, sourced record of Elon Musk’s ideas: first mentions, promises, outcomes. Read-only."
+2026-12-02T18:34:41.271963Z,com.proscriptionhealth/start-your-practice,Start Your Practice,1.2.0,,streamable-http,Cited state and federal rules for opening a clinical practice in the United States.
+2026-12-02T18:36:10.197476Z,mx.tonami/tonami,Tonami,1.0.0,,streamable-http,"Asistencia de tu negocio en México: quién trabaja hoy, permisos, correcciones y periodos."
+2026-12-02T18:37:27.126153Z,io.github.ImanKari/g9browseragent,G9BrowserAgent,3.12.1,https://github.com/ImanKari/G9BrowserAgent,,"Local browser testing and debugging for AI agents in real Chrome and Edge: console, network, flows."
+2026-12-02T18:39:36.265263Z,pro.top-experts/dcplus,DC+,1.0.0,,streamable-http,"Lets Claude, ChatGPT and other AI chats work on your own computers: terminal, files and browser."
+2026-12-02T18:39:52.774648Z,io.github.cellprose/cellprose,Cellprose,0.3.2,https://github.com/cellprose/cellprose,,"Read, search and trace Excel workbooks as plain text that keeps formulas and cell addresses."
+2026-12-02T18:40:31.315792Z,io.github.Gomathi1806/pico-casper-mcp,,1.0.1,https://github.com/Gomathi1806/PICO_Payment_CASPER,,"Let an AI agent buy content and API calls on Casper, paying per call in CSPR over x402."
+2026-12-02T18:45:42.755914Z,com.panenkafantasy/panenka,Panenka: Fantasy Premier League (soccer),1.0.0,,streamable-http,"Fantasy Premier League (soccer) stats, projections, rankings, trade analysis and lineup help."
+2026-12-02T18:48:45.150784Z,com.routavio/travel,Routavio,0.2.0,,streamable-http,"How to get between two cities by train, bus, ferry or flight, plus flight fares by date."
+2026-12-02T18:49:41.638204Z,com.propensa/crm,Propensa,1.0.0,,streamable-http,"Commercial real estate CRM for brokers: properties, clients, leases, deals, and commissions."
+2026-12-02T18:50:15.48444Z,com.zaisma/zaisma,Zaisma,0.1.0,,streamable-http,"Make, check, upload and publish browser games on Zaisma, each played from one link in any browser."
+2026-12-02T18:52:53.437858Z,com.brevily/links,Brevily,1.0.0,,streamable-http,"Own-domain short links, deep links, QR codes and live API docs from your AI agent."
+2026-12-02T18:53:36.105336Z,com.proofperps/mcp,ProofPerps,1.0.0,https://github.com/morik79/proofperps-mcp,streamable-http,"Read and trade your ProofPerps simulated trading accounts: risk, positions, orders and quotes."
+2026-12-02T18:55:47.630367Z,com.tcgplaytest/card-ordering,TCGPlaytest Custom Card Printing,1.0.1,,streamable-http,"Quote custom trading card printing, validate artwork previews, and generate guest checkout links."
+2026-12-02T19:00:35.122639Z,io.github.kpndevrootentri/entrify,Entrify,1.5.0,https://github.com/kpndevrootentri/entrify-cli,,"Publish HTML pages as live websites on Entrify and list your sites, from Claude or any MCP client."
+2026-12-02T19:01:34.842067Z,io.github.johanschnor/secondhand-search,,1.0.0,https://github.com/johanschnor/secondhand-search,,"One search across twelve secondhand sites like Vinted, DBA and Sellpy. Runs on your own computer."
+2026-12-02T19:03:13.779255Z,io.github.AndrewAvery7/averyresume,Andrew Avery - resume,1.2.0,,streamable-http,"Ask Andrew Avery's resume: profile, grounded Q&A, an honest role-fit analysis and contact details."
+2026-12-02T19:04:43.409487Z,com.needastamp/need-a-stamp,Need a Stamp,1.0.0,,streamable-http,"Move inherited or gifted US shares without a bank visit: medallion stamp, forms and filing."
+2026-12-02T19:08:07.797695Z,io.github.jeancheri/metravane-ai,Metravane AI,1.6.0,https://github.com/flanboai/flanboai-com,streamable-http,"Multilingual AI ads, film, series, video editor, monetization checks & 10-network social MCP."
+2026-12-02T19:08:21.758495Z,io.github.shelchanel/fitbeforebuy,FitBeforeBuy,1.0.0,https://github.com/shelchanel/fitbeforebuy-mcp,streamable-http,Screen packaged furniture for doorway and elevator clearance before purchase or delivery.
+2026-12-02T19:14:00.70741Z,com.getyoutubetranscript/youtube-transcript-and-youtube-search,YouTube Transcript + YouTube Search MCP,1.0.1,https://github.com/tubeagentkit/youtube-mcp,streamable-http,"YouTube transcripts, search, channel browsing, and playlists for AI agents via MCP."
+2026-12-02T19:14:38.369114Z,io.github.dubdubdubco/dunked,Dunked,1.1.0,https://github.com/dubdubdubco/dunked-site-mcp,streamable-http,"No-code portfolio website builder for designers, photographers, illustrators, and creatives."
+2026-12-02T19:14:38.544942Z,io.github.Ranqint/good-side-portraits,Good Side Portraits,1.0.0,,streamable-http,"Pet portraits made with AI from one photo: prices, styles, how it works, Christmas order dates."
+2026-12-02T19:14:39.5763Z,io.github.Ranqint/messy-hero,Messy Hero,1.0.0,,streamable-http,"Kids' shirts with a 3D portrait and their favorite food printed on: what, which size, FAQ."
+2026-12-02T19:14:40.616891Z,io.github.Ranqint/together-portrait,Together Portrait,1.0.0,,streamable-http,"One family portrait from separate photos: the kinds of portraits, how it works and prices."
+2026-12-02T19:14:41.687405Z,io.github.Ranqint/shniya,Shniya,1.0.0,,streamable-http,"For people in Israel: see social media time as goals, in Hebrew. Screen time app facts."
+2026-12-02T19:14:45.449623Z,day.traction/tractionday,traction.day,1.0.0,,streamable-http,"Publish your product on traction.day’s daily leaderboard and manage its listing, badge and credits."
+2026-12-02T19:16:06.136868Z,com.usagefit/usagefit,Usagefit,1.0.0,,streamable-http,"Track paid SaaS and AI subscriptions, forgotten plan upgrades and real usage. Read-only."
+2026-12-02T19:16:18.919869Z,com.direqo/direqo,direqo,1.0.0,,streamable-http,"Make short links, build bio pages and see click numbers by country and device."
+2026-12-02T19:16:29.229992Z,io.github.wltwror/redlinify,Redlinify,0.4.2,https://github.com/wltwror/Redlinify,,Git-native visual architecture & ER diagram workbench for developers and AI coding agents.
+2026-12-02T19:17:35.499991Z,io.github.qualixar/antigravity-studio,Antigravity Studio,0.2.1,https://github.com/qualixar/antigravity-studio,,"Verified AI film, movie and Shorts studio: Flow/Genie/Stitch intake, FFmpeg mastering, 7 gates"
+2026-12-02T19:18:33.480495Z,host.beacon.worker.measured-receipts/receipt-audit,Measured Receipts,1.0.0,,streamable-http,Prepare and validate Base USDC receipt claims for a single x402 audit request.
