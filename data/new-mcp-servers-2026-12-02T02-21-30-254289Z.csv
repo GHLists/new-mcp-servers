@@ -1,0 +1,24 @@
+created_at,server,title,version,repository,transports,description
+2026-12-02T01:21:29.342449Z,com.priceofelectricity/electricity-prices,PriceOfElectricity.com: U.S. electricity prices,1.0.0,,streamable-http,"U.S. electricity rates by state (EIA data): rankings, history, bill costs and peak hours."
+2026-12-02T01:23:03.997606Z,run.tensorgrid/mcp,TensorGrid,0.12.4,https://github.com/runtensorgrid/tensorgrid,streamable-http,"Compare GPU cloud prices, rent GPUs and pay per AI output in USDG over x402 on Robinhood Chain."
+2026-12-02T01:23:47.871427Z,io.github.dan-beranek/dio-odi-mcp,DIO/ODI MCP,0.1.4,https://github.com/dan-beranek/dio-odi-mcp,streamable-http,Read-only DIO/ODI reference data and Agentic ER guardrail mappings over Streamable HTTP.
+2026-12-02T01:26:13.016019Z,io.github.Mike3285/justeat-mcp,JustEat MCP,0.1.0,https://github.com/Mike3285/justeat-mcp,,"Unofficial Just Eat Italy MCP. Find restaurants, browse menus and prepare food orders."
+2026-12-02T01:33:36.75026Z,io.github.Theskrtnerd/nimbase,Nimbase,0.2.0,https://github.com/Theskrtnerd/nimbase,streamable-http,"A registry for your team's agent skills: find, use, save and share them from any agent."
+2026-12-02T01:34:38.005955Z,io.github.OrganeticSphere/yuce,YuCe,0.3.2,https://github.com/OrganeticSphere/yuce,,"Checkable agent memory: claims bound to exact quotes, dropped when the source is withdrawn"
+2026-12-02T01:36:26.430677Z,io.github.ryus1234/sampleimg,sampleimg,1.2.0,https://github.com/ryus1234/sampleimg,streamable-http,"Stateless, keyless image URLs: placeholder, banner, OG, avatar, chart, QR, pixel art."
+2026-12-02T01:43:01.479385Z,io.github.ericx0/tkcaption-mcp,tkcaption — TikTok & YouTube Transcript MCP,1.0.0,https://github.com/ericx0/tkcaption-mcp,streamable-http,"Extract TikTok & YouTube transcripts, timestamps, captions, and channel videos via HTTP or stdio."
+2026-12-02T01:44:22.956413Z,io.github.Holojerm/drawthesystem,Draw the System,0.1.0,,streamable-http,"Your own AI agent runs a timed system-design mock interview on a live canvas, then grades it."
+2026-12-02T01:48:01.423203Z,io.github.reginaldcodes/postware,Postware,0.3.9,https://github.com/postware-ai/postware,streamable-http,"Business data for AI agents: CRM, billing, support, and content in private workspaces."
+2026-12-02T01:48:01.678818Z,com.govdata-api/open-data,GovData API — France & EU Open Data,1.0.0,https://github.com/Mastersam04/govdata-api-starter,streamable-http,"10 zero-proxy France & EU Open Data APIs: EU TED, BODACC, BOAMP, SIRENE, DECP, INPI, ADEME, DVF."
+2026-12-02T01:49:35.612528Z,io.github.G2on61/momo-mcp,MTN Mobile Money,0.1.0,https://github.com/G2on61/momo-mcp,,"Sandbox-first MTN Mobile Money tools for AI agents, over MCP."
+2026-12-02T01:52:03.39679Z,io.github.huntcuttin/blippd,Blippd,1.1.0,https://github.com/huntcuttin/blippd-mcp,streamable-http,"Game release times and prices on the Nintendo eShop, Xbox, PlayStation and Steam."
+2026-12-02T01:53:36.080878Z,io.github.postware-ai/postware,Postware,0.3.9,https://github.com/postware-ai/postware,streamable-http,"Business data for AI agents: CRM, billing, support, and content in private workspaces."
+2026-12-02T02:00:17.999222Z,dev.swatchdog/validator,swatchdog,1.1.0,,streamable-http,"Free, keyless drift checks of UI code against your own design tokens: color, radius, spacing, type."
+2026-12-02T02:09:21.392845Z,ai.neohive/neohive,NeoHive,1.9.0,,,Self-hosted context and memory server for coding agents.
+2026-12-02T02:09:30.470166Z,ai.epicaeo/epicaeo,EPIC.AEO,0.1.27,https://github.com/Epic-Internal/epic-aeo,streamable-http,"Keyword research, site audits, rank tracking and AI visibility for your AI agent."
+2026-12-02T02:13:15.194993Z,co.golivesoftware/golivesoftware,GoLive Software,1.0.0,,streamable-http,"Dedicated senior Vietnamese developers for your team: offer, services, blog and CV requests"
+2026-12-02T02:13:27.278373Z,io.github.LordMoMA/crimewatch-mcp,CrimeWatch,0.1.0,https://github.com/LordMoMA/crimewatch-mcp,,"Police-reported location risk scores, city comparisons, and coverage details."
+2026-12-02T02:14:45.439491Z,io.github.russol07/makebox-pinterest,MakeBox for Pinterest,0.2.0,https://github.com/russol07/makebox-pinterest-plugin,streamable-http,"Create, publish and schedule Pins on your own Pinterest accounts; boards, analytics."
+2026-12-02T02:15:54.866019Z,com.solderwright/solderwright,Solderwright,0.1.0,,streamable-http,"Design circuits with your AI agent: circuit blocks, simulation, checks and KiCad files."
+2026-12-02T02:18:40.539475Z,com.luxatolls/resorts,LuxAtolls Maldives Resorts,1.1.0,https://github.com/luxatolls/maldives-resorts-mcp,streamable-http,"Maldives resorts: prices, transfers, reefs, who each suits; menus, atolls, flights, new openings."
+2026-12-02T02:20:58.316865Z,app.featherstar/featherstar,Featherstar,0.1.0,,streamable-http,Read and reply to Google Business Profile reviews and manage Featherstar review widgets.
