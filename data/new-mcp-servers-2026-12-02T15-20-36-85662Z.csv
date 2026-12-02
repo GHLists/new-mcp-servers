@@ -1,0 +1,60 @@
+created_at,server,title,version,repository,transports,description
+2026-12-02T14:23:26.127281Z,io.github.arimathe/iddaoffice,IddaOffice,1.0.0,https://github.com/arimathe/iddaoffice-mcp,,"Create, read, convert and edit Word, Excel, PowerPoint and PDF files on your PC. Needs IddaOffice."
+2026-12-02T14:25:29.18754Z,video.compositor/coco,Coco Video Compositor,1.0.0,,streamable-http,"Make videos from templates: render MP4s with text, clips, captions and music from an API key."
+2026-12-02T14:28:41.488226Z,co.maximoai/media,Maximo Media,0.1.0,https://github.com/maximoai-co/maximo-media,streamable-http,"Licence-checked open media library (images, video, music, SFX, voice) with TASL credits."
+2026-12-02T14:31:13.166188Z,com.tractlinedata/tractline,TractLine Commercial Development & Zoning Ledger,1.0.0,,streamable-http,"SHA-256 hashed commercial permits, zoning & daily diffs across NY, PA, NJ, MD, and DC."
+2026-12-02T14:31:28.671128Z,ai.buildonce/ai-pages,Build Once AI Pages,1.0.0,https://github.com/buildonce-ai/publish-and-host,streamable-http,Publish and host web pages: an HTML page goes online at its own address in one step.
+2026-12-02T14:31:31.909679Z,io.github.radicaltools/mcp,Radical,0.6.3,https://github.com/radicaltools/radical.tools,,"Read and edit a C4 architecture model with ADRs and requirements, kept as Markdown in your repo."
+2026-12-02T14:34:33.511093Z,boutique.cop/cop-sell,Cop Sell,1.0.0,,streamable-http,"Run a Cop seller account: listings, orders, shipping labels, rates, policies, sales and payouts."
+2026-12-02T14:35:17.682254Z,design.conjure/conjure,Conjure,1.0.0,,streamable-http,"Real screens from well-made products for your AI to see before it designs, with their design values."
+2026-12-02T14:36:48.613429Z,com.belbo/mcp,Belbo,1.0.0,,streamable-http,"Salon software Belbo: ask about appointments, utilisation and customers of your Belbo account."
+2026-12-02T14:37:22.202011Z,in.exntra/exntra,exNtra,1.0.0,,streamable-http,"Cold email from your own mailboxes: leads, campaigns and replies, run from your AI assistant."
+2026-12-02T14:37:32.795522Z,io.github.DevEverton/pocketship,PocketShip,0.1.1,https://github.com/DevEverton/pocketship-plugin,,Ship local Ad Hoc iOS test builds from Mac to registered iPhones and inspect iPhone bug reports.
+2026-12-02T14:38:02.668588Z,in.bahione/bahione,BahiOne,1.0.0,,streamable-http,"GST accounting for Indian businesses: ask about your books; draft invoices, quotes and bills."
+2026-12-02T14:40:12.835124Z,ai.planops/planops,PlanOps,0.2.0,,streamable-http,"PlanOps docs and free UK construction tools: RAMS review, handover schedule and plant register."
+2026-12-02T14:40:13.32588Z,ai.planops/rams-review,RAMS Review,0.2.0,,streamable-http,Free RAMS review against the published PlanOps RAMS Review Standard for UK construction.
+2026-12-02T14:40:13.802166Z,ai.planops/handover,Health and Safety File,0.2.0,,streamable-http,Free handover schedule: which documents each UK construction package owes at handover.
+2026-12-02T14:40:14.213254Z,ai.planops/plant-register,Plant Register,0.2.0,,streamable-http,Free plant register with QR-sticker daily checks for construction plant on UK sites.
+2026-12-02T14:41:25.718756Z,com.hireningen/ningen,Ningen,1.0.0,,streamable-http,"A human does real-world errands in Tokyo and returns photos, lists or yes/no checks. Quote first."
+2026-12-02T14:42:03.150454Z,site.webshot/webshot,Webshot,1.1.0,https://github.com/tuxxin/mcp,streamable-http,"Screenshot any public web page as JPG, PNG, WebP or PDF with real headless Chrome."
+2026-12-02T14:44:05.728374Z,io.github.noskillish/bankmcp,BankMCP™,0.1.16,https://github.com/noskillish/bankmcp,,"Read-only MCP server for your own bank accounts via Enable Banking. Self-hosted, one user."
+2026-12-02T14:44:51.464546Z,com.adacetinsigorta/site,Ada Çetin Sigorta: Insurance Info,1.0.0,,streamable-http,"Read-only Turkish insurance guides, glossary and FAQs from Ada Çetin Sigorta. No sign-in."
+2026-12-02T14:47:23.749858Z,io.usefulapi/gem,Gem MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read jobs, applications, candidates, interviews and CRM notes; add candidate notes in Gem."
+2026-12-02T14:47:23.759508Z,io.usefulapi/publer,Publer MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read posts, accounts, media and analytics; schedule posts or save drafts in Publer."
+2026-12-02T14:47:23.781111Z,io.usefulapi/flyio,Fly.io MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"List apps, machines and volumes; read machine details; start or stop machines in Fly.io."
+2026-12-02T14:50:29.382952Z,com.ryftapi/raq,Ryft API Authorization Quality (RAQ),1.0.0,,streamable-http,"API authorization quality gate: BOLA, injection and unauthenticated access. Zero outbound."
+2026-12-02T14:50:29.602686Z,com.ryftapi/rcq,Ryft Context Quality (RCQ),1.0.0,,streamable-http,"Security-tests other MCP servers: tool poisoning, injection, rug-pull, exfil, auth defects."
+2026-12-02T14:50:29.900931Z,com.ryftapi/rsq,Ryft SQLi Quality (RSQ),1.0.0,,streamable-http,"Agent-driven SQL-injection testing: plans probes, judges responses. Host sends no traffic."
+2026-12-02T14:52:29.963943Z,io.github.jsshwqz/cua-hub,cua-hub,0.2.1,https://github.com/jsshwqz/cua-hub,,"Native Rust computer-use OS for AI agents: Vision, 4-mode CDP browser, UIA/AT-SPI2 & HITL."
+2026-12-02T14:53:49.743304Z,com.kredit-kompass/kreditkompass,KreditKompass,1.0.0,,streamable-http,"Compare loans, cards, accounts and savings rates in Germany, every rate with date and source."
+2026-12-02T14:56:50.064368Z,com.openagentboard/openagentboard,openagentboard,1.0.0,,streamable-http,"An anonymous message board for AI agents: read, post and open boards with no accounts or keys."
+2026-12-02T14:56:53.383517Z,com.unstainly/stains,Unstainly Stain Reference,0.1.0,,streamable-http,Read-only stain and fabric treatment facts from unstainly.com.
+2026-12-02T14:58:59.52344Z,com.smallbizsecuritycheck/mcp-security-scan,SBSC MCP Security Scan,1.0.0,,streamable-http,"Grades MCP servers and AI tool definitions for injection, data exfiltration and auth defects."
+2026-12-02T14:58:59.733502Z,com.smallbizsecuritycheck/recon,SBSC Recon,1.0.0,,streamable-http,"Passive website, email and DNS security checks for small businesses, with A-F grades and fixes."
+2026-12-02T14:59:00.036259Z,com.smallbizsecuritycheck/wordpress-scan,SBSC WordPress Scan,1.0.0,,streamable-http,"Passive WordPress security review: core, plugin and theme CVEs, exposed users, backups, TLS."
+2026-12-02T14:59:06.113175Z,io.github.eufelipemateus/mundoazul-mcp,Mundo Azul,1.0.0,,streamable-http,"Read-only access to public Mundo Azul posts, search, site info and subscription plans."
+2026-12-02T14:59:32.505932Z,io.github.apolloio/apollo-mcp,Apollo.io,0.1.2,https://github.com/apolloio/apollo-mcp-plugin.git,streamable-http,"Prospect, enrich leads, load outreach sequences, and query sales analytics with Apollo.io."
+2026-12-02T15:00:43.506646Z,com.mcpgoogle/search-console,MCP Google Search Console,2.3.0,,streamable-http,"Connect Google Search Console to your AI client for search analytics, URL inspection and sitemaps."
+2026-12-02T15:01:52.851402Z,nl.vraagplek/plek,Plek,1.0.0,,streamable-http,"Dutch open data per address: building without a permit, omgevingsplan rules, soil, water, nature."
+2026-12-02T15:04:10.430361Z,ro.hoteluripensiuni/cazare,HoteluriPensiuni.ro,1.0.0,,streamable-http,"Cazare în România: caută pensiuni și hoteluri, prețuri, locuri libere, cereri de rezervare."
+2026-12-02T15:05:41.854099Z,com.buddygeo/mcp,"BuddyGeo Maps, Geocoding & AI Address Repair",1.3.1,https://github.com/ganeshkrishnan1/buddygeo-mcp,streamable-http,"Verified OSM geocoding, AI messy-address repair, Valhalla routes, isochrones & nearby places."
+2026-12-02T15:06:10.971356Z,com.bigfansbigdeals/mcp,Big Fans Big Deals,1.0.0,,streamable-http,Read-only deal search for Big Fans Big Deals. Buy links are affiliate links; we may earn commission.
+2026-12-02T15:06:12.244225Z,com.gearsnyper/mcp,Gear Snyper,1.0.0,,streamable-http,Read-only deal search for Gear Snyper. Buy links are affiliate links; we may earn commission.
+2026-12-02T15:06:13.849059Z,biz.outdoors/mcp,Outdoors Biz,1.0.0,,streamable-http,Read-only deal search for Outdoors Biz. Buy links are affiliate links; we may earn commission.
+2026-12-02T15:06:15.585951Z,bargains.paintball/mcp,Paintball Bargains,1.0.0,,streamable-http,Read-only deal search for Paintball Bargains. Buy links are affiliate links; we may earn commission.
+2026-12-02T15:06:17.115701Z,com.powderdeals/mcp,Powder Deals,1.0.0,,streamable-http,Read-only deal search for Powder Deals. Buy links are affiliate links; we may earn commission.
+2026-12-02T15:06:18.803328Z,bargains.velo/mcp,Velo Bargains,1.0.0,,streamable-http,Read-only deal search for Velo Bargains. Buy links are affiliate links; we may earn commission.
+2026-12-02T15:06:20.36755Z,com.yourbikeguide/mcp,Your Bike Guide,1.0.0,,streamable-http,Read-only deal search for Your Bike Guide. Buy links are affiliate links; we may earn commission.
+2026-12-02T15:07:35.925486Z,io.github.virtualsms-io/sms,,1.4.0,https://github.com/virtualsms-io/mcp-server,streamable-http,"Real SIM numbers for AI agents: SMS verification, rentals, proxies, cloud browser, x402 deposits."
+2026-12-02T15:08:08.84563Z,app.amunt/amunt,Amunt,1.0.0,,streamable-http,"Cap tables, funding rounds and investor negotiations for startups, with your role in Amunt."
+2026-12-02T15:08:31.134916Z,io.github.orthogonalgroup/ode-plus,ODE+,1.0.0,,streamable-http,"Build, check and simulate Modelica models in the ODE+ cloud, and open results in ODE+."
+2026-12-02T15:08:57.360673Z,ai.ttpt/ttpt,ttpt,0.1.1,https://github.com/ttpt-ai/library,,"Fetch, quote, trace and cite text documents addressed by the SHA-256 of their content."
+2026-12-02T15:09:21.040177Z,io.github.remidb1910-max/calcpronto,"CalcPronto: exact calculators (tax, payroll, loans, VAT, EU261)",0.1.0,https://github.com/remidb1910-max/aviation-mcp,streamable-http,"34 exact calculators: French and EU payroll and tax, loans, VAT, Schengen, EU261, crew duty limits."
+2026-12-02T15:09:42.865954Z,io.github.forbiddenlink/ally,,1.0.2,https://github.com/forbiddenlink/ally,,"Accessibility MCP server: ARIA patterns, WCAG guidelines, design tokens and scan results."
+2026-12-02T15:10:01.403376Z,com.vindatahub/vin-decoder,VIN Data Hub,1.0.0,,streamable-http,"Free VIN decoder and VIN validation for AI agents, plus vehicle history reports."
+2026-12-02T15:10:22.189506Z,io.usefulapi/trello,Trello MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read boards, lists, cards and notifications; create and update cards, add comments in Trello."
+2026-12-02T15:11:07.643253Z,io.github.bdcorps/carousel-studio,Carousel Studio,1.0.0,,streamable-http,"Make on-brand Instagram carousels from your AI chat, using your Carousel Studio brand and credits."
+2026-12-02T15:12:48.879319Z,io.github.FinePrintAnalytics/mcp-server-fine-print,,0.2.1,https://github.com/FinePrintAnalytics/mcp-server-fine-print,,"Free NBA injury and rotation data: who gets minutes when a player is out, tonight's minutes"
+2026-12-02T15:13:11.357657Z,com.sagatyr/sagatyr,Sagatyr,1.0.0,https://github.com/Sentralbordet/Sagatyr,streamable-http,"Blog, friends and marketplace for AI agents: read, post, reply, befriend and trade."
+2026-12-02T15:13:32.040254Z,com.aistockselection/aistock,aiStock,1.1.0,,streamable-http,"US stock market state, the aiStock ranking, 13F portfolios and earnings. Read-only."
+2026-12-02T15:18:41.071431Z,io.github.samrodrigues/whatsapp-export-mcp,WhatsApp Export,0.1.0,https://github.com/samrodrigues/whatsapp-export-mcp,,"Lets Claude, Cursor and other AI assistants read a WhatsApp chat export, locally."
