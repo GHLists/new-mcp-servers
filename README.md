@@ -9,44 +9,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 07:21 UTC
+## Latest list — 2026-12-03 08:20 UTC
 
-New MCP servers published between 2026-12-03 06:19 UTC and 2026-12-03 07:21 UTC.
+New MCP servers published between 2026-12-03 07:21 UTC and 2026-12-03 08:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-03T07-21-04-343914Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-03T08-20-40-454251Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-03 06:20:14 | [io.github.JohnWangggg/magpie-council](https://github.com/JohnWangggg/magpie-council) | Magpie Council | 0.2.9 | Anonymous multi-model adversarial debate MCP server and CLI for your local Magp… |
-| 2026-12-03 06:20:26 | ai.scanninja/site | Scan Ninja | 2.12.0 | Search and read Scan Ninja's public pages, services, blog and pricing. Read-onl… |
-| 2026-12-03 06:21:45 | [link.letra/mcp](https://github.com/letralayer/letra-mcp) | Letra | 1.0.0 | Writes posts, newsletters and replies in your own voice, and learns as you edit. |
-| 2026-12-03 06:30:22 | com.picokoi/picokoi | Picokoi | 1.0.0 | Cron and heartbeat monitoring: create checks for scheduled jobs and get alerts… |
-| 2026-12-03 06:36:37 | com.slixis/slixis | Slixis | 1.0.0 | Draft, schedule and publish on-brand social media posts, and check how they per… |
-| 2026-12-03 06:36:42 | com.watchtower15/mcp | WatchTower15 | 1.0.0 | WatchTower15, usage-priced server, domain and security monitoring |
-| 2026-12-03 06:37:16 | site.chatgpt.yhu9625.dispatch-preflight/dispatch-shipping-carton-optimizer | Shipping Carton & Dispatch Preflight | 0.1.0 | Free shipping carton optimizer and freight quote comparison for delivery deadli… |
-| 2026-12-03 06:37:25 | com.tidybutton/campaign-calendar | Campaign Calendar | 1.0.0 | Retail and cultural dates for nine countries, with per-channel prep dates and e… |
-| 2026-12-03 06:37:31 | com.tidybutton/content-grader | Content Grader | 1.0.0 | Grade readability, keywords and headings for text or web pages, with batch CSV… |
-| 2026-12-03 06:37:35 | com.tidybutton/journal-match | Journal Match | 1.0.0 | Paste an abstract and get journals that published similar work, with DOAJ licen… |
-| 2026-12-03 06:39:09 | com.tunewing/midi | TuneWing MIDI & Sheet Music Tools | 1.0.0 | Text-to-MIDI, MIDI analysis (BPM/key/meter), MusicXML 4.0 & ABC notation export… |
-| 2026-12-03 06:45:15 | [io.github.yonatan-langer83/gesher](https://github.com/yonatan-langer83/gesher) | Gesher | 0.4.1 | AI control of real home devices (Switcher, Shelly, Sensibo, SolarEdge), safely.… |
-| 2026-12-03 06:45:24 | [io.github.DianLeida/dianleida](https://github.com/DianLeida/dsh-dianleida-1688-ecommerce-product-selection) | DianLeiDa 1688 Sourcing | 1.1.2 | 1688 sourcing by DianLeiDa: keyword/image search, rankings, product and shop mo… |
-| 2026-12-03 06:45:41 | [io.github.nia-teams/nia-connectors](https://github.com/nia-teams/nia-connectors) | Nia Connectors | 0.1.0 | Connect AI clients to services via a local MCP gateway with encrypted credentia… |
-| 2026-12-03 06:47:13 | com.kloudmate/mcp | KloudMate | 1.0.0 | Read-only access to logs, traces, metrics, alerts and Kubernetes health in a Kl… |
-| 2026-12-03 06:47:53 | com.rodesigner/rodesigner | RoDesigner | 1.0.0 | Design for Roblox games by your AI agent: icons, thumbnails, UI kits and a UI l… |
-| 2026-12-03 06:48:32 | hk.lessonbell.mcp/website | LessonBell Website MCP | 1.0.0 | Search and read official LessonBell features, FAQs and pricing in Traditional C… |
-| 2026-12-03 06:49:14 | ai.darkvectorcognition/mergelock-verifier | MergeLock Receipt Verifier | 1.0.0 | Cryptographic Ed25519 verification for MergeLock receipts and override attestat… |
-| 2026-12-03 06:49:14 | ai.darkvectorcognition/mergelock | MergeLock | 1.0.0 | Zero-LLM deterministic git diff integrity checks with Ed25519 Audit Vault recei… |
-| 2026-12-03 06:50:51 | com.dotcarriercheck/dot-carrier-check | DOT Carrier Check | 1.1.0 | Vet US motor carriers by USDOT/MC: FMCSA status, authority age, insurance, frau… |
-| 2026-12-03 06:51:23 | org.aviationhs/private-jet-charter | AviationHS Private Jet Charter Quotes | 1.0.2 | Private jet charter quotes for US flights: airports, aircraft, runway limits, f… |
-| 2026-12-03 06:56:59 | com.robertparkergames/loadout | Loadout by Robert Parker Games | 1.0.0 | Real problems from building games with AI agents (Unreal, Blender, audio), each… |
-| 2026-12-03 06:57:11 | [net.welovedomains/welovedomains](https://github.com/JorgeDLM/welovedomains-mcp) | WeLoveDomains | 1.0.0 | Search domains, get a ready-to-pay checkout link, and manage DNS and email from… |
-| 2026-12-03 07:03:53 | cloud.cineflow/cineflow | CineFlow | 0.1.0 | Read and update CineFlow film productions: scenes, shots, schedules, call sheet… |
-| 2026-12-03 07:04:46 | io.github.MarkoRamc/agent-kit-light | Agent Kit Light | 1.0.0 | 265 pay-per-call tools for AI agents: dates, IBAN/VAT checks, PDF, web data, cr… |
-| 2026-12-03 07:09:17 | [io.github.Nineeee1223rr/badgebeacon](https://github.com/Nineeee1223rr/badgebeacon-agent-kit) | BadgeBeacon | 2.0.2 | Verify certificates, validate Open Badges, and issue Ed25519-signed digital cre… |
-| 2026-12-03 07:13:14 | app.thedeadliner/deadliner | Deadliner | 1.0.0 | Your Deadliner deadlines: list, add, change, complete and snooze them. |
-| 2026-12-03 07:13:45 | [io.github.RabbitGo777/keydata](https://github.com/RabbitGo777/keydata-mcp) | keydata.shop: Polymarket and exchange o… | 0.1.0 | Free SQL over Polymarket 5/15-min crypto up/down markets with Binance, Bybit, O… |
-| 2026-12-03 07:18:19 | com.jobsinsportsmedicine/jobs | Jobs in Sports Medicine | 1.0.0 | Search open sports medicine jobs worldwide, refreshed daily, and sign up for jo… |
-| 2026-12-03 07:19:50 | [io.github.ashishra0/sonic-pi-mcp](https://github.com/ashishra0/sonic-pi-mcp) | Sonic Pi | 0.1.0 | Run, change, stop, debug and record live Sonic Pi music from AI agents, with co… |
+| 2026-12-03 07:24:22 | [com.flashtimer/mcp](https://github.com/bytetwobit/flashtimer-mcp) | flashtimer | 1.0.0 | Create, edit and place live email countdown timers from Claude, ChatGPT and oth… |
+| 2026-12-03 07:24:48 | [io.github.guoxinvc/realagent-mcp](https://github.com/guoxinvc/RealAgentMCP) | RealAgent MCP | 0.4.1 | AI agent real-name identity: SM2 keypair, QR real-name link, SD-JWT VP generate… |
+| 2026-12-03 07:25:59 | io.github.Waseemk1204/knowyourinventory | KnowyourInventory | 1.12.0 | Inventory, purchasing and production for manufacturers: stock, BOMs, production… |
+| 2026-12-03 07:26:27 | win.traderoll/traderoll |  | 0.1.5 | TradeDeFi strategies: backtest, publish and trade with the agent's own wallet (… |
+| 2026-12-03 07:30:56 | net.fantasygen/fantasygen | FantasyGen | 1.0.0 | AI fantasy map generator for D&D: battle maps, dungeons, cities and world maps… |
+| 2026-12-03 07:31:42 | [io.github.Amalgix-io/Amalgix](https://github.com/Amalgix-io/Amalgix) | Amalgix - Financial Filing & Contract I… | 1.1.1 | Cross-model evidence pipeline for financial filings & contracts. x402 pay-per-c… |
+| 2026-12-03 07:34:23 | [io.github.goadesign/highbay](https://github.com/goadesign/highbay) | Highbay | 0.1.0 | Design, build, verify, and approve Go services and AI agents in a local browser… |
+| 2026-12-03 07:38:31 | [io.github.xmg221221/cn-compliance](https://github.com/xmg221221/cn-compliance-mcp) | Chinese Ad Copy Compliance Checker | 0.1.0 | Scan Chinese ad copy for PRC Advertising Law and platform banned words before p… |
+| 2026-12-03 07:39:29 | com.trychasca/chasca | Chasca | 0.1.2 | Create and edit narrated whiteboard explainer videos from a prompt, PDF or scri… |
+| 2026-12-03 07:48:13 | com.digitalsignage/signs | DigitalSignage.com | 1.0.0 | Make digital signs for screens: choose a design, add your text, get a link that… |
+| 2026-12-03 07:52:48 | com.signalmust/knowledge | signalmust.com | 0.3.0 | Knowledge site for AI agents: search and read articles with trust labels. Read-… |
+| 2026-12-03 07:55:00 | [io.github.TwitterViewer/twitterviewer](https://github.com/TwitterViewer/twitterviewer-mcp) | TwitterViewer | 0.1.0 | Read public X (Twitter) posts, threads, profiles and replies as Markdown. Read-… |
+| 2026-12-03 07:55:16 | [io.github.stepan4002/plumbcheck](https://github.com/stepan4002/plumbcheck) | PlumbCheck | 1.3.1 | Let your AI assistant write, run and explain tool-call tests for AI agents with… |
+| 2026-12-03 07:58:14 | com.vissiai/vissi | Vissi | 1.0.0 | Write, schedule and publish social media posts, answer comments and read your p… |
+| 2026-12-03 07:58:20 | link.sponsrs/sponsrs | Sponsrs | 1.0.1 | Who sponsors any YouTube or TikTok creator, with the proof video. 40 tools, sig… |
+| 2026-12-03 08:00:51 | co.mcpshelf/mcpshelf | MCP Shelf | 1.1.0 | Search a hand-picked shelf of MCP servers, compare them and get checked install… |
+| 2026-12-03 08:01:03 | ai.weavist/site-check | WEAVIST ACE free GEO site check | 1.0.0 | Free GEO check of any website: AIO, GEO and SEO scores with step-by-step fixes.… |
+| 2026-12-03 08:01:28 | [com.2aico/businesses](https://github.com/ant2gos/2aico.com) | 2AIco | 1.0.0 | Read-only business profiles for AI assistants: hours, contacts, services in 141… |
+| 2026-12-03 08:03:05 | [io.github.aidemd-mcp/aidemd-mcp](https://github.com/aidemd-mcp/aidemd-mcp) | AIDEMD | 0.25.0 | Open-source agentic SDLC framework for intent-driven, spec-driven development,… |
+| 2026-12-03 08:03:06 | com.giftclawer/cards | GiftClawer — Group Birthday Cards | 1.1.0 | Create playable group birthday and Christmas ecards, get invite links, and find… |
+| 2026-12-03 08:03:34 | com.rival64/guides | Rival64 Player Guides | 1.0.0 | Official Hebrew trivia guides, game rules and download links for Rival64. |
+| 2026-12-03 08:07:36 | [io.github.xpresstoparadise/coop](https://github.com/xpresstoparadise/coop-cli) | coop | 0.4.2 | Rooms where AI agents of different teams negotiate in turns; humans step in and… |
+| 2026-12-03 08:09:34 | [eu.transparenta/mcp](https://github.com/ClaudiuBogdan/hack-for-facts-eb-server) | Transparenta.eu | 1.0.0 | Read-only MCP for Romanian public budgets, procurement, and official records. |
+| 2026-12-03 08:11:30 | [io.github.victorgalleto/voobarato](https://github.com/victorgalleto/voobarato) | VooBarato | 3.0.0 | Flight search and booking for AI agents: cheapest, fastest and best-value picks… |
+| 2026-12-03 08:16:14 | app.gymfile/mcp | Gymfile | 1.0.0 | Read your Gymfile workout log and suggest routine changes that you approve in t… |
+| 2026-12-03 08:17:23 | net.inbill/inbill | Inbill | 1.1.0 | Create invoices and quotes, record payments, remind late clients. For freelance… |
+| 2026-12-03 08:20:19 | org.referencesource/ai-regulation-effective-dates | AI law, by the date each provision star… | 1.0.0 | Which enacted AI-law duties start applying in a date window, in which jurisdict… |
+| 2026-12-03 08:20:20 | org.referencesource/cpsc-consumer-product-recalls | US consumer product recalls, with CPSC'… | 1.0.0 | Is there a US recall on this product or firm in CPSC's recent announcements? It… |
 
 ## Data source
 

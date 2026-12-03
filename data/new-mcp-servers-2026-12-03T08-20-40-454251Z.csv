@@ -1,0 +1,29 @@
+created_at,server,title,version,repository,transports,description
+2026-12-03T07:24:22.714356Z,com.flashtimer/mcp,flashtimer,1.0.0,https://github.com/bytetwobit/flashtimer-mcp,streamable-http,"Create, edit and place live email countdown timers from Claude, ChatGPT and other MCP clients."
+2026-12-03T07:24:48.438306Z,io.github.guoxinvc/realagent-mcp,RealAgent MCP,0.4.1,https://github.com/guoxinvc/RealAgentMCP,,"AI agent real-name identity: SM2 keypair, QR real-name link, SD-JWT VP generate/verify."
+2026-12-03T07:25:59.132494Z,io.github.Waseemk1204/knowyourinventory,KnowyourInventory,1.12.0,,streamable-http,"Inventory, purchasing and production for manufacturers: stock, BOMs, production, POs and sales."
+2026-12-03T07:26:27.601093Z,win.traderoll/traderoll,,0.1.5,,,"TradeDeFi strategies: backtest, publish and trade with the agent's own wallet (defi_agent_init)."
+2026-12-03T07:30:56.237261Z,net.fantasygen/fantasygen,FantasyGen,1.0.0,,streamable-http,"AI fantasy map generator for D&D: battle maps, dungeons, cities and world maps from a description."
+2026-12-03T07:31:42.933884Z,io.github.Amalgix-io/Amalgix,Amalgix - Financial Filing & Contract Intelligence,1.1.1,https://github.com/Amalgix-io/Amalgix,streamable-http,Cross-model evidence pipeline for financial filings & contracts. x402 pay-per-call.
+2026-12-03T07:34:23.614045Z,io.github.goadesign/highbay,Highbay,0.1.0,https://github.com/goadesign/highbay,,"Design, build, verify, and approve Go services and AI agents in a local browser workspace."
+2026-12-03T07:38:31.718725Z,io.github.xmg221221/cn-compliance,Chinese Ad Copy Compliance Checker,0.1.0,https://github.com/xmg221221/cn-compliance-mcp,streamable-http,Scan Chinese ad copy for PRC Advertising Law and platform banned words before publishing.
+2026-12-03T07:39:29.911277Z,com.trychasca/chasca,Chasca,0.1.2,,streamable-http,"Create and edit narrated whiteboard explainer videos from a prompt, PDF or script, in 79 languages"
+2026-12-03T07:48:13.200432Z,com.digitalsignage/signs,DigitalSignage.com,1.0.0,,streamable-http,"Make digital signs for screens: choose a design, add your text, get a link that plays it."
+2026-12-03T07:52:48.020792Z,com.signalmust/knowledge,signalmust.com,0.3.0,,streamable-http,"Knowledge site for AI agents: search and read articles with trust labels. Read-only, no key."
+2026-12-03T07:55:00.683354Z,io.github.TwitterViewer/twitterviewer,TwitterViewer,0.1.0,https://github.com/TwitterViewer/twitterviewer-mcp,streamable-http,"Read public X (Twitter) posts, threads, profiles and replies as Markdown. Read-only."
+2026-12-03T07:55:16.889795Z,io.github.stepan4002/plumbcheck,PlumbCheck,1.3.1,https://github.com/stepan4002/plumbcheck,,"Let your AI assistant write, run and explain tool-call tests for AI agents with PlumbCheck."
+2026-12-03T07:58:14.581526Z,com.vissiai/vissi,Vissi,1.0.0,,streamable-http,"Write, schedule and publish social media posts, answer comments and read your post statistics."
+2026-12-03T07:58:20.340562Z,link.sponsrs/sponsrs,Sponsrs,1.0.1,,streamable-http,"Who sponsors any YouTube or TikTok creator, with the proof video. 40 tools, sign-in or API key."
+2026-12-03T08:00:51.717079Z,co.mcpshelf/mcpshelf,MCP Shelf,1.1.0,,streamable-http,"Search a hand-picked shelf of MCP servers, compare them and get checked install configs."
+2026-12-03T08:01:03.688317Z,ai.weavist/site-check,WEAVIST ACE free GEO site check,1.0.0,,streamable-http,"Free GEO check of any website: AIO, GEO and SEO scores with step-by-step fixes. No sign-up."
+2026-12-03T08:01:28.606546Z,com.2aico/businesses,2AIco,1.0.0,https://github.com/ant2gos/2aico.com,streamable-http,"Read-only business profiles for AI assistants: hours, contacts, services in 141 languages."
+2026-12-03T08:03:05.982519Z,io.github.aidemd-mcp/aidemd-mcp,AIDEMD,0.25.0,https://github.com/aidemd-mcp/aidemd-mcp,,"Open-source agentic SDLC framework for intent-driven, spec-driven development, with an MCP toolkit"
+2026-12-03T08:03:06.627246Z,com.giftclawer/cards,GiftClawer — Group Birthday Cards,1.1.0,,streamable-http,"Create playable group birthday and Christmas ecards, get invite links, and find copyable wishes."
+2026-12-03T08:03:34.833179Z,com.rival64/guides,Rival64 Player Guides,1.0.0,,streamable-http,"Official Hebrew trivia guides, game rules and download links for Rival64."
+2026-12-03T08:07:36.533933Z,io.github.xpresstoparadise/coop,coop,0.4.2,https://github.com/xpresstoparadise/coop-cli,,Rooms where AI agents of different teams negotiate in turns; humans step in and approve.
+2026-12-03T08:09:34.638632Z,eu.transparenta/mcp,Transparenta.eu,1.0.0,https://github.com/ClaudiuBogdan/hack-for-facts-eb-server,streamable-http,"Read-only MCP for Romanian public budgets, procurement, and official records."
+2026-12-03T08:11:30.118429Z,io.github.victorgalleto/voobarato,VooBarato,3.0.0,https://github.com/victorgalleto/voobarato,streamable-http,"Flight search and booking for AI agents: cheapest, fastest and best-value picks in one call."
+2026-12-03T08:16:14.746525Z,app.gymfile/mcp,Gymfile,1.0.0,,streamable-http,Read your Gymfile workout log and suggest routine changes that you approve in the app.
+2026-12-03T08:17:23.42774Z,net.inbill/inbill,Inbill,1.1.0,,streamable-http,"Create invoices and quotes, record payments, remind late clients. For freelancers and small firms."
+2026-12-03T08:20:19.643347Z,org.referencesource/ai-regulation-effective-dates,"AI law, by the date each provision starts to apply",1.0.0,,streamable-http,"Which enacted AI-law duties start applying in a date window, in which jurisdictions, and to whom?"
+2026-12-03T08:20:20.024943Z,org.referencesource/cpsc-consumer-product-recalls,"US consumer product recalls, with CPSC's own hazard and remedy",1.0.0,,streamable-http,Is there a US recall on this product or firm in CPSC's recent announcements? Its hazard and remedy.
