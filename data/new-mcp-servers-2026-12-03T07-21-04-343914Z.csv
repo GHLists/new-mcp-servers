@@ -1,0 +1,31 @@
+created_at,server,title,version,repository,transports,description
+2026-12-03T06:20:14.230256Z,io.github.JohnWangggg/magpie-council,Magpie Council,0.2.9,https://github.com/JohnWangggg/magpie-council,,Anonymous multi-model adversarial debate MCP server and CLI for your local Magpie gateway.
+2026-12-03T06:20:26.51437Z,ai.scanninja/site,Scan Ninja,2.12.0,,streamable-http,"Search and read Scan Ninja's public pages, services, blog and pricing. Read-only."
+2026-12-03T06:21:45.755258Z,link.letra/mcp,Letra,1.0.0,https://github.com/letralayer/letra-mcp,streamable-http,"Writes posts, newsletters and replies in your own voice, and learns as you edit."
+2026-12-03T06:30:22.484765Z,com.picokoi/picokoi,Picokoi,1.0.0,,streamable-http,Cron and heartbeat monitoring: create checks for scheduled jobs and get alerts when they stop.
+2026-12-03T06:36:37.471419Z,com.slixis/slixis,Slixis,1.0.0,,streamable-http,"Draft, schedule and publish on-brand social media posts, and check how they performed."
+2026-12-03T06:36:42.894816Z,com.watchtower15/mcp,WatchTower15,1.0.0,,streamable-http,"WatchTower15, usage-priced server, domain and security monitoring"
+2026-12-03T06:37:16.328894Z,site.chatgpt.yhu9625.dispatch-preflight/dispatch-shipping-carton-optimizer,Shipping Carton & Dispatch Preflight,0.1.0,,streamable-http,Free shipping carton optimizer and freight quote comparison for delivery deadlines. No API key.
+2026-12-03T06:37:25.964368Z,com.tidybutton/campaign-calendar,Campaign Calendar,1.0.0,,streamable-http,"Retail and cultural dates for nine countries, with per-channel prep dates and email reminders."
+2026-12-03T06:37:31.186207Z,com.tidybutton/content-grader,Content Grader,1.0.0,,streamable-http,"Grade readability, keywords and headings for text or web pages, with batch CSV reports."
+2026-12-03T06:37:35.5905Z,com.tidybutton/journal-match,Journal Match,1.0.0,,streamable-http,"Paste an abstract and get journals that published similar work, with DOAJ licence and APC."
+2026-12-03T06:39:09.611957Z,com.tunewing/midi,TuneWing MIDI & Sheet Music Tools,1.0.0,,streamable-http,"Text-to-MIDI, MIDI analysis (BPM/key/meter), MusicXML 4.0 & ABC notation export, and MIDI cleanup."
+2026-12-03T06:45:15.331006Z,io.github.yonatan-langer83/gesher,Gesher,0.4.1,https://github.com/yonatan-langer83/gesher,,"AI control of real home devices (Switcher, Shelly, Sensibo, SolarEdge), safely. English and Hebrew."
+2026-12-03T06:45:24.26534Z,io.github.DianLeida/dianleida,DianLeiDa 1688 Sourcing,1.1.2,https://github.com/DianLeida/dsh-dianleida-1688-ecommerce-product-selection,streamable-http,"1688 sourcing by DianLeiDa: keyword/image search, rankings, product and shop monitoring."
+2026-12-03T06:45:41.491366Z,io.github.nia-teams/nia-connectors,Nia Connectors,0.1.0,https://github.com/nia-teams/nia-connectors,,Connect AI clients to services via a local MCP gateway with encrypted credentials.
+2026-12-03T06:47:13.946998Z,com.kloudmate/mcp,KloudMate,1.0.0,,streamable-http,"Read-only access to logs, traces, metrics, alerts and Kubernetes health in a KloudMate workspace."
+2026-12-03T06:47:53.98999Z,com.rodesigner/rodesigner,RoDesigner,1.0.0,,streamable-http,"Design for Roblox games by your AI agent: icons, thumbnails, UI kits and a UI linter on 4 devices."
+2026-12-03T06:48:32.546399Z,hk.lessonbell.mcp/website,LessonBell Website MCP,1.0.0,,streamable-http,"Search and read official LessonBell features, FAQs and pricing in Traditional Chinese and English."
+2026-12-03T06:49:14.539691Z,ai.darkvectorcognition/mergelock-verifier,MergeLock Receipt Verifier,1.0.0,,streamable-http,Cryptographic Ed25519 verification for MergeLock receipts and override attestations.
+2026-12-03T06:49:14.68912Z,ai.darkvectorcognition/mergelock,MergeLock,1.0.0,,streamable-http,Zero-LLM deterministic git diff integrity checks with Ed25519 Audit Vault receipts.
+2026-12-03T06:50:51.381501Z,com.dotcarriercheck/dot-carrier-check,DOT Carrier Check,1.1.0,,streamable-http,"Vet US motor carriers by USDOT/MC: FMCSA status, authority age, insurance, fraud signals, watchlist."
+2026-12-03T06:51:23.790505Z,org.aviationhs/private-jet-charter,AviationHS Private Jet Charter Quotes,1.0.2,,streamable-http,"Private jet charter quotes for US flights: airports, aircraft, runway limits, flight time, price."
+2026-12-03T06:56:59.137015Z,com.robertparkergames/loadout,Loadout by Robert Parker Games,1.0.0,,streamable-http,"Real problems from building games with AI agents (Unreal, Blender, audio), each with the fix."
+2026-12-03T06:57:11.533447Z,net.welovedomains/welovedomains,WeLoveDomains,1.0.0,https://github.com/JorgeDLM/welovedomains-mcp,streamable-http,"Search domains, get a ready-to-pay checkout link, and manage DNS and email from your AI."
+2026-12-03T07:03:53.838438Z,cloud.cineflow/cineflow,CineFlow,0.1.0,,streamable-http,"Read and update CineFlow film productions: scenes, shots, schedules, call sheets, cast, crew, gear."
+2026-12-03T07:04:46.314387Z,io.github.MarkoRamc/agent-kit-light,Agent Kit Light,1.0.0,,streamable-http,"265 pay-per-call tools for AI agents: dates, IBAN/VAT checks, PDF, web data, crypto. Paid via x402."
+2026-12-03T07:09:17.366858Z,io.github.Nineeee1223rr/badgebeacon,BadgeBeacon,2.0.2,https://github.com/Nineeee1223rr/badgebeacon-agent-kit,streamable-http,"Verify certificates, validate Open Badges, and issue Ed25519-signed digital credentials."
+2026-12-03T07:13:14.500453Z,app.thedeadliner/deadliner,Deadliner,1.0.0,,streamable-http,"Your Deadliner deadlines: list, add, change, complete and snooze them."
+2026-12-03T07:13:45.917905Z,io.github.RabbitGo777/keydata,keydata.shop: Polymarket and exchange order flow,0.1.0,https://github.com/RabbitGo777/keydata-mcp,streamable-http,"Free SQL over Polymarket 5/15-min crypto up/down markets with Binance, Bybit, OKX, Coinbase data"
+2026-12-03T07:18:19.197483Z,com.jobsinsportsmedicine/jobs,Jobs in Sports Medicine,1.0.0,,streamable-http,"Search open sports medicine jobs worldwide, refreshed daily, and sign up for job alerts."
+2026-12-03T07:19:50.878276Z,io.github.ashishra0/sonic-pi-mcp,Sonic Pi,0.1.0,https://github.com/ashishra0/sonic-pi-mcp,,"Run, change, stop, debug and record live Sonic Pi music from AI agents, with confirmed execution."
