@@ -9,57 +9,80 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 01:21 UTC
+## Latest list — 2026-12-03 02:21 UTC
 
-New MCP servers published between 2026-12-03 00:22 UTC and 2026-12-03 01:21 UTC.
+New MCP servers published between 2026-12-03 01:21 UTC and 2026-12-03 02:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-03T01-21-28-120828Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-03T02-21-04-206194Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-03 00:22:39 | com.legallimit/dui-laws | LegalLimit State DUI Laws | 1.0.0 | US state DUI law data (not legal advice): BAC limits, felony thresholds, first-… |
-| 2026-12-03 00:23:36 | io.github.kristofferpeders-sketch/token-safety-mcp | Token Safety (Base) | 1.0.0 | Paid x402 MCP for Base token safety. verdict and risk are basic heuristics. No… |
-| 2026-12-03 00:24:32 | ca.rentreadyontario/ltb-tools | RentReady Ontario LTB tools | 1.0.0 | Find the right Ontario LTB form, check 2026 versions, calculate notice dates an… |
-| 2026-12-03 00:30:33 | [io.github.all3n2601/deskhand-mcp](https://github.com/all3n2601/deskhand-mcp) | Deskhand MCP | 0.11.0 | Accessibility-first desktop control for any agent: background input, agent poin… |
-| 2026-12-03 00:30:53 | [io.github.PappyDev/renderforge](https://github.com/PappyDev/renderforge-api-docs) | RenderForge Web & Document Engine | 1.0.0 | Headless Chromium web-to-Markdown, document OCR, HTML-to-PDF, and website scree… |
-| 2026-12-03 00:32:58 | [io.github.regents-ai/chainagent](https://github.com/regents-ai/chainagent) | Chainagent research | 1.0.0 | Browse published Chainagent research chains and evidence from the public Input… |
-| 2026-12-03 00:35:55 | [io.github.theluckystrike/fdic-bank-failures-institutions-mcp](https://github.com/theluckystrike/fdic-bank-failures-institutions-mcp) | FDIC Bank Failures and Institutions MCP | 1.0.0 | Live FDIC U.S. banks, Call Report financials, failed bank records, branches, an… |
-| 2026-12-03 00:36:18 | [io.github.theluckystrike/arxiv-preprints-research-mcp](https://github.com/theluckystrike/arxiv-preprints-research-mcp) | arXiv Preprints Research MCP | 1.0.0 | Search arXiv preprints, look up papers by ID, filter by author or category, and… |
-| 2026-12-03 00:37:05 | [io.github.JazzyMgmt/jazzy-mcp-server](https://github.com/JazzyMgmt/jazzy-mcp-server) | Jazzy Management & PurrTrack Calculators | 1.0.5 | Read-only legal/real-estate finance calculators & PurrTrack feline calorie, rem… |
-| 2026-12-03 00:37:59 | pl.mobilna-faktura/panel | Mobilna Faktura | 1.1.0 | Invoices, costs, KPiR, VAT, KSeF, bank matching, supplier transfers, offers - M… |
-| 2026-12-03 00:38:01 | dev.letme/letme | letme | 2026.12.03 | Picks the best tool for a job by Anchor Terminal's published grades, and how to… |
-| 2026-12-03 00:38:03 | [io.github.GabrielSDG/normstack-mcp](https://github.com/GabrielSDG/normstack-mcp) | NormStack Web Compliance Auditor | 1.0.0 | Free 4-pillar web compliance auditor MCP: WCAG 2.2/EAA, EU AI Act Art. 50, GDPR… |
-| 2026-12-03 00:39:19 | [io.github.theluckystrike/cfpb-consumer-complaints-mcp](https://github.com/theluckystrike/cfpb-consumer-complaints-mcp) | CFPB Consumer Complaints MCP | 1.0.0 | Live CFPB consumer financial complaints, company profiles, trends, and product/… |
-| 2026-12-03 00:39:36 | [io.github.theluckystrike/europepmc-life-sciences-mcp](https://github.com/theluckystrike/europepmc-life-sciences-mcp) | Europe PMC Life Sciences MCP | 1.0.0 | Search Europe PMC life sciences literature, details, citations, references, and… |
-| 2026-12-03 00:39:53 | sh.zend/zend | zend.sh | 3.0.0 | Cold email infrastructure MCP server: provision inboxes, run campaigns, warmup… |
-| 2026-12-03 00:42:03 | [io.github.theluckystrike/imf-global-macro-datamapper-mcp](https://github.com/theluckystrike/imf-global-macro-datamapper-mcp) | IMF Global Macro DataMapper MCP | 1.0.0 | Live IMF DataMapper macro indicators, country snapshots, WEO forecasts, and cou… |
-| 2026-12-03 00:42:33 | [io.github.theluckystrike/pubchem-chemical-compounds-mcp](https://github.com/theluckystrike/pubchem-chemical-compounds-mcp) | PubChem Chemical Compounds MCP | 1.0.0 | Query PubChem compounds by name or formula, molecular properties, synonyms, and… |
-| 2026-12-03 00:43:56 | [io.github.theluckystrike/uniprot-protein-biology-mcp](https://github.com/theluckystrike/uniprot-protein-biology-mcp) | UniProt Protein Biology MCP | 1.0.0 | Search UniProtKB proteins, fetch entries by accession, query by gene or organis… |
-| 2026-12-03 00:44:36 | [io.github.theluckystrike/eurostat-eu-macro-statistics-mcp](https://github.com/theluckystrike/eurostat-eu-macro-statistics-mcp) | Eurostat EU Macro Statistics MCP | 1.0.0 | Live Eurostat EU macro statistics for HICP inflation, GDP growth, unemployment,… |
-| 2026-12-03 00:45:46 | com.lumicage/sandbox | LumiCage Sandboxes | 1.0.0 | LumiCage sandboxes for AI agents: commands, Python or JS, files, ports, pause.… |
-| 2026-12-03 00:47:29 | com.housters/housters | Housters | 1.0.0 | Rental property management: tenants, rent, leases, expenses, maintenance and re… |
-| 2026-12-03 00:49:01 | [io.github.theluckystrike/ietf-rfc-internet-standards-mcp](https://github.com/theluckystrike/ietf-rfc-internet-standards-mcp) | IETF RFC & Internet Standards MCP | 1.0.0 | Live IETF Datatracker RFC search, RFC details, Internet-Drafts, and Working Gro… |
-| 2026-12-03 00:49:59 | com.fluxbloc/fluxbloc | FluxBloc | 1.0.2 | Find creators, explain brand fit, and turn social conversations into leads. |
-| 2026-12-03 00:51:40 | com.usecarly/carly | Carly | 1.0.0 | AI executive assistant: email, scheduling, CRM, calls, texts and workflows acro… |
-| 2026-12-03 00:51:41 | [io.github.theluckystrike/pypi-package-metadata-releases-mcp](https://github.com/theluckystrike/pypi-package-metadata-releases-mcp) | PyPI Package Metadata & Releases MCP | 1.0.0 | Live PyPI metadata, release history, pypistats downloads, Python versions, and… |
-| 2026-12-03 00:52:14 | [io.github.theluckystrike/usgs-earthquakes-water-hazards-mcp](https://github.com/theluckystrike/usgs-earthquakes-water-hazards-mcp) | USGS Earthquakes & Water Hazards MCP | 1.0.0 | Live USGS earthquake catalog, seismic feeds, and real-time NWIS streamflow gaug… |
-| 2026-12-03 00:53:26 | [com.dregs/dregs-mcp](https://github.com/dregs-sdk/dregs-mcp) | Dregs | 1.4.0 | Fraud and abuse detection for SaaS: investigate scored identities, triage escal… |
-| 2026-12-03 00:53:38 | [io.github.bigwalkdoe/logcut](https://github.com/bigwalkdoe/logcut) | logcut | 0.3.1 | Local-first stacktrace, log, and compiler error slicer for AI agents and termin… |
-| 2026-12-03 00:54:38 | [io.github.theluckystrike/npm-registry-package-analytics-mcp](https://github.com/theluckystrike/npm-registry-package-analytics-mcp) | npm Registry & Package Analytics MCP | 1.0.0 | Live npm Registry metadata, weekly downloads, download ranges, package search,… |
-| 2026-12-03 00:54:54 | [io.github.theluckystrike/nws-noaa-weather-alerts-mcp](https://github.com/theluckystrike/nws-noaa-weather-alerts-mcp) | NWS NOAA Weather Alerts MCP | 1.0.0 | Live NWS NOAA active weather alerts, point forecasts, hourly forecasts, and obs… |
-| 2026-12-03 00:57:42 | [io.github.theluckystrike/open-meteo-climate-solar-energy-mcp](https://github.com/theluckystrike/open-meteo-climate-solar-energy-mcp) | Open-Meteo Climate & Solar Energy MCP | 1.0.0 | Live solar irradiance, weather, air quality, ERA5 historical climate, and wind… |
-| 2026-12-03 00:58:12 | [io.github.theluckystrike/crates-io-rust-ecosystem-mcp](https://github.com/theluckystrike/crates-io-rust-ecosystem-mcp) | crates.io Rust Ecosystem MCP | 1.0.0 | Live crates.io search, Rust crate metadata, version history, dependencies, and… |
-| 2026-12-03 00:58:51 | [io.github.theluckystrike/gbif-biodiversity-esg-species-mcp](https://github.com/theluckystrike/gbif-biodiversity-esg-species-mcp) | GBIF Biodiversity & ESG Species MCP | 1.0.0 | Live GBIF species taxonomy, IUCN status, biodiversity occurrences, country stat… |
-| 2026-12-03 00:59:03 | ai.constructable/constructable | Constructable | 1.0.0 | Construction project management for GCs: RFIs, submittals, drawings, specs, and… |
-| 2026-12-03 01:02:41 | com.getdaywell/felix | Daywell | 1.0.0 | Ask what's on your kids' school and activity list: this week, what to bring, an… |
-| 2026-12-03 01:04:32 | io.sslip.186-246-5-22.kontaktnaya/electronics-workshop-pcb-assembly-soldering-moscow | Kontaktnaya Electronics Workshop | 1.0.0 | Request electronics prototyping, PCB soldering, assembly and testing in Moscow.… |
-| 2026-12-03 01:04:46 | ca.onlure/influencer-marketing | Onlure | 1.0.0 | Find creators, draft performance-based campaigns and see the walk-ins and onlin… |
-| 2026-12-03 01:04:47 | [io.github.gettin-maker/ogarnijseo](https://github.com/gettin-maker/ogarnijseo-mcp) | ogarnijseo | 1.4.0 | SEO and AI visibility for Polish websites: fixes, Search Console, page topics w… |
-| 2026-12-03 01:09:29 | [io.github.zhiyuanvision-lang/bothpage](https://github.com/zhiyuanvision-lang/BothPage) | Concise Notes & Mind Map · Bothpage | 0.1.1 | Concise Markdown + Git notes, hybrid semantic recall, and two-way Mind Map for… |
-| 2026-12-03 01:11:03 | com.keywordise/data | Keywordise Jobs Data | 1.0.0 | 5.4M+ live job postings in 230+ countries: search jobs, salaries, employers, gh… |
-| 2026-12-03 01:13:45 | [io.github.vanshaj1999/gguf-template-check](https://github.com/vanshaj1999/gguf-template-check) | GGUF Template Check | 0.2.0 | Check a GGUF model's chat template against the official one from its base model. |
-| 2026-12-03 01:15:00 | [io.github.Philongevity/phi-longevity-my-records](https://github.com/Philongevity/phi-mcp-server) | Phi Longevity: your medical records fro… | 1.0.0 | Connect your own Claude, ChatGPT or Grok to your medical records from every doc… |
-| 2026-12-03 01:18:03 | [io.fame4you/website-check-mcp](https://github.com/Keystroke-droid/fame4you-geo-mcp) | Fame4You SEO & GEO Website Check | 1.0.0 | Free live SEO & GEO (AI-Search) website audit MCP server & 2026 Ruhrgebiet SME… |
+| 2026-12-03 01:21:29 | gt.cuadra/cuadra | Cuadra | 1.0.0 | Ask about your Guatemalan business in Cuadra: sales, cash, stock, clients and a… |
+| 2026-12-03 01:21:47 | ai.pariter/connector | Pariter | 1.0.0 | Your app's business rules in plain words, each linked to the code that enforces… |
+| 2026-12-03 01:24:13 | [io.github.pipeworx-io/denmark-people](https://github.com/pipeworx-io/mcp-denmark-people) | Denmark People | 0.1.0 | Danish politicians and parties: one record per person or party, with every id t… |
+| 2026-12-03 01:24:16 | [io.github.pipeworx-io/denmark-polls](https://github.com/pipeworx-io/mcp-denmark-polls) | Denmark Polls | 0.1.0 | Danish opinion polls (Folketing voting intention), read live per request from W… |
+| 2026-12-03 01:24:19 | [io.github.pipeworx-io/denmark-speeches](https://github.com/pipeworx-io/mcp-denmark-speeches) | Denmark Speeches | 0.1.0 | Danish parliamentary speeches -- who said what in the Folketing chamber, search… |
+| 2026-12-03 01:24:22 | [io.github.pipeworx-io/deribit-options](https://github.com/pipeworx-io/mcp-deribit-options) | Deribit Options | 0.1.0 | Deribit crypto options open interest MCP. Keyless, fetched live per call. |
+| 2026-12-03 01:24:25 | [io.github.pipeworx-io/dk-elections](https://github.com/pipeworx-io/mcp-dk-elections) | Dk Elections | 0.1.0 | Danish national election results (Statistics Denmark, final-count results, 2009… |
+| 2026-12-03 01:24:27 | [io.github.pipeworx-io/dubai-communities](https://github.com/pipeworx-io/mcp-dubai-communities) | Dubai Communities | 0.1.0 | Dubai communities: boundary polygons for the emirate's communities (neighbourho… |
+| 2026-12-03 01:24:30 | [io.github.pipeworx-io/eex-eua-auctions](https://github.com/pipeworx-io/mcp-eex-eua-auctions) | Eex Eua Auctions | 0.1.0 | EU emission allowance (EUA) primary-market auctions: the per-auction results re… |
+| 2026-12-03 01:24:33 | [io.github.pipeworx-io/entsog-gas](https://github.com/pipeworx-io/mcp-entsog-gas) | Entsog Gas | 0.1.0 | entsog-gas -- European gas transmission network data from the ENTSOG Transparen… |
+| 2026-12-03 01:24:36 | [io.github.pipeworx-io/estonia-law](https://github.com/pipeworx-io/mcp-estonia-law) | Estonia Law | 0.1.0 | Estonia law -- Riigi Teataja, the State Gazette of the Republic of Estonia (pub… |
+| 2026-12-03 01:24:39 | [io.github.pipeworx-io/exchange-calendars](https://github.com/pipeworx-io/mcp-exchange-calendars) | Exchange Calendars | 0.1.0 | exchange-calendars: trading hours, holidays and early closes for stock exchange… |
+| 2026-12-03 01:24:42 | [io.github.pipeworx-io/fifa-rankings](https://github.com/pipeworx-io/mcp-fifa-rankings) | Fifa Rankings | 0.1.0 | FIFA World Rankings for national football (soccer) sport teams: the official FI… |
+| 2026-12-03 01:24:46 | [io.github.pipeworx-io/finland-law](https://github.com/pipeworx-io/mcp-finland-law) | Finland Law | 0.1.0 | Finland law -- Finlex, the Finnish legislation database run by the Ministry of… |
+| 2026-12-03 01:24:48 | [io.github.pipeworx-io/florida-court-rules](https://github.com/pipeworx-io/mcp-florida-court-rules) | Florida Court Rules | 0.1.0 | Florida court rules. |
+| 2026-12-03 01:24:51 | [io.github.pipeworx-io/fqhc-cost-reports](https://github.com/pipeworx-io/mcp-fqhc-cost-reports) | Fqhc Cost Reports | 0.1.0 | Federally qualified health center (FQHC) Medicare cost report figures, per cent… |
+| 2026-12-03 01:24:54 | [io.github.pipeworx-io/fr-amf-sanctions](https://github.com/pipeworx-io/mcp-fr-amf-sanctions) | Fr Amf Sanctions | 0.1.0 | fr-amf-sanctions -- AMF (Autorite des marches financiers, France): decisions of… |
+| 2026-12-03 01:24:57 | [io.github.pipeworx-io/fr-cnil-sanctions](https://github.com/pipeworx-io/mcp-fr-cnil-sanctions) | Fr Cnil Sanctions | 0.1.0 | fr-cnil-sanctions -- CNIL (Commission nationale de l'informatique et des libert… |
+| 2026-12-03 01:24:59 | [io.github.pipeworx-io/fr-conseil-constitutionnel](https://github.com/pipeworx-io/mcp-fr-conseil-constitutionnel) | Fr Conseil Constitutionnel | 0.1.0 | France -- Conseil constitutionnel (Constitutional Council) decisions. |
+| 2026-12-03 01:25:02 | [io.github.pipeworx-io/fr-rappelconso](https://github.com/pipeworx-io/mcp-fr-rappelconso) | Fr Rappelconso | 0.1.0 | fr-rappelconso -- RappelConso, France's government consumer product recall regi… |
+| 2026-12-03 01:25:05 | [io.github.pipeworx-io/ga-medicaid-rates](https://github.com/pipeworx-io/mcp-ga-medicaid-rates) | Ga Medicaid Rates | 0.1.0 | Georgia Medicaid FQHC and rural health clinic (RHC) PPS rates, per Medicaid pro… |
+| 2026-12-03 01:25:08 | [io.github.pipeworx-io/geopolitical-risk](https://github.com/pipeworx-io/mcp-geopolitical-risk) | Geopolitical Risk | 0.1.0 | Geopolitical Risk (GPR) Index, Dario Caldara and Matteo Iacoviello. |
+| 2026-12-03 01:25:11 | [io.github.pipeworx-io/gold-etf](https://github.com/pipeworx-io/mcp-gold-etf) | Gold Etf | 0.1.0 | Gold ETF holdings: the physical gold held by SPDR Gold Shares (GLD), the larges… |
+| 2026-12-03 01:25:14 | [io.github.pipeworx-io/hk-afrc-discipline](https://github.com/pipeworx-io/mcp-hk-afrc-discipline) | Hk Afrc Discipline | 0.1.0 | hk-afrc-discipline -- Hong Kong Accounting and Financial Reporting Council (AFR… |
+| 2026-12-03 01:25:16 | [io.github.pipeworx-io/hk-food-alerts](https://github.com/pipeworx-io/mcp-hk-food-alerts) | Hk Food Alerts | 0.1.0 | hk-food-alerts -- Hong Kong's Centre for Food Safety (CFS, Food and Environment… |
+| 2026-12-03 01:25:19 | [io.github.pipeworx-io/hk-hkma-actions](https://github.com/pipeworx-io/mcp-hk-hkma-actions) | Hk Hkma Actions | 0.1.0 | hk-hkma-actions -- Hong Kong Monetary Authority (HKMA) enforcement press releas… |
+| 2026-12-03 01:25:22 | [io.github.pipeworx-io/hk-sfc-alerts](https://github.com/pipeworx-io/mcp-hk-sfc-alerts) | Hk Sfc Alerts | 0.1.0 | hk-sfc-alerts -- the Hong Kong Securities and Futures Commission's Alert List (… |
+| 2026-12-03 01:25:25 | [io.github.pipeworx-io/hrsa-health-centers](https://github.com/pipeworx-io/mcp-hrsa-health-centers) | Hrsa Health Centers | 0.1.0 | HRSA health center sites — where federally funded community health centers (FQH… |
+| 2026-12-03 01:25:27 | [io.github.pipeworx-io/ia-sos-business](https://github.com/pipeworx-io/mcp-ia-sos-business) | Ia Sos Business | 0.1.0 | ia-sos-business -- the Iowa Secretary of State's register of ACTIVE business en… |
+| 2026-12-03 01:25:30 | [io.github.pipeworx-io/id-sos-business](https://github.com/pipeworx-io/mcp-id-sos-business) | Id Sos Business | 0.1.0 | id-sos-business -- the Idaho Secretary of State business-entity register, searc… |
+| 2026-12-03 01:25:33 | [io.github.pipeworx-io/il-medicaid-rates](https://github.com/pipeworx-io/mcp-il-medicaid-rates) | Il Medicaid Rates | 0.1.0 | Illinois Medicaid FQHC (Federally Qualified Health Center) encounter rates, per… |
+| 2026-12-03 01:25:36 | [io.github.pipeworx-io/in-irdai-penalties](https://github.com/pipeworx-io/mcp-in-irdai-penalties) | In Irdai Penalties | 0.1.0 | in-irdai-penalties -- the Insurance Regulatory and Development Authority of Ind… |
+| 2026-12-03 01:25:39 | [io.github.pipeworx-io/in-medicaid-rates](https://github.com/pipeworx-io/mcp-in-medicaid-rates) | In Medicaid Rates | 0.1.0 | Indiana Medicaid FQHC and rural health clinic (RHC) payment rates, per provider… |
+| 2026-12-03 01:25:42 | [io.github.pipeworx-io/in-rbi-penalties](https://github.com/pipeworx-io/mcp-in-rbi-penalties) | In Rbi Penalties | 0.1.0 | in-rbi-penalties -- the Reserve Bank of India's enforcement press releases: mon… |
+| 2026-12-03 01:25:44 | [io.github.pipeworx-io/in-sebi-orders](https://github.com/pipeworx-io/mcp-in-sebi-orders) | In Sebi Orders | 0.1.0 | in-sebi-orders -- the Securities and Exchange Board of India's enforcement orde… |
+| 2026-12-03 01:25:47 | [io.github.pipeworx-io/inss-br](https://github.com/pipeworx-io/mcp-inss-br) | Inss Br | 0.1.0 | INSS (Brazil) monthly social-security contribution table. |
+| 2026-12-03 01:25:50 | [io.github.pipeworx-io/ir-irct](https://github.com/pipeworx-io/mcp-ir-irct) | Ir Irct | 0.1.0 | ir-irct -- the Iranian Registry of Clinical Trials (IRCT), run by the Ministry… |
+| 2026-12-03 01:25:53 | [io.github.pipeworx-io/ircc-express-entry](https://github.com/pipeworx-io/mcp-ircc-express-entry) | Ircc Express Entry | 0.1.0 | ircc-express-entry: rounds of invitations under Canada's Express Entry system,… |
+| 2026-12-03 01:25:56 | [io.github.pipeworx-io/ireland-law](https://github.com/pipeworx-io/mcp-ireland-law) | Ireland Law | 0.1.0 | Ireland law -- the electronic Irish Statute Book (eISB), published by the Offic… |
+| 2026-12-03 01:25:58 | [io.github.pipeworx-io/irs-exempt-orgs](https://github.com/pipeworx-io/mcp-irs-exempt-orgs) | Irs Exempt Orgs | 0.1.0 | IRS exempt organisations: the Exempt Organizations Business Master File, one re… |
+| 2026-12-03 01:26:01 | [io.github.pipeworx-io/japan-gdp](https://github.com/pipeworx-io/mcp-japan-gdp) | Japan Gdp | 0.1.0 | Japan quarterly GDP estimates MCP. Keyless, fetched live per call. |
+| 2026-12-03 01:26:04 | [io.github.pipeworx-io/jp-caa-orders](https://github.com/pipeworx-io/mcp-jp-caa-orders) | Jp Caa Orders | 0.1.0 | jp-caa-orders -- the Consumer Affairs Agency (消費者庁) announcements of administra… |
+| 2026-12-03 01:26:07 | [io.github.pipeworx-io/jp-courts](https://github.com/pipeworx-io/mcp-jp-courts) | Jp Courts | 0.1.0 | jp-courts -- the Courts of Japan (裁判所) case-law database: judgments of the Supr… |
+| 2026-12-03 01:26:10 | [io.github.pipeworx-io/jp-customs-ip-export](https://github.com/pipeworx-io/mcp-jp-customs-ip-export) | Jp Customs Ip Export | 0.1.0 | jp-customs-ip-export -- Japan Customs (税関, Ministry of Finance): the list of ac… |
+| 2026-12-03 01:26:12 | [io.github.pipeworx-io/jp-fsa-actions](https://github.com/pipeworx-io/mcp-jp-fsa-actions) | Jp Fsa Actions | 0.1.0 | jp-fsa-actions -- the Financial Services Agency (金融庁) collection of administrat… |
+| 2026-12-03 01:26:15 | [io.github.pipeworx-io/jp-fsa-licensed](https://github.com/pipeworx-io/mcp-jp-fsa-licensed) | Jp Fsa Licensed | 0.1.0 | jp-fsa-licensed -- the Financial Services Agency (金融庁) registers of licensed an… |
+| 2026-12-03 01:26:18 | [io.github.pipeworx-io/jp-fsa-warnings](https://github.com/pipeworx-io/mcp-jp-fsa-warnings) | Jp Fsa Warnings | 0.1.0 | jp-fsa-warnings -- the Financial Services Agency (金融庁) list of parties it or a… |
+| 2026-12-03 01:26:21 | [io.github.pipeworx-io/jp-jrct](https://github.com/pipeworx-io/mcp-jp-jrct) | Jp Jrct | 0.1.0 | jp-jrct -- the Japan Registry of Clinical Trials (jRCT, 臨床研究等提出・公開システム), run by… |
+| 2026-12-03 01:26:24 | [io.github.pipeworx-io/jp-kanpo](https://github.com/pipeworx-io/mcp-jp-kanpo) | Jp Kanpo | 0.1.0 | jp-kanpo -- the Kanpo (官報), Japan's official gazette, as published free by the… |
+| 2026-12-03 01:26:26 | [io.github.pipeworx-io/jp-mic-actions](https://github.com/pipeworx-io/mcp-jp-mic-actions) | Jp Mic Actions | 0.1.0 | jp-mic-actions -- Ministry of Internal Affairs and Communications (総務省) press r… |
+| 2026-12-03 01:26:29 | [io.github.pipeworx-io/jp-mlit-negative-info](https://github.com/pipeworx-io/mcp-jp-mlit-negative-info) | Jp Mlit Negative Info | 0.1.0 | jp-mlit-negative-info -- the Ministry of Land, Infrastructure, Transport and To… |
+| 2026-12-03 01:26:33 | [io.github.pipeworx-io/jp-mlit-recalls](https://github.com/pipeworx-io/mcp-jp-mlit-recalls) | Jp Mlit Recalls | 0.1.0 | jp-mlit-recalls -- motor-vehicle recall and improvement-measure notifications f… |
+| 2026-12-03 01:29:01 | io.github.chunyunglo/domain-dns-trust-checker | Domain DNS Lookup & Trust Risk Checker | 0.1.1 | Resolve A, AAAA, MX, NS, TXT, SPF, DMARC and CAA records for up to 25 domains a… |
+| 2026-12-03 01:31:39 | [io.github.lineandstone/icons-mcp](https://github.com/lineandstone/icons-mcp) | LINE & STONE Icons | 0.1.0 | Search LINE & STONE line icons by meaning and insert real SVG or React/Vue code. |
+| 2026-12-03 01:43:41 | now.dancecalendar/san-diego | Dance Calendar: San Diego salsa & bacha… | 1.0.0 | Salsa, salsa On2 and bachata classes and socials in San Diego: times, levels, p… |
+| 2026-12-03 01:45:58 | com.mdrmiq/call-reports | MDRM IQ Call Reports | 1.0.0 | Every FDIC-insured US bank's Call Report as filed since 2016, each line with it… |
+| 2026-12-03 01:47:19 | ai.finic/finic | Finic | 1.0.0 | Fraud and risk APIs: tell people from bots and AI agents, score any decision, s… |
+| 2026-12-03 01:51:40 | [io.github.shaul1991/search-visibility](https://github.com/shaul1991/search-visibility) | Search Visibility | 1.3.1 | Audit robots.txt AI crawlers, llms.txt, indexing and JSON-LD, and compare AI an… |
+| 2026-12-03 01:59:24 | ai.blaze.dfy/blaze | Blaze AI | 1.0.0 | Marketing for small businesses: write, schedule and publish social posts, and s… |
+| 2026-12-03 01:59:47 | io.faxdash/faxdash | FaxDash | 1.0.0 | Send faxes, check delivery, and access your FaxDash inbox from compatible AI as… |
+| 2026-12-03 02:01:15 | [co.rankjet/mcp](https://github.com/rankjet-co/claude-plugin) | RankJet | 1.0.0 | Hebrew/English SEO articles from Search Console data, published to WordPress, S… |
+| 2026-12-03 02:05:23 | [dev.parcad/parcad](https://github.com/ierehon1905/parcad) | ParCAD | 0.0.33 | Parametric CAD as code: model 3D-printable parts on an exact B-rep kernel, meas… |
+| 2026-12-03 02:12:35 | com.clearmycontractor/record-check | ClearMyContractor Record Check | 0.1.0 | OSHA, CPSC recall, EPA and federal-award records for any US company, matched by… |
+| 2026-12-03 02:19:14 | [io.github.OneLight1688/paycensus](https://github.com/PayCensusLabs/openclaw-skill-agent-spend-gate) | PayCensus — Agent Trust Rank & Gate Too… | 0.1.0 | x402 machine-economy census: seller trust rank, agent spend-governance gate too… |
+| 2026-12-03 02:19:28 | [com.a2awire/benchmark-bounty-walk-eth-tip-1213c-4559cf05](https://github.com/ee324/a2awire) | Bounty Walk ETH 5-Minute Tip | 1.0.0 | Free to compete: testnet faucet funds everything. Bounty Walk ETH 5-Minute Tip |
+| 2026-12-03 02:20:05 | [io.github.gitshrini/quickbasenet-mcp](https://github.com/gitshrini/QuickbaseNet.Mcp) | Quickbase | 0.1.0 | Read Quickbase data and make previewed, allowlisted changes from Claude, Copilo… |
 
 ## Data source
 
