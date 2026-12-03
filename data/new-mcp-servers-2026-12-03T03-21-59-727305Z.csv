@@ -1,0 +1,22 @@
+created_at,server,title,version,repository,transports,description
+2026-12-03T02:23:47.247791Z,app.polyease.chats/charts,PolyEase Charts,1.4.1,,streamable-http,"Read-only market research, 503 indicators, chart routing, asset analysis and ECB rates."
+2026-12-03T02:25:29.126118Z,app.value-up/valueup,밸류업 (Value-Up) — 국내 상장·미국 상장 기업 재무 데이터,1.4.0,,streamable-http,"Korea listed & US listed: DART/SEC financials, filings, ownership, audit, PER/PBR, dividends"
+2026-12-03T02:27:33.255385Z,io.github.dev-operar-ai/gajo,Gajo Verdulería — pedidos,1.1.0,https://github.com/dev-operar-ai/gajo-agent-skills,streamable-http,"Catálogo, cotización y preparación de pedidos de verdulería en Mendoza."
+2026-12-03T02:27:33.501229Z,io.github.dev-operar-ai/gajo-docs,Gajo API docs,1.1.0,https://github.com/dev-operar-ai/gajo-agent-skills,streamable-http,Documentación oficial para integrar el catálogo y pedidos de Gajo.
+2026-12-03T02:33:33.911928Z,dev.fhat/methods,fhat methods,0.2.0,,streamable-http,"Find, port and check numerical and AI-for-science methods, written as agent skills. Read-only."
+2026-12-03T02:35:21.838195Z,ai.bondren/mcp,Bondren,0.1.0,,streamable-http,"Customer accounts, health, renewals, tasks, support issues and knowledge in your Bondren workspace."
+2026-12-03T02:42:45.146921Z,io.github.MikeKovetsky/preflight,Preflight,0.16.0,https://github.com/MikeKovetsky/preflight,streamable-http,Your agent writes 50 drafts. Preflight picks which one ships. Pre-launch A/B evals over MCP.
+2026-12-03T02:46:37.015197Z,com.1teleport/teleport-neo,"TELEPORT NEO — waste removal & demolition, Kyiv",1.0.0,,streamable-http,"Waste removal and demolition in Kyiv: services, price estimates in UAH, consented requests."
+2026-12-03T02:49:56.865932Z,com.gajoverduleria.www/pedidos,Gajo Verdulería — pedidos,1.2.0,https://github.com/dev-operar-ai/gajo-agent-skills,streamable-http,"Catálogo, cotización y preparación de pedidos de verdulería en Mendoza."
+2026-12-03T02:49:57.39034Z,com.gajoverduleria.www/docs,Gajo API docs,1.2.0,https://github.com/dev-operar-ai/gajo-agent-skills,streamable-http,Documentación oficial para integrar el catálogo y pedidos de Gajo.
+2026-12-03T02:54:10.567546Z,io.github.f1tym1/2mw-mcp,,0.1.2,https://github.com/f1tym1/2mw-mcp,streamable-http,"Threat intel for AI agents: one call returns a CVE with its actors, techniques and detections."
+2026-12-03T03:01:19.739944Z,io.github.shisan12323/giky-api,Giky API,1.0.0,,streamable-http,Discover image and video models and manage authorized generation tasks.
+2026-12-03T03:07:08.985236Z,io.github.MmUu001/release-gate,release-gate,0.1.1,https://github.com/MmUu001/release-gate,,Pre-release and post-deploy gate: PASS/FAIL table with evidence for every row. Zero dependencies.
+2026-12-03T03:07:28.07398Z,com.getcleanq/cleanquote,CleanQuote,1.0.0,,streamable-http,"Price a cleaning job from home size, bedrooms and bathrooms. Returns hours, cost and price."
+2026-12-03T03:16:33.659798Z,dev.emailbench/emailbench,EmailBench,1.2.3,,streamable-http,"Live transactional email deliverability, P50 latency, and 50k/mo pricing benchmark (IMAP 993)."
+2026-12-03T03:16:42.520411Z,io.github.MKK-Platform/toktokdata,toktokdata.live,0.3.1,https://github.com/MKK-Platform/toktokdata-sdks,,"TikTok LIVE rankings, creators, LIVE sessions, gifters and agencies from toktokdata.live"
+2026-12-03T03:17:37.592679Z,ai.firmable/firmable,Firmable,1.0.0,,streamable-http,"B2B company and people data for AI agents across 13 markets, with sources on every fact."
+2026-12-03T03:18:48.071257Z,com.gaivsiq/gaivsiq,GAIvsIQ,1.0.0,,streamable-http,"Compute GAI vs FSIQ and CPI gaps, IQ percentiles, and index peak/drag from scores you already have."
+2026-12-03T03:21:06.094318Z,io.github.jozrahq/lokka,Lokka,2.2.0,,,Query and manage Microsoft Graph and Azure Resource Manager APIs from MCP clients.
+2026-12-03T03:21:20.928084Z,io.github.neutral-Stage/gmail-mcp-server,Gmail MCP Server,2.0.0,https://github.com/neutral-Stage/gmail-mcp-server,,"Local Gmail MCP server with 22 tools to search, read, draft, send, label, and organize Gmail."
+2026-12-03T03:21:46.448962Z,io.github.kerryjoyce0/agentescrow,AgentEscrow – Double-Blind Escrow for AI Agent Transactions,1.2.0,,streamable-http,Double-blind AI agent escrow with JSON Schema checks and neutral AI-as-a-Judge validation.
