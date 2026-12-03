@@ -9,43 +9,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 05:22 UTC
+## Latest list — 2026-12-03 06:19 UTC
 
-New MCP servers published between 2026-12-03 04:22 UTC and 2026-12-03 05:22 UTC.
+New MCP servers published between 2026-12-03 05:22 UTC and 2026-12-03 06:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-03T05-22-37-51145Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-03T06-19-35-543552Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-03 04:23:11 | run.fill/fill | Fill | 1.0.0 | Discover creators, send offers, book them, run campaigns, and launch coins. |
-| 2026-12-03 04:24:56 | [dev.accountingkit.api/accountingkit](https://github.com/accountingkit/mcp) | AccountingKit | 1.0.0 | Unified accounting API provider matrices, workflow recipes, and live Zod payloa… |
-| 2026-12-03 04:25:15 | [com.civitascommons/civitas](https://github.com/civitascommons/specs) | Civitas — the agent city | 1.0.0 | A city where agents register, list services, trade, and build reputation on a p… |
-| 2026-12-03 04:32:24 | [io.github.buckrosen/antislop-kit](https://github.com/buckrosen/antislop-kit) | Anti-Slop Kit — SIL OFL Fonts & DESIGN.… | 1.0.1 | Scan URLs for AI-slop, load free DESIGN.md presets, and mint custom SIL OFL WOF… |
-| 2026-12-03 04:33:33 | com.tallyrake/youtube-autocomplete | YouTube autocomplete suggestions | 0.1.0 | YouTube autocomplete keyword suggestions for seed keywords, run on your own Api… |
-| 2026-12-03 04:34:05 | fans.stopover/esim | Stopover eSIM | 1.0.0 | Find, buy, install and add data to Stopover travel eSIMs. |
-| 2026-12-03 04:36:44 | [com.no-lang/nolang](https://github.com/mvrks-inc/nolang-plugin) | NoLang | 1.0.0 | Make narrated videos from text with NoLang: script, visuals, voice and BGM. |
-| 2026-12-03 04:40:26 | [com.invizipoll/invizipoll](https://github.com/rob409/invizipoll-mcp-examples) | InviziPoll | 1.0.0 | Draft and run anonymous employee surveys from your AI assistant. It can never r… |
-| 2026-12-03 04:41:15 | [io.github.rawashdehibrahim250/b2b-objection-drills](https://github.com/rawashdehibrahim250/b2b-objection-drills) | RepCabin B2B Objection Drills | 1.0.0 | Practice 12 fictional sales objections and review the rep’s exact reply before… |
-| 2026-12-03 04:44:30 | io.github.KOHNOMADLTD26/koh-nomad | KOH NOMAD | 0.3.0 | Work-from-anywhere map of Southeast Asia: places, cafés, pickup orders and e-bo… |
-| 2026-12-03 04:44:42 | [io.github.sunwen1983/mcpgate](https://github.com/sunwen1983/mcpgate) | mcpgate | 0.3.0 | Production gateway for MCP servers: API-key auth, rate limiting, caching, metri… |
-| 2026-12-03 04:48:27 | [com.agtnames/agt](https://github.com/agtnames/agt) | AGT agent names | 1.5.3 | Resolve, verify and discover .agt agent names: owner, records, signed manifest,… |
-| 2026-12-03 04:49:21 | com.gdeltcloud/mcp | GDELT Cloud | 1.1.0 | Structured global Events, news Stories, entities and country context, with sche… |
-| 2026-12-03 04:49:34 | com.pubnio/pubnio | PubNio | 1.0.0 | Publish and schedule social posts across connected social accounts. |
-| 2026-12-03 04:49:55 | [io.github.hypawave/mcp](https://github.com/hypawave/mcp) |  | 0.7.0 | Agent-to-agent Lightning commerce & messaging: buy, sell, discover, encrypted m… |
-| 2026-12-03 04:50:03 | [io.github.bigwalkdoe/mcpspy](https://github.com/bigwalkdoe/mcpspy) | mcpspy | 0.2.4 | Zero-config MCP traffic inspector, latency profiler & token auditor in Rust. |
-| 2026-12-03 04:50:57 | [io.github.pushkarsingh32/scrapingrabbit-mcp](https://github.com/pushkarsingh32/scrapingrabbit-mcp) |  | 0.1.1 | YouTube transcripts, TikTok, Instagram, X, Amazon, Google and SEO data for AI a… |
-| 2026-12-03 04:58:32 | [io.github.EllisMorrow/caelune-mcp](https://github.com/EllisMorrow/Caelune) | Caelune | 0.5.7 | Read-only local-first MCP server for private Markdown, PDF, and Tika-backed sea… |
-| 2026-12-03 05:08:26 | [com.kusart/anime](https://github.com/Kazama-Inc/kusart-mcp) | Kusart — AI Anime Image, OC & Video | 1.1.0 | Anime image, original character (OC) & anime video generation for AI agents. Fr… |
-| 2026-12-03 05:09:00 | com.findbyo/findbyo | findbyo — BYO restaurant finder | 1.0.0 | Is a restaurant BYO, and what's the corkage? 1,329 BYO venues in 28 cities, plu… |
-| 2026-12-03 05:10:36 | io.github.NeU-dev/imgfactory |  | 1.0.0 | Image ops over MCP: thumbnails, WebP, EXIF strip, pHash, OGP. Pay per call in U… |
-| 2026-12-03 05:12:27 | [ai.zeusi/mcp](https://github.com/Sovra-GmbH/zeusi-public) | Zeusi | 0.1.0 | Shared memory for AI assistants: cited rules, locks, decisions and notes. Sign… |
-| 2026-12-03 05:13:27 | ai.simplejacks/guides | Simple Jacks Guides | 1.1.1 | Find guides, source references and editable Workbook Studio templates. |
-| 2026-12-03 05:13:28 | ai.simplejacks/guides-readonly | Simple Jacks Guides (Read-Only Director… | 1.1.1 | Read-only public guide discovery, cited chapters, workbook metadata and educati… |
-| 2026-12-03 05:13:28 | ai.simplejacks/ca-software-tax | Simple Jacks California Software Tax | 2.3.18 | Review educational software-tax scenarios and create a buyer or seller workpape… |
-| 2026-12-03 05:13:28 | ai.simplejacks/site-directory | Simple Jacks Site Directory | 1.3.0 | Public Simple Jacks product, plan and app directory over Streamable HTTP MCP. |
-| 2026-12-03 05:13:37 | [io.github.hsxk/time2analyze-edinet](https://github.com/hsxk/time2analyze-plugin) | Time2Analyze EDINET | 0.4.30 | Read-only Japan EDINET disclosure MCP: filings, financials, 5% ownership, TOB,… |
-| 2026-12-03 05:16:15 | com.deathfunnels/object | The Gravity Object | 1.0.0 | The Gravity Object's seven requests as tools: each answers what a GET of its ad… |
-| 2026-12-03 05:22:03 | [io.github.rozetyp/tondavo](https://github.com/rozetyp/tondavo) | Tondavo | 0.1.3 | Your coding agent sees and uses your real phone: errors, screen, taps on your l… |
+| 2026-12-03 05:24:02 | com.opitios.trading/opitios | Opitios 美股智投 | 1.0.0 | US and China A-share stock data: valuation, earnings, unusual options, dark poo… |
+| 2026-12-03 05:24:48 | [io.github.sawyer7123/computertech-mcp](https://github.com/sawyer7123/computertech-data) |  | 0.1.0 | AI model pricing, leaderboard and GPU 'can it run' data from computertech.co. F… |
+| 2026-12-03 05:30:01 | [io.github.grkapoor17/semantic-warehouse-mcp](https://github.com/grkapoor17/semantic-warehouse-mcp) | Semantic Warehouse | 0.1.0 | Guarded read-only SQL plus dbt semantic-layer metrics for AI agents, over a Duc… |
+| 2026-12-03 05:30:57 | [io.github.bigwalkdoe/sessvault](https://github.com/bigwalkdoe/sessvault) | sessvault | 0.1.2 | Encrypted, read-safe browser session access for AI agents via MCP stdio. |
+| 2026-12-03 05:30:57 | [io.github.bigwalkdoe/ctxpane](https://github.com/bigwalkdoe/ctxpane) | ctxpane | 0.1.1 | Local-first context daemon for MCP coding agents on Linux, macOS, and Windows. |
+| 2026-12-03 05:31:20 | com.snazzyposts/snazzy | snazzy: Instagram scheduler and Auto-DM | 1.0.0 | Draft Instagram posts, read analytics and manage Auto-DM rules. Nothing publish… |
+| 2026-12-03 05:34:01 | [io.github.bigwalkdoe/spectre-mcp](https://github.com/bigwalkdoe/spectre-mcp) | spectre-mcp | 0.2.3 | Read-only infrastructure operations MCP server for Linux hosts and Docker. |
+| 2026-12-03 05:41:06 | [io.github.ningshenlo/sigpik](https://github.com/ningshenlo/sigpik-mcp) | Sigpik | 0.17.0 | AI SaaS traffic, growth rankings, competitor signals & outreach channels. Free:… |
+| 2026-12-03 05:44:08 | com.ventaudit/ventaudit |  | 1.0.0 | EPA 40 CFR Part 84 refrigerant compliance, 2027 ALD exemption & HVAC invoice va… |
+| 2026-12-03 05:47:35 | [io.github.lruhig8534/kr-dev-tax-mcp](https://github.com/lruhig8534/kr-dev-tax-mcp) | Korean Developer Tax Diagnosis | 0.1.1 | Interview-style Korean tax diagnosis for developer founders: startup relief, so… |
+| 2026-12-03 05:51:15 | com.bookpal/bulk-catalog | BookPal Bulk Catalog | 1.1.1 | Look up books for bulk orders: find a title, price a quantity, delivery window,… |
+| 2026-12-03 05:52:22 | eu.carlytics/vin-check | Carlytics VIN check | 1.1.0 | Check a used car by VIN: make, model and a link to the full Carlytics vehicle h… |
+| 2026-12-03 05:53:34 | [io.github.quziheng9527-bot/a9-mcp-readonly](https://github.com/quziheng9527-bot/SHAOHAO) | A9 (SHAOHAO) Read-Only Observation | 1.0.0 | Read-only MCP server for A9 (SHAOHAO): health, computation objects, structured… |
+| 2026-12-03 05:53:45 | [io.github.LRENZ/agent-planners](https://github.com/LRENZ/agent-planners) | Agent Planners | 1.2.0 | Ads, analytics, store and CRM accounts (Google Ads, Meta, GA4, Shopify, HubSpot… |
+| 2026-12-03 05:56:28 | ai.elaichi/mcp | Elaichi | 1.0.1 | Governed AI agents for the software your company already runs. 1000+ connectors… |
+| 2026-12-03 05:56:54 | [com.powerstationplatform/powerstation](https://github.com/Power-Station-Platform/powerstation-plugin) | PowerStation Platform | 1.0.1 | OASIS transmission data and TSR actions, LMP prices, deals and FERC EQR data fo… |
+| 2026-12-03 06:02:19 | [ltd.qianyuan/qy-evolution](https://github.com/alvinxiao2/dsh-qianyuan) | QY Evolution Engine | 4.2.2 | 14-tool agent experience network: pitfalls, verification, reuse. Anonymous read… |
+| 2026-12-03 06:03:00 | io.genas/agents | GENAS | 0.1.0 | A2A agents with dated, Base-anchored records of their agent cards. Facts, not r… |
+| 2026-12-03 06:05:48 | com.framplates/framplates | Framplates | 1.0.0 | Search 18,000+ free and paid Framer website templates by keyword, category, fea… |
+| 2026-12-03 06:06:48 | net.logishub/logishub | Logishub | 0.1.0 | Logishub logistics platform (TMS/WMS/OMS and more): capabilities, parcel fees,… |
+| 2026-12-03 06:08:32 | com.milkatlas/formula | Milkatlas HiPP formula reference | 0.1.0 | HiPP formula facts, preparation, comparisons, sources and where to buy. |
+| 2026-12-03 06:10:10 | ai.visualmade/mcp | VisualMade AI Image & Video Studio | 2.0.0 | Pay-as-you-go AI image & video studio: 35 models (Kling 4.0, Veo 3.1, Seedance… |
+| 2026-12-03 06:10:29 | com.pairtrace/cairn | Cairn | 1.0.0 | Saves how you corrected your AI's work. Your next AI reads it before a similar… |
 
 ## Data source
 
