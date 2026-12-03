@@ -1,0 +1,53 @@
+created_at,server,title,version,repository,transports,description
+2026-12-03T15:21:45.224266Z,com.findmydirectdoctor.api/healthcare-access,FindMyDirectDoctor Healthcare Access,1.0.0,,streamable-http,"Care for the uninsured: Medicaid screening, sliding-fee clinics, cash prices and cash-pay doctors."
+2026-12-03T15:21:59.133852Z,dev.gitmoon/gitmoon,GitMoon,1.0.0,,streamable-http,"Git hosting for people and AI agents: repos, commits, branches, AI review, Explore search."
+2026-12-03T15:22:06.645481Z,es.firmaclara/mcp,FirmaClara,0.1.0,,streamable-http,"Envía documentos a firmar y consulta su estado en FirmaClara, firma electrónica para España."
+2026-12-03T15:22:34.288433Z,com.muteware/e-invoice-tools,Muteware e-invoice tools,1.0.0,,streamable-http,"Read and check e-invoices as XML: XRechnung, Peppol BIS, ZUGFeRD, Factur-X (UBL and CII)."
+2026-12-03T15:22:45.457149Z,com.turnaroundsheet/character-turnaround,Character Turnaround — 112 Ready 19-Image Character Packs,1.0.0,https://github.com/gdfsdjj145/character-turnaround-skill,streamable-http,"112 ready 19-image character turnaround packs, 10 AI video/comic/game presets & signed PNG URLs."
+2026-12-03T15:27:22.953988Z,io.github.doruva/doruva-seo-mcp,Doruva SEO,1.0.0,https://github.com/doruva/doruva-seo-mcp,,"SEO tools: page audits, crawling, schema, robots.txt, sitemaps, PageSpeed, Search Console."
+2026-12-03T15:27:53.477654Z,com.withbaker/docs,Baker API documentation,1.0.0,,streamable-http,Search and read public Baker API documentation without an account.
+2026-12-03T15:27:54.060177Z,com.withbaker/mcp,Baker,1.0.0,,streamable-http,Read company context and prepare paid-media work for review in Baker.
+2026-12-03T15:28:55.209368Z,com.citedevidence/citedevidence,CitedEvidence,1.1.1,,streamable-http,"Search 250M scholarly papers, check citations, and use your CitedEvidence research account."
+2026-12-03T15:29:43.272263Z,com.tidybytetools/json-shaper-lite,json-shaper-lite,1.1.4,https://github.com/tidybytetools/json-shaper-lite,,"Free: turn key: value notes, CSV and Markdown tables into typed JSON. Hosted API on API.market."
+2026-12-03T15:32:26.307505Z,com.vappingo/human-editing,Vappingo Human Editing,1.0.0,,streamable-http,"Human proofreading, editing and rewriting: live quotes, service options and policies."
+2026-12-03T15:33:06.470089Z,com.tokportal/mcp,TokPortal,1.22.0,https://github.com/tokportal/tokportal-mcp,streamable-http,Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+2026-12-03T15:34:30.511353Z,io.github.Treamz/askcycle,AskCycle,1.0.0,,streamable-http,Menstrual cycle tracking and insights through MCP.
+2026-12-03T15:36:44.817145Z,io.github.Youtube-Transcript-Dev/monitormentions,Monitor Mentions,1.0.0,,streamable-http,"Brand mentions and social media stats for consumer brands: posts found, Hype Score, rankings."
+2026-12-03T15:38:19.975218Z,cz.dokladne/dokladne,Dokladně,1.0.0,,streamable-http,"Česká fakturace: AI agent připraví faktury a upomínky, vy je schválíte jedním kliknutím."
+2026-12-03T15:38:34.927186Z,com.prepfulapp/prepful,Prepful,1.0.0,,streamable-http,"Save recipes, plan your week and read your shopping list in Prepful, from Claude or ChatGPT."
+2026-12-03T15:39:08.767367Z,ai.gemlead/gemlead,Gemlead,1.0.0,,streamable-http,"AI SDR for X (Twitter): find and score leads, run DM campaigns, answer them with Sam AI."
+2026-12-03T15:39:10.8709Z,ai.okaymate/okaymate,Okaymate,1.0.0,,streamable-http,"AI teammate in your team's WhatsApp, Telegram, Slack or Discord, plus a customer chat on your site."
+2026-12-03T15:41:17.931632Z,ai.anyformat/anyformat,anyformat,1.0.0,,streamable-http,Agentic document processing platform: build workflows that turn documents into structured data.
+2026-12-03T15:42:34.350236Z,com.claudecolombia/comunidad-claude-colombia,Comunidad Claude Colombia,1.0.0,,streamable-http,"Eventos, charlas grabadas y embajadores de la Comunidad Claude Colombia."
+2026-12-03T15:42:54.052665Z,com.southernsolutiontn/wash-spec,The Wash Spec,1.0.1,,streamable-http,"Safe exterior cleaning method per surface, stain ID, Nashville price ranges and quote check."
+2026-12-03T15:43:16.462477Z,jp.co.waltsu/guide,waltsu 案内,1.2.0,,streamable-http,waltsu株式会社のサービス案内と waltsu MAGAZINE の記事を探して読む、読み取り専用のサーバー。
+2026-12-03T15:43:16.538171Z,com.1clicksiteai/builder,1ClickSiteAI,1.12.0,,streamable-http; streamable-http,Build hosted WordPress sites for local businesses and run Lead Gen batches from an AI assistant.
+2026-12-03T15:43:23.900957Z,io.murmle/murmle,Murmle,1.0.0,,streamable-http,"Create and run live polls, quizzes, surveys and Q&A, and read the results."
+2026-12-03T15:47:06.945724Z,com.sublaunch/sublaunch,Sublaunch,1.0.0,,streamable-http,"Run your Sublaunch: paid Telegram, WhatsApp and Discord access, courses, members, revenue, emails."
+2026-12-03T15:47:24.745876Z,io.github.Youtube-Transcript-Dev/creator-research,Creator Research,1.0.0,,streamable-http,"Research YouTube, Instagram, TikTok and LinkedIn creators: channels, outlier videos, niches."
+2026-12-03T15:50:15.667466Z,app.spoilit/spoilit,Spoil it,1.0.0,,streamable-http,"Movie and TV spoilers on demand: endings, deaths and twists. No login required."
+2026-12-03T15:50:41.650586Z,io.github.007-cloud-star/metaworkbench-mcp,Meta Workbench MCP,1.0.0,https://github.com/007-cloud-star/metaworkbench-mcp,,"Sample size, forest & funnel plots, RoB 2, PRISMA 2020, GRADE tables — local meta-analysis tools."
+2026-12-03T15:50:42.775981Z,com.frontitude/mcp,Frontitude,1.0.0,,streamable-http,"Write UX copy that sounds like your product, from your team's approved wording and translations."
+2026-12-03T15:54:59.612789Z,com.muteware/dutch-tenders,Muteware Dutch tenders,1.0.0,,streamable-http,"Search and read public tenders in the Netherlands (TenderNed): open calls, awards, deadlines."
+2026-12-03T15:57:21.096744Z,com.seedinggoodness/seedinggoodness,Seeding Goodness,1.0.0,,streamable-http,"Member-owned businesses of alumni, church, Greek and civic groups, plus HBCU alumni org facts."
+2026-12-03T15:58:05.704453Z,io.github.indieNik/igniteai,"IgniteAI, AI video ads for small businesses",1.0.0,,streamable-http,"Free ad tools: hook analyzer, ad roast, product photo generator, ROAS calculator. India."
+2026-12-03T15:58:06.546119Z,io.github.indieNik/igniteai-assistant,"IgniteAI assistant connector, make video ads",1.0.0,,streamable-http,Sign in to IgniteAI to make video ads from a product photo. Credits spent only after you confirm.
+2026-12-03T15:58:46.646895Z,com.gobrewing.os/go-brewing,Go Brewing,1.0.0,,streamable-http,"Non-alcoholic craft beer from Go Brewing: search beers, find stores near you, make a checkout link."
+2026-12-03T15:59:15.816427Z,com.hoopsnightly/hoops-nightly,Hoops Nightly,1.0.0,,streamable-http,"Live NBA data: scores, TV channels, standings, injuries, player stats and open datasets."
+2026-12-03T15:59:28.234079Z,com.pigskinnightly/pigskin-nightly,Pigskin Nightly,1.0.0,,streamable-http,"NFL scores, TV, standings, injuries, EPA player stats, playoff chances and a fourth-down simulator."
+2026-12-03T15:59:31.005773Z,com.pucknightly/puck-nightly,Puck Nightly,1.0.0,,streamable-http,"NHL scores with expected goals, standings, injuries, starting goalies with GSAx, and Team DNA."
+2026-12-03T15:59:33.696034Z,com.cagenightly/cage-nightly,Cage Nightly,1.0.0,,streamable-http,"UFC fight cards, start times and TV, results, judges' scorecards, rankings, ratings and fight model."
+2026-12-03T15:59:35.928042Z,com.speccynightly/speccy-nightly,Speccy Nightly,1.0.0,,streamable-http,"AFL ladder, fixtures with bounce times and TV, match stats, player careers and Brownlow model."
+2026-12-03T16:03:32.128703Z,com.tryadlicio/adlicio,Adlicio,1.1.1,https://github.com/daniel-ddtech/commentscraper-cli,streamable-http,"Customer-voice research: scrape reviews and comments from 30+ sites, find ads, hooks, creators."
+2026-12-03T16:07:10.938807Z,io.github.imwm/substats,Substats,1.0.0,,streamable-http,"Substack data for agents: subscriber counts, 30-day growth, revenue estimates and sponsors."
+2026-12-03T16:09:40.83081Z,com.vritax/claude-directory,Vritax,0.1.0,,streamable-http,"Which needs apps in Claude's connector directory meet, how they compare and how their listings look."
+2026-12-03T16:09:50.501616Z,com.trueguardhq/quant-regime-oracle,TrueGuard Quant Regime Oracle,0.1.0,,streamable-http,"Ed25519-signed BOCD regime preflight, Hawkes/Wasserstein drift, and Bailey-LdP DSR verifier."
+2026-12-03T16:09:51.414528Z,de.zugferd-bereit/zugferd-bereit,ZUGFeRD-Bereit,1.0.0,,streamable-http,"Validate and create German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931, veraPDF)."
+2026-12-03T16:09:51.598396Z,com.trueguardhq/cad-manifold-certifier,TrueGuard CAD Manifold Certifier,0.1.0,,streamable-http,"Ed25519-signed Shapely/ezdxf R2010 mm CAD topology repair, bridge audit, and flat-pattern engine."
+2026-12-03T16:11:39.938803Z,io.github.psalm/psalm,Psalm,7.25.0,https://github.com/psalm/agent-plugins,,"PHP security analysis: Psalm's taint analysis finds SQL injection, XSS and more, plus type checks"
+2026-12-03T16:12:20.521886Z,dev.relayrunner/mcp,RelayRunner,0.1.0,https://github.com/relayrunner/relayrunner,streamable-http,"Read and change your RelayRunner workspace: runners, workflow runs, routing and CI usage."
+2026-12-03T16:13:20.338065Z,io.github.kumard3/fluidcut,FluidCut,1.0.0,,streamable-http,"Video editor inside Claude: paste a YouTube link, get captioned clips and timeline exports."
+2026-12-03T16:15:00.523634Z,io.github.DamianDance/collage-easy,Collage Easy,0.1.0,,streamable-http,Interactive photo collage editor for ChatGPT with 47 layouts and PNG/JPEG export.
+2026-12-03T16:16:03.193006Z,com.modeacc/shop,MODEACC,1.0.0,,streamable-http,"Fashion shopping in Morocco: search MODEACC clothes, sizes, prices in MAD, delivery and returns."
+2026-12-03T16:16:06.843827Z,io.github.apexhive-hq/skillcurator,skillcurator,1.0.0,https://github.com/apexhive-hq/skillcurator,,"Human-gated SKILL.md inbox, secret/path linter, cold edge-case vault & swarm policy hub (MCP)."
+2026-12-03T16:19:42.019698Z,io.github.Corderonegro/latam-market-mcp,,1.2.2,https://github.com/Corderonegro/latam-market-mcp,,"Real-time LATAM FX rates (ARS, BRL, MXN, CLP) & KYB credit risk checks via x402 on Base."
