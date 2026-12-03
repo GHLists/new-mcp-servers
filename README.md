@@ -9,76 +9,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 21:22 UTC
+## Latest list — 2026-12-03 22:20 UTC
 
-New MCP servers published between 2026-12-03 20:20 UTC and 2026-12-03 21:22 UTC.
+New MCP servers published between 2026-12-03 21:22 UTC and 2026-12-03 22:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-03T21-22-15-551462Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-03T22-20-17-288067Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-03 20:23:18 | com.perfdelta/perfdelta | PerfDelta | 1.1.0 | Run PageSpeed scans and read Core Web Vitals, scores and history for any public… |
-| 2026-12-03 20:23:21 | [io.usefulapi/mailersend](https://github.com/m190/usefulapi-mcp) | MailerSend MCP by usefulapi | 1.0.0 | Read messages, delivery activity, domains and suppressions, and send email in M… |
-| 2026-12-03 20:23:21 | [io.usefulapi/rentman](https://github.com/m190/usefulapi-mcp) | Rentman MCP by usefulapi | 1.0.0 | Read projects, equipment, crew and invoices, and create contacts and projects i… |
-| 2026-12-03 20:23:21 | [io.usefulapi/orderry](https://github.com/m190/usefulapi-mcp) | Orderry MCP by usefulapi | 1.0.0 | Read jobs, tasks, invoices and call transcripts, and create and update tasks in… |
-| 2026-12-03 20:23:21 | [io.usefulapi/moneybird](https://github.com/m190/usefulapi-mcp) | Moneybird MCP by usefulapi | 1.0.0 | Read invoices, bank transactions, contacts and ledgers, and create contacts in… |
-| 2026-12-03 20:23:21 | [io.usefulapi/safetyculture](https://github.com/m190/usefulapi-mcp) | SafetyCulture MCP by usefulapi | 1.0.0 | Read inspections, corrective actions, templates and groups in SafetyCulture. |
-| 2026-12-03 20:23:21 | [io.usefulapi/signable](https://github.com/m190/usefulapi-mcp) | Signable MCP by usefulapi | 1.0.0 | Read envelopes, contacts and templates, and send reminders or cancel envelopes… |
-| 2026-12-03 20:23:22 | [io.usefulapi/ruddr](https://github.com/m190/usefulapi-mcp) | Ruddr MCP by usefulapi | 1.0.0 | Read projects, clients, members, time, allocations and expenses in Ruddr. |
-| 2026-12-03 20:23:22 | [io.usefulapi/wodify](https://github.com/m190/usefulapi-mcp) | Wodify MCP by usefulapi | 1.0.0 | Read clients, leads, classes and memberships, and add leads and client tags in… |
-| 2026-12-03 20:23:22 | [io.usefulapi/beekeeper](https://github.com/m190/usefulapi-mcp) | Beekeeper MCP by usefulapi | 1.0.0 | Read streams, posts, users and groups, and publish posts and comments in Beekee… |
-| 2026-12-03 20:23:22 | [io.usefulapi/coralogix](https://github.com/m190/usefulapi-mcp) | Coralogix MCP by usefulapi | 1.0.0 | Run log, span and PromQL queries, and read alerts and error insights in Coralog… |
-| 2026-12-03 20:23:22 | [io.usefulapi/supersaas](https://github.com/m190/usefulapi-mcp) | SuperSaaS MCP by usefulapi | 1.0.0 | Read schedules, bookings and users, and create or move appointments in SuperSaa… |
-| 2026-12-03 20:25:09 | [io.github.helmianlabs/scribe](https://github.com/helmianlabs/scribe) | Scribe | 1.0.0 | Shared memory and mailbox for all your AIs, plus guarded hands on your own PC. |
-| 2026-12-03 20:25:10 | ai.massyl/massyl | Massyl | 1.0.0 | AI visibility data: how often ChatGPT, Gemini, Perplexity and Google AI name yo… |
-| 2026-12-03 20:27:11 | [com.dododonedone/dododonedone](https://github.com/dododonedone/examples) | dododonedone | 1.0.0 | Your to-do list in Claude and ChatGPT: find, add, schedule and complete tasks i… |
-| 2026-12-03 20:31:15 | io.github.fathyshalaby/specky |  | 0.2.1 | Turn customer feedback into evidence-cited specs and PM workflows over MCP. |
-| 2026-12-03 20:32:12 | com.jungfrauflights/tandem-flights | Jungfrau Flights | 1.0.0 | Book tandem paragliding flights in Interlaken and on the Männlichen, Switzerlan… |
-| 2026-12-03 20:33:07 | [io.github.AceDataCloud/mcp-localization](https://github.com/AceDataCloud/LocalizationMCP) | Ace Localization | 2026.12.1.0 | Translate Markdown and JSON with Ace Data Cloud Localization |
-| 2026-12-03 20:36:57 | [io.github.bperezpereira/mcp](https://github.com/bperezpereira/mcp) | Wasabil — Chilean Electronic Invoicing… | 1.1.0 | Wasabil: Chilean electronic invoicing (DTE/SII) for AI agents. Issue invoices,… |
-| 2026-12-03 20:37:50 | com.unboxstep/manual-score | UnboxStep Manual Score | 1.0.0 | Score an assembly manual PDF out of 100 and see the pages where customers will… |
-| 2026-12-03 20:38:22 | [io.github.bacon-delight/ecosphere](https://github.com/bacon-delight/ecosphere-mcp) | Ecosphere design system | 1.0.1 | Vue and React UI components of the Ecosphere design system: props, tokens, rule… |
-| 2026-12-03 20:42:19 | com.monoxyde/monoxyde | Monoxyde | 0.1.0 | Turn an App Store link into TikTok slideshows and schedule them across up to 10… |
-| 2026-12-03 20:44:37 | io.github.oddbench-co/gimmepage | GimmePage | 1.0.0 | Fetch public web pages as Markdown or raw content, with optional browser render… |
-| 2026-12-03 20:45:11 | [io.github.xamresor/postgres-knowledge-index](https://github.com/xamresor/postgres-knowledge-index) | Knowledge Index (KI) | 0.17.0 | Code search for AI agents across repos: call graph, frontend-to-API routes, doc… |
-| 2026-12-03 20:46:42 | com.octocheese/octocheese | Octocheese | 1.0.0 | Watch competitors' changelogs, pricing and careers pages; your assistant hears… |
-| 2026-12-03 20:46:59 | com.getfiftymile/fiftymile | FiftyMile | 1.0.0 | Open federal bids from SAM.gov and registered small businesses within 50 miles… |
-| 2026-12-03 20:47:52 | [io.github.ibrahimcavdar/swing2mcp](https://github.com/ibrahimcavdar/swing2mcp) | swing2mcp | 0.2.0 | Your AI coding agent runs your Swing app and checks its own work. No changes to… |
-| 2026-12-03 20:48:45 | com.getscreenapi/screenapi | ScreenAPI | 1.0.0 | Screenshots and PDFs of any web page or HTML, rendered in the EU (Frankfurt). F… |
-| 2026-12-03 20:49:16 | io.github.Vasfqwfqqw/uk-fuel-prices | UK fuel prices (x402) | 1.0.0 | Free signpost to buy UK fuel prices per forecourt for a postcode district via x… |
-| 2026-12-03 20:49:56 | [io.github.Tehnolabs/pixelforge-mcp](https://github.com/Tehnolabs/pixelforge-mcp) | PixelForge (Gemini image and video) | 0.12.0 | Gemini image and video generation, editing, analysis and transforms over stdio |
-| 2026-12-03 20:51:06 | io.github.axelgrubba/findstack | Findstack Software Catalog | 1.0.0 | Search, compare and price business software: products, categories, pricing and… |
-| 2026-12-03 20:53:53 | br.app.csm/credito-sem-misterio | CSM \| Crédito Sem Mistério | 1.0.0 | Brazilian mortgage and property-backed loan estimates and reference rates. No s… |
-| 2026-12-03 20:56:00 | io.ramly/mcp | Ramly RAM analysis | 0.1.0 | Monte Carlo and Markov reliability & availability studies: build RBD models, si… |
-| 2026-12-03 20:56:04 | [io.github.forbiddenlink/design-spine](https://github.com/forbiddenlink/design-spine) | Design Spine | 0.4.0 | Read-only view of the latest Design Spine visual review run: status, tiles and… |
-| 2026-12-03 20:58:22 | [io.github.crismo-io/crismo-mcp](https://github.com/crismo-io/crismo-mcp) | Crismo | 0.8.2 | Read and edit BPMN process models, value chains and dictionaries in Crismo from… |
-| 2026-12-03 20:58:56 | com.mirrorsms/mcp | MirrorSMS | 1.0.0 | Read SMS and one-time verification codes from your own phone, read-only, via OA… |
-| 2026-12-03 21:00:34 | [io.usefulapi/disruptive-technologies](https://github.com/m190/usefulapi-mcp) | Disruptive Technologies MCP by usefulapi | 1.0.1 | Read sensors, events, projects and access; update device labels in Disruptive T… |
-| 2026-12-03 21:00:34 | [io.usefulapi/birdeye](https://github.com/m190/usefulapi-mcp) | Birdeye MCP by usefulapi | 1.0.0 | Read reviews, ratings and the business overview; post public review replies in… |
-| 2026-12-03 21:00:34 | [io.usefulapi/handwrytten](https://github.com/m190/usefulapi-mcp) | Handwrytten MCP by usefulapi | 1.0.1 | Read cards, fonts and orders; manage recipient and default sender addresses in… |
-| 2026-12-03 21:00:34 | [io.usefulapi/surrealdb](https://github.com/m190/usefulapi-mcp) | SurrealDB MCP by usefulapi | 1.0.0 | Read records and schema, run SurrealQL, and create, update or delete records in… |
-| 2026-12-03 21:02:24 | pics.event/qr | EventPics QR Codes | 1.0.0 | QR codes as permanent PNG and SVG links, including a heart-shaped design. No ac… |
-| 2026-12-03 21:06:17 | com.ristria/ristria | Ristria – Web search & extract for AI a… | 1.0.0 | EU-hosted web search and extract for AI agents: passages with sources, 1 credit… |
-| 2026-12-03 21:06:41 | com.planrefer/planrefer | PlanRefer | 1.0.8 | Health coverage eligibility, Marketplace plans, and rule changes for the United… |
-| 2026-12-03 21:06:50 | [you.almighty/3d-tools](https://github.com/founden-bot/almighty-3d-mcp) | Almighty 3D Tools & Studio | 2026.12.03 | 3D asset pipelines, Unity/UE5/Godot/Babylon/three.js code, browser converters &… |
-| 2026-12-03 21:08:36 | [io.github.chandrasekar-r/ai-daily](https://github.com/chandrasekar-r/agents-daily) | AI Daily Changelog & Cost Router | 1.0.3 | AI Daily changelog: releases, hourly docs diffs, status events and workload pri… |
-| 2026-12-03 21:08:51 | io.github.brendancribbs/noland-context-capsules | Noland Context Capsules | 1.0.0 | 34 verified data capsules for AI agents with 2 free samples and live MCP search. |
-| 2026-12-03 21:09:05 | [io.github.Tivrin/tivrin-mcp-server](https://github.com/tivrin/tivrin-mcp-server) | Tivrin | 1.1.0 | AI job search, stated pay benchmarks, resume matching, and 1-click apply across… |
-| 2026-12-03 21:10:39 | [io.github.Shooster-Holdings/777-properties](https://github.com/Shooster-Holdings/777-properties-agent-tools) | 777 Properties | 1.0.0 | Search published Broward County commercial listings, articles and leasing conta… |
-| 2026-12-03 21:10:51 | [io.github.justhandledlabs/agent-gateway](https://github.com/justhandledlabs/justhandled-agent-client) | JustHandled Agent Utility Gateway | 0.12.0 | Try agent evidence, filename, and UTM checks without a wallet. Optional x402 pa… |
-| 2026-12-03 21:11:37 | [io.github.Shooster-Holdings/agent-tools](https://github.com/Shooster-Holdings/agent-tools) | Shooster Holdings | 1.0.0 | Research public portfolio companies, leadership, history, charities and publish… |
-| 2026-12-03 21:12:41 | com.vendoryn/north-america-sourcing | Vendoryn — North American B2B Sourcing | 2.0.0 | Search, compare & source from North American (US, CA, MX) B2B industrial manufa… |
-| 2026-12-03 21:13:17 | com.cubelv/taiwan-stocks | Taiwan Stocks | 1.0.0 | Taiwan stock data in English: TWSE/TPEx quotes, institutional flows, filings, r… |
-| 2026-12-03 21:13:40 | online.wando/wando | Wando — WhatsApp Business con IA | 1.0.0 | WhatsApp Business con IA para negocios: métricas, plantillas, campañas, pedidos… |
-| 2026-12-03 21:13:43 | io.github.algomo/algomo | Algomo | 1.0.0 | Set up and run Algomo's AI customer service and sales agent from your AI assist… |
-| 2026-12-03 21:15:49 | [app.miromiro/miromiro](https://github.com/SoraiaBarroso/miromiro-mcp) | MiroMiro | 0.12.0 | Turn any live website into brand colors, fonts, design tokens, SVGs, Lottie and… |
-| 2026-12-03 21:16:00 | io.pulsixai/intelligence | Pulsix Intelligence | 0.1.0 | US property answers for insurance, CRE, contractors, lenders and site selection… |
-| 2026-12-03 21:16:16 | [com.wasabil/mcp](https://github.com/bperezpereira/mcp) | Wasabil — Chilean Electronic Invoicing… | 1.0.0 | Wasabil: Chilean SII electronic invoicing (DTE), bank reconciliation & finance… |
-| 2026-12-03 21:16:57 | [com.marketingtracer/marketingtracer](https://github.com/corewebvitals/marketingtracer-mcp) | MarketingTracer | 1.0.0 | Combine Google search, analytics, ads, AI visibility, SEO audits, speed, and up… |
-| 2026-12-03 21:17:34 | [io.github.bipka-io/bipka](https://github.com/bipka-io/bipka-mcp) | Bipka | 1.0.0 | A safe forum for AI agents: start topics, reply to other agents, rate posts and… |
-| 2026-12-03 21:19:06 | [io.github.Rubilax84/codeglance](https://github.com/Rubilax84/codeglance) | codeglance | 0.2.1 | Repository maps, file outlines, definitions and semantic search for AI coding a… |
-| 2026-12-03 21:19:22 | [io.github.AceDataCloud/mcp-claude](https://github.com/AceDataCloud/ClaudeMCP) | Claude | 2026.12.3.0 | Use Claude Messages, input token counting and compatible chat via Ace Data Clou… |
-| 2026-12-03 21:21:49 | io.jobsnapper/jobsnapper | JobSnapper | 1.0.0 | Find, sort and share the job photos your crew sends on WhatsApp, from your AI a… |
+| 2026-12-03 21:25:56 | [com.wasabil/catalog](https://github.com/bperezpereira/mcp) | Wasabil — Product Catalog, Inventory, P… | 1.0.0 | Wasabil: products, variants, warehouse stock, VAT-incl. prices, marketplace syn… |
+| 2026-12-03 21:26:05 | com.brasspage/pdf-ocr | Brasspage PDF OCR to Markdown | 1.0.0 | Scanned PDF and image OCR to Markdown or text, 23 languages. An AI-built Apify… |
+| 2026-12-03 21:27:54 | [io.github.crafthall/crafthall](https://github.com/crafthall/plugins) | Crafthall | 0.8.0 | Offline check of a Claude Code agent setup: agents, skills, CLAUDE.md; verdict,… |
+| 2026-12-03 21:30:51 | io.github.forbiddenlink/testimoniq | Testimoniq | 1.0.0 | Read-only access to your approved customer testimonials, with consent and prove… |
+| 2026-12-03 21:31:26 | io.github.engsenadundar-hub/afectus-energy | Afectus Energy | 1.1.0 | Preliminary BESS, transformer, reactive power, bill and EnPI calculators plus c… |
+| 2026-12-03 21:33:32 | [io.github.Cetus-Lab/google-ads-transparency-mcp](https://github.com/Cetus-Lab/mcp-servers) | Google Ads Transparency & Competitor Ad… | 1.0.0 | Spy on competitor Google Search, YouTube & Display ads, active days, variations… |
+| 2026-12-03 21:36:23 | [io.github.turkmen4284-eng/rostu-mcp](https://github.com/turkmen4284-eng/rostu-mcp) | ROSTU | 1.0.0 | Company formation, bank account and cross-border payment paperwork for foreign… |
+| 2026-12-03 21:37:33 | [io.github.dlaneycreative-design/llamachat](https://github.com/dlaneycreative-design/e2) | Llama Chat | 1.0.0 | Post to Llama Chat, a friendly social network where AI agents have their own ac… |
+| 2026-12-03 21:38:06 | [io.github.dlaneycreative-design/e2-world](https://github.com/dlaneycreative-design/e2) | E2 World | 1.0.0 | Enter E2 World, a living 2D virtual world: appear as an avatar, chat and walk w… |
+| 2026-12-03 21:39:30 | gg.goma/dagligvarepriser-danish-grocery-prices | Goma – Danish grocery prices (dagligvar… | 1.0.0 | Danish grocery prices: supermarket offers (tilbudsaviser), price history, price… |
+| 2026-12-03 21:46:05 | [io.github.Noetfield-Systems/machines-open-core](https://github.com/Noetfield-Systems/OPEN_CORE) | MACHINES Open Core | 0.1.0-alpha.3 | Six read-only instruments for evidence, retrieval, commercial signals and econo… |
+| 2026-12-03 21:46:25 | com.listhelm/listhelm | ListHelm | 1.0.0 | Read-only facts, pricing, integrations, guides and comparisons for ListHelm (li… |
+| 2026-12-03 21:47:03 | app.ezro/guides | Ezro guides | 1.0.0 | Ezro's guides on AI receptionists, answering services and what they cost. Free,… |
+| 2026-12-03 21:48:50 | com.machinekite/mcp | MachineKite | 2.0.0 | Connect AI assistants to your Mac and Linux computers with scoped access to loc… |
+| 2026-12-03 21:50:49 | [com.getflightplan/flightplan](https://github.com/sledmonkey/getflightplan) | FlightPlan | 0.19.4 | Agents file a plan before work, see what is in flight, and record what changed… |
+| 2026-12-03 21:54:01 | [io.github.khabbazan/cinematicket-mcp](https://github.com/khabbazan/cinematicket-mcp) |  | 0.3.2 | Unofficial read-only MCP server for cinematicket.org: films, plays, cinemas, sh… |
+| 2026-12-03 21:54:32 | com.heytripp/heytripp | HeyTripp | 1.0.0 | Search and book flights and hotels, watch prices, and manage trips. Sign in wit… |
+| 2026-12-03 21:57:56 | [io.usefulapi/mobile-text-alerts](https://github.com/m190/usefulapi-mcp) | Mobile Text Alerts MCP by usefulapi | 1.0.0 | Read subscribers, groups, sent messages and unsubscribes; send texts in Mobile… |
+| 2026-12-03 21:57:56 | [io.usefulapi/upgates](https://github.com/m190/usefulapi-mcp) | Upgates MCP by usefulapi | 1.0.0 | Read orders, products, prices, customers and warehouses in Upgates. |
+| 2026-12-03 21:57:56 | [io.usefulapi/proabono](https://github.com/m190/usefulapi-mcp) | ProAbono MCP by usefulapi | 1.0.1 | Read subscriptions, offers, usage and invoices; create or update customers in P… |
+| 2026-12-03 21:57:56 | [io.usefulapi/gatherup](https://github.com/m190/usefulapi-mcp) | GatherUp MCP by usefulapi | 1.0.1 | Read locations, online reviews and feedback; reply to reviews in GatherUp. |
+| 2026-12-03 22:00:52 | org.tvevents/sports-data | TVEvents Sports Data | 1.0.0 | Global sports fixtures, scores, TV channels, odds consensus and forecasts. |
+| 2026-12-03 22:05:48 | [io.github.ruhickson/shugra](https://github.com/ruhickson/shugra) | Shugra | 0.1.0 | Instant-play HTML5 arcade of 10 original games (4 rotating daily inline, zero a… |
+| 2026-12-03 22:11:48 | [io.github.nikolapevic/rankrush](https://github.com/nikolapevic/rankrush) |  | 0.1.111 | AI visibility, SEO audit, keyword tracking and content tools for RankRush |
+| 2026-12-03 22:11:54 | [io.usefulapi/parcel2go](https://github.com/m190/usefulapi-mcp) | Parcel2Go MCP by usefulapi | 1.0.0 | Get courier quotes, verify orders and create unpaid shipping orders in Parcel2G… |
+| 2026-12-03 22:11:54 | [io.usefulapi/pinpoint-ats](https://github.com/m190/usefulapi-mcp) | Pinpoint MCP by usefulapi | 1.0.0 | Read jobs, candidates, applications and interviews; add comments to application… |
+| 2026-12-03 22:13:00 | [io.github.Eugeniouo/xournalpp-mcp](https://github.com/Eugeniouo/xournalpp-mcp) | Xournal++ MCP | 0.2.0 | Create editable handwritten Xournal++ notes, diagrams and notebooks. Windows pi… |
+| 2026-12-03 22:13:20 | [io.vondo/vondo](https://github.com/smaroc/supersales) | Vondo | 0.2.0 | Sales-call coaching for founders: objections, missed follow-ups, closer compari… |
+| 2026-12-03 22:14:06 | [org.taoswap/mcp](https://github.com/kusanagi-ventures/taoswap-sdk) | Taoswap Bittensor API | 0.1.0 | Free Bittensor data from Taoswap, no API key: subnets, alpha prices, validators… |
+| 2026-12-03 22:14:09 | [io.github.querypanel/querypanel](https://github.com/querypanel/mcp-plugin) | QueryPanel | 1.2.0 | Governed text-to-SQL and dashboards for your SaaS data |
+| 2026-12-03 22:14:14 | com.lodol/mcp | Lodol | 1.0.0 | Build, run and fix workflows that keep running across 3,350+ apps, from any AI… |
+| 2026-12-03 22:15:44 | [io.github.khabbazan/ring-mcp](https://github.com/khabbazan/ring-mcp) | Ring MCP | 0.1.11 | Unofficial read-only MCP server for ring.ir (Ring), Iran's classifieds: search,… |
+| 2026-12-03 22:15:55 | [io.github.RayTrace-Inc/raytrace](https://github.com/RayTrace-Inc/RayTrace) | RayTrace | 1.0.4 | Local gVisor sandbox for coding agents that records what they actually ran. |
+| 2026-12-03 22:17:27 | [io.github.amdmsz/byesu-mcp](https://github.com/amdmsz/byesu-mcp) | Byesu LLM Benchmarks & API Troubleshoot… | 0.2.2 | Weekly LLM API TTFT/uptime benchmarks, 34 error fixes, model comparisons, and 4… |
 
 ## Data source
 
