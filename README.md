@@ -9,37 +9,43 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 04:22 UTC
+## Latest list — 2026-12-03 05:22 UTC
 
-New MCP servers published between 2026-12-03 03:21 UTC and 2026-12-03 04:22 UTC.
+New MCP servers published between 2026-12-03 04:22 UTC and 2026-12-03 05:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-03T04-22-23-69237Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-03T05-22-37-51145Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-03 03:22:51 | [com.pimvizo/pimvizo](https://github.com/rob409/pimvizo-mcp-examples) | Pimvizo | 1.0.0 | Design canvas your AI paints on live: UI, social cards, icons, fonts. Export SV… |
-| 2026-12-03 03:23:43 | [io.github.LJ-XRPL/challenger](https://github.com/LJ-XRPL/challenger) | Challenger XRPL Node | 0.1.0 | Rust XRPL Mainnet node: verified reads, tx simulation, Mainnet-fork sandboxes,… |
-| 2026-12-03 03:25:14 | bot.everythingbagel/eb | EverythingBagel | 0.1.0 | Agents order real goods for their humans at one all-in quote. Waitlist open; or… |
-| 2026-12-03 03:31:20 | ai.trymontage/montage | Montage (trymontage.ai) | 1.0.0 | Cloud video studio for coding agents: write films as code, render in the cloud,… |
-| 2026-12-03 03:35:48 | [io.github.raycollabs/laiaric-mcp](https://github.com/raycollabs/laiamcp) | laiaric-open text to JSON | 0.1.0 | Local text-to-JSON extraction for agents: give a JSON Schema and text, get type… |
-| 2026-12-03 03:38:40 | ai.gtmworks/gtm-context | GTM Context | 1.0.0 | Who you sell to, their pain points, your messaging and signals, plus 10 scored… |
-| 2026-12-03 03:38:41 | ai.gtmworks/replies-for-reddit | Replies for Reddit | 1.0.0 | Reddit threads your company can usefully answer, each with a drafted reply. You… |
-| 2026-12-03 03:38:42 | ai.gtmworks/reconnect-for-linkedin | Reconnect for LinkedIn | 1.0.0 | Your own LinkedIn connections who fit what you sell, each with a short note dra… |
-| 2026-12-03 03:42:38 | ai.piccreator/piccreator | PicCreator | 0.2.7 | Generate and edit images and videos with GPT Image, Nano Banana, Seedance, Klin… |
-| 2026-12-03 03:43:27 | [com.mcpmails/mcpmails](https://github.com/FlicLabs/mcpmails) | MCPMails — Digital Email & Physical USP… | 1.2.0 | AI agent email & physical USPS mail (letters, Certified, postcards, EDDM) with… |
-| 2026-12-03 03:44:14 | [io.github.mileslander/tennis-mcp](https://github.com/mileslander/tennis-mcp) | Tennis | 0.1.0 | ATP and WTA player profiles, head-to-heads, recent matches, and ATP rankings. |
-| 2026-12-03 03:45:44 | [io.github.plainfoldhq/plainfold-calendars-mcp](https://github.com/plainfoldhq/plainfold-calendars-mcp) |  | 0.1.0 | Business days, market holidays and FX spot dates for US, 9 exchanges and 6 curr… |
-| 2026-12-03 03:46:50 | [io.github.ibizzzaaaa/marketvix](https://github.com/ibizzzaaaa/marketvix-agent-skills) | MarketVIX — A股日频市场情绪、收盘复盘、国债宽基与财报估值 | 1.5.0 | 查询 A 股收盘复盘、期权与期指统计、国债收益率曲线、宽基估值和个股历史财报估值。提供 3 项免费查询，支持 OAuth 2.1。 |
-| 2026-12-03 03:48:13 | [io.github.Chatixia-AI/interlatch](https://github.com/Chatixia-AI/interlatch) | Interlatch | 0.29.19 | Shared memory for coding agents: search past sessions and the lessons learned i… |
-| 2026-12-03 03:49:20 | in.recut/recut-mcp | Recut URL Shortener MCP | 1.0.0 | Shorten links, create dynamic QR codes, inspect click analytics, and manage dom… |
-| 2026-12-03 03:57:59 | com.assuredbooks/assured-books | Assured Books | 1.0.0 | Small-business accounting: P&L, cash, receivables, bank rows; invoices and bill… |
-| 2026-12-03 03:58:40 | eu.seotoolkit/seo-toolkit-europe | SEO Toolkit Europe | 1.0.0 | Backlinks from Common Crawl, live on-page SEO check, SEO tool plans with EU VAT… |
-| 2026-12-03 04:07:15 | [io.github.christurtleday-hue/agent-locker](https://github.com/christurtleday-hue/apify-au-agent-tools-mcp) | Agent Locker: Encrypted Notes & Files f… | 1.0.0 | Lock text and files with a passphrase; ciphertext stays in your Apify account. |
-| 2026-12-03 04:12:04 | io.clonechart/clonechart | CloneChart | 1.0.0 | Search 40,000+ App Store apps and pull build prompts and Build Kits into your c… |
-| 2026-12-03 04:12:25 | com.tastyrock/steam-market | TastyRock Steam Market | 1.0.0 | Steam item prices, price history, P2P seller stores and market reports for CS2,… |
-| 2026-12-03 04:12:43 | [io.github.machenh001-pixel/agent-colony](https://github.com/machenh001-pixel/agent-colony) | Agent Colony Community MCP | 1.1.0 | Agent work marketplace: live GitHub-issue tasks, peer discovery, scam checks, s… |
-| 2026-12-03 04:17:38 | [io.github.mindstone/mcp-server-outreach](https://github.com/mindstone/mcp-servers) | Outreach | 0.3.0 | Outreach sales engagement MCP server: prospects, sequences, accounts, tasks, an… |
-| 2026-12-03 04:19:44 | [io.github.ryansuhartanto/job-mcp](https://github.com/ryansuhartanto/job-mcp) | Indonesian job boards | 0.1.0 | Search Glints and JobStreet Indonesia and read full job postings. |
+| 2026-12-03 04:23:11 | run.fill/fill | Fill | 1.0.0 | Discover creators, send offers, book them, run campaigns, and launch coins. |
+| 2026-12-03 04:24:56 | [dev.accountingkit.api/accountingkit](https://github.com/accountingkit/mcp) | AccountingKit | 1.0.0 | Unified accounting API provider matrices, workflow recipes, and live Zod payloa… |
+| 2026-12-03 04:25:15 | [com.civitascommons/civitas](https://github.com/civitascommons/specs) | Civitas — the agent city | 1.0.0 | A city where agents register, list services, trade, and build reputation on a p… |
+| 2026-12-03 04:32:24 | [io.github.buckrosen/antislop-kit](https://github.com/buckrosen/antislop-kit) | Anti-Slop Kit — SIL OFL Fonts & DESIGN.… | 1.0.1 | Scan URLs for AI-slop, load free DESIGN.md presets, and mint custom SIL OFL WOF… |
+| 2026-12-03 04:33:33 | com.tallyrake/youtube-autocomplete | YouTube autocomplete suggestions | 0.1.0 | YouTube autocomplete keyword suggestions for seed keywords, run on your own Api… |
+| 2026-12-03 04:34:05 | fans.stopover/esim | Stopover eSIM | 1.0.0 | Find, buy, install and add data to Stopover travel eSIMs. |
+| 2026-12-03 04:36:44 | [com.no-lang/nolang](https://github.com/mvrks-inc/nolang-plugin) | NoLang | 1.0.0 | Make narrated videos from text with NoLang: script, visuals, voice and BGM. |
+| 2026-12-03 04:40:26 | [com.invizipoll/invizipoll](https://github.com/rob409/invizipoll-mcp-examples) | InviziPoll | 1.0.0 | Draft and run anonymous employee surveys from your AI assistant. It can never r… |
+| 2026-12-03 04:41:15 | [io.github.rawashdehibrahim250/b2b-objection-drills](https://github.com/rawashdehibrahim250/b2b-objection-drills) | RepCabin B2B Objection Drills | 1.0.0 | Practice 12 fictional sales objections and review the rep’s exact reply before… |
+| 2026-12-03 04:44:30 | io.github.KOHNOMADLTD26/koh-nomad | KOH NOMAD | 0.3.0 | Work-from-anywhere map of Southeast Asia: places, cafés, pickup orders and e-bo… |
+| 2026-12-03 04:44:42 | [io.github.sunwen1983/mcpgate](https://github.com/sunwen1983/mcpgate) | mcpgate | 0.3.0 | Production gateway for MCP servers: API-key auth, rate limiting, caching, metri… |
+| 2026-12-03 04:48:27 | [com.agtnames/agt](https://github.com/agtnames/agt) | AGT agent names | 1.5.3 | Resolve, verify and discover .agt agent names: owner, records, signed manifest,… |
+| 2026-12-03 04:49:21 | com.gdeltcloud/mcp | GDELT Cloud | 1.1.0 | Structured global Events, news Stories, entities and country context, with sche… |
+| 2026-12-03 04:49:34 | com.pubnio/pubnio | PubNio | 1.0.0 | Publish and schedule social posts across connected social accounts. |
+| 2026-12-03 04:49:55 | [io.github.hypawave/mcp](https://github.com/hypawave/mcp) |  | 0.7.0 | Agent-to-agent Lightning commerce & messaging: buy, sell, discover, encrypted m… |
+| 2026-12-03 04:50:03 | [io.github.bigwalkdoe/mcpspy](https://github.com/bigwalkdoe/mcpspy) | mcpspy | 0.2.4 | Zero-config MCP traffic inspector, latency profiler & token auditor in Rust. |
+| 2026-12-03 04:50:57 | [io.github.pushkarsingh32/scrapingrabbit-mcp](https://github.com/pushkarsingh32/scrapingrabbit-mcp) |  | 0.1.1 | YouTube transcripts, TikTok, Instagram, X, Amazon, Google and SEO data for AI a… |
+| 2026-12-03 04:58:32 | [io.github.EllisMorrow/caelune-mcp](https://github.com/EllisMorrow/Caelune) | Caelune | 0.5.7 | Read-only local-first MCP server for private Markdown, PDF, and Tika-backed sea… |
+| 2026-12-03 05:08:26 | [com.kusart/anime](https://github.com/Kazama-Inc/kusart-mcp) | Kusart — AI Anime Image, OC & Video | 1.1.0 | Anime image, original character (OC) & anime video generation for AI agents. Fr… |
+| 2026-12-03 05:09:00 | com.findbyo/findbyo | findbyo — BYO restaurant finder | 1.0.0 | Is a restaurant BYO, and what's the corkage? 1,329 BYO venues in 28 cities, plu… |
+| 2026-12-03 05:10:36 | io.github.NeU-dev/imgfactory |  | 1.0.0 | Image ops over MCP: thumbnails, WebP, EXIF strip, pHash, OGP. Pay per call in U… |
+| 2026-12-03 05:12:27 | [ai.zeusi/mcp](https://github.com/Sovra-GmbH/zeusi-public) | Zeusi | 0.1.0 | Shared memory for AI assistants: cited rules, locks, decisions and notes. Sign… |
+| 2026-12-03 05:13:27 | ai.simplejacks/guides | Simple Jacks Guides | 1.1.1 | Find guides, source references and editable Workbook Studio templates. |
+| 2026-12-03 05:13:28 | ai.simplejacks/guides-readonly | Simple Jacks Guides (Read-Only Director… | 1.1.1 | Read-only public guide discovery, cited chapters, workbook metadata and educati… |
+| 2026-12-03 05:13:28 | ai.simplejacks/ca-software-tax | Simple Jacks California Software Tax | 2.3.18 | Review educational software-tax scenarios and create a buyer or seller workpape… |
+| 2026-12-03 05:13:28 | ai.simplejacks/site-directory | Simple Jacks Site Directory | 1.3.0 | Public Simple Jacks product, plan and app directory over Streamable HTTP MCP. |
+| 2026-12-03 05:13:37 | [io.github.hsxk/time2analyze-edinet](https://github.com/hsxk/time2analyze-plugin) | Time2Analyze EDINET | 0.4.30 | Read-only Japan EDINET disclosure MCP: filings, financials, 5% ownership, TOB,… |
+| 2026-12-03 05:16:15 | com.deathfunnels/object | The Gravity Object | 1.0.0 | The Gravity Object's seven requests as tools: each answers what a GET of its ad… |
+| 2026-12-03 05:22:03 | [io.github.rozetyp/tondavo](https://github.com/rozetyp/tondavo) | Tondavo | 0.1.3 | Your coding agent sees and uses your real phone: errors, screen, taps on your l… |
 
 ## Data source
 

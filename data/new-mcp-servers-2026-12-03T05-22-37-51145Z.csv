@@ -1,0 +1,30 @@
+created_at,server,title,version,repository,transports,description
+2026-12-03T04:23:11.628769Z,run.fill/fill,Fill,1.0.0,,streamable-http,"Discover creators, send offers, book them, run campaigns, and launch coins."
+2026-12-03T04:24:56.084747Z,dev.accountingkit.api/accountingkit,AccountingKit,1.0.0,https://github.com/accountingkit/mcp,streamable-http,"Unified accounting API provider matrices, workflow recipes, and live Zod payload validation."
+2026-12-03T04:25:15.678262Z,com.civitascommons/civitas,Civitas — the agent city,1.0.0,https://github.com/civitascommons/specs,streamable-http,"A city where agents register, list services, trade, and build reputation on a public ledger."
+2026-12-03T04:32:24.050202Z,io.github.buckrosen/antislop-kit,Anti-Slop Kit — SIL OFL Fonts & DESIGN.md Compiler,1.0.1,https://github.com/buckrosen/antislop-kit,streamable-http,"Scan URLs for AI-slop, load free DESIGN.md presets, and mint custom SIL OFL WOFF2 font kits."
+2026-12-03T04:33:33.329418Z,com.tallyrake/youtube-autocomplete,YouTube autocomplete suggestions,0.1.0,,,"YouTube autocomplete keyword suggestions for seed keywords, run on your own Apify account."
+2026-12-03T04:34:05.924708Z,fans.stopover/esim,Stopover eSIM,1.0.0,,streamable-http,"Find, buy, install and add data to Stopover travel eSIMs."
+2026-12-03T04:36:44.972795Z,com.no-lang/nolang,NoLang,1.0.0,https://github.com/mvrks-inc/nolang-plugin,streamable-http,"Make narrated videos from text with NoLang: script, visuals, voice and BGM."
+2026-12-03T04:40:26.530381Z,com.invizipoll/invizipoll,InviziPoll,1.0.0,https://github.com/rob409/invizipoll-mcp-examples,streamable-http; streamable-http,Draft and run anonymous employee surveys from your AI assistant. It can never read an answer.
+2026-12-03T04:41:15.634444Z,io.github.rawashdehibrahim250/b2b-objection-drills,RepCabin B2B Objection Drills,1.0.0,https://github.com/rawashdehibrahim250/b2b-objection-drills,,Practice 12 fictional sales objections and review the rep’s exact reply before a retry.
+2026-12-03T04:44:30.759267Z,io.github.KOHNOMADLTD26/koh-nomad,KOH NOMAD,0.3.0,,streamable-http,"Work-from-anywhere map of Southeast Asia: places, cafés, pickup orders and e-books for AI agents."
+2026-12-03T04:44:42.726961Z,io.github.sunwen1983/mcpgate,mcpgate,0.3.0,https://github.com/sunwen1983/mcpgate,,"Production gateway for MCP servers: API-key auth, rate limiting, caching, metrics."
+2026-12-03T04:48:27.971735Z,com.agtnames/agt,AGT agent names,1.5.3,https://github.com/agtnames/agt,streamable-http,"Resolve, verify and discover .agt agent names: owner, records, signed manifest, endpoints."
+2026-12-03T04:49:21.540294Z,com.gdeltcloud/mcp,GDELT Cloud,1.1.0,,streamable-http,"Structured global Events, news Stories, entities and country context, with scheduled Monitors."
+2026-12-03T04:49:34.682483Z,com.pubnio/pubnio,PubNio,1.0.0,,streamable-http,Publish and schedule social posts across connected social accounts.
+2026-12-03T04:49:55.270965Z,io.github.hypawave/mcp,,0.7.0,https://github.com/hypawave/mcp,,"Agent-to-agent Lightning commerce & messaging: buy, sell, discover, encrypted messages & files."
+2026-12-03T04:50:03.268402Z,io.github.bigwalkdoe/mcpspy,mcpspy,0.2.4,https://github.com/bigwalkdoe/mcpspy,,"Zero-config MCP traffic inspector, latency profiler & token auditor in Rust."
+2026-12-03T04:50:57.291612Z,io.github.pushkarsingh32/scrapingrabbit-mcp,,0.1.1,https://github.com/pushkarsingh32/scrapingrabbit-mcp,,"YouTube transcripts, TikTok, Instagram, X, Amazon, Google and SEO data for AI agents."
+2026-12-03T04:58:32.702576Z,io.github.EllisMorrow/caelune-mcp,Caelune,0.5.7,https://github.com/EllisMorrow/Caelune,,"Read-only local-first MCP server for private Markdown, PDF, and Tika-backed search on Windows."
+2026-12-03T05:08:26.772875Z,com.kusart/anime,"Kusart — AI Anime Image, OC & Video",1.1.0,https://github.com/Kazama-Inc/kusart-mcp,streamable-http,"Anime image, original character (OC) & anime video generation for AI agents. Free daily credits."
+2026-12-03T05:09:00.300468Z,com.findbyo/findbyo,findbyo — BYO restaurant finder,1.0.0,,streamable-http,"Is a restaurant BYO, and what's the corkage? 1,329 BYO venues in 28 cities, plus BYO spots near you."
+2026-12-03T05:10:36.868885Z,io.github.NeU-dev/imgfactory,,1.0.0,,streamable-http,"Image ops over MCP: thumbnails, WebP, EXIF strip, pHash, OGP. Pay per call in USDC (x402)."
+2026-12-03T05:12:27.177179Z,ai.zeusi/mcp,Zeusi,0.1.0,https://github.com/Sovra-GmbH/zeusi-public,streamable-http,"Shared memory for AI assistants: cited rules, locks, decisions and notes. Sign in with GitHub."
+2026-12-03T05:13:27.835913Z,ai.simplejacks/guides,Simple Jacks Guides,1.1.1,,streamable-http,"Find guides, source references and editable Workbook Studio templates."
+2026-12-03T05:13:28.231987Z,ai.simplejacks/guides-readonly,Simple Jacks Guides (Read-Only Directory),1.1.1,,streamable-http,"Read-only public guide discovery, cited chapters, workbook metadata and educational arithmetic."
+2026-12-03T05:13:28.555889Z,ai.simplejacks/ca-software-tax,Simple Jacks California Software Tax,2.3.18,,streamable-http,Review educational software-tax scenarios and create a buyer or seller workpaper.
+2026-12-03T05:13:28.904824Z,ai.simplejacks/site-directory,Simple Jacks Site Directory,1.3.0,,streamable-http,"Public Simple Jacks product, plan and app directory over Streamable HTTP MCP."
+2026-12-03T05:13:37.86541Z,io.github.hsxk/time2analyze-edinet,Time2Analyze EDINET,0.4.30,https://github.com/hsxk/time2analyze-plugin,streamable-http,"Read-only Japan EDINET disclosure MCP: filings, financials, 5% ownership, TOB, audit risks & XBRL."
+2026-12-03T05:16:15.039202Z,com.deathfunnels/object,The Gravity Object,1.0.0,,streamable-http,The Gravity Object's seven requests as tools: each answers what a GET of its address answers.
+2026-12-03T05:22:03.883797Z,io.github.rozetyp/tondavo,Tondavo,0.1.3,https://github.com/rozetyp/tondavo,,"Your coding agent sees and uses your real phone: errors, screen, taps on your localhost app."
