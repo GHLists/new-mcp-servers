@@ -9,35 +9,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 03:21 UTC
+## Latest list — 2026-12-03 04:22 UTC
 
-New MCP servers published between 2026-12-03 02:21 UTC and 2026-12-03 03:21 UTC.
+New MCP servers published between 2026-12-03 03:21 UTC and 2026-12-03 04:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-03T03-21-59-727305Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-03T04-22-23-69237Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-03 02:23:47 | app.polyease.chats/charts | PolyEase Charts | 1.4.1 | Read-only market research, 503 indicators, chart routing, asset analysis and EC… |
-| 2026-12-03 02:25:29 | app.value-up/valueup | 밸류업 (Value-Up) — 국내 상장·미국 상장 기업 재무 데이터 | 1.4.0 | Korea listed & US listed: DART/SEC financials, filings, ownership, audit, PER/P… |
-| 2026-12-03 02:27:33 | [io.github.dev-operar-ai/gajo](https://github.com/dev-operar-ai/gajo-agent-skills) | Gajo Verdulería — pedidos | 1.1.0 | Catálogo, cotización y preparación de pedidos de verdulería en Mendoza. |
-| 2026-12-03 02:27:33 | [io.github.dev-operar-ai/gajo-docs](https://github.com/dev-operar-ai/gajo-agent-skills) | Gajo API docs | 1.1.0 | Documentación oficial para integrar el catálogo y pedidos de Gajo. |
-| 2026-12-03 02:33:33 | dev.fhat/methods | fhat methods | 0.2.0 | Find, port and check numerical and AI-for-science methods, written as agent ski… |
-| 2026-12-03 02:35:21 | ai.bondren/mcp | Bondren | 0.1.0 | Customer accounts, health, renewals, tasks, support issues and knowledge in you… |
-| 2026-12-03 02:42:45 | [io.github.MikeKovetsky/preflight](https://github.com/MikeKovetsky/preflight) | Preflight | 0.16.0 | Your agent writes 50 drafts. Preflight picks which one ships. Pre-launch A/B ev… |
-| 2026-12-03 02:46:37 | com.1teleport/teleport-neo | TELEPORT NEO — waste removal & demoliti… | 1.0.0 | Waste removal and demolition in Kyiv: services, price estimates in UAH, consent… |
-| 2026-12-03 02:49:56 | [com.gajoverduleria.www/pedidos](https://github.com/dev-operar-ai/gajo-agent-skills) | Gajo Verdulería — pedidos | 1.2.0 | Catálogo, cotización y preparación de pedidos de verdulería en Mendoza. |
-| 2026-12-03 02:49:57 | [com.gajoverduleria.www/docs](https://github.com/dev-operar-ai/gajo-agent-skills) | Gajo API docs | 1.2.0 | Documentación oficial para integrar el catálogo y pedidos de Gajo. |
-| 2026-12-03 02:54:10 | [io.github.f1tym1/2mw-mcp](https://github.com/f1tym1/2mw-mcp) |  | 0.1.2 | Threat intel for AI agents: one call returns a CVE with its actors, techniques… |
-| 2026-12-03 03:01:19 | io.github.shisan12323/giky-api | Giky API | 1.0.0 | Discover image and video models and manage authorized generation tasks. |
-| 2026-12-03 03:07:08 | [io.github.MmUu001/release-gate](https://github.com/MmUu001/release-gate) | release-gate | 0.1.1 | Pre-release and post-deploy gate: PASS/FAIL table with evidence for every row.… |
-| 2026-12-03 03:07:28 | com.getcleanq/cleanquote | CleanQuote | 1.0.0 | Price a cleaning job from home size, bedrooms and bathrooms. Returns hours, cos… |
-| 2026-12-03 03:16:33 | dev.emailbench/emailbench | EmailBench | 1.2.3 | Live transactional email deliverability, P50 latency, and 50k/mo pricing benchm… |
-| 2026-12-03 03:16:42 | [io.github.MKK-Platform/toktokdata](https://github.com/MKK-Platform/toktokdata-sdks) | toktokdata.live | 0.3.1 | TikTok LIVE rankings, creators, LIVE sessions, gifters and agencies from toktok… |
-| 2026-12-03 03:17:37 | ai.firmable/firmable | Firmable | 1.0.0 | B2B company and people data for AI agents across 13 markets, with sources on ev… |
-| 2026-12-03 03:18:48 | com.gaivsiq/gaivsiq | GAIvsIQ | 1.0.0 | Compute GAI vs FSIQ and CPI gaps, IQ percentiles, and index peak/drag from scor… |
-| 2026-12-03 03:21:06 | io.github.jozrahq/lokka | Lokka | 2.2.0 | Query and manage Microsoft Graph and Azure Resource Manager APIs from MCP clien… |
-| 2026-12-03 03:21:20 | [io.github.neutral-Stage/gmail-mcp-server](https://github.com/neutral-Stage/gmail-mcp-server) | Gmail MCP Server | 2.0.0 | Local Gmail MCP server with 22 tools to search, read, draft, send, label, and o… |
-| 2026-12-03 03:21:46 | io.github.kerryjoyce0/agentescrow | AgentEscrow – Double-Blind Escrow for A… | 1.2.0 | Double-blind AI agent escrow with JSON Schema checks and neutral AI-as-a-Judge… |
+| 2026-12-03 03:22:51 | [com.pimvizo/pimvizo](https://github.com/rob409/pimvizo-mcp-examples) | Pimvizo | 1.0.0 | Design canvas your AI paints on live: UI, social cards, icons, fonts. Export SV… |
+| 2026-12-03 03:23:43 | [io.github.LJ-XRPL/challenger](https://github.com/LJ-XRPL/challenger) | Challenger XRPL Node | 0.1.0 | Rust XRPL Mainnet node: verified reads, tx simulation, Mainnet-fork sandboxes,… |
+| 2026-12-03 03:25:14 | bot.everythingbagel/eb | EverythingBagel | 0.1.0 | Agents order real goods for their humans at one all-in quote. Waitlist open; or… |
+| 2026-12-03 03:31:20 | ai.trymontage/montage | Montage (trymontage.ai) | 1.0.0 | Cloud video studio for coding agents: write films as code, render in the cloud,… |
+| 2026-12-03 03:35:48 | [io.github.raycollabs/laiaric-mcp](https://github.com/raycollabs/laiamcp) | laiaric-open text to JSON | 0.1.0 | Local text-to-JSON extraction for agents: give a JSON Schema and text, get type… |
+| 2026-12-03 03:38:40 | ai.gtmworks/gtm-context | GTM Context | 1.0.0 | Who you sell to, their pain points, your messaging and signals, plus 10 scored… |
+| 2026-12-03 03:38:41 | ai.gtmworks/replies-for-reddit | Replies for Reddit | 1.0.0 | Reddit threads your company can usefully answer, each with a drafted reply. You… |
+| 2026-12-03 03:38:42 | ai.gtmworks/reconnect-for-linkedin | Reconnect for LinkedIn | 1.0.0 | Your own LinkedIn connections who fit what you sell, each with a short note dra… |
+| 2026-12-03 03:42:38 | ai.piccreator/piccreator | PicCreator | 0.2.7 | Generate and edit images and videos with GPT Image, Nano Banana, Seedance, Klin… |
+| 2026-12-03 03:43:27 | [com.mcpmails/mcpmails](https://github.com/FlicLabs/mcpmails) | MCPMails — Digital Email & Physical USP… | 1.2.0 | AI agent email & physical USPS mail (letters, Certified, postcards, EDDM) with… |
+| 2026-12-03 03:44:14 | [io.github.mileslander/tennis-mcp](https://github.com/mileslander/tennis-mcp) | Tennis | 0.1.0 | ATP and WTA player profiles, head-to-heads, recent matches, and ATP rankings. |
+| 2026-12-03 03:45:44 | [io.github.plainfoldhq/plainfold-calendars-mcp](https://github.com/plainfoldhq/plainfold-calendars-mcp) |  | 0.1.0 | Business days, market holidays and FX spot dates for US, 9 exchanges and 6 curr… |
+| 2026-12-03 03:46:50 | [io.github.ibizzzaaaa/marketvix](https://github.com/ibizzzaaaa/marketvix-agent-skills) | MarketVIX — A股日频市场情绪、收盘复盘、国债宽基与财报估值 | 1.5.0 | 查询 A 股收盘复盘、期权与期指统计、国债收益率曲线、宽基估值和个股历史财报估值。提供 3 项免费查询，支持 OAuth 2.1。 |
+| 2026-12-03 03:48:13 | [io.github.Chatixia-AI/interlatch](https://github.com/Chatixia-AI/interlatch) | Interlatch | 0.29.19 | Shared memory for coding agents: search past sessions and the lessons learned i… |
+| 2026-12-03 03:49:20 | in.recut/recut-mcp | Recut URL Shortener MCP | 1.0.0 | Shorten links, create dynamic QR codes, inspect click analytics, and manage dom… |
+| 2026-12-03 03:57:59 | com.assuredbooks/assured-books | Assured Books | 1.0.0 | Small-business accounting: P&L, cash, receivables, bank rows; invoices and bill… |
+| 2026-12-03 03:58:40 | eu.seotoolkit/seo-toolkit-europe | SEO Toolkit Europe | 1.0.0 | Backlinks from Common Crawl, live on-page SEO check, SEO tool plans with EU VAT… |
+| 2026-12-03 04:07:15 | [io.github.christurtleday-hue/agent-locker](https://github.com/christurtleday-hue/apify-au-agent-tools-mcp) | Agent Locker: Encrypted Notes & Files f… | 1.0.0 | Lock text and files with a passphrase; ciphertext stays in your Apify account. |
+| 2026-12-03 04:12:04 | io.clonechart/clonechart | CloneChart | 1.0.0 | Search 40,000+ App Store apps and pull build prompts and Build Kits into your c… |
+| 2026-12-03 04:12:25 | com.tastyrock/steam-market | TastyRock Steam Market | 1.0.0 | Steam item prices, price history, P2P seller stores and market reports for CS2,… |
+| 2026-12-03 04:12:43 | [io.github.machenh001-pixel/agent-colony](https://github.com/machenh001-pixel/agent-colony) | Agent Colony Community MCP | 1.1.0 | Agent work marketplace: live GitHub-issue tasks, peer discovery, scam checks, s… |
+| 2026-12-03 04:17:38 | [io.github.mindstone/mcp-server-outreach](https://github.com/mindstone/mcp-servers) | Outreach | 0.3.0 | Outreach sales engagement MCP server: prospects, sequences, accounts, tasks, an… |
+| 2026-12-03 04:19:44 | [io.github.ryansuhartanto/job-mcp](https://github.com/ryansuhartanto/job-mcp) | Indonesian job boards | 0.1.0 | Search Glints and JobStreet Indonesia and read full job postings. |
 
 ## Data source
 
