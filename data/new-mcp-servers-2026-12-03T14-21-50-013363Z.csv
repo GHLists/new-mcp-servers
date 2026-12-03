@@ -1,0 +1,40 @@
+created_at,server,title,version,repository,transports,description
+2026-12-03T13:24:00.127736Z,il.co.cheapy/cheapy,Cheapy,1.0.4,,streamable-http,"Compare prices of everyday services in Israel: insurance, loans, bills, travel and tax calculators."
+2026-12-03T13:24:34.342593Z,org.emwhats/messaging,EMWhats,1.1.0,https://github.com/moustafazare3/emwhats,streamable-http,Send and read WhatsApp and omnichannel messages for EMWhats workplaces via MCP.
+2026-12-03T13:25:10.380567Z,de.individual-journey/reise-dna,Individual Journey – Reise-DNA,0.1.0,,streamable-http,Travel profile in eight questions and the matching small-group trip to Central Asia.
+2026-12-03T13:25:38.987798Z,app.airsurf.agents/airsurf-post-purchase,Airsurf,0.5.0,,streamable-http,"Add branded cancellations, refunds and order support to your storefront."
+2026-12-03T13:25:41.93697Z,io.github.zhiliaoya/vm-mcp-go,VM MCP (vm-mcp-go),1.3.0,https://github.com/zhiliaoya/vm-mcp-go,,Zero-dependency SSH/SFTP/tunnel MCP server for remote Linux. No OpenSSH needed.
+2026-12-03T13:31:00.907148Z,tech.bufi/mcp,BUFI Financial Workspace MCP,0.2.0,https://github.com/BuFi007/bufi-integration,streamable-http,"BUFI workspaces, custom widgets, and human-approved invoice and reimbursement drafts via OAuth."
+2026-12-03T13:33:16.669732Z,de.kuendigblitz/kuendigung,kuendigblitz.de: Verträge kündigen,1.0.0,https://github.com/kuendigblitz/kuendigblitz-mcp,streamable-http,"Cancel German contracts: verified provider addresses, free cancellation letter (PDF), paid dispatch."
+2026-12-03T13:34:16.561362Z,io.github.mindstone/mcp-server-mixmax,Mixmax,0.3.2,https://github.com/mindstone/mcp-servers,,Mixmax email productivity MCP server for Model Context Protocol hosts
+2026-12-03T13:35:15.956959Z,ai.1club/admin,1club admin,1.0.0,,streamable-http,"Manage a 1club gym or club: classes, bookings, members, plans, payments and website."
+2026-12-03T13:39:51.532628Z,me.1club/1club,1club,1.0.0,,streamable-http,"Find and book sports clubs, courts, classes and coaches on 1club.me."
+2026-12-03T13:40:12.278437Z,com.clobradar/clobradar,CLOB Radar — Polymarket Liquidity Rewards,1.2.0,,streamable-http,"Read-only Polymarket CLOB liquidity-reward telemetry, FIFO shields & x402 USDC feeds."
+2026-12-03T13:40:54.502808Z,io.github.ContentflowSystem/contentflow,ContentFlow,1.3.0,https://github.com/ContentflowSystem/contentflow-ai,streamable-http,"Plan campaigns and in-app content as drafts, check your workspace and review results."
+2026-12-03T13:48:46.67031Z,com.gobimba/ride-information,Bimba Santa Teresa Ride Information,1.0.0,,streamable-http,"Public Bimba e-bike and scooter prices, parking and ride instructions for Santa Teresa, Costa Rica."
+2026-12-03T13:49:10.949969Z,io.github.saifmodan2006/shipwitness,ShipWitness,0.1.1,https://github.com/saifmodan2006/ShipWitness,,"Inspect local software verification plans, results, and evidence."
+2026-12-03T13:49:59.995909Z,io.github.erik-blasko/autocad-mcp,AutoCAD MCP,1.0.0,https://github.com/erik-blasko/autocad-mcp,,"Let an AI assistant draw, edit and query drawings in your running AutoCAD (Windows)"
+2026-12-03T13:50:46.496627Z,coach.freddy/freddy,freddy,1.1.0,https://github.com/reThrive-Labs/freddy-mcp-listing,streamable-http,"Your health and performance memory: 100+ sources and your lab results, for any AI app."
+2026-12-03T13:53:02.960125Z,com.clicassure/quotes,ClicAssure Insurance Quotes,1.0.0,,streamable-http,"Request insurance quotes in Quebec (car, home and more) from partner insurers and brokerages."
+2026-12-03T13:54:14.336912Z,io.github.Archivev/hicreator,hiCreator,0.4.6,https://github.com/Archivev/hicreator-agent,streamable-http,"Find influencers on Instagram, TikTok, YouTube and X, get creator emails, check fake followers."
+2026-12-03T13:55:08.018786Z,co.ukvisasponsor/uk-visa-sponsors,UK visa sponsor register,1.0.0,,streamable-http,"Check UK Home Office licensed visa sponsors (workers, students): status, ratings, daily changes"
+2026-12-03T13:55:17.288559Z,com.unlimitedemailverifier/unlimitedemailverifier,Unlimited Email Verifier,1.0.0,,streamable-http,Check email addresses from your AI on a fixed monthly plan. Every plan is unlimited.
+2026-12-03T13:55:18.317123Z,com.unlimitedemailfinder/unlimitedemailfinder,Unlimited Email Finder,1.0.0,,streamable-http,Find work email addresses from your AI on a fixed monthly plan. Every plan is unlimited.
+2026-12-03T13:56:01.611429Z,ai.coopwork/coop,Coop,1.0.0,,streamable-http,"Shared project for teams where each person uses their own AI: code, tasks, notes and a live office."
+2026-12-03T13:56:28.214396Z,ai.loopthink/google-search-console,Google Search Console by Loopthink,0.1.0,,streamable-http,"Ask Google Search Console in plain language: queries, pages, clicks and rankings. Read-only."
+2026-12-03T13:56:28.921439Z,ai.loopthink/google-analytics,Google Analytics by Loopthink,0.1.0,,streamable-http,"Ask Google Analytics 4 in plain language: sessions, traffic sources and conversions. Read-only."
+2026-12-03T13:56:29.324068Z,ai.loopthink/google-ads,Google Ads by Loopthink,0.1.0,,streamable-http,"Ask Google Ads in plain language: campaigns, keywords, costs. Guarded changes, nothing removed."
+2026-12-03T13:56:29.727426Z,ai.loopthink/loopthink,Loopthink AI Gateway,0.1.0,,streamable-http,"Connect Search Console, Ads, Stripe, HubSpot, your APIs, databases and MCP servers to chat."
+2026-12-03T13:56:55.132587Z,io.github.Insightwithhari/rbai-mcp-cloud,RBAi MCP Cloud,0.2.0,,streamable-http,"93 tools for life-science databases, plus 1,644 endpoints in the official APIs of 64 databases."
+2026-12-03T14:05:43.411968Z,io.github.Getmagichands/magic-hands,Magic Hands,0.6.1,,streamable-http,"Let your AI see your screen, click, type and run commands on your own Windows, Mac or Linux PC."
+2026-12-03T14:06:00.168119Z,com.lawdiver/lawdiver,LawDiver,1.0.0,,streamable-http,"Search 10M+ U.S. court opinions, statutes and regulations; check citations and good-law status."
+2026-12-03T14:06:00.508847Z,com.lawdiver/tax,LawDiver for Tax,1.0.0,,streamable-http,"Federal tax research: IRC, Treasury Regs, IRS guidance, Tax Court opinions and tax treaties."
+2026-12-03T14:06:00.717958Z,io.github.Javijur/kymoscope,Kymoscope,0.3.12,,,"Your AI assistant connects your data to Kymoscope, tests it and keeps the collector running."
+2026-12-03T14:06:00.81549Z,com.lawdiver/trademark,LawDiver for Trademark,1.0.0,,streamable-http,"Trademark research: USPTO marks, TMEP/TBMP, TTAB decisions and federal trademark caselaw."
+2026-12-03T14:06:37.304382Z,io.github.mindstone/mcp-server-microsoft-files,Microsoft 365 Files,0.2.2,https://github.com/mindstone/mcp-servers,,"Microsoft 365 OneDrive files via Graph: list, search, get, upload, download, share, read text."
+2026-12-03T14:11:26.805326Z,com.venueclock/venueclock,Venueclock,1.0.0,,streamable-http,"Run a Venueclock stage timer and run-of-show: timers, rundown edits, stage messages and screens."
+2026-12-03T14:13:56.118362Z,io.github.buckrosen/launch-preflight,"Launch Preflight — Live Security, OG & Link Auditor",1.0.0,https://github.com/buckrosen/launch-preflight,streamable-http,"Run live HTTPS/HSTS/CSP, leaked-key, og:image 404 & broken-link audits before posting your launch."
+2026-12-03T14:14:10.799967Z,io.github.buckrosen/llms-txt-foundry,llms.txt Foundry — AI-Search / GEO & Schema Compiler,1.0.0,https://github.com/buckrosen/llms-txt-foundry,streamable-http,"Audit AI crawler robots.txt rules, live /llms.txt & JSON-LD schema, and compile custom GEO packs."
+2026-12-03T14:15:02.375653Z,io.github.iamredmh/rushes,Rushes,0.24.2,https://github.com/iamredmh/rushes,,Review desk for AI-made video: pin a note to the exact frame and your agent fixes it.
+2026-12-03T14:20:38.839745Z,io.github.derdennis1012/unofficial-weightwatchers-mcp,Unofficial WeightWatchers MCP,0.1.0,https://github.com/derdennis1012/unofficial-weightwatchers-mcp,,"Unofficial MCP server for WeightWatchers (WW): daily points, food diary, food search, points."
+2026-12-03T14:21:19.547701Z,com.usegreenbar/greenbar,Greenbar,1.0.0,,streamable-http,"Uptime monitoring and client status pages: what's down, monitors, incidents and maintenance."
