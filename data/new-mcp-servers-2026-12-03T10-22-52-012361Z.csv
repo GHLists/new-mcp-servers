@@ -1,0 +1,53 @@
+created_at,server,title,version,repository,transports,description
+2026-12-03T09:22:00.505875Z,com.cinegenta/studio,Cinegenta Studio,1.3.0,,streamable-http,"Build a film plan, get a free production quote and produce under a credit cap you set."
+2026-12-03T09:23:15.508759Z,com.trymented/agent-ready,Mented: AI agent readiness check,1.0.0,,streamable-http,Check if a website is ready for AI agents and AI search: a score out of 100 and every fix to make.
+2026-12-03T09:23:54.443516Z,io.usefulapi/porkbun,Porkbun MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read domains, DNS records and nameservers; create, edit and delete DNS records in Porkbun."
+2026-12-03T09:23:54.444313Z,io.usefulapi/paystack,Paystack MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read transactions; manage customers, checkouts, payment requests and subscriptions in Paystack."
+2026-12-03T09:23:54.450166Z,io.usefulapi/hover,Hover MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read jobs, measurements, capture requests and users in Hover."
+2026-12-03T09:23:54.463605Z,io.usefulapi/abuseipdb,AbuseIPDB MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,Check IP addresses and networks for abuse reports and confidence scores in AbuseIPDB.
+2026-12-03T09:23:54.956138Z,io.usefulapi/bonsai,Bonsai MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read clients, projects, tasks and invoices; create records and update tasks in Bonsai."
+2026-12-03T09:23:54.959126Z,io.usefulapi/umami,Umami MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read website stats, pageviews, visitors, ranked metrics and events in Umami."
+2026-12-03T09:25:45.362333Z,io.github.gramgpt/gramgpt,GramGPT,1.0.0,https://github.com/gramgpt/gramgpt-api-examples,streamable-http,"Telegram accounts at scale: AI comments, DMs, inviting, warmup, parsers, account marketplace."
+2026-12-03T09:28:25.732406Z,sh.peppol/peppol-sh,peppol.sh,0.1.0,,streamable-http; streamable-http,"Send Peppol e-invoices from JSON: validate, send and track invoices on the Peppol network."
+2026-12-03T09:28:56.531459Z,io.github.thisisrupture/preppit,Preppit,1.0.0,,streamable-http,"Spoken and written feedback on decks, docs and HTML, kept on the part each comment is about."
+2026-12-03T09:29:00.324835Z,com.findmyflag/identify,FindMyFlag,1.0.0,,streamable-http,"Visual flag identification across historical, national, military, naval and regional flags."
+2026-12-03T09:29:24.518882Z,org.inboxsetup/email-dns-checker,InboxSetup Email DNS Checker,1.0.0,,streamable-http,"Check SPF, DKIM, DMARC, MX and BIMI for any domain and explain email bounce errors. Free, no key."
+2026-12-03T09:29:30.077566Z,com.lyntcast/lyntcast,Lyntcast,1.0.0,,streamable-http,"One MCP server for WordPress, Shopify, Webflow and 10+ CMSs, with rules, approval and undo."
+2026-12-03T09:30:00.011899Z,com.cogny/mcp,Cogny,1.0.0,,streamable-http,"Marketing MCP server: Google Ads, Meta Ads, GA4, Search Console and 100+ tools for your own AI."
+2026-12-03T09:30:40.737403Z,com.peppolvalidator/mcp,Peppol Validator,1.1.0,,streamable-http,"Validate Peppol UBL, XRechnung, CII and Factur-X/ZUGFeRD e-invoices against EN16931 rules."
+2026-12-03T09:34:28.260014Z,pro.onboardsnap/mcp,OnboardSnap,1.6.3,,streamable-http,One-link client onboarding & ad-access MCP server for digital agencies (OAuth 2.1).
+2026-12-03T09:35:34.849828Z,host.tori/tori,Tori,0.22.17,,,"Deploy and run apps on Tori, EU hosting for AI-built apps (preview)."
+2026-12-03T09:36:02.4953Z,io.github.SumanBasnet07/hamrolink-mcp,HamroLink Business OS MCP Server,1.0.0,https://github.com/SumanBasnet07/hamrolink-mcp,sse; streamable-http,"98 MCP tools for Nepal websites, eSewa/Khalti stores, CRM, 13% VAT billing & school/fleet ops."
+2026-12-03T09:38:57.546279Z,ai.flutch/share,Flutch Share,0.7.0,,streamable-http,"Send documents from your AI agent to a colleague's agent, with replies, versions and read receipts."
+2026-12-03T09:39:02.119488Z,com.sigvanta/product-studio,Sigvanta,1.0.0,,streamable-http,"Sigvanta product studio: MVP, SaaS and AI builds for startups, prices, services and its own products"
+2026-12-03T09:39:07.795389Z,ai.flutch/agents,Flutch,1.1.7,,streamable-http,"Build and change customer-facing AI agents on Flutch, answer people and test quality from any agent."
+2026-12-03T09:40:06.278072Z,shop.zetap/creator,zetap,1.1.7,,streamable-http,Build a zetap recipe site and run Instagram and Telegram auto-replies and stats from your AI agent.
+2026-12-03T09:41:10.462233Z,de.pepedemy/pepedemy,Pepedemy,1.0.0,,streamable-http,"Study plan, deadlines, Moodle, uni mail and career tools for university students in Germany."
+2026-12-03T09:43:38.097986Z,ai.founderboard/founderboard,Founderboard,1.0.0,,streamable-http,"Your Founderboard venture in your AI app: board meetings, tools, tasks, decisions and pipeline."
+2026-12-03T09:43:50.434271Z,com.sigastra/astrology,Sigastra,1.0.0,,streamable-http,"Birth chart, rising sign, horoscopes and moon phases in 12 languages, from real planet positions."
+2026-12-03T09:50:56.643445Z,io.github.wice2261-ux/atelier-board,Atelier Board,0.4.1,https://github.com/wice2261-ux/atelier-board,,Interactive composition and critique canvas (MCP App + Local Bridge) for AI image prompting.
+2026-12-03T09:52:26.431022Z,info.qyld/qiyi-radar,期弈雷达 · China Futures Market Data,1.0.0,,streamable-http,"Read-only China futures data: quotes, fundamentals radar, basis, alerts, daily briefings."
+2026-12-03T09:52:44.662461Z,com.browsewiz/mcp,BrowseWiz,0.2.0,,,"Connects Claude Code to the BrowseWiz browser extension: browser agent, Google Sheets and Calendar"
+2026-12-03T09:54:43.122892Z,com.munodha.stook/stook,Stook,1.0.0,,streamable-http,"AI growth for a business: Google and AI answer numbers, search map, drafts to approve, leads."
+2026-12-03T09:54:43.948138Z,com.munodha.stook/stook-public,Stook page audit and pillar map,1.0.0,,streamable-http,"Free search and AI answer audit for any page, and a free search pillar map for any site."
+2026-12-03T09:55:35.739167Z,com.replynorthai/replynorth,ReplyNorth,1.0.0,,streamable-http,"Cold-email outreach: create campaigns, add and verify leads, write sequences, and launch safely."
+2026-12-03T09:56:10.841498Z,io.github.Debiddo0506/paper-library-kit,Paper Library Kit,0.1.3,https://github.com/Debiddo0506/paper-library-kit,,Anti-hallucination literature knowledge graph and paper search MCP server for AI agents.
+2026-12-03T09:56:59.305595Z,io.github.esherialabs/esheria,Esheria Legal Research,1.2.3,,streamable-http,"Case law, legislation and constitutions for AI apps, with source passages and links."
+2026-12-03T09:59:58.820877Z,tech.smolny/mcp,Smolny Cloud MicroVM MCP,2.0.0,,streamable-http,"Ultra-fast Firecracker Ubuntu microVMs (63 ms boot), coding swarms, Chrome CDP, and Direct Secrets."
+2026-12-03T10:00:23.813429Z,com.tidybutton/a11y-batch,Accessibility Batch Scan,1.0.0,,streamable-http,"Static WCAG 2.2 checks for page lists: alt text, labels, lang, link text and contrast."
+2026-12-03T10:01:21.817246Z,io.usefulapi/deepl,DeepL MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Translate, rephrase and correct text, manage glossaries and check usage in DeepL."
+2026-12-03T10:01:21.828279Z,io.usefulapi/remote,Remote MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read employments, time off, timesheets, leave balances and public holidays in Remote."
+2026-12-03T10:01:22.085783Z,io.usefulapi/freee,freee MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read deals, invoices, manual journals, bank lines and reports; create partners and deals in freee."
+2026-12-03T10:01:33.677847Z,app.adventpal/calendar,AdventPal – Advent Calendar Notes & Christmas Countdown,1.0.0,,streamable-http,Find short Advent notes for friends and count the days until Christmas in a chosen time zone.
+2026-12-03T10:04:07.196925Z,co.agpt/autogpt,AutoGPT,0.12.2,https://github.com/Significant-Gravitas/AutoGPT,streamable-http,"Find, build and run your AutoGPT agents from any AI assistant."
+2026-12-03T10:05:48.509392Z,cruises.track/cruise-prices,Track Cruises,1.0.0,,streamable-http,"Daily cruise prices, price drops and price history across 13 cruise lines and 13 markets."
+2026-12-03T10:07:17.558504Z,io.github.cloudmail-hq/cloudmail,cloudmail,1.0.0,https://github.com/cloudmail-hq/cloudmail,streamable-http,"Read, search, draft and send mail in your self-hosted cloudmail deployment, with held-send approval."
+2026-12-03T10:09:03.89144Z,io.usefulapi/clickhouse,ClickHouse MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Run read-only SQL, list databases and tables, describe columns, explain queries in ClickHouse."
+2026-12-03T10:09:03.904875Z,io.usefulapi/ministry-platform,Ministry Platform MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read-only: list tables, read records and list events in Ministry Platform."
+2026-12-03T10:09:03.914172Z,io.usefulapi/vtenext,VTENEXT MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Query, search, create and update CRM records and list modules in VTENEXT."
+2026-12-03T10:09:27.295023Z,io.github.guilleermp/rulo,rulo · Secret Santa / Amigo invisible,1.0.0,,streamable-http,Create Secret Santa (amigo invisible) draws and get one link to share with the group.
+2026-12-03T10:14:01.76024Z,io.github.zydziupolska-cmyk/shipall,,0.1.0,https://github.com/zydziupolska-cmyk/shipall,,"Ship one game build to Steam, itch.io and Xbox: plan, push to test branches, promote."
+2026-12-03T10:17:54.311557Z,io.usefulapi/bigcommerce,BigCommerce MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read orders, products, customers and shipments; set a product price or order status in BigCommerce."
+2026-12-03T10:18:44.605539Z,io.github.equicirco/JCGEAgentInterface.jl,JCGE Agent Interface,0.3.2,https://github.com/equicirco/JCGEAgentInterface.jl,,"JCGE MCP server for CGE discovery, guidance, examples, solving, validation, and reporting."
+2026-12-03T10:19:45.5473Z,com.aiotrf/band-atlas,Band Atlas,1.0.0,,streamable-http,Will a cellular module or IoT device work in a country? Band verdicts with sources.
+2026-12-03T10:22:30.582269Z,io.github.LumioGames/bowerbird,Bowerbird,0.1.1,https://github.com/LumioGames/Bowerbird,,"Local game asset manager MCP server to search, register, tag, trace lineage, and render assets."
