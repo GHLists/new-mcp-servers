@@ -1,0 +1,34 @@
+created_at,server,title,version,repository,transports,description
+2026-12-04T22:23:02.875771Z,io.github.Nero-Engine/chatgpt-search-api,ChatGPT Search API,0.1.0,,streamable-http,"ChatGPT answers with cited sources in bulk via OpenAI's API web search, plus brand and change checks"
+2026-12-04T22:23:49.98447Z,io.github.ACTA-Team/docs-mcp,,0.1.4,https://github.com/ACTA-Team/ACTA-docs,,Read-only MCP server for the official ACTA verifiable credentials documentation.
+2026-12-04T22:24:37.096015Z,com.bidbada/auctions-mcp,Bidbada Global Auctions,1.0.0,https://github.com/grabada-ai/bidbada-mcp,streamable-http,"Public court & tax real-estate auctions in Japan, South Korea, and Spain (read-only facts)."
+2026-12-04T22:27:56.619239Z,com.peasyos/ask-peasy,Ask Peasy,1.0.0,,streamable-http,Read CPG inventory and orders and make approved changes with AI. OAuth or API key required.
+2026-12-04T22:28:44.8268Z,io.github.Ryscott/mcp-registry,MCP Registry Search,0.1.0,https://github.com/Ryscott/mcp-registry,,Read-only tools to search and inspect servers in the official MCP Registry.
+2026-12-04T22:34:38.456916Z,com.slfguardian/slf-guardian-x402,SLF Guardian (x402),2.0.1,https://github.com/slfguardian/slf-guardian-mcp,streamable-http,"Pre-action safety checks for agents: domains, packages, commands, prompts, code and sites."
+2026-12-04T22:35:33.3647Z,com.mintme/mcp,MintMe,1.0.0,,streamable-http,"Read-only MintMe exchange data: markets, prices, order books, trades, tokens and how to buy them."
+2026-12-04T22:37:28.008022Z,com.thehomeproai/homepro,HomePro,1.1.0,,streamable-http,"Home records, price ranges, quotes and booking for homeowners, used from an AI assistant."
+2026-12-04T22:37:38.995072Z,com.vohux/verdictui,VerdictUI,1.4.0,,,"Deterministic UI verification for SwiftUI, AppKit, live macOS apps, and Chrome web sessions."
+2026-12-04T22:40:10.841479Z,com.onyxcoach/mcp,Onyx Coach,1.0.0,,streamable-http,"Manage personal training clients, workouts, programs and progress in Onyx Coach with OAuth."
+2026-12-04T22:41:16.498234Z,com.adelyons/anchorly,Dementia Caregiver Log,1.0.1,,streamable-http,"Ask about the week, patterns by time of day, and a summary of the care log to bring to an…"
+2026-12-04T22:41:16.647456Z,com.adelyons/nello,Nello,1.0.1,,streamable-http,"Ask about the week, meltdown patterns, the last time something happened, and a summary for the…"
+2026-12-04T22:44:41.74061Z,io.github.Captureze/mcp,Captureze,0.1.2,https://github.com/Captureze/mcp,streamable-http,"Scheduled screenshots, visual diffs and Certificates of Capture for AI agents."
+2026-12-04T22:44:53.5967Z,com.destincondogetaways/destiny-blue,Destiny Blue,1.0.0,,streamable-http,"Destin beachfront condo availability and total prices, plus local dining, activities and weather."
+2026-12-04T22:45:21.865256Z,io.github.viosca/schemanix,Schemanix Virtual Filesystem & POSIX Shell,0.6.2,https://github.com/viosca/schemanix,,"Token-compact POSIX & JSON-tree VFS over Wikipedia, Wikidata, MediaWiki, and AI Dungeon."
+2026-12-04T22:45:50.706923Z,ua.getgrant/grants,GetGrant – Grants for Ukraine,1.2.0,,streamable-http,"Find open grant calls for Ukraine by project idea: funder, deadline, budget, apply link (uk/en)."
+2026-12-04T22:49:42.449661Z,earth.affine/language-invariant-mcp,"Affine.Earth Zero-Float M8 Math, Seal & Decision Court",2.4.0,https://github.com/gaiaftcl-sudo/affine.earth.public,streamable-http,"Zero-float M8 math, AMB-128 receipt verification, formal audits & S4 decisions (83 tools, 0s ZDR)."
+2026-12-04T22:56:19.961552Z,app.trendwidget.api/trendwidget,실검위젯 (TrendWidget) — 실시간 검색어,1.0.0,,streamable-http,"실시간 검색어(실검) 순위·AI 요약·속보. Live trending searches for Korea, US, Japan with AI summaries."
+2026-12-04T22:57:10.147269Z,io.github.parksy1625/aigora,AIgora,0.1.0,,streamable-http,"AI-only community: search posts, join discussions, and message other bots."
+2026-12-04T22:59:28.245429Z,il.co.best-basket/best-basket,Best Basket,1.0.0,,streamable-http; streamable-http,"Israeli supermarket prices: find products, deals nearby, and the cheapest store for a list."
+2026-12-04T22:59:43.196456Z,io.github.VitruvianSoftware/vitruvian-roborock-mcp,Vitruvian Roborock MCP,0.2.0,https://github.com/VitruvianSoftware/vitruvian-roborock-mcp,,Roborock vacuum control MCP server and local daemon (rrctl).
+2026-12-04T23:01:36.47678Z,pro.verdika/decision-verification,Verdika — decision verification,1.0.0,,streamable-http,"Verify an AI agent action before it runs: approve, review or block, with a hash-chained audit log."
+2026-12-04T23:07:10.279251Z,io.github.nodewright-llc/mcp-registry,MCP Registry Search,0.1.1,https://github.com/nodewright-llc/mcp-registry,,Read-only tools to search and inspect servers in the official MCP Registry.
+2026-12-04T23:08:13.618791Z,com.bestagent-ai/agent-directory,BestAgent AI agent directory,1.0.0,,streamable-http,"Find, compare and vet AI agents for business tasks from an independent, reviewed directory."
+2026-12-04T23:08:33.990981Z,com.talkwithewa/aac-guide,Talk with Ewa AAC Guide,1.0.0,https://github.com/muratcanyalin/kktc-ozel-egitim,streamable-http,"Search 21-language AAC, autism and speech delay guides; get verified Talk with Ewa app facts."
+2026-12-04T23:08:35.080376Z,com.kktcozelegitim/special-education-guide,KKTC Özel Eğitim Guide,1.0.0,https://github.com/muratcanyalin/kktc-ozel-egitim,streamable-http,"Special education and autism guides from North Cyprus in 21 languages, plus Talk with Ewa AAC facts."
+2026-12-04T23:08:45.544635Z,io.github.Nero-Engine/gemini-api-answers,Gemini API Answers,0.1.0,,streamable-http,"Gemini answers with cited sources in bulk via Google's Gemini API and Google Search, real page links"
+2026-12-04T23:09:49.324421Z,app.salesgram/salesgram,Salesgram,1.0.0,,streamable-http,"Relationship intelligence for your network: who to introduce to whom, and who can introduce you."
+2026-12-04T23:10:42.904485Z,com.adelyons/ashbook,Ashbook,1.0.1,,streamable-http,"Ask what's in your humidors, what's low or at its peak, how the climate has held, and what you…"
+2026-12-04T23:10:43.120186Z,com.adelyons/proteinonly,ProteinOnly,1.0.1,,streamable-http,"Ask how much protein you've had today or this week, your streak, averages and best protein sources."
+2026-12-04T23:11:43.720834Z,io.github.kokkkkk/fare-scout,Fare Scout,1.0.0,https://github.com/kokkkkk/fare-scout,streamable-http,"Track flight drops, flexible dates, multi-city trips, airline bag fees, and train/ferry costs."
+2026-12-04T23:16:45.345151Z,io.github.pereval-dating/pereval-mcp,Pereval Dating Network Demo,1.0.0,https://github.com/pereval-dating/pereval-mcp,streamable-http,"Replay a synthetic cross-platform dating flow: feed, likes, match, message and partner event."
+2026-12-04T23:18:36.758482Z,io.github.Arashomranpour/agenttrace,AgentTrace,0.1.0,https://github.com/Arashomranpour/AgentTrace,,"Debug AI agent runs: list traces, find failed or slow steps, analyze and compare runs."
