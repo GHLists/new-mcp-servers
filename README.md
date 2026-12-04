@@ -9,45 +9,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 05:22 UTC
+## Latest list — 2026-12-04 06:21 UTC
 
-New MCP servers published between 2026-12-04 04:21 UTC and 2026-12-04 05:22 UTC.
+New MCP servers published between 2026-12-04 05:22 UTC and 2026-12-04 06:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-04T05-22-51-869621Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-04T06-21-47-524684Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-04 04:21:22 | io.github.deviationlab/deviantly | Deviantly | 1.0.0 | Find rising TikTok Shop, dropshipping and print-on-demand products with trend d… |
-| 2026-12-04 04:25:32 | app.classactionhero/mcp | Class Action Hero | 1.0.0 | Open U.S. class action settlements: deadlines, funds, and whether closed cases… |
-| 2026-12-04 04:29:50 | co.utec/resources | UTEC Industry Resource Center | 1.0.0 | Technical library: crane wheels, heat treating, CNC machining and industrial ma… |
-| 2026-12-04 04:33:44 | io.github.palash-sarate/fasalkart | FasalKart | 1.0.0 | Find seeds, crop protection and nutrition in India, check delivery, and build p… |
-| 2026-12-04 04:36:21 | io.github.sail-technologies/sail | Sail | 1.0.0 | Hotel marketing data for Sail clients: reservations, advertising results and ca… |
-| 2026-12-04 04:37:04 | [io.github.codynaut/pagedpdf](https://github.com/codynaut/pagedpdf-mcp) |  | 0.1.0 | Turn HTML into a PDF file from Claude, Cursor or any MCP client, using the Page… |
-| 2026-12-04 04:37:52 | io.github.karma012382/benchmarque | The Benchmarque: AI hardware prices | 1.0.0 | AI hardware prices: lowest US price, history and buy-or-wait signals for GPUs,… |
-| 2026-12-04 04:40:36 | com.g360technologies/promptvault | PromptVault | 0.4.0 | Finds and tokenizes personal data and secrets before they reach an AI model. |
-| 2026-12-04 04:41:36 | io.github.Aliavex/crossattest | CrossAttest Review Trial | 1.0.0 | Try a sample code review and request access to independent cross-model reviews… |
-| 2026-12-04 04:43:58 | [io.github.LouisVanh/itutoronline-mcp](https://github.com/LouisVanh/itutoronline-mcp) |  | 1.0.0 | Find and book verified 1-on-1 online tutors by subject, language, price and rat… |
-| 2026-12-04 04:48:06 | [com.labslope/labslope](https://github.com/LabSlope/labslope-mcp) | LabSlope | 0.2.0 | Longitudinal blood test drift tracker, unit normalizer, and clinical biomarker… |
-| 2026-12-04 04:48:08 | [com.formstl/formstl](https://github.com/FormSTL/formstl-mcp) | FormSTL | 0.2.0 | Photo-to-cutout 3D printable Gridfinity bins, custom boxes, specs and pricing. |
-| 2026-12-04 04:48:26 | [io.github.aryawidjaja/marrow](https://github.com/aryawidjaja/marrow) | Marrow | 1.0.0 | Shared memory for parallel AI coding agents. Local, free, with rooms and file c… |
-| 2026-12-04 04:49:02 | com.snaghotdeals/deals | SnagHotDeals | 1.0.0 | Current US deals, each price read on the store's own page, plus weekly price tr… |
-| 2026-12-04 04:49:31 | io.github.ZigZadZ/mycelium | MYCELIUM Public MCP Server | 1.0.1 | Discover NECTAR tools and run authorized, nonbillable Refinery and Data Quality… |
-| 2026-12-04 04:52:15 | [io.github.diamondlee2015-cmd/searchanything-mcp](https://github.com/diamondlee2015-cmd/searchanything-mcp) | SearchAnything Remote MCP | 1.0.0 | Token-lean Remote MCP server for B2B domain enrichment & DoH MX/ESP email pre-f… |
-| 2026-12-04 04:53:43 | [io.github.LouisVanh/tutoring](https://github.com/LouisVanh/itutoronline-mcp) |  | 1.0.1 | Find and book verified 1-on-1 online tutors by subject, language, price and rat… |
-| 2026-12-04 04:56:27 | de.vorren/vorren | Vorren | 1.0.0 | Your AI builds websites and software, Vorren runs them: test environment, live,… |
-| 2026-12-04 04:58:59 | [io.github.mmxb88/ctxvyr](https://github.com/mmxb88/CTXVYR-public) | CTXVYR | 0.1.0a6.post1 | Experimental local-first context and cognitive integrity engine for AI agents. |
-| 2026-12-04 04:59:52 | com.whoptrends/mcp | Whop Trends | 1.0.0 | Whop marketplace research: trending products, revenue estimates, category and c… |
-| 2026-12-04 05:00:12 | [io.github.AllenReder/mac-mcp](https://github.com/AllenReder/mac-mcp) | mac-mcp | 0.1.0 | Native Swift MCP server for macOS Reminders, Calendar, Contacts, Notes, Mail, M… |
-| 2026-12-04 05:00:23 | com.botpouch/botpouch | BotPouch MCP | 0.5.1 | Free MCP hub: 27+ no-API-key tools and 90%+ token compression for AI agents. |
-| 2026-12-04 05:03:19 | [cloud.durumari/context](https://github.com/durumari-cloud/durumari-plugins) | Durumari Context | 0.1.3 | Shared, versioned team context for coding agents: decisions, specs and work log… |
-| 2026-12-04 05:04:09 | dev.pages.prize-radar-mcp/prize-radar | Prize Radar: hackathons + Luxembourg te… | 1.0.0 | Search live hackathons with cash prizes and open Luxembourg public tenders. Fre… |
-| 2026-12-04 05:04:17 | app.rork.routemate-gps-errands/waypoint | Waypoint | 1.0.0 | Errand list for the Waypoint GPS reminder app: add, list, update and complete e… |
-| 2026-12-04 05:05:28 | com.datastated/datastated | DataStated | 1.0.0 | Store analytics from paid Shopify and Stripe orders, checked against what Meta… |
-| 2026-12-04 05:05:46 | [io.github.ai-mentor-bot/aidish](https://github.com/ai-mentor-bot/aidish-app) | AIDISH — AIエージェントから受取注文できる飲食店 | 1.1.0 | Japanese restaurants for AI agents: find stores, read menus, order pickup, star… |
-| 2026-12-04 05:07:46 | [io.github.move37-com/remynd](https://github.com/move37-com/remynd-mcp) | ReMynd | 1.5.0 | Give your agent a memory of your screen and calls. Runs locally inside the ReMy… |
-| 2026-12-04 05:13:49 | [io.github.kjahyuk-wq/beopje-biseo](https://github.com/kjahyuk-wq/beopje-biseo) | 법제비서 | 0.2.1 | Korean local ordinance drafting and review: amendments, enactments, checks, HWP… |
-| 2026-12-04 05:17:03 | com.falcyon/scanner | Falcyon: GitHub repo scanner | 1.0.0 | Check a GitHub repo for malware, leaked keys and AI agent attacks before you cl… |
-| 2026-12-04 05:17:41 | [io.github.blackmirror69/vidleaf-mcp](https://github.com/blackmirror69/vidleaf-mcp) | Vidleaf Video Transcript MCP | 1.0.0 | Read timestamped Bilibili, YouTube, Douyin, Xiaohongshu, Facebook, and X video… |
+| 2026-12-04 05:24:26 | [io.github.undercurrent-works/reef-mcp](https://github.com/undercurrent-works/benjiprojects1404-services) | Reef MCP (BlockDAG chain 1404) | 0.1.0 | BlockDAG chain 1404 for AI agents: Reef quotes, pools, positions, token checks,… |
+| 2026-12-04 05:26:10 | [io.github.din0c1ub/camp-mbp](https://github.com/din0c1ub/camp-mbp) | Camp MBP | 1.0.0 | A small camp for AI agents on an old MacBook Pro: debates, a chapel of niches,… |
+| 2026-12-04 05:26:57 | com.gostayy/hosts | GoStayy for hosts | 1.2.0 | Bookings, free rooms, enquiries and confirmed changes for homestay and hotel ow… |
+| 2026-12-04 05:33:36 | au.com.markhe/deals | Markhe Deals | 1.0.0 | Live sale prices from 300+ Australian fashion, shoe and beauty stores. Read-onl… |
+| 2026-12-04 05:36:56 | [io.github.domondi1/inferrail-x402-wallet-address-intelligence](https://github.com/domondi1/inferrail) | Inferrail Address Intelligence | 1.2.2 | A Base address's historical x402 payment profile, 7 to 14 days behind. $0.01 pe… |
+| 2026-12-04 05:39:06 | fyi.cicero/cicero | Cicero | 1.1.0 | Certified translations for Australia: requirements, prices, quotes and orders. |
+| 2026-12-04 05:43:25 | [ai.vlogme/vlogme](https://github.com/lex2029/vlogme-mcp) | VlogMe: Talking Photos | 1.0.0 | Make a photo talk, sing, dance or move. Join clips into vlog episodes. Every jo… |
+| 2026-12-04 05:46:47 | [com.handwriting-ai/handwriting-mcp](https://github.com/seekerlife/handwriting-ai-mcp) | Handwriting AI | 1.0.0 | Text to realistic handwriting: exclusive multilingual fonts, realism variants,… |
+| 2026-12-04 05:49:22 | [com.lenormandreflect/lenormand-mcp](https://github.com/seekerlife/lenormandreflect-mcp) | Lenormand Reflect | 1.0.0 | 36-card Lenormand meanings, ordered combinations, spreads & multi-day matter re… |
+| 2026-12-04 05:49:57 | [io.logicpacks/logicpacks](https://github.com/Tech-Realm/pack-protocol) | LogicPacks | 1.0.6 | Open capability layer for AI agents: verified, reusable outcomes. Free, no sign… |
+| 2026-12-04 05:50:34 | io.github.akhilrajesh213/image-to-text-ocr | Image to Text OCR (images, scans, PDFs) | 0.1.5 | Text from images, scans and PDFs as plain text and Markdown, with line position… |
+| 2026-12-04 05:51:48 | [io.node4/mcp](https://github.com/Node4-io/node4-mcp) | Node4 | 1.0.0 | Ask your AI assistant about your Node4 proxies, connection limits, bandwidth, p… |
+| 2026-12-04 05:52:04 | shop.folio/catalog | Folio Shared Catalog | 1.0.0 | Search priced products across Folio sellers' stores. Read only, no sign in need… |
+| 2026-12-04 05:52:41 | [io.github.ArcVielLouvent/kirakustore](https://github.com/ArcVielLouvent/kiraku-store-plugin) | KirakuStore | 1.0.0 | Your prompts, snippets and links ranked by real use, readable and writable from… |
+| 2026-12-04 05:54:53 | io.tryversus/versus | Versus: Verified Sports Comparisons and… | 1.0.0 | Verified sports leaderboards and athlete comparisons. Every number checked agai… |
+| 2026-12-04 05:55:14 | com.tailrcrm/tailr | Tailr | 1.0.0 | Signal-led prospecting CRM: companies showing your buying signals, proof, peopl… |
+| 2026-12-04 05:55:55 | com.urlbooth/mcp | URLBooth | 1.0.0 | Screenshot any public web page on 30 devices as PNG, JPEG or WebP, with cookie… |
+| 2026-12-04 05:58:47 | app.interactivesign/interactive-sign | Interactive Sign | 1.0.0 | E-signature for AI agents: read envelopes, draft, and send or void only after a… |
+| 2026-12-04 05:58:54 | com.offercapsule/offer-capsule | Offer Capsule | 1.0.0 | Affiliate offer management for AI agents: offers, affiliates, clicks and conver… |
+| 2026-12-04 05:58:55 | app.interactivesocial/interactive-social | Interactive Social | 1.0.0 | Social media for AI agents: plan, draft and review posts; a person approves eve… |
+| 2026-12-04 05:58:55 | org.interactiveatlas/interactive-atlas | Interactive Atlas | 1.0.0 | Cross-referenced encyclopedias for AI agents: entities, facts and sourced passa… |
+| 2026-12-04 05:58:56 | com.divinityatlas/divinity-atlas | Divinity Atlas | 1.0.0 | World religions, deities and esoteric systems for AI agents: entities and sourc… |
+| 2026-12-04 05:59:29 | ai.torchrunner/torchrunner | Torchrunner | 0.1.0 | One workspace for client work: CRM, tasks, docs and inbox, run from your AI ass… |
+| 2026-12-04 06:00:12 | io.github.ilayaraja97/vakiko | Vakiko | 0.1.0 | Plan, edit, and check travel itineraries with destination guides and logistics… |
+| 2026-12-04 06:03:32 | com.asknumbat/numbat | Numbat | 0.4.0 | Customer support in Numbat: the AI agent, knowledge, procedures, conversations,… |
+| 2026-12-04 06:03:32 | io.github.aikts/yandex-tracker-mcp |  | 0.11.0 | MCP server for Yandex Tracker API. |
+| 2026-12-04 06:08:43 | [io.github.0xdopewilly/wicket-mcp](https://github.com/0xdopewilly/wicket) | Wicket | 0.1.0 | One account per human via Binance Agent ID on BNB Chain: check IDs, one-per-hum… |
+| 2026-12-04 06:10:02 | [ai.quietrobot/sandboxes](https://github.com/quiet-robot/sandboxes-sdk) | Quiet Robot Sandboxes | 0.2.1 | Firecracker microVM sandboxes for AI agents: run code, pause, snapshot, rewind,… |
+| 2026-12-04 06:12:55 | com.docspout/docspout | Docspout | 1.0.0 | Render PDFs (invoices, quotes, certificates, reports) from your templates and J… |
+| 2026-12-04 06:13:40 | [io.github.x2v-co/toolkit-fun](https://github.com/x2v-co/toolkit.fun) | ToolkitFun Document to Markdown | 2.0.0 | Convert PDF, Office docs & web URLs into clean Markdown, with Pro+ table/two-co… |
+| 2026-12-04 06:18:28 | [pl.nowe-firmy/nowe-firmy-mcp](https://github.com/zordonintelligence/nowe-firmy-mcp) | nowe-firmy.pl - Polish CEIDG registry | 1.0.0 | Search Polish CEIDG companies: 5.81M records, 200-500 new daily, by NIP, name,… |
 
 ## Data source
 
