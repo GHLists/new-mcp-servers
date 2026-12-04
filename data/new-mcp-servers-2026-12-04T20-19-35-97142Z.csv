@@ -1,0 +1,54 @@
+created_at,server,title,version,repository,transports,description
+2026-12-04T19:22:21.332938Z,com.steadyinterview/steady-interview,Steady Interview,1.0.0,,streamable-http,"Search open tech jobs from employers' careers pages, plus interview and online assessment guides."
+2026-12-04T19:28:47.763924Z,io.github.Jobicy/remote-jobs,Jobicy Remote Jobs,2.1.0,https://github.com/Jobicy/remote-jobs-mcp-server,streamable-http,"Search remote jobs, compare vacancies, check published pay, and explore companies and careers."
+2026-12-04T19:30:11.707422Z,io.github.TANTIRA/pqc-anything,PQC Anything,0.1.2,https://github.com/TANTIRA/pqc-anything,,"Referee for post-quantum cryptography migrations: scan, probe, plan, check, gate and fix"
+2026-12-04T19:30:45.891602Z,io.github.1clawAI/1claw-inject,1Claw Inject,1.5.0,https://github.com/1clawAI/1claw-inject,,Sign in to websites from an agent. 1Claw types the password; the agent never sees it.
+2026-12-04T19:31:15.055134Z,com.statof/football-stats,Statof Football Stats,1.0.0,,streamable-http,"Football (soccer) stats for 380+ leagues: teams, matches, referees, Polymarket lines vs history."
+2026-12-04T19:34:32.374477Z,io.github.inkworks-uk/uk-procurement,UK Contract Winners and Tender Radar,1.0.0,https://github.com/inkworks-uk/uk-procurement-mcp,streamable-http,UK contract awards and open or upcoming tenders from Contracts Finder and Find a Tender.
+2026-12-04T19:36:51.392216Z,com.allacontigo/allacontigo,Allá Contigo,1.0.0,,streamable-http,"Guías y herramientas para trámites en México desde EE.UU.: predial, escrituras, AFORE, actas."
+2026-12-04T19:36:53.219923Z,com.passportcart/passportcart,PassportCart,1.0.0,,streamable-http,Cheapest country to buy a product after tourist tax refunds and import tax at home.
+2026-12-04T19:38:52.72385Z,ai.clavierarabe/qalam-handwriting,Qalam — Arabic Handwriting,1.0.0,,streamable-http,Draw Arabic handwriting stroke by stroke and export transparent PNGs or animated GIFs.
+2026-12-04T19:39:02.081628Z,app.aftersomeonedies/aftersomeonedies,After Someone Dies,1.0.0,,streamable-http,"US paperwork after a death: unclaimed money, finding a will, funeral bills, obituaries."
+2026-12-04T19:39:37.273927Z,com.businesscompliancetools/businesscompliancetools,BusinessComplianceTools,1.0.0,,streamable-http,"UK website compliance guides: cookies, privacy notices, company details, accessibility."
+2026-12-04T19:40:12.361472Z,com.golowprofile/golowprofile,Go Low Profile,1.0.0,,streamable-http,"US home-address privacy: public records, people-search opt-outs, private home buying."
+2026-12-04T19:40:48.59402Z,com.settleinlatinamerica/settleinlatinamerica,Settle in Latin America,1.0.0,,streamable-http,"Relocation guides for Latin American cities: visas, costs, neighborhoods, residency."
+2026-12-04T19:41:23.07757Z,com.usexpatdesk/usexpatdesk,US Expat Desk,1.0.0,,streamable-http,"Tools for Americans abroad: FBAR, FEIE, passports, apostilles, Social Security, Medicare."
+2026-12-04T19:41:58.135464Z,com.wherehotboysgo/wherehotboysgo,WhereHotBoysGo,1.0.0,,streamable-http,"Gay travel data: country safety, city rankings and guides, Pride calendar, circuit parties."
+2026-12-04T19:42:35.869577Z,io.github.forestallio/ActiveDirectoryMCP,ActiveDirectoryMCP,0.1.0,https://github.com/forestallio/ActiveDirectoryMCP,,"On-prem Active Directory: users, groups, ACLs, Group Policy, DNS and AD CS, every change reversible."
+2026-12-04T19:42:54.69878Z,io.github.apidly-ltd/apidly-mcp,Apidly,0.1.48,https://github.com/apidly-ltd/apidly-mcp,,"Let AI assistants price, launch and manage GPU servers on Apidly. Read-only by default."
+2026-12-04T19:43:09.715259Z,io.github.parthagni22/tabula,,0.1.0,https://github.com/parthagni22/tabula,,"Governed agent memory: no personal data in clear text, provable erasure with signed receipts."
+2026-12-04T19:43:18.298473Z,sk.valorto/valorto,Valorto,1.0.0,,streamable-http,"Slovak invoicing and business app: invoices, e-invoices (Peppol), CRM, knowledge base, team."
+2026-12-04T19:44:09.942575Z,io.github.horizon-pulse/horizonpulse,Horizon Pulse,0.1.0,https://github.com/horizon-pulse/horizon-pulse,streamable-http,"92 pay-per-call x402 APIs: SEC filings, Treasury yields, sanctions screen, web. MCP pays Base USDC."
+2026-12-04T19:47:48.015238Z,dev.teamstation.mcp/teamstation-ai,TeamStation AI,1.1.0,,streamable-http,"TeamStation AI answer cards, site pages, method, science, pricing and plans. Read-only, no sign-in."
+2026-12-04T19:47:59.074857Z,com.retrolux/retrolux,Retrolux,0.8.0,,streamable-http,"Read-only access to Retrolux lighting retrofit projects, proposals, catalog and field reports."
+2026-12-04T19:50:00.778592Z,com.sharpwake/polymarket,SharpWake: Polymarket whale signals,0.3.0,,streamable-http,"Polymarket whale signals, top wallets and a delay-adjusted track record for each signal type."
+2026-12-04T19:50:18.691423Z,ai.thola/thola,Thola AI,1.0.0,,streamable-http,"Tasks, HR, CRM, POS, inventory and finance data from Thola, with the user's own permissions."
+2026-12-04T19:51:05.635776Z,io.github.oim-media/mcp,OIM,1.0.0,https://github.com/oim-media/mcp,streamable-http,"Design multilingual interactive .oim images, animations, and signed exports from AI agents."
+2026-12-04T19:53:08.920059Z,hr.bind/bind-flow,Bind Flow,1.0.0,,streamable-http,"SMS, WhatsApp and Viber messaging, campaigns and contacts from your AI tool; docs built in."
+2026-12-04T19:55:48.701918Z,com.aprifile.mcp/aprifile,ApriFile,0.1.0,,streamable-http,"Open Italian P7M files, read FatturaPA e-invoices, explain SdI notices, and check VAT numbers."
+2026-12-04T19:58:15.739861Z,io.github.DanielBustillos/mpy-workbench,MPY Workbench,0.2.0,https://github.com/DanielBustillos/mpy-workbench,,"Run, upload and debug MicroPython on a USB board (ESP32, Pico) from any MCP client."
+2026-12-04T19:58:42.856338Z,io.github.shimoza/tcp-facts,TCP Facts: unofficial T Cloud Public MCP server,2026.12.4,https://github.com/shimoza/tcp-facts,,"Unofficial T Cloud Public (TCP) MCP server: checked facts about TCP services, limits and prices."
+2026-12-04T19:59:03.414991Z,org.conductscience/library,ConductScience library,1.0.0,,streamable-http,"Search and read genes, trials, papers, drugs, diseases and cell lines from public sources."
+2026-12-04T19:59:26.551757Z,io.github.freshmurry/bid-no-bid-scorer,,1.0.0,,streamable-http,"Deterministic bid/no-bid scoring: 8 weighted factors, win probability, risk register."
+2026-12-04T19:59:38.247067Z,io.github.freshmurry/sam-opportunity-screener,,1.0.0,,streamable-http,"SAM.gov opportunity screening against your capability profile, with per-point reasons."
+2026-12-04T19:59:39.559814Z,io.github.freshmurry/past-performance-matcher,,1.0.0,,streamable-http,Past-performance relevance scoring with gap analysis for proposal teams.
+2026-12-04T20:00:15.264766Z,eu.igdgroup.anrb/anrb,ANRB Solana Intelligence,1.0.0,,streamable-http,8 Solana analytics tools for AI agents. Requires x402 USDC payments on Base or Solana.
+2026-12-04T20:00:31.91706Z,com.xtracrm/xtracrm,XtraCRM,1.0.0,https://github.com/CoreByte-Teknoloji/mcp.xtracrm.com,streamable-http,"Public XtraCRM features, pricing, integrations and industry solutions in 11 languages."
+2026-12-04T20:00:34.398798Z,io.vcc/mcp,Vcc.io,1.1.0,,streamable-http,"No-KYC crypto virtual cards & wallet: pricing, merchant acceptance, balances, and card issuing."
+2026-12-04T20:05:11.237922Z,io.github.atharvftw/readout,Readout,1.0.0,,streamable-http,Readout: search and read AI research paper explainers
+2026-12-04T20:05:11.40207Z,com.postquantumverified/post-quantum-verified,Post-Quantum Verified,0.1.0,,streamable-http,"Dated TLS key-exchange checks of public hostnames, plus a registry of vendor post-quantum claims."
+2026-12-04T20:06:11.56233Z,com.adelyons/pawncounter,PawnCounter,1.0.1,,streamable-http,"Ask about your pawn shop: sales and margins, aged stock, the loan book, item history, and the…"
+2026-12-04T20:06:12.715876Z,com.aiappmedic/scan,AI App Medic,1.0.0,,streamable-http,"Free passive security and health scan for apps built with Lovable, Bolt, Cursor and v0."
+2026-12-04T20:06:45.847859Z,io.github.SMABoundless/crossref,,1.0.1,https://github.com/SMABoundless/crossref-mcp-server.git,,Search and retrieve scholarly metadata from the Crossref REST API
+2026-12-04T20:06:47.424884Z,io.github.SMABoundless/orcid,,1.0.1,https://github.com/SMABoundless/orcid-mcp-server.git,,"Search ORCID researcher profiles, retrieve works, and export citations"
+2026-12-04T20:06:47.718059Z,io.github.SMABoundless/unpaywall,,1.0.2,https://github.com/SMABoundless/unpaywall-mcp-server.git,,Open-access availability for 120M+ scholarly articles via the Unpaywall API
+2026-12-04T20:08:38.25879Z,co.sonki/sonki-public,Sonki (public catalog),1.0.0,,streamable-http,"Search Sonki's online music teachers, prices and open times without signing in."
+2026-12-04T20:08:38.638128Z,co.sonki/sonki,Sonki,1.0.0,,streamable-http,"Find music teachers, book online lessons and manage a Sonki account as a student or teacher."
+2026-12-04T20:08:39.614416Z,com.gissimusic/gissi,Gissi music academy,1.0.0,,streamable-http,"Gissi music academy: classes, teachers, prices, chords and scales; request a class."
+2026-12-04T20:08:40.477416Z,studio.dardo/dardo,Dardo,1.0.0,,streamable-http,"Dardo web studio: services, prices and project briefs; send a project inquiry."
+2026-12-04T20:08:41.315518Z,com.dimatte/dimatte,Dimatte,1.0.0,,streamable-http,"Dimatte studio: services, prices and contact; send the studio an inquiry."
+2026-12-04T20:09:38.477764Z,com.socialflowers/flowers,Social Flowers,1.0.0,,streamable-http,"Browse and send flowers in the U.S. and Canada, even without the recipient’s address."
+2026-12-04T20:12:48.669522Z,io.github.7eeeshan/structura-mcp,StructuraMCP,1.0.0,,streamable-http,"Construction & procurement PDFs (BoQs, quotes, invoices, spec sheets) to schema-strict JSON/CSV."
+2026-12-04T20:15:04.054184Z,link.loommesh/loommesh,LoomMesh,0.15.0,,streamable-http,"Lets your AI assistant share plans, questions, polls and free/busy with your people's assistants."
+2026-12-04T20:15:37.932512Z,io.github.SidneyBissoli/geosgb-br-mcp,GeoSGB — Serviço Geológico do Brasil,0.9.1,https://github.com/SidneyBissoli/geosgb-br-mcp,streamable-http,"Brazil geology from GeoSGB (Geological Survey of Brazil): mineral occurrences, outcrops, lithology."
+2026-12-04T20:17:43.750913Z,net.2brothersmoving/moving-encyclopedia,Moving Encyclopedia by 2 Brothers Moving & Delivery,1.0.0,,streamable-http,"Cited answers from our moving guides on packing, planning, long-distance moves and mover licenses."

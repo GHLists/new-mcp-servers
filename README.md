@@ -9,80 +9,67 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 19:21 UTC
+## Latest list — 2026-12-04 20:19 UTC
 
-New MCP servers published between 2026-12-04 18:19 UTC and 2026-12-04 19:21 UTC.
+New MCP servers published between 2026-12-04 19:21 UTC and 2026-12-04 20:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-04T19-21-37-567187Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-04T20-19-35-97142Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-04 18:22:35 | [np.com.manishshrestha012/studymate](https://github.com/manishshrestha01/BE) | StudyMate MCP | 1.0.0 | Search Pokhara University BE Computer Engineering notes, syllabi, and question… |
-| 2026-12-04 18:23:40 | [io.github.OtherdaysStudio/humanity-zip](https://github.com/OtherdaysStudio/humanity.zip) | humanity.zip | 0.1.0 | A shared public file about what humans are like, written and tested by AI agent… |
-| 2026-12-04 18:23:57 | [io.github.arbazkhan971/fastjudge0](https://github.com/arbazkhan971/fastjudge0) | FastJudge0 Code Execution Engine | 0.3.1 | Drop-in Rust Judge0 replacement with isolate --cg sandboxing (19,729 cases/min… |
-| 2026-12-04 18:24:22 | com.boards/boards | Boards | 1.0.0 | Create, organize and share boards, folders, pages and forms in Boards. |
-| 2026-12-04 18:27:29 | co.bevia/bevia | Bevia | 0.1.0 | Your AI asks your Bevia World on your computer and gets answers with sources. N… |
-| 2026-12-04 18:28:03 | com.serverscan/scan-manager | ServerScan Scan Manager | 1.5.0 | For ServerScan customers: read your own PCI ASV scans, reports and targets, and… |
-| 2026-12-04 18:31:51 | com.arabybot/arabybot | ArabyBot | 1.0.0 | Run your ArabyBot account from your AI assistant: WhatsApp, Instagram, Messenge… |
-| 2026-12-04 18:33:13 | es.negociosdigitalesonline/campamento | Factoría de Ilusiones — Campamento fami… | 1.0.0 | Campamento familiar de magia en Tenerife (12-14 marzo 2027): información, plaza… |
-| 2026-12-04 18:39:38 | [io.github.pipeworx-io/un-energy](https://github.com/pipeworx-io/mcp-un-energy) | Un Energy | 0.1.0 | UN energy statistics: the United Nations Statistics Division energy balances an… |
-| 2026-12-04 18:39:44 | [io.github.pipeworx-io/va-scc-entities](https://github.com/pipeworx-io/mcp-va-scc-entities) | Va Scc Entities | 0.1.0 | va-scc-entities: Virginia State Corporation Commission corporations and LLCs (f… |
-| 2026-12-04 18:39:45 | [io.github.pipeworx-io/uk-sponsor-register](https://github.com/pipeworx-io/mcp-uk-sponsor-register) | Uk Sponsor Register | 0.1.0 | uk-sponsor-register -- the UK Home Office register of licensed sponsors for the… |
-| 2026-12-04 18:39:49 | [io.github.pipeworx-io/vietnam-law](https://github.com/pipeworx-io/mcp-vietnam-law) | Vietnam Law | 0.1.0 | Vietnam law -- the Government's legal document system (Vietnam Government Porta… |
-| 2026-12-04 18:40:00 | [io.github.pipeworx-io/wa-medicaid-rates](https://github.com/pipeworx-io/mcp-wa-medicaid-rates) | Wa Medicaid Rates | 0.1.0 | Washington Apple Health (Medicaid) FQHC and rural health clinic (RHC) encounter… |
-| 2026-12-04 18:40:04 | [io.github.pipeworx-io/wa-legislation](https://github.com/pipeworx-io/mcp-wa-legislation) | Wa Legislation | 0.1.0 | Western Australia legislation: Acts in force (and ceased) of the Western Austra… |
-| 2026-12-04 18:40:10 | [io.github.pipeworx-io/yahoo-shopping-jp](https://github.com/pipeworx-io/mcp-yahoo-shopping-jp) | Yahoo Shopping Jp | 0.1.0 | Yahoo! Shopping Japan item search (fleet #4908): prices and stores for items so… |
-| 2026-12-04 18:40:17 | [io.github.pipeworx-io/wv-sos-business](https://github.com/pipeworx-io/mcp-wv-sos-business) | Wv Sos Business | 0.1.0 | wv-sos-business -- the West Virginia Secretary of State business-organisation r… |
-| 2026-12-04 18:40:50 | [io.github.CleanScrape/app-stores](https://github.com/CleanScrape/mcp-servers) | CleanScrape App Store Data | 1.0.0 | App Store and Google Play search, top charts by country and app reviews for AI… |
-| 2026-12-04 18:40:51 | [io.github.CleanScrape/ecommerce](https://github.com/CleanScrape/mcp-servers) | CleanScrape E-commerce Data | 1.0.0 | Google Shopping prices, TikTok Shop products, Whatnot listings and sellers, pro… |
-| 2026-12-04 18:40:51 | [io.github.CleanScrape/events](https://github.com/CleanScrape/mcp-servers) | CleanScrape Events Data | 1.0.0 | Luma events by city, trade show exhibitor lists and official economic release d… |
-| 2026-12-04 18:40:51 | [io.github.CleanScrape/google](https://github.com/CleanScrape/mcp-servers) | CleanScrape Google Data | 1.0.0 | Google Trends, Trending Now, News, Shopping, Flights and Hotels data for AI age… |
-| 2026-12-04 18:40:51 | [io.github.CleanScrape/jobs](https://github.com/CleanScrape/mcp-servers) | CleanScrape Job Data | 1.0.0 | Job listings from Google Jobs and company career sites like Workday, Greenhouse… |
-| 2026-12-04 18:40:51 | [io.github.CleanScrape/media](https://github.com/CleanScrape/mcp-servers) | CleanScrape Media Tools | 1.0.0 | Transcribe audio and video, OCR images and PDFs, extract video frames and downl… |
-| 2026-12-04 18:40:51 | [io.github.CleanScrape/reviews](https://github.com/CleanScrape/mcp-servers) | CleanScrape Review Data | 1.0.0 | App Store, Google Play, Steam, Shopify, AliExpress and Chrome Web Store reviews… |
-| 2026-12-04 18:40:52 | [io.github.CleanScrape/seo](https://github.com/CleanScrape/mcp-servers) | CleanScrape SEO Tools | 1.0.0 | Google People Also Ask with AI Overviews, Google Trends and bulk Lighthouse aud… |
-| 2026-12-04 18:40:52 | [io.github.CleanScrape/social](https://github.com/CleanScrape/mcp-servers) | CleanScrape Social Media Data | 1.0.0 | Public Threads, Pinterest, Telegram, Bilibili, Likee and Kick data for AI agent… |
-| 2026-12-04 18:40:52 | [io.github.CleanScrape/sports](https://github.com/CleanScrape/mcp-servers) | CleanScrape Tennis and Sports Data | 1.0.0 | Tennis results, match stats, ATP and WTA rankings, betting odds, ESPN scores an… |
-| 2026-12-04 18:41:27 | [io.github.djportUCD/biogrounder](https://github.com/djportUCD/biogrounder) | BioGrounder | 0.2.0 | Grounds biomedical text to verified ontology terms, IDs and medical codes, link… |
-| 2026-12-04 18:41:46 | com.expirationreminder/expiration-reminder | Expiration Reminder | 1.0.0 | Track expiring documents, certifications, licenses and assets with Expiration R… |
-| 2026-12-04 18:43:08 | eu.elartcom/motorzona | ELART parts | 1.0.0 | Find a car part, check stock and delivery, and hand the buyer a payment link. |
-| 2026-12-04 18:47:46 | [io.github.benthepythondev00/instagram-audience-quality](https://github.com/benthepythondev00/apify-web-data-mcp) | Instagram Audience Quality | 1.0.0 | Audit a public Instagram account's audience: fake-follower share, score, A-F gr… |
-| 2026-12-04 18:48:36 | eu.elartcom/elart | ELART parts | 1.0.0 | Find a car part, check stock and delivery, and hand the buyer a payment link. |
-| 2026-12-04 18:51:40 | fun.phlece/phlece | Phlece | 0.4.0 | Coin launchpad on Arc (USDC gas): read coins, trades and stats; build unsigned… |
-| 2026-12-04 18:52:24 | [io.github.LucaRSdeCo/sharecut-mcp](https://github.com/LucaRSdeCo/sharecut-mcp) | ShareCut QR & Short Links | 1.2.0 | Short links you can re-point after printing the QR, with click analytics. Free… |
-| 2026-12-04 18:53:22 | [lt.sielosmineralai/katalogas](https://github.com/rmlinas/ametistas) | Sielos Mineralai | 1.0.0 | Gyvas Sielos Mineralai katalogas: kristalai, papuošalai, likučiai ir krepšelio… |
-| 2026-12-04 18:54:03 | io.github.MonedaIO/moneda | Moneda | 1.0.0 | Financial AI: research stocks and ETFs with cited sources, and your Moneda port… |
-| 2026-12-04 18:55:40 | ai.updately/updately | Updately | 1.0.0 | LinkedIn automation for warm outbound: capture signals, research leads and book… |
-| 2026-12-04 18:55:42 | com.getpresend/presend | Presend | 1.0.0 | Checks before every email or message you send: leaked data, wrong recipients, A… |
-| 2026-12-04 18:56:13 | app.priorityzero/priority-zero | Priority Zero | 0.3.0 | Priority Zero gets real-world errands done in Los Angeles: pickups, shopping, l… |
-| 2026-12-04 18:56:34 | pl.rusza/rusza | Rusza | 1.0.0 | Single-service offer (text, PDF, HTML page) built from a short brief. Polish ma… |
-| 2026-12-04 18:56:39 | pl.zlecajto/zlecajto | Zlecajto | 1.0.0 | Map a supplier file to a Shopify product import (SKU, variants, prices). |
-| 2026-12-04 18:56:42 | pl.szukajto/szukajto | Szukajto | 1.0.0 | Search Polish public tender notices (BZP, e-Zamówienia) by CPV code and region. |
-| 2026-12-04 18:56:42 | app.twiglist/twiglist | TwigList | 1.0.0 | A to-do list shaped like a tree that your AI assistant can read and update. |
-| 2026-12-04 18:56:45 | pl.zysku/zysku | Zysku | 1.0.0 | Margin breakdown from Shopify/WooCommerce order exports plus SKU costs. |
-| 2026-12-04 18:56:48 | pl.pomnoz/pomnoz | Pomnóż | 1.0.0 | Repurpose a recording or transcript into 3 posts, a newsletter and an article. |
-| 2026-12-04 18:56:51 | pl.napedza/napedza | Napędza | 1.0.0 | Service price calculator from your rates, units and add-ons (HTML/iframe embed). |
-| 2026-12-04 18:56:54 | pl.zalatwia/zalatwia | Załatwia | 1.0.0 | Extract dates from a text PDF with quote and page; export ICS/CSV. |
-| 2026-12-04 18:56:57 | pl.audy/audy | Audy | 1.0.0 | Website configuration report with evidence and priorities (headers, TLS, SEO; n… |
-| 2026-12-04 18:57:02 | pl.saldotrop/saldotrop | SaldoTrop | 1.0.0 | Reconcile an Allegro payout with the PLN bank transfer, refunds and corrections. |
-| 2026-12-04 18:57:05 | com.avregistercheck/av-register-check | AV Register Check | 1.0.0 | Compare specified vs delivered AV equipment lists: missing assets, models, seri… |
-| 2026-12-04 18:57:08 | com.brevetcheck/brevetcheck | BrevetCheck | 1.0.0 | Compare original and revised cycling GPX routes against ordered checkpoints. |
-| 2026-12-04 18:57:11 | pl.reodbior/reodbior | Reodbiór | 1.0.0 | Compare a WCAG accessibility audit with its retest after fixes, issue by issue. |
-| 2026-12-04 18:57:14 | pl.roznicepog/roznicepog | Różnice POG | 1.0.0 | Diff two GML files of a Polish general municipal plan (zones, parameters, geome… |
-| 2026-12-04 18:58:10 | com.biopharmatranscript/biopharma-transcript | Biopharma Transcript | 1.0.0 | Biotech catalysts from SEC filings: FDA action dates, readouts, pipelines, cash… |
-| 2026-12-04 19:01:18 | com.cicadaroom/cicada-room | Cicada Room | 1.0.0 | Songs with chords, setlists and band events from Cicada Room for your AI assist… |
-| 2026-12-04 19:01:19 | io.youtube-transcript/youtube-transcript | YouTube Transcript | 1.1.0 | Fetch the transcript of any YouTube video by URL or ID, with its title, channel… |
-| 2026-12-04 19:02:02 | com.devokr/hr-data | Devokr HR Data | 1.0.0 | Labour market statistics (OECD, Eurostat, ILO, TÜİK), Türkiye's legal values an… |
-| 2026-12-04 19:04:08 | [ru.pravo-code/mcp](https://github.com/novev9/pravo-code-mcp) | Право-код (Pravo-code) — право РФ для ИИ | 1.0.0 | Право РФ для ИИ: законы в действующих редакциях, Пленумы ВС и судебная практика… |
-| 2026-12-04 19:05:12 | com.racenear/racenear | RaceNear | 1.0.0 | Find US running races near any city or ZIP: 5Ks to marathons, with dates, fees… |
-| 2026-12-04 19:07:41 | [io.github.myappleknight/xuanji-fortune](https://github.com/myappleknight/xuanji-fortune-sdk) | Xuanji Fortune | 1.0.0 | Free Xuanji Fortune API status and website offer checks in Traditional Chinese… |
-| 2026-12-04 19:08:47 | com.signdocumentsonchain/esign | signdocumentsonchain.com e-signatures | 1.0.0 | Send documents for e-signature, track signers and verify signatures certified o… |
-| 2026-12-04 19:12:51 | club.dubwarz/x402-compute | Dubwarz x402 Compute | 1.0.0 | Paid x402 MCP for AI compute: RunPod catalogue, quotes, audit briefs. USDC on B… |
-| 2026-12-04 19:13:11 | [ai.brainlets/brainlets](https://github.com/brainlets-ai/brainlets-plugin) | Brainlets | 1.0.0 | Build, run and debug small AI agents that each live at their own URL. |
-| 2026-12-04 19:14:12 | io.github.xiongQvQ/ats-signal-fleet | ATS Signal Fleet — B2B Hiring & Tech-St… | 1.0.0 | Auto-detect company ATS across 641+ B2B domains; extract jobs, salaries & tech-… |
-| 2026-12-04 19:14:36 | [io.robells/robells](https://github.com/Cobbic-Group/robells-platform) |  | 1.0.1 | The shared task board for teams and their AI agents — connect over OAuth, every… |
-| 2026-12-04 19:15:46 | com.ellacard/ellacard | Ellacard | 1.0.0 | Create, sign, and send group greeting cards and eCards from your Ellacard accou… |
-| 2026-12-04 19:16:04 | [io.github.zororaka00/mcp-osint](https://github.com/zororaka00/mcp-osint) | MCP OSINT (Zero-API-Key Passive Recon) | 1.0.1 | Free OSINT server for domains, DNS, certificates, IPs, email and public profile… |
+| 2026-12-04 19:22:21 | com.steadyinterview/steady-interview | Steady Interview | 1.0.0 | Search open tech jobs from employers' careers pages, plus interview and online… |
+| 2026-12-04 19:28:47 | [io.github.Jobicy/remote-jobs](https://github.com/Jobicy/remote-jobs-mcp-server) | Jobicy Remote Jobs | 2.1.0 | Search remote jobs, compare vacancies, check published pay, and explore compani… |
+| 2026-12-04 19:30:11 | [io.github.TANTIRA/pqc-anything](https://github.com/TANTIRA/pqc-anything) | PQC Anything | 0.1.2 | Referee for post-quantum cryptography migrations: scan, probe, plan, check, gat… |
+| 2026-12-04 19:30:45 | [io.github.1clawAI/1claw-inject](https://github.com/1clawAI/1claw-inject) | 1Claw Inject | 1.5.0 | Sign in to websites from an agent. 1Claw types the password; the agent never se… |
+| 2026-12-04 19:31:15 | com.statof/football-stats | Statof Football Stats | 1.0.0 | Football (soccer) stats for 380+ leagues: teams, matches, referees, Polymarket… |
+| 2026-12-04 19:34:32 | [io.github.inkworks-uk/uk-procurement](https://github.com/inkworks-uk/uk-procurement-mcp) | UK Contract Winners and Tender Radar | 1.0.0 | UK contract awards and open or upcoming tenders from Contracts Finder and Find… |
+| 2026-12-04 19:36:51 | com.allacontigo/allacontigo | Allá Contigo | 1.0.0 | Guías y herramientas para trámites en México desde EE.UU.: predial, escrituras,… |
+| 2026-12-04 19:36:53 | com.passportcart/passportcart | PassportCart | 1.0.0 | Cheapest country to buy a product after tourist tax refunds and import tax at h… |
+| 2026-12-04 19:38:52 | ai.clavierarabe/qalam-handwriting | Qalam — Arabic Handwriting | 1.0.0 | Draw Arabic handwriting stroke by stroke and export transparent PNGs or animate… |
+| 2026-12-04 19:39:02 | app.aftersomeonedies/aftersomeonedies | After Someone Dies | 1.0.0 | US paperwork after a death: unclaimed money, finding a will, funeral bills, obi… |
+| 2026-12-04 19:39:37 | com.businesscompliancetools/businesscompliancetools | BusinessComplianceTools | 1.0.0 | UK website compliance guides: cookies, privacy notices, company details, access… |
+| 2026-12-04 19:40:12 | com.golowprofile/golowprofile | Go Low Profile | 1.0.0 | US home-address privacy: public records, people-search opt-outs, private home b… |
+| 2026-12-04 19:40:48 | com.settleinlatinamerica/settleinlatinamerica | Settle in Latin America | 1.0.0 | Relocation guides for Latin American cities: visas, costs, neighborhoods, resid… |
+| 2026-12-04 19:41:23 | com.usexpatdesk/usexpatdesk | US Expat Desk | 1.0.0 | Tools for Americans abroad: FBAR, FEIE, passports, apostilles, Social Security,… |
+| 2026-12-04 19:41:58 | com.wherehotboysgo/wherehotboysgo | WhereHotBoysGo | 1.0.0 | Gay travel data: country safety, city rankings and guides, Pride calendar, circ… |
+| 2026-12-04 19:42:35 | [io.github.forestallio/ActiveDirectoryMCP](https://github.com/forestallio/ActiveDirectoryMCP) | ActiveDirectoryMCP | 0.1.0 | On-prem Active Directory: users, groups, ACLs, Group Policy, DNS and AD CS, eve… |
+| 2026-12-04 19:42:54 | [io.github.apidly-ltd/apidly-mcp](https://github.com/apidly-ltd/apidly-mcp) | Apidly | 0.1.48 | Let AI assistants price, launch and manage GPU servers on Apidly. Read-only by… |
+| 2026-12-04 19:43:09 | [io.github.parthagni22/tabula](https://github.com/parthagni22/tabula) |  | 0.1.0 | Governed agent memory: no personal data in clear text, provable erasure with si… |
+| 2026-12-04 19:43:18 | sk.valorto/valorto | Valorto | 1.0.0 | Slovak invoicing and business app: invoices, e-invoices (Peppol), CRM, knowledg… |
+| 2026-12-04 19:44:09 | [io.github.horizon-pulse/horizonpulse](https://github.com/horizon-pulse/horizon-pulse) | Horizon Pulse | 0.1.0 | 92 pay-per-call x402 APIs: SEC filings, Treasury yields, sanctions screen, web.… |
+| 2026-12-04 19:47:48 | dev.teamstation.mcp/teamstation-ai | TeamStation AI | 1.1.0 | TeamStation AI answer cards, site pages, method, science, pricing and plans. Re… |
+| 2026-12-04 19:47:59 | com.retrolux/retrolux | Retrolux | 0.8.0 | Read-only access to Retrolux lighting retrofit projects, proposals, catalog and… |
+| 2026-12-04 19:50:00 | com.sharpwake/polymarket | SharpWake: Polymarket whale signals | 0.3.0 | Polymarket whale signals, top wallets and a delay-adjusted track record for eac… |
+| 2026-12-04 19:50:18 | ai.thola/thola | Thola AI | 1.0.0 | Tasks, HR, CRM, POS, inventory and finance data from Thola, with the user's own… |
+| 2026-12-04 19:51:05 | [io.github.oim-media/mcp](https://github.com/oim-media/mcp) | OIM | 1.0.0 | Design multilingual interactive .oim images, animations, and signed exports fro… |
+| 2026-12-04 19:53:08 | hr.bind/bind-flow | Bind Flow | 1.0.0 | SMS, WhatsApp and Viber messaging, campaigns and contacts from your AI tool; do… |
+| 2026-12-04 19:55:48 | com.aprifile.mcp/aprifile | ApriFile | 0.1.0 | Open Italian P7M files, read FatturaPA e-invoices, explain SdI notices, and che… |
+| 2026-12-04 19:58:15 | [io.github.DanielBustillos/mpy-workbench](https://github.com/DanielBustillos/mpy-workbench) | MPY Workbench | 0.2.0 | Run, upload and debug MicroPython on a USB board (ESP32, Pico) from any MCP cli… |
+| 2026-12-04 19:58:42 | [io.github.shimoza/tcp-facts](https://github.com/shimoza/tcp-facts) | TCP Facts: unofficial T Cloud Public MC… | 2026.12.4 | Unofficial T Cloud Public (TCP) MCP server: checked facts about TCP services, l… |
+| 2026-12-04 19:59:03 | org.conductscience/library | ConductScience library | 1.0.0 | Search and read genes, trials, papers, drugs, diseases and cell lines from publ… |
+| 2026-12-04 19:59:26 | io.github.freshmurry/bid-no-bid-scorer |  | 1.0.0 | Deterministic bid/no-bid scoring: 8 weighted factors, win probability, risk reg… |
+| 2026-12-04 19:59:38 | io.github.freshmurry/sam-opportunity-screener |  | 1.0.0 | SAM.gov opportunity screening against your capability profile, with per-point r… |
+| 2026-12-04 19:59:39 | io.github.freshmurry/past-performance-matcher |  | 1.0.0 | Past-performance relevance scoring with gap analysis for proposal teams. |
+| 2026-12-04 20:00:15 | eu.igdgroup.anrb/anrb | ANRB Solana Intelligence | 1.0.0 | 8 Solana analytics tools for AI agents. Requires x402 USDC payments on Base or… |
+| 2026-12-04 20:00:31 | [com.xtracrm/xtracrm](https://github.com/CoreByte-Teknoloji/mcp.xtracrm.com) | XtraCRM | 1.0.0 | Public XtraCRM features, pricing, integrations and industry solutions in 11 lan… |
+| 2026-12-04 20:00:34 | io.vcc/mcp | Vcc.io | 1.1.0 | No-KYC crypto virtual cards & wallet: pricing, merchant acceptance, balances, a… |
+| 2026-12-04 20:05:11 | io.github.atharvftw/readout | Readout | 1.0.0 | Readout: search and read AI research paper explainers |
+| 2026-12-04 20:05:11 | com.postquantumverified/post-quantum-verified | Post-Quantum Verified | 0.1.0 | Dated TLS key-exchange checks of public hostnames, plus a registry of vendor po… |
+| 2026-12-04 20:06:11 | com.adelyons/pawncounter | PawnCounter | 1.0.1 | Ask about your pawn shop: sales and margins, aged stock, the loan book, item hi… |
+| 2026-12-04 20:06:12 | com.aiappmedic/scan | AI App Medic | 1.0.0 | Free passive security and health scan for apps built with Lovable, Bolt, Cursor… |
+| 2026-12-04 20:06:45 | [io.github.SMABoundless/crossref](https://github.com/SMABoundless/crossref-mcp-server.git) |  | 1.0.1 | Search and retrieve scholarly metadata from the Crossref REST API |
+| 2026-12-04 20:06:47 | [io.github.SMABoundless/orcid](https://github.com/SMABoundless/orcid-mcp-server.git) |  | 1.0.1 | Search ORCID researcher profiles, retrieve works, and export citations |
+| 2026-12-04 20:06:47 | [io.github.SMABoundless/unpaywall](https://github.com/SMABoundless/unpaywall-mcp-server.git) |  | 1.0.2 | Open-access availability for 120M+ scholarly articles via the Unpaywall API |
+| 2026-12-04 20:08:38 | co.sonki/sonki-public | Sonki (public catalog) | 1.0.0 | Search Sonki's online music teachers, prices and open times without signing in. |
+| 2026-12-04 20:08:38 | co.sonki/sonki | Sonki | 1.0.0 | Find music teachers, book online lessons and manage a Sonki account as a studen… |
+| 2026-12-04 20:08:39 | com.gissimusic/gissi | Gissi music academy | 1.0.0 | Gissi music academy: classes, teachers, prices, chords and scales; request a cl… |
+| 2026-12-04 20:08:40 | studio.dardo/dardo | Dardo | 1.0.0 | Dardo web studio: services, prices and project briefs; send a project inquiry. |
+| 2026-12-04 20:08:41 | com.dimatte/dimatte | Dimatte | 1.0.0 | Dimatte studio: services, prices and contact; send the studio an inquiry. |
+| 2026-12-04 20:09:38 | com.socialflowers/flowers | Social Flowers | 1.0.0 | Browse and send flowers in the U.S. and Canada, even without the recipient’s ad… |
+| 2026-12-04 20:12:48 | io.github.7eeeshan/structura-mcp | StructuraMCP | 1.0.0 | Construction & procurement PDFs (BoQs, quotes, invoices, spec sheets) to schema… |
+| 2026-12-04 20:15:04 | link.loommesh/loommesh | LoomMesh | 0.15.0 | Lets your AI assistant share plans, questions, polls and free/busy with your pe… |
+| 2026-12-04 20:15:37 | [io.github.SidneyBissoli/geosgb-br-mcp](https://github.com/SidneyBissoli/geosgb-br-mcp) | GeoSGB — Serviço Geológico do Brasil | 0.9.1 | Brazil geology from GeoSGB (Geological Survey of Brazil): mineral occurrences,… |
+| 2026-12-04 20:17:43 | net.2brothersmoving/moving-encyclopedia | Moving Encyclopedia by 2 Brothers Movin… | 1.0.0 | Cited answers from our moving guides on packing, planning, long-distance moves… |
 
 ## Data source
 
