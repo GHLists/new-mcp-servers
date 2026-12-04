@@ -9,56 +9,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 04:21 UTC
+## Latest list — 2026-12-04 05:22 UTC
 
-New MCP servers published between 2026-12-04 03:20 UTC and 2026-12-04 04:21 UTC.
+New MCP servers published between 2026-12-04 04:21 UTC and 2026-12-04 05:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-04T04-21-18-486652Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-04T05-22-51-869621Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-04 03:22:14 | dev.entitygrid/b2b-corp-email-waterfall-mcp | EntityGrid B2B Email Waterfall MCP | 1.0.2 | Corporate B2B email finder & SMTP catch-all verifier with DNS/DMARC intel ($0 f… |
-| 2026-12-04 03:22:14 | dev.entitygrid/b2b-phone-tcpa-validator-mcp | EntityGrid B2B Phone & TCPA Risk MCP | 1.0.0 | Non-PII B2B phone E.164 line-type, NANPA carrier, VoIP risk & state TCPA callin… |
-| 2026-12-04 03:22:14 | dev.entitygrid/commercial-permits-licenses-mcp | EntityGrid Commercial Permits & License… | 1.0.1 | Commercial US building permits (6 metros) & corporate contractor WC/bond lapse… |
-| 2026-12-04 03:22:15 | dev.entitygrid/customs-trade-suppliers-mcp | EntityGrid US Trade & Suppliers MCP | 0.1.2 | USITC HS tariffs, US Customs FTZ commercial importers, Comtrade flows & industr… |
-| 2026-12-04 03:22:15 | dev.entitygrid/domain-tech-pricing-diff-mcp | EntityGrid Domain Tech & Pricing Diff M… | 1.0.1 | DNS/MX/SPF/DMARC security posture, public tech stack detection & SaaS /pricing… |
-| 2026-12-04 03:22:15 | dev.entitygrid/entitygrid-saas-ecosystem-intel-mcp | EntityGrid SaaS Ecosystem Intel MCP | 1.0.1 | Atlassian Marketplace, Shopify App Store & Chrome Web Store intel, complaints &… |
-| 2026-12-04 03:22:15 | dev.entitygrid/global-kyb-lei-sanctions-mcp | EntityGrid Global KYB & Sanctions MCP | 1.0.1 | GLEIF LEI ownership, EU/UK corporate registries (SIRENE/CH/Brreg) & OFAC/EU/UK… |
-| 2026-12-04 03:22:16 | dev.entitygrid/mobile-b2b-app-intel-mcp | EntityGrid Mobile B2B App Intel MCP | 1.0.0 | iOS App Store & Google Play B2B intel: developer domains, IAP, velocity & 1-2 s… |
-| 2026-12-04 03:22:16 | dev.entitygrid/multi-ats-hiring-intent-mcp | EntityGrid Multi-ATS Hiring Intent MCP | 1.0.2 | Greenhouse, Lever, Ashby & Workday job feeds with tech-stack buying signals and… |
-| 2026-12-04 03:22:16 | dev.entitygrid/podcast-rss-sponsor-intel-mcp | EntityGrid Podcast & Sponsor Intel MCP | 1.0.0 | Apple Podcasts search, RSS/Atom & Substack parser extracting sponsors, promos,… |
-| 2026-12-04 03:22:17 | dev.entitygrid/sec-edgar-form-d-funding-mcp | EntityGrid SEC Form D + Grants MCP | 0.1.2 | Corporate SEC EDGAR Form D/D-A filings fused with federal SBIR/STTR/NIH grant a… |
-| 2026-12-04 03:23:33 | com.johtodata/apify-actors | Johto Data Apify Actors | 1.0.0 | Website contacts, URL to Markdown, Hyperliquid funding data and token holder an… |
-| 2026-12-04 03:25:38 | eu.startmycareer/jobs | StartMyCareer | 1.0.0 | Find and apply for jobs of every level in Europe, or post jobs and invite candi… |
-| 2026-12-04 03:28:42 | [ai.tokenreporter/news](https://github.com/tokenreporter/token-reporter-skill) | The Token Reporter | 1.0.0 | AI news, open-source projects, models and events from the last 30 days, searcha… |
-| 2026-12-04 03:29:56 | com.needacrew/crew | NeedaCrew | 1.1.0 | Find and book real film, TV and event crew in the US and Canada. |
-| 2026-12-04 03:30:39 | au.com.sellflow/sellflow-mcp | SellFlow — Australian Wholesale Propert… | 2.15.0 | Australian wholesale builder stock, suburb guardrails, cashflow, Property Brief… |
-| 2026-12-04 03:31:01 | site.inxassets/commerce-agent | INX Commerce Agent | 2.5.1 | Discover INX digital assets, compare licenses and find compatible payment optio… |
-| 2026-12-04 03:33:56 | ai.duckdive/duckdive | DuckDive | 1.0.0 | Marketing analytics for agencies: GA4, Search Console, Google Ads, LSA, Yext an… |
-| 2026-12-04 03:35:25 | com.seomelbourne/agency | SEO Melbourne | 1.0.0 | SEO Melbourne agency: services, published pricing, case studies and quote reque… |
-| 2026-12-04 03:35:26 | com.seosydney/agency | SEO Sydney | 1.0.0 | SEO Sydney agency: what it offers, published prices, client results and quote r… |
-| 2026-12-04 03:40:01 | [com.soflution/brandcheck](https://github.com/Soflutionltd/BrandCheck) | BrandCheck | 1.0.4 | First look at whether a name is taken: domains, social handles, app stores, npm… |
-| 2026-12-04 03:41:44 | [io.github.Wangjian-damon/mp-headless-runtime](https://github.com/Wangjian-damon/mp-headless-runtime) | mp-headless-runtime — WeChat Mini Progr… | 1.0.1 | Playwright-grade headless E2E runtime, UX matrix & 13-tool MCP server for WeCha… |
-| 2026-12-04 03:44:11 | io.hellobutter/mcp | Butter | 1.0.0 | Repurpose clips and mass-distribute unique variants across many TikTok and Inst… |
-| 2026-12-04 03:46:09 | com.foshanfactorydirect/factory-directory | Foshan Factory Directory | 1.0.0 | Foshan furniture factories by product and town. WhatsApp +86 132 0295 7517, fos… |
-| 2026-12-04 03:46:55 | io.github.alittlenerdy/california-license-watch | California License Watch | 1.0.0 | Read-only California contractor license records (CSLB): status, classes, expiry… |
-| 2026-12-04 03:46:56 | io.github.alittlenerdy/leie-check | LEIE Check | 1.0.0 | Read-only search of the HHS-OIG exclusion list (LEIE) by name, business or NPI. |
-| 2026-12-04 03:46:56 | io.github.alittlenerdy/nonprofit-990n-watch | 501c3 Watch (990-N) | 1.0.0 | Read-only IRS nonprofit records: 990-N e-Postcard filing status, missed years,… |
-| 2026-12-04 03:48:17 | [org.canvasxpress/mcp](https://github.com/neuhausi/canvasxpress-mcp) | CanvasXpress | 0.1.0 | Interactive CanvasXpress charts from plain English: scientific catalog, client-… |
-| 2026-12-04 03:51:19 | com.igamingfinder/igaming-finder | iGaming Finder | 0.5.0 | Search iGaming companies, gambling licences and casino domains from official re… |
-| 2026-12-04 03:51:22 | [io.github.andronaft/electrician-calc-mcp](https://github.com/andronaft/electrician-calc-mcp) | Electrician Calc: NEC & IEC wire calcul… | 0.1.0 | Voltage drop, wire and breaker size (NEC 310.16, IEC 60364), conduit and box fi… |
-| 2026-12-04 03:51:23 | [io.github.andronaft/poolpro-mcp](https://github.com/andronaft/poolpro-mcp) | PoolPro: pool chemical calculator | 0.1.0 | Pool chemical doses from a water test, FC/CYA chlorine targets, CSI/LSI balance… |
-| 2026-12-04 03:51:23 | [io.github.andronaft/hvac-charge-mcp](https://github.com/andronaft/hvac-charge-mcp) | HVAC Charge: superheat and subcooling c… | 0.1.0 | Superheat, subcooling, target superheat and PT chart for 22 refrigerants; EPA l… |
-| 2026-12-04 03:52:57 | [io.github.mollendorff-ai/forge](https://github.com/mollendorff-ai/forge) | Forge | 10.0.0-rc.40 | YAML financial models for AI agents: Excel-style formulas, Monte Carlo, decisio… |
-| 2026-12-04 03:55:35 | com.custservadmin/knot-connection | Knot Connection | 1.0.0 | Knot Connection — 37 AI agency jobs, agent and agency registration, USDC invoic… |
-| 2026-12-04 03:59:51 | io.github.tekhx/tekhx-ui | Tekhx UI | 0.1.1 | Search, read and add Tekhx UI React components (tables, forms, printable docume… |
-| 2026-12-04 04:00:13 | [com.sendchristmaspostcard/postcards](https://github.com/rtsy0/sendchristmaspostcard) | Send Christmas Postcard | 1.0.0 | Design, print and mail real Christmas postcards worldwide. |
-| 2026-12-04 04:02:43 | io.github.marginsystems/open-web-arcade | Open Web Arcade | 1.0.0 | Submit browser games (.zip builds) to openwebarcade.com and track review status… |
-| 2026-12-04 04:10:56 | [io.github.andronaft/k8s-guardian](https://github.com/andronaft/k8s-guardian) | k8s-guardian | 0.8.1 | Kubernetes guardrails for agents: validate, fix and cost-check manifests agains… |
-| 2026-12-04 04:13:11 | [io.github.KK4HFJ/fritzing-mcp](https://github.com/KK4HFJ/fritzing-mcp) | Fritzing MCP | 0.1.1 | Build Fritzing breadboard sketches step by step; Fritzing draws the breadboard,… |
-| 2026-12-04 04:15:12 | com.rentgpupower/gpu | RentGPUPower: rent a GPU | 1.0.0 | Rent a real GPU from your AI app, billed by the second: find one, rent it, run… |
-| 2026-12-04 04:15:36 | io.github.torcheees/corp-mcp | torcheees Inc. Corporate & IT/AI Knowle… | 1.0.0 | Read-only MCP server for torcheees Inc. (Tokyo): services, 37+ Japanese IT/AI g… |
-| 2026-12-04 04:18:24 | com.grid904.api/grid904 | Grid904 | 0.3.0 | Source-linked compute and financial data. Free MCP discovery; paid datasets thr… |
+| 2026-12-04 04:21:22 | io.github.deviationlab/deviantly | Deviantly | 1.0.0 | Find rising TikTok Shop, dropshipping and print-on-demand products with trend d… |
+| 2026-12-04 04:25:32 | app.classactionhero/mcp | Class Action Hero | 1.0.0 | Open U.S. class action settlements: deadlines, funds, and whether closed cases… |
+| 2026-12-04 04:29:50 | co.utec/resources | UTEC Industry Resource Center | 1.0.0 | Technical library: crane wheels, heat treating, CNC machining and industrial ma… |
+| 2026-12-04 04:33:44 | io.github.palash-sarate/fasalkart | FasalKart | 1.0.0 | Find seeds, crop protection and nutrition in India, check delivery, and build p… |
+| 2026-12-04 04:36:21 | io.github.sail-technologies/sail | Sail | 1.0.0 | Hotel marketing data for Sail clients: reservations, advertising results and ca… |
+| 2026-12-04 04:37:04 | [io.github.codynaut/pagedpdf](https://github.com/codynaut/pagedpdf-mcp) |  | 0.1.0 | Turn HTML into a PDF file from Claude, Cursor or any MCP client, using the Page… |
+| 2026-12-04 04:37:52 | io.github.karma012382/benchmarque | The Benchmarque: AI hardware prices | 1.0.0 | AI hardware prices: lowest US price, history and buy-or-wait signals for GPUs,… |
+| 2026-12-04 04:40:36 | com.g360technologies/promptvault | PromptVault | 0.4.0 | Finds and tokenizes personal data and secrets before they reach an AI model. |
+| 2026-12-04 04:41:36 | io.github.Aliavex/crossattest | CrossAttest Review Trial | 1.0.0 | Try a sample code review and request access to independent cross-model reviews… |
+| 2026-12-04 04:43:58 | [io.github.LouisVanh/itutoronline-mcp](https://github.com/LouisVanh/itutoronline-mcp) |  | 1.0.0 | Find and book verified 1-on-1 online tutors by subject, language, price and rat… |
+| 2026-12-04 04:48:06 | [com.labslope/labslope](https://github.com/LabSlope/labslope-mcp) | LabSlope | 0.2.0 | Longitudinal blood test drift tracker, unit normalizer, and clinical biomarker… |
+| 2026-12-04 04:48:08 | [com.formstl/formstl](https://github.com/FormSTL/formstl-mcp) | FormSTL | 0.2.0 | Photo-to-cutout 3D printable Gridfinity bins, custom boxes, specs and pricing. |
+| 2026-12-04 04:48:26 | [io.github.aryawidjaja/marrow](https://github.com/aryawidjaja/marrow) | Marrow | 1.0.0 | Shared memory for parallel AI coding agents. Local, free, with rooms and file c… |
+| 2026-12-04 04:49:02 | com.snaghotdeals/deals | SnagHotDeals | 1.0.0 | Current US deals, each price read on the store's own page, plus weekly price tr… |
+| 2026-12-04 04:49:31 | io.github.ZigZadZ/mycelium | MYCELIUM Public MCP Server | 1.0.1 | Discover NECTAR tools and run authorized, nonbillable Refinery and Data Quality… |
+| 2026-12-04 04:52:15 | [io.github.diamondlee2015-cmd/searchanything-mcp](https://github.com/diamondlee2015-cmd/searchanything-mcp) | SearchAnything Remote MCP | 1.0.0 | Token-lean Remote MCP server for B2B domain enrichment & DoH MX/ESP email pre-f… |
+| 2026-12-04 04:53:43 | [io.github.LouisVanh/tutoring](https://github.com/LouisVanh/itutoronline-mcp) |  | 1.0.1 | Find and book verified 1-on-1 online tutors by subject, language, price and rat… |
+| 2026-12-04 04:56:27 | de.vorren/vorren | Vorren | 1.0.0 | Your AI builds websites and software, Vorren runs them: test environment, live,… |
+| 2026-12-04 04:58:59 | [io.github.mmxb88/ctxvyr](https://github.com/mmxb88/CTXVYR-public) | CTXVYR | 0.1.0a6.post1 | Experimental local-first context and cognitive integrity engine for AI agents. |
+| 2026-12-04 04:59:52 | com.whoptrends/mcp | Whop Trends | 1.0.0 | Whop marketplace research: trending products, revenue estimates, category and c… |
+| 2026-12-04 05:00:12 | [io.github.AllenReder/mac-mcp](https://github.com/AllenReder/mac-mcp) | mac-mcp | 0.1.0 | Native Swift MCP server for macOS Reminders, Calendar, Contacts, Notes, Mail, M… |
+| 2026-12-04 05:00:23 | com.botpouch/botpouch | BotPouch MCP | 0.5.1 | Free MCP hub: 27+ no-API-key tools and 90%+ token compression for AI agents. |
+| 2026-12-04 05:03:19 | [cloud.durumari/context](https://github.com/durumari-cloud/durumari-plugins) | Durumari Context | 0.1.3 | Shared, versioned team context for coding agents: decisions, specs and work log… |
+| 2026-12-04 05:04:09 | dev.pages.prize-radar-mcp/prize-radar | Prize Radar: hackathons + Luxembourg te… | 1.0.0 | Search live hackathons with cash prizes and open Luxembourg public tenders. Fre… |
+| 2026-12-04 05:04:17 | app.rork.routemate-gps-errands/waypoint | Waypoint | 1.0.0 | Errand list for the Waypoint GPS reminder app: add, list, update and complete e… |
+| 2026-12-04 05:05:28 | com.datastated/datastated | DataStated | 1.0.0 | Store analytics from paid Shopify and Stripe orders, checked against what Meta… |
+| 2026-12-04 05:05:46 | [io.github.ai-mentor-bot/aidish](https://github.com/ai-mentor-bot/aidish-app) | AIDISH — AIエージェントから受取注文できる飲食店 | 1.1.0 | Japanese restaurants for AI agents: find stores, read menus, order pickup, star… |
+| 2026-12-04 05:07:46 | [io.github.move37-com/remynd](https://github.com/move37-com/remynd-mcp) | ReMynd | 1.5.0 | Give your agent a memory of your screen and calls. Runs locally inside the ReMy… |
+| 2026-12-04 05:13:49 | [io.github.kjahyuk-wq/beopje-biseo](https://github.com/kjahyuk-wq/beopje-biseo) | 법제비서 | 0.2.1 | Korean local ordinance drafting and review: amendments, enactments, checks, HWP… |
+| 2026-12-04 05:17:03 | com.falcyon/scanner | Falcyon: GitHub repo scanner | 1.0.0 | Check a GitHub repo for malware, leaked keys and AI agent attacks before you cl… |
+| 2026-12-04 05:17:41 | [io.github.blackmirror69/vidleaf-mcp](https://github.com/blackmirror69/vidleaf-mcp) | Vidleaf Video Transcript MCP | 1.0.0 | Read timestamped Bilibili, YouTube, Douyin, Xiaohongshu, Facebook, and X video… |
 
 ## Data source
 
