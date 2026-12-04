@@ -1,0 +1,37 @@
+created_at,server,title,version,repository,transports,description
+2026-12-03T23:34:35.247094Z,com.venka/stack-briefing,Venka Stack Briefing,0.3.0,,streamable-http,"What changed in a project's dependencies, models and Actions since an agent's training cutoff"
+2026-12-03T23:35:27.846545Z,io.github.UriBer/ukaf-cli,,0.1.0,https://github.com/UriBer/ukaf-cli,,"Analyze Cursor and coding-agent spend per feature, DORA metrics, and lead time."
+2026-12-03T23:36:10.491932Z,io.github.ebi-wp/ebisearch-mcp,EBI Search,0.31.0,https://github.com/ebi-wp/ebisearch-mcp,streamable-http,"Search EMBL-EBI's biological databases through EBI Search: domains, entries and cross-references."
+2026-12-03T23:36:46.340556Z,com.land-axis/landaxis,LandAxis,0.7.0,,streamable-http,"Zoning, buildable area and estimated value of any urban land lot in Curitiba, Brazil."
+2026-12-03T23:41:43.768632Z,io.senlo/mcp,Senlo,0.3.1,https://github.com/IgorFilippov3/senlo-mcp,streamable-http,"Transactional email from your coding agent: templates, triggers, automations and tests in Senlo."
+2026-12-03T23:42:05.275683Z,io.github.yuli3/oiyo-kr-tax-research,OIYO Korean Tax Research,0.1.0,https://github.com/yuli3/oiyo-skills,,Read-only Korean tax statute lookup with date checks against Korea's OPEN LAW MCP.
+2026-12-03T23:43:40.880393Z,com.galleryoftheages/gallery,Gallery of the Ages,1.1.0,,streamable-http,"Find prints of famous paintings, match art to a room's colours and see it on your wall."
+2026-12-03T23:44:38.180425Z,io.github.Nero-Engine/reddit-mention-monitor,Reddit Monitor,0.1.0,,streamable-http,"Only new Reddit posts and comments naming your brand, rivals or keywords, with reply priority"
+2026-12-03T23:46:01.597582Z,ai.whichagent/auto-services,WhichAgent Auto Services,1.0.0,,streamable-http,Five tools for independent Orange County auto-service search; book returns an official handoff only.
+2026-12-03T23:46:01.991717Z,ai.whichagent/fitness,WhichAgent Fitness,1.0.0,,streamable-http,Five tools for independent Orange County fitness search; book returns an official handoff only.
+2026-12-03T23:46:02.361849Z,ai.whichagent/home-cleaning,WhichAgent Home Cleaning,1.0.0,,streamable-http,"Orange County home cleaning business directory via MCP, with direct booking handoffs."
+2026-12-03T23:47:50.479147Z,io.github.richarvey/mastodon-mcp,Mastodon,1.1.1,https://github.com/richarvey/mastodon-mcp,,"Give Claude and other AI assistants a Mastodon account: 95 tools for posting, timelines and search"
+2026-12-03T23:50:06.314061Z,io.github.Viktornovakuae/b2b-ai-rag-ad-spy-ecommerce-mcp,"B2B, AI RAG, Ad Spy, Finance & UAE Real Estate Suite",2.0.0,https://github.com/Viktornovakuae/apify-b2b-ai-n8n-actors,streamable-http,"22 Edge & Apify tools: Web2Markdown, Email MX, IBAN/VAT, Ad Spy, Amazon/eBay & UAE Real Estate."
+2026-12-03T23:50:20.578966Z,io.github.dbuedenbender/fxpilot,FxPilot,1.2.0,https://github.com/dbuedenbender/fxpilot,,"Drive a running JavaFX app from Claude: inspect, click, type and test."
+2026-12-03T23:52:46.858262Z,show.mado/mado,mado,1.0.0,,streamable-http,"Find your product demos, see who watched them, make personal demo links and edit demo text."
+2026-12-03T23:54:13.00915Z,dev.workers.seedtools.seed-rrule-playground/rrule-calendar,RRULE & DST Calendar Engine,1.0.0,,streamable-http,"Expand iCal RRULEs DST-correctly, explain them in English, list DST shifts, find meeting conflicts."
+2026-12-03T23:57:54.960852Z,com.collegegrad/collegegrad,CollegeGrad,0.1.0,,streamable-http,"Entry-level jobs, career profiles, interview questions and resume advice for new college grads."
+2026-12-03T23:58:23.174911Z,me.flickto/flick,Flick,1.0.0,,streamable-http,"Save links and notes to your inbox, Slack or Discord, then search and archive them."
+2026-12-03T23:59:15.000151Z,is.linked/linkedis,linked.is,1.0.0,https://github.com/linkedis/claude-plugin,streamable-http,"Short links, bio pages, QR codes and click analytics, plus free creator tools."
+2026-12-04T00:01:04.769774Z,io.github.ericjo-autoset/eric-notes,Eric Notes,0.1.0,,streamable-http,"Search Eric Notes guides, compare LLMs, and estimate token costs from a dated snapshot."
+2026-12-04T00:03:41.263096Z,io.github.Sirius-04-88/japan-office-tools,Japan Office Tools,0.1.0,,streamable-http,"Japanese office calculators: wareki era dates, full/half-width text, holidays, business days, tax."
+2026-12-04T00:04:35.849031Z,com.wowpriced/codes,wowpriced.com promo codes,1.0.0,,streamable-http,Read-only lookup of Amazon promo codes listed on wowpriced.com. Not affiliated with Amazon.
+2026-12-04T00:05:18.608596Z,com.kortexmantle/kortex,Kortex,1.0.0,,streamable-http,"Portable AI memory hosted on your Mac. Sync any app and search it from Claude, ChatGPT, or any AI."
+2026-12-04T00:07:17.392564Z,com.osintverse/spiderfootplus,Spiderfootplus,1.0.0,,streamable-http,"Answers questions about the Spiderfootplus OSINT scanner: install, modules, rules, docs. Read-only."
+2026-12-04T00:08:01.633608Z,app.universalmcp/brevo,Brevo (Universal MCP),1.0.0,,streamable-http,Connect Brevo to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.
+2026-12-04T00:08:01.978418Z,app.universalmcp/coda,Coda (Universal MCP),1.0.0,,streamable-http,Connect Coda to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.
+2026-12-04T00:08:02.444691Z,app.universalmcp/sendgrid,SendGrid (Universal MCP),1.0.0,,streamable-http,Connect SendGrid to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.
+2026-12-04T00:08:02.73878Z,app.universalmcp/salesloft,Salesloft (Universal MCP),1.0.0,,streamable-http,Connect Salesloft to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.
+2026-12-04T00:08:03.024372Z,app.universalmcp/getty-images,Getty Images (Universal MCP),1.0.0,,streamable-http,Connect Getty Images to ChatGPT & Claude via Universal MCP. 100% Free; zero stored business records.
+2026-12-04T00:08:25.452274Z,app.universalmcp/shopper-approved,Shopper Approved (Universal MCP),1.0.0,,streamable-http,"Connect Shopper Approved to ChatGPT & Claude via Universal MCP. 100% Free, zero stored records."
+2026-12-04T00:09:14.28579Z,com.fiscalflowcast/fiscal-flowcast,Fiscal Flowcast,1.0.0,,streamable-http,"Cash-flow, net-worth, bills and what-if forecasts from your own Fiscal Flowcast books."
+2026-12-04T00:10:20.386905Z,io.github.bardo-ttrpg/bardo,Bardo,1.1.0,https://github.com/bardo-ttrpg/bardo-cli,,"A tabletop RPG Game Master that plays fair: rules, dice, secrets and the world, in plain files."
+2026-12-04T00:11:55.456805Z,io.github.cvaldess/kicad-placement-mcp,KiCad placement,0.1.0a1,https://github.com/cvaldess/kicad-placement-mcp,,"Places and orients the passives of a KiCad board around your anchors, then applies it in KiCad."
+2026-12-04T00:12:58.147903Z,io.github.CinianStudios/itchinsync-mcp,Itchin Sync,0.1.0,https://github.com/CinianStudios/itchinsync-mcp,streamable-http,"Verified research briefs and instant Snap data checks for AI agents, paid in USDC."
+2026-12-04T00:18:36.624224Z,ai.notpeople/celebex,Celebex,1.0.0,,streamable-http,"Search and price 600+ X creators in AI, crypto and tech; plan a sponsored post campaign by budget."
+2026-12-04T00:19:20.05538Z,com.rollry/studio,Rollry Photography Studio OS,3.0.0,https://github.com/nolly-studio/rollry-mcp,streamable-http,"Manage photography galleries, CRM, contracts, invoices, bookings, and print orders via MCP."
