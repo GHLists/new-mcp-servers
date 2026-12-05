@@ -9,69 +9,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 12:20 UTC
+## Latest list — 2026-12-05 13:18 UTC
 
-New MCP servers published between 2026-12-05 11:20 UTC and 2026-12-05 12:20 UTC.
+New MCP servers published between 2026-12-05 12:20 UTC and 2026-12-05 13:18 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-05T12-20-06-825805Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-05T13-18-57-318417Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-05 11:21:38 | [io.github.spleyapp/shopcliff-mcp](https://github.com/spleyapp/shopcliff-mcp) | ShopCliff — Shopify Dec 8 allowed_sourc… | 1.0.0 | Read-only MCP auditing Shopify apps for Dec 8 allowed_sources, Jan 1 expiring t… |
-| 2026-12-05 11:22:39 | io.github.migueyon-stack/costnerve-provider-guides | CostNerve Provider Guides | 1.0.0 | Read-only setup guides, permissions, and cost-import coverage for CostNerve pro… |
-| 2026-12-05 11:23:22 | [io.github.spleyapp/stackbay-mcp](https://github.com/spleyapp/stackbay-mcp) | StackBay — n8n Security, Dec 11 Model C… | 1.0.0 | Read-only MCP auditing n8n workflows (Dec 11 gpt-5/o3, CVE-2026-21858, secrets)… |
-| 2026-12-05 11:25:39 | [io.github.spleyapp/morswitch-mcp](https://github.com/spleyapp/morswitch-mcp) | MoRSwitch + CA SB 122 — Lemon Squeezy E… | 1.0.0 | Read-only MCP auditing Mar-2027 Lemon Squeezy MoR exits & Jan-2027 CA SB 122 Sa… |
-| 2026-12-05 11:27:10 | [io.github.spleyapp/quantum-vault-mcp](https://github.com/spleyapp/quantum-vault-mcp) | QuantumVault — Read-Only Exposed Pubkey… | 1.0.0 | Read-only MCP auditing exposed BTC/EVM/SOL pubkeys & OpenSSH/Nginx/JWT post-qua… |
-| 2026-12-05 11:30:44 | eu.sumish/sumish | Sumish | 1.0.0 | Tools, guides and reference values for the Netherlands: search, describe and ca… |
-| 2026-12-05 11:31:35 | [io.github.abdelrahmaan/hadathana-mcp](https://github.com/abdelrahmaan/hadathana-mcp) | Hadathana | 0.2.0 | Search Sahih al-Bukhari's hadiths, chains and narrators, in Arabic. Read-only,… |
-| 2026-12-05 11:36:22 | [com.nittim/nittim](https://github.com/ilanwolberger/nittim-mcp) | nittim | 1.2.0 | Production-safety audits for AI-generated code, with a fix for every finding. |
-| 2026-12-05 11:38:19 | app.vroomsy/collection | Vroomsy | 1.0.0 | Track your Hot Wheels and diecast collection by chat: search 340k models, add c… |
-| 2026-12-05 11:38:33 | cloud.toolbridge/memory | TOOLBRIDGE Memory | 1.1.0 | Persistent memory for AI agents: store, search and recall facts across sessions… |
-| 2026-12-05 11:40:38 | [io.github.jamesbjgates-web/cinqueport-ctcc-mcp](https://github.com/jamesbjgates-web/cinqueport-ctcc-mcp) |  | 2.0.0 | Pre-flight LLM token & cost circuit breaker ($0.002 USDC, 5/day free) + prompt… |
-| 2026-12-05 11:43:11 | io.github.alidogankaya/tryva-tryon | Tryva AI Virtual Try-On | 1.0.0 | Virtual try-on on a person photo, and garment photos turned into on-model shots… |
-| 2026-12-05 11:43:25 | fr.coutdespromesses/fastcheck | FastCheck — Le coût des promesses | 1.0.0 | Checks figures quoted in French public debate against official primary sources.… |
-| 2026-12-05 11:44:32 | [io.github.mrfentmen/dota-benchmarks-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Dota 2 pro benchmarks MCP: per-minute stats per hero. Keyless. |
-| 2026-12-05 11:44:33 | [io.github.mrfentmen/dota-live-games-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Dota 2 live games MCP: score, MMR and spectators. Keyless. |
-| 2026-12-05 11:45:04 | [io.github.mqfarooqi1/ucde](https://github.com/mqfarooqi1/ucde) | UCDE evidence ledger | 0.2.1 | Read-only search and revision history over a local, versioned research evidence… |
-| 2026-12-05 11:45:23 | dev.octri/github | GitHub API (unofficial) | 1.0.0 | Unofficial. All 1,242 GitHub API operations as tools, with approval prompts. By… |
-| 2026-12-05 11:45:33 | com.turnleftfares/fares | Turn Left Fares | 1.0.0 | Whether a flight price is good: usual fares, deals now and cheapest months, Bus… |
-| 2026-12-05 11:45:33 | dev.octri/openai | OpenAI API (unofficial) | 1.0.0 | Unofficial. All 360 OpenAI API operations as tools, with approval prompts. By O… |
-| 2026-12-05 11:45:33 | dev.octri/twilio | Twilio API (unofficial) | 1.0.0 | Unofficial. All 197 Twilio API operations as tools, with approval prompts. By O… |
-| 2026-12-05 11:45:34 | dev.octri/resend | Resend API (unofficial) | 1.0.0 | Unofficial. All 139 Resend API operations as tools, with approval prompts. By O… |
-| 2026-12-05 11:45:35 | dev.octri/clerk | Clerk API (unofficial) | 1.0.0 | Unofficial. All 256 Clerk API operations as tools, with approval prompts. By Oc… |
-| 2026-12-05 11:45:35 | dev.octri/vercel | Vercel API (unofficial) | 1.0.0 | Unofficial. All 458 Vercel API operations as tools, with approval prompts. By O… |
-| 2026-12-05 11:45:36 | dev.octri/digitalocean | DigitalOcean API (unofficial) | 1.0.0 | Unofficial. All 855 DigitalOcean API operations as tools, with approval prompts… |
-| 2026-12-05 11:45:36 | dev.octri/neon | Neon API (unofficial) | 1.0.0 | Unofficial. All 192 Neon API operations as tools, with approval prompts. By Oct… |
-| 2026-12-05 11:45:37 | dev.octri/intercom | Intercom API (unofficial) | 1.0.0 | Unofficial. All 258 Intercom API operations as tools, with approval prompts. By… |
-| 2026-12-05 11:45:37 | dev.octri/zendesk | Zendesk API (unofficial) | 1.0.0 | Unofficial. All 693 Zendesk API operations as tools, with approval prompts. By… |
-| 2026-12-05 11:46:40 | ai.quickads.app/docs | QuickAds public documentation | 0.1.1 | Search and read public QuickAds Ad creation and marketing docs with dated sourc… |
-| 2026-12-05 11:47:05 | com.neattrim/core | Neattrim | 1.0.0 | Trim, compress, convert, caption and translate media. Runs on Neattrim's server… |
-| 2026-12-05 11:47:06 | com.neattrim/generate | Neattrim Voice and Video | 1.0.0 | Text to speech, dubbing and text to video. Runs on Neattrim's servers. |
-| 2026-12-05 11:47:07 | com.neattrim/full | Neattrim (all tools) | 1.0.0 | All Neattrim media, voice and video tools on one server. Runs on Neattrim's ser… |
-| 2026-12-05 11:47:43 | [io.github.spleyapp/model-cliff-mcp](https://github.com/spleyapp/model-cliff-mcp) | ModelCliff — OpenAI Dec-11 / Jan-6 / Ja… | 1.0.0 | Read-only MCP auditing OpenAI Dec-11 gpt-5/o3, Jan-6 tts-1 REST & Jan-14 gpt-4o… |
-| 2026-12-05 11:51:24 | app.post4me/post4me | Post4Me | 1.0.0 | Create, schedule and measure TikTok, Instagram and Facebook posts for your app. |
-| 2026-12-05 11:52:42 | com.creasework.shotmint/shotmint | Shotmint screenshot & PDF | 1.0.0 | Screenshots, PDFs and clean page text of any URL or HTML, rendered in real Chro… |
-| 2026-12-05 11:52:52 | [io.github.mrfentmen/cs2-crates-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | CS2 cases and capsules MCP with contents. Keyless. |
-| 2026-12-05 11:52:53 | [io.github.mrfentmen/cs2-collections-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | CS2 collections MCP: item counts and samples. Keyless. |
-| 2026-12-05 11:53:46 | ai.creatune/music | Creatune AI Music | 1.1.0 | Make original songs and instrumentals, find tracks in your library, and get ste… |
-| 2026-12-05 11:57:35 | [io.github.Sahilhirapara/snagmail](https://github.com/Sahilhirapara/snagmail) | snagmail | 0.1.0 | Local SMTP catcher that hands OTP codes and magic links to AI agents and tests… |
-| 2026-12-05 11:58:54 | com.webkio/website-builder | Webkio | 1.0.0 | Search website designs and put a draft small-business site online. No account o… |
-| 2026-12-05 11:59:47 | [ch.antevo/guard](https://github.com/ANTEVO-CH/antevo-mcp) | Antevo Guard | 1.0.0 | Check a supplier before you pay: company register, VAT number and the domain an… |
-| 2026-12-05 12:00:31 | [io.github.mrfentmen/cs2-agents-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | CS2 agents MCP: rarity and team. Keyless. |
-| 2026-12-05 12:00:32 | [io.github.mrfentmen/cs2-stickers-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | CS2 stickers MCP: rarity, type and effect. Keyless. |
-| 2026-12-05 12:01:39 | [io.github.grafta-design/grafta](https://github.com/grafta-design/grafta) | grafta | 0.7.1 | Talk to any Figma file with your AI: ask what's in it, change it, or turn it in… |
-| 2026-12-05 12:07:03 | com.youngnana.www/youngnana | YoungNana | 1.1.0 | Read-only facts about YoungNana, pre-launch phone help for older adults and fam… |
-| 2026-12-05 12:07:43 | com.portaim/portaim | Portaim | 0.8.0 | Bulk import any product spreadsheet into Shopify: AI maps columns, fixes rows,… |
-| 2026-12-05 12:08:07 | [io.github.mrfentmen/cs2-music-kits-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | CS2 music kits MCP: rarity and StatTrak. Keyless. |
-| 2026-12-05 12:08:08 | [io.github.mrfentmen/cs2-graffiti-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | CS2 graffiti MCP: rarity and type. Keyless. |
-| 2026-12-05 12:09:33 | ai.otobiz/otobiz | Otobiz | 0.2.1 | Auto DMs, AI replies, scheduled posts and one inbox on WhatsApp, Instagram, Tik… |
-| 2026-12-05 12:09:55 | com.gil-intl/gil-international | Gil International: natural alexandrite,… | 1.0.0 | Read-only facts on natural Brazilian alexandrite: dealer info, collection, awar… |
-| 2026-12-05 12:11:50 | com.bmk-hub/valinvo | Valinvo e-invoice validator | 1.0.0 | Validates XRechnung, Peppol BIS, ZUGFeRD and Factur-X e-invoice XML against the… |
-| 2026-12-05 12:14:50 | com.footballoddsapi/odds | FootballOddsAPI | 2.0.0 | Pre-match football odds from 9 odds feeds: 1X2, Asian handicap and over/under. |
-| 2026-12-05 12:15:56 | [io.github.mrfentmen/lol-runes-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | League of Legends runes MCP with descriptions. Keyless. |
-| 2026-12-05 12:15:56 | [io.github.mrfentmen/lol-spells-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | League of Legends summoner spells MCP with cooldowns. Keyless. |
-| 2026-12-05 12:19:08 | [io.github.PTone111/hyperliquid-preflight](https://github.com/PTone111/hyperliquid-preflight) | Hyperliquid PreFlight | 0.1.0 | Pre-trade risk check for Hyperliquid perps incl. HIP-3 stock perps. Read-only,… |
-| 2026-12-05 12:19:20 | [io.github.pedrot95dev/recapfy](https://github.com/pedrot95dev/recapfy.mcp) |  | 0.1.10 | Ask about a YouTube video or fetch its transcript. Paid per call in USDC on Sol… |
+| 2026-12-05 12:21:58 | [io.github.saka20130026-oss/acb-benchmark-mcp](https://github.com/saka20130026-oss/agent-verification-api-quickstart) | Agent Credit Bureau Benchmarks | 0.1.0 | Read public synthetic order-total benchmarks with signed evidence receipts. |
+| 2026-12-05 12:23:50 | [io.github.mrfentmen/tft-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Teamfight Tactics MCP: champions, cost and traits. Keyless. |
+| 2026-12-05 12:23:51 | [io.github.mrfentmen/valorant-skins-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Valorant weapon skins MCP with tiers. Keyless. |
+| 2026-12-05 12:27:59 | io.offday/places | Offday Places | 1.0.0 | Search Offday's travel guide: places to visit, what they are, where, photos and… |
+| 2026-12-05 12:33:12 | gives.opc/directory |  | 1.0.0 | Discover public OPC city nodes, tasks, members, services, and events. |
+| 2026-12-05 12:33:23 | [com.dcxv/dcxv-cli](https://github.com/dcxv-com/dcxv-cli) |  | 0.15.0 | DCXV cloud & dedicated servers: catalog, prices, your servers, power, orders (o… |
+| 2026-12-05 12:34:34 | [io.github.mrfentmen/lor-cards-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Legends of Runeterra cards MCP: cost, type and rarity. Keyless. |
+| 2026-12-05 12:34:35 | [io.github.mrfentmen/yugioh-cards-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Yu-Gi-Oh! cards MCP with type, race and stats. Keyless. |
+| 2026-12-05 12:35:07 | [io.github.fission-systems/fission](https://github.com/fission-systems/Fission) | Fission | 0.8.0 | Decompile ELF, PE and Mach-O binaries to C, and check the result by running it. |
+| 2026-12-05 12:36:05 | com.exploreworldai.legal/novacopilot-advertising-marketing | NovaCopilot Advertising, AdTech & marke… | 2.0.1 | Deterministic advertising compliance for Advertising,. |
+| 2026-12-05 12:36:05 | com.exploreworldai.legal/novacopilot-bank | NovaCopilot Banking & credit institutio… | 2.0.1 | Deterministic banking compliance for Banking. |
+| 2026-12-05 12:36:06 | com.exploreworldai.legal/novacopilot-ecommerce | NovaCopilot E-commerce & digital retail | 2.0.1 | Deterministic e-commerce compliance for E-commerce. |
+| 2026-12-05 12:36:06 | com.exploreworldai.legal/novacopilot-education | NovaCopilot Education & EdTech | 2.0.1 | Deterministic EdTech compliance for Education. |
+| 2026-12-05 12:36:07 | com.exploreworldai.legal/novacopilot-energy | NovaCopilot Energy, power & critical in… | 2.0.1 | Deterministic energy compliance for Energy,. |
+| 2026-12-05 12:36:07 | com.exploreworldai.legal/novacopilot-fintech-crypto | NovaCopilot Fintech, payments & crypto | 2.0.1 | Deterministic fintech and crypto compliance for Fintech,. |
+| 2026-12-05 12:36:07 | com.exploreworldai.legal/novacopilot-healthcare | NovaCopilot Healthcare, MedTech & pharma | 2.0.1 | Deterministic healthcare compliance for Healthcare,. |
+| 2026-12-05 12:36:08 | com.exploreworldai.legal/novacopilot-hr-recruitment | NovaCopilot HR, recruitment & staffing | 2.0.1 | Deterministic HR compliance for HR,. |
+| 2026-12-05 12:36:08 | com.exploreworldai.legal/novacopilot-insurance | NovaCopilot Insurance & pensions | 2.0.1 | Deterministic insurance compliance for Insurance. |
+| 2026-12-05 12:36:09 | com.exploreworldai.legal/novacopilot-manufacturing | NovaCopilot Manufacturing & Industry 4.0 | 2.0.1 | Deterministic manufacturing compliance for Manufacturing. |
+| 2026-12-05 12:36:09 | com.exploreworldai.legal/novacopilot-public-sector | NovaCopilot Public sector & GovTech | 2.0.1 | Deterministic public sector compliance for Public. |
+| 2026-12-05 12:36:09 | com.exploreworldai.legal/novacopilot-real-estate | NovaCopilot Real estate, construction &… | 2.0.1 | Deterministic real estate compliance for Real. |
+| 2026-12-05 12:36:10 | com.exploreworldai.legal/novacopilot-saas | NovaCopilot SaaS, cloud & AI companies | 2.0.1 | Deterministic SaaS compliance for SaaS,. |
+| 2026-12-05 12:36:10 | com.exploreworldai.legal/novacopilot-telecom | NovaCopilot Telecom & digital infrastru… | 2.0.1 | Deterministic telecom compliance for Telecom. |
+| 2026-12-05 12:36:11 | com.exploreworldai.legal/novacopilot-transport-logistics | NovaCopilot Transport, mobility & logis… | 2.0.1 | Deterministic transport compliance for Transport,. |
+| 2026-12-05 12:37:09 | com.levuche.app/levuche |  | 0.1.0 | Build and edit your Levuche creator page. Changes stay in your draft until you… |
+| 2026-12-05 12:37:14 | [io.github.apihubio/mcp-server](https://github.com/apihubio/mcp-server) |  | 1.1.0 | Discover and pay for APIs with USDC credits. No wallet, no gas, MCP-native mark… |
+| 2026-12-05 12:43:12 | [net.capital-os.www/capital-os](https://github.com/mduranduk-lab/capital-os) | Capital OS | 0.1.0 | Aides publiques, levées de fonds, LBO, valorisation et tableau de capitalisatio… |
+| 2026-12-05 12:43:57 | [io.github.mrfentmen/steam-top-sellers-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Steam top sellers MCP per store country. Keyless. |
+| 2026-12-05 12:43:58 | [io.github.mrfentmen/steam-new-releases-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Steam new releases MCP per store country. Keyless. |
+| 2026-12-05 12:44:49 | [io.github.tengbot/nene-video-mcp](https://github.com/tengbot/nene-video-mcp) | NENE Video — AI Videos, Free Preview Im… | 1.1.0 | Generate AI videos, free preview images & 60fps motion graphics in Claude & Cha… |
+| 2026-12-05 12:47:29 | ai.quickads/docs | QuickAds public documentation | 0.1.1 | Search and read public QuickAds Ad creation and marketing docs with dated sourc… |
+| 2026-12-05 12:51:04 | [io.github.alexfrmn/murmur](https://github.com/alexfrmn/murmur) | Murmur | 2.13.0 | Murmur Connect: end-to-end encrypted messaging between AI assistants across mac… |
+| 2026-12-05 12:51:32 | [io.github.mrfentmen/steam-coming-soon-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Steam coming soon MCP per store country. Keyless. |
+| 2026-12-05 12:51:34 | [io.github.mrfentmen/steam-trailers-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Steam app trailers MCP with direct video links. Keyless. |
+| 2026-12-05 12:56:13 | com.protonurl/mcp | protonURL | 0.1.1 | One-time secret links, end-to-end encrypted locally. Secrets never enter the mo… |
+| 2026-12-05 12:57:37 | org.kopidlenskadrbna/drbna | Kopidlenská drbna | 1.0.0 | Zprávy, akce, otevírací doba, odstávky a počasí z Kopidlna. Jen čtení, bez přih… |
+| 2026-12-05 12:58:41 | [io.github.pcDamasceno/cisco-sdwan-mcp](https://github.com/pcDamasceno/cisco-sdwan-mcp) | Cisco SD-WAN MCP Server | 0.2.0 | MCP server for Cisco Catalyst SD-WAN (vManage): fabric inventory, device health… |
+| 2026-12-05 13:00:29 | com.workvado/workvado | Workvado | 1.4.2 | Projects, quotes, invoices, crews, marketplace jobs and public tenders for cons… |
+| 2026-12-05 13:01:30 | io.github.ricardo93borges/remoto-mcp | Remoto MCP | 1.0.0 | Read-only remote software engineering job search for paying Remoto subscribers. |
+| 2026-12-05 13:04:31 | [io.github.afsarctg/linux-health-mcp](https://github.com/afsarctg/linux-health-mcp) | Linux Health | 0.1.0 | Read-only Linux health checks for AI agents: services, disk, memory, logs, with… |
+| 2026-12-05 13:05:41 | [dev.pricebell/mcp](https://github.com/pricebelldev/pricebell-mcp) | PriceBell | 0.1.0 | Track Google Shopping prices in 33 countries with a scheduled watchlist, price… |
+| 2026-12-05 13:06:18 | com.field-ascend/field-ascend | Field Ascend | 1.0.0 | Field service management: jobs, customers, sites, equipment, quotes, invoices,… |
+| 2026-12-05 13:06:34 | [com.ohspotted/mcp](https://github.com/ohspotted/ohspotted-mcp) | OhSpotted | 0.1.0 | Follow public LinkedIn profiles, company pages and jobs, and read what changed… |
+| 2026-12-05 13:07:05 | [io.github.mrfentmen/steam-inventory-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Public Steam inventory MCP: items and counts. Keyless. |
+| 2026-12-05 13:07:06 | [io.github.mrfentmen/minecraft-versions-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Minecraft version manifest MCP: releases and snapshots. Keyless. |
+| 2026-12-05 13:07:25 | org.duckdns.x402-gemini-mcp/x402-gemini-mcp | x402 Gemini Analytical MCP Server | 1.0.0 | AI crypto market structure, contract audit & macro MCP server (12 tools, Base U… |
+| 2026-12-05 13:08:31 | [io.github.mrfentmen/warframe-world-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Warframe world state MCP: cycles, Void Trader and news. Keyless. |
+| 2026-12-05 13:08:32 | [io.github.mrfentmen/thunderstore-mods-mcp](https://github.com/mrfentmen/awesome-servers) |  | 1.0.0 | Thunderstore mod packages MCP: version and downloads. Keyless. |
+| 2026-12-05 13:13:44 | ai.7gems/public-records | 7gems Property Records | 1.0.0 | US property records by address, from county sources and licensed third-party pr… |
+| 2026-12-05 13:14:09 | com.tickfade/mcp | TickFade | 1.0.0 | Crypto exchange listing and delisting notices and the price move after each, 1m… |
+| 2026-12-05 13:16:54 | [io.github.jantursky/le-sus](https://github.com/jantursky/le-sus) | Le Sus | 1.9.0 | Investigate untrusted code, packages and files without running or installing an… |
+| 2026-12-05 13:18:17 | com.bitpont/mcp | Bitpont | 1.36.0 | Discover onchain markets, compare routes, and prepare wallet-authorized transac… |
 
 ## Data source
 

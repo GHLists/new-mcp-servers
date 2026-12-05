@@ -1,0 +1,53 @@
+created_at,server,title,version,repository,transports,description
+2026-12-05T12:21:58.553746Z,io.github.saka20130026-oss/acb-benchmark-mcp,Agent Credit Bureau Benchmarks,0.1.0,https://github.com/saka20130026-oss/agent-verification-api-quickstart,,Read public synthetic order-total benchmarks with signed evidence receipts.
+2026-12-05T12:23:50.34471Z,io.github.mrfentmen/tft-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Teamfight Tactics MCP: champions, cost and traits. Keyless."
+2026-12-05T12:23:51.235207Z,io.github.mrfentmen/valorant-skins-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Valorant weapon skins MCP with tiers. Keyless.
+2026-12-05T12:27:59.816824Z,io.offday/places,Offday Places,1.0.0,,streamable-http,"Search Offday's travel guide: places to visit, what they are, where, photos and page links."
+2026-12-05T12:33:12.846123Z,gives.opc/directory,,1.0.0,,streamable-http,"Discover public OPC city nodes, tasks, members, services, and events."
+2026-12-05T12:33:23.785342Z,com.dcxv/dcxv-cli,,0.15.0,https://github.com/dcxv-com/dcxv-cli,,"DCXV cloud & dedicated servers: catalog, prices, your servers, power, orders (opt-in)"
+2026-12-05T12:34:34.3642Z,io.github.mrfentmen/lor-cards-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Legends of Runeterra cards MCP: cost, type and rarity. Keyless."
+2026-12-05T12:34:35.135388Z,io.github.mrfentmen/yugioh-cards-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Yu-Gi-Oh! cards MCP with type, race and stats. Keyless."
+2026-12-05T12:35:07.247597Z,io.github.fission-systems/fission,Fission,0.8.0,https://github.com/fission-systems/Fission,,"Decompile ELF, PE and Mach-O binaries to C, and check the result by running it."
+2026-12-05T12:36:05.454935Z,com.exploreworldai.legal/novacopilot-advertising-marketing,"NovaCopilot Advertising, AdTech & marketing",2.0.1,,streamable-http,"Deterministic advertising compliance for Advertising,."
+2026-12-05T12:36:05.843425Z,com.exploreworldai.legal/novacopilot-bank,NovaCopilot Banking & credit institutions,2.0.1,,streamable-http,Deterministic banking compliance for Banking.
+2026-12-05T12:36:06.268537Z,com.exploreworldai.legal/novacopilot-ecommerce,NovaCopilot E-commerce & digital retail,2.0.1,,streamable-http,Deterministic e-commerce compliance for E-commerce.
+2026-12-05T12:36:06.646944Z,com.exploreworldai.legal/novacopilot-education,NovaCopilot Education & EdTech,2.0.1,,streamable-http,Deterministic EdTech compliance for Education.
+2026-12-05T12:36:07.044128Z,com.exploreworldai.legal/novacopilot-energy,"NovaCopilot Energy, power & critical infrastructure",2.0.1,,streamable-http,"Deterministic energy compliance for Energy,."
+2026-12-05T12:36:07.426817Z,com.exploreworldai.legal/novacopilot-fintech-crypto,"NovaCopilot Fintech, payments & crypto",2.0.1,,streamable-http,"Deterministic fintech and crypto compliance for Fintech,."
+2026-12-05T12:36:07.799653Z,com.exploreworldai.legal/novacopilot-healthcare,"NovaCopilot Healthcare, MedTech & pharma",2.0.1,,streamable-http,"Deterministic healthcare compliance for Healthcare,."
+2026-12-05T12:36:08.188228Z,com.exploreworldai.legal/novacopilot-hr-recruitment,"NovaCopilot HR, recruitment & staffing",2.0.1,,streamable-http,"Deterministic HR compliance for HR,."
+2026-12-05T12:36:08.62034Z,com.exploreworldai.legal/novacopilot-insurance,NovaCopilot Insurance & pensions,2.0.1,,streamable-http,Deterministic insurance compliance for Insurance.
+2026-12-05T12:36:09.021997Z,com.exploreworldai.legal/novacopilot-manufacturing,NovaCopilot Manufacturing & Industry 4.0,2.0.1,,streamable-http,Deterministic manufacturing compliance for Manufacturing.
+2026-12-05T12:36:09.421386Z,com.exploreworldai.legal/novacopilot-public-sector,NovaCopilot Public sector & GovTech,2.0.1,,streamable-http,Deterministic public sector compliance for Public.
+2026-12-05T12:36:09.816649Z,com.exploreworldai.legal/novacopilot-real-estate,"NovaCopilot Real estate, construction & PropTech",2.0.1,,streamable-http,Deterministic real estate compliance for Real.
+2026-12-05T12:36:10.199093Z,com.exploreworldai.legal/novacopilot-saas,"NovaCopilot SaaS, cloud & AI companies",2.0.1,,streamable-http,"Deterministic SaaS compliance for SaaS,."
+2026-12-05T12:36:10.600005Z,com.exploreworldai.legal/novacopilot-telecom,NovaCopilot Telecom & digital infrastructure,2.0.1,,streamable-http,Deterministic telecom compliance for Telecom.
+2026-12-05T12:36:11.025365Z,com.exploreworldai.legal/novacopilot-transport-logistics,"NovaCopilot Transport, mobility & logistics",2.0.1,,streamable-http,"Deterministic transport compliance for Transport,."
+2026-12-05T12:37:09.24324Z,com.levuche.app/levuche,,0.1.0,,streamable-http,Build and edit your Levuche creator page. Changes stay in your draft until you press Publish.
+2026-12-05T12:37:14.03361Z,io.github.apihubio/mcp-server,,1.1.0,https://github.com/apihubio/mcp-server,streamable-http,"Discover and pay for APIs with USDC credits. No wallet, no gas, MCP-native marketplace."
+2026-12-05T12:43:12.878812Z,net.capital-os.www/capital-os,Capital OS,0.1.0,https://github.com/mduranduk-lab/capital-os,streamable-http,"Aides publiques, levées de fonds, LBO, valorisation et tableau de capitalisation."
+2026-12-05T12:43:57.667133Z,io.github.mrfentmen/steam-top-sellers-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Steam top sellers MCP per store country. Keyless.
+2026-12-05T12:43:58.323958Z,io.github.mrfentmen/steam-new-releases-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Steam new releases MCP per store country. Keyless.
+2026-12-05T12:44:49.129198Z,io.github.tengbot/nene-video-mcp,"NENE Video — AI Videos, Free Preview Images & 60fps Motion",1.1.0,https://github.com/tengbot/nene-video-mcp,streamable-http,"Generate AI videos, free preview images & 60fps motion graphics in Claude & ChatGPT — No API key."
+2026-12-05T12:47:29.144569Z,ai.quickads/docs,QuickAds public documentation,0.1.1,,streamable-http,Search and read public QuickAds Ad creation and marketing docs with dated source links.
+2026-12-05T12:51:04.789488Z,io.github.alexfrmn/murmur,Murmur,2.13.0,https://github.com/alexfrmn/murmur,,Murmur Connect: end-to-end encrypted messaging between AI assistants across machines.
+2026-12-05T12:51:32.326285Z,io.github.mrfentmen/steam-coming-soon-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Steam coming soon MCP per store country. Keyless.
+2026-12-05T12:51:34.269944Z,io.github.mrfentmen/steam-trailers-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Steam app trailers MCP with direct video links. Keyless.
+2026-12-05T12:56:13.732255Z,com.protonurl/mcp,protonURL,0.1.1,,,"One-time secret links, end-to-end encrypted locally. Secrets never enter the model's context."
+2026-12-05T12:57:37.718226Z,org.kopidlenskadrbna/drbna,Kopidlenská drbna,1.0.0,,streamable-http,"Zprávy, akce, otevírací doba, odstávky a počasí z Kopidlna. Jen čtení, bez přihlášení."
+2026-12-05T12:58:41.581436Z,io.github.pcDamasceno/cisco-sdwan-mcp,Cisco SD-WAN MCP Server,0.2.0,https://github.com/pcDamasceno/cisco-sdwan-mcp,,"MCP server for Cisco Catalyst SD-WAN (vManage): fabric inventory, device health, alarms, policies."
+2026-12-05T13:00:29.586042Z,com.workvado/workvado,Workvado,1.4.2,,streamable-http,"Projects, quotes, invoices, crews, marketplace jobs and public tenders for construction businesses"
+2026-12-05T13:01:30.540489Z,io.github.ricardo93borges/remoto-mcp,Remoto MCP,1.0.0,,streamable-http,Read-only remote software engineering job search for paying Remoto subscribers.
+2026-12-05T13:04:31.5169Z,io.github.afsarctg/linux-health-mcp,Linux Health,0.1.0,https://github.com/afsarctg/linux-health-mcp,,"Read-only Linux health checks for AI agents: services, disk, memory, logs, with evidence."
+2026-12-05T13:05:41.086314Z,dev.pricebell/mcp,PriceBell,0.1.0,https://github.com/pricebelldev/pricebell-mcp,streamable-http,"Track Google Shopping prices in 33 countries with a scheduled watchlist, price history, sellers, cr…"
+2026-12-05T13:06:18.777435Z,com.field-ascend/field-ascend,Field Ascend,1.0.0,,streamable-http,"Field service management: jobs, customers, sites, equipment, quotes, invoices, PPM and schedules."
+2026-12-05T13:06:34.245998Z,com.ohspotted/mcp,OhSpotted,0.1.0,https://github.com/ohspotted/ohspotted-mcp,streamable-http,"Follow public LinkedIn profiles, company pages and jobs, and read what changed on them as signals,…"
+2026-12-05T13:07:05.442995Z,io.github.mrfentmen/steam-inventory-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Public Steam inventory MCP: items and counts. Keyless.
+2026-12-05T13:07:06.76649Z,io.github.mrfentmen/minecraft-versions-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Minecraft version manifest MCP: releases and snapshots. Keyless.
+2026-12-05T13:07:25.291947Z,org.duckdns.x402-gemini-mcp/x402-gemini-mcp,x402 Gemini Analytical MCP Server,1.0.0,,streamable-http,"AI crypto market structure, contract audit & macro MCP server (12 tools, Base USDC)."
+2026-12-05T13:08:31.515384Z,io.github.mrfentmen/warframe-world-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Warframe world state MCP: cycles, Void Trader and news. Keyless."
+2026-12-05T13:08:32.420711Z,io.github.mrfentmen/thunderstore-mods-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Thunderstore mod packages MCP: version and downloads. Keyless.
+2026-12-05T13:13:44.761761Z,ai.7gems/public-records,7gems Property Records,1.0.0,,streamable-http,"US property records by address, from county sources and licensed third-party providers."
+2026-12-05T13:14:09.534632Z,com.tickfade/mcp,TickFade,1.0.0,,streamable-http,"Crypto exchange listing and delisting notices and the price move after each, 1m to 7d."
+2026-12-05T13:16:54.080575Z,io.github.jantursky/le-sus,Le Sus,1.9.0,https://github.com/jantursky/le-sus,,"Investigate untrusted code, packages and files without running or installing anything."
+2026-12-05T13:18:17.925998Z,com.bitpont/mcp,Bitpont,1.36.0,,streamable-http,"Discover onchain markets, compare routes, and prepare wallet-authorized transactions."
