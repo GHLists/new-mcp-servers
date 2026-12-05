@@ -1,0 +1,33 @@
+created_at,server,title,version,repository,transports,description
+2026-12-05T07:22:39.310332Z,app.subvention/mcp,Subvention.app,1.0.0,,streamable-http,"Eligibility search for Canadian public funding (grants, loans, tax credits), business or household"
+2026-12-05T07:23:22.29415Z,io.usefulapi/cflow,Cflow MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read workflows and records, submit and approve records, add comments in Cflow."
+2026-12-05T07:23:22.330496Z,io.usefulapi/planday,Planday MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read shifts and absences; create draft shifts, approve or deny absence requests in Planday."
+2026-12-05T07:23:22.331415Z,io.usefulapi/xubio,Xubio MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read sales and purchase vouchers, stock, customers and accounts in Xubio."
+2026-12-05T07:23:22.44705Z,io.usefulapi/lokalise,Lokalise MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read projects, keys, translations and tasks; update translations in Lokalise."
+2026-12-05T07:23:22.804478Z,io.usefulapi/expensify,Expensify MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"List policies, export and download reports, create expenses in Expensify."
+2026-12-05T07:24:27.442782Z,io.github.benthepythondev00/linkedin-posts,LinkedIn Posts & Comments,1.0.0,https://github.com/benthepythondev00/apify-web-data-mcp,streamable-http,"LinkedIn posts with their comments, reactions and author as JSON. No login."
+2026-12-05T07:33:03.436278Z,io.github.yc-droid/kevscout,KevScout,1.0.0,,streamable-http,"Check if a CVE is in CISA's Known Exploited Vulnerabilities catalog, with due date and ransomware."
+2026-12-05T07:33:04.50873Z,io.github.yc-droid/releasescout,ReleaseScout,1.0.0,,streamable-http,"Release history of npm, PyPI, crates, Go, Maven, NuGet and RubyGems packages."
+2026-12-05T07:33:05.566855Z,io.github.yc-droid/holidayscout,HolidayScout,1.0.0,,streamable-http,"Public holidays for 248 countries (2020-2035), with holiday and business-day checks for a date."
+2026-12-05T07:33:06.628957Z,io.github.yc-droid/geoscout,GeoScout,1.0.0,,streamable-http,"Geocode a US street address to latitude/longitude, county and census tract via the US Census."
+2026-12-05T07:33:07.724813Z,io.github.yc-droid/timescout,TimeScout,1.0.0,,streamable-http,"Current or converted local time, UTC offset and DST for any IANA time zone or country."
+2026-12-05T07:33:08.991281Z,io.github.yc-droid/schemascout,SchemaScout,1.0.0,,streamable-http,"Validate JSON data against a JSON Schema (drafts 4, 7, 2019-09, 2020-12) with error paths."
+2026-12-05T07:33:10.036621Z,io.github.yc-droid/healthscout,HealthScout,1.0.0,,streamable-http,"Open-source package health: deprecation, advisories, release cadence, OpenSSF Scorecard."
+2026-12-05T07:33:11.086801Z,io.github.yc-droid/reposcout,RepoScout,1.0.0,,streamable-http,"Public facts for a GitHub repository: stars, license, archived, last push, latest release."
+2026-12-05T07:33:12.045533Z,io.github.yc-droid/registryscout,RegistryScout,1.0.0,,streamable-http,"Look up a company's legal entity record (LEI, registration number, status) from GLEIF."
+2026-12-05T07:33:13.078619Z,io.github.yc-droid/profilescout,ProfileScout,1.0.0,,streamable-http,"Company profile from Wikidata: industry, founded, HQ, CEO, employees, stock listings."
+2026-12-05T07:33:37.892723Z,io.github.datharnu/xing,Xing,0.1.0,https://github.com/datharnu/xing,,Submit and verify request-only agent payments on X Layer.
+2026-12-05T07:36:20.122004Z,io.github.tsvillain/pglens,pglens,3.8.1,https://github.com/tsvillain/pglens,,Read-only Postgres for coding agents. Writes wait in a queue until you approve them.
+2026-12-05T07:36:46.895086Z,com.okaytorun/okaytorun,okaytorun,1.0.0,,streamable-http,"Google Ads, Search Console, GA4 and more for AI agents. Changes are staged for approval, with undo."
+2026-12-05T07:38:55.877476Z,com.fizvizz/planner,Fizvizz planner,1.0.0,,streamable-http,"Free tools for meetup organisers: run of show, networking rounds, bingo, name tags and more."
+2026-12-05T07:41:56.036354Z,net.roomreserve/hotels,RoomReserve,1.0.0,,streamable-http,"Search hotels, check live room prices and availability, and get a checkout link to book."
+2026-12-05T07:42:14.366829Z,io.github.MichielDeRuiter/sandboxapi-mcp,SandboxAPI,4.2.0,https://github.com/sandboxapi/sandboxapi-mcp,streamable-http,Execute code in 12 languages in isolated gVisor sandboxes via RapidAPI.
+2026-12-05T07:42:45.570404Z,io.github.VitruvianSoftware/vitruvian-desktop-relay-mcp,Vitruvian Desktop Relay MCP,0.1.1,https://github.com/VitruvianSoftware/vitruvian-core,,Check on and control Vitruvian Desktop Relay on this Mac. Needs the vrelay connector installed.
+2026-12-05T07:45:05.335494Z,com.cubelv/taiwan-restaurants,Taiwan Restaurants,1.0.0,,streamable-http,"Restaurants in Taiwan by area, cuisine, price and occasion, with phones, websites and hours."
+2026-12-05T07:47:38.816624Z,app.sagamail/sagamail,SagaMail,0.2.5,https://github.com/vohux-dev/sagamail-plugin,,"Local-first macOS email search, Today Briefing, attachment text, and triage via SagaMail."
+2026-12-05T07:49:11.157498Z,io.github.benthepythondev00/redfin-rental-scraper,Redfin Rental Scraper & Rent Change Monitor,1.0.0,https://github.com/benthepythondev00/apify-web-data-mcp,streamable-http,"Redfin rentals by city or ZIP as JSON: rent, beds, baths, sqft, amenities, photos and rent changes."
+2026-12-05T07:53:21.624796Z,ai.findonline/findonline,FindOnline,1.0.0,,streamable-http,Read and set up outreach Campaigns in a FindOnline workspace. Sign in with your FindOnline account.
+2026-12-05T07:56:59.639287Z,io.github.Hostino-ai/hostino,Hostino,1.0.0,https://github.com/Hostino-ai/hostino-mcp,streamable-http,"Manage Hostino hosting, domains, DNS, SSL, WordPress, Node.js deploys, GPU, invoices and tickets."
+2026-12-05T08:03:40.660407Z,io.github.AlexanderTar/routemate,RouteMate,0.1.0,https://github.com/AlexanderTar/routemate-mcp,streamable-http,"London journey options with live and planned disruption, lift and step-free issues on each leg."
+2026-12-05T08:03:59.469355Z,in.onthehills/connector,On The Hills,1.0.0,,streamable-http,"What's on in India's hill towns: events, workshops and experiences, with dates, venues and booking."
+2026-12-05T08:11:22.371755Z,com.itinerisresort/booking,Itineris Resort,1.0.0,,streamable-http,"Live availability and quotes for Itineris Resort trulli suites in Alberobello, Puglia. Read-only."

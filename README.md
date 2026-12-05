@@ -9,45 +9,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 07:19 UTC
+## Latest list — 2026-12-05 08:19 UTC
 
-New MCP servers published between 2026-12-05 06:20 UTC and 2026-12-05 07:19 UTC.
+New MCP servers published between 2026-12-05 07:19 UTC and 2026-12-05 08:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-05T07-19-43-064255Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-05T08-19-34-372952Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-05 06:21:22 | [dev.wirecat/github-cli](https://github.com/WireCatLabs/github-cli) | WireCat gthb | 0.1.1 | Your GitHub issues for agents over MCP, read-only. Set up a profile with the gt… |
-| 2026-12-05 06:24:11 | [ai.clipswarm/mcp](https://github.com/marginsystems/clipswarm-mcp) | ClipSwarm (clipswarm.ai) | 0.1.0 | Official ClipSwarm (clipswarm.ai): streams to captioned shorts, AI clip editor,… |
-| 2026-12-05 06:26:04 | [com.srtmerger/subtitles](https://github.com/Waseemk1204/srtmerger) | SRT Merger | 1.1.0 | Merge, convert, retime and quality-check subtitle files (SRT, VTT, ASS). |
-| 2026-12-05 06:31:09 | [io.github.rodricksz4h5/tdmslens](https://github.com/rodricksz4h5/tdmslens) | tdmslens | 0.1.1 | Inspect NI TDMS measurement files (LabVIEW, DAQmx): layout, exact statistics, s… |
-| 2026-12-05 06:32:42 | io.ceots/connector | CEOToolSuite | 1.0.0 | Your CEOToolSuite websites, apps, forms, stores, contacts, calendar, bookings a… |
-| 2026-12-05 06:34:44 | site.chatgpt.kyonah.tooldelta/tooldelta | ToolDelta | 0.1.0 | Bounded JSON changes for agent producers and readers. Verified checkpoints, has… |
-| 2026-12-05 06:35:35 | com.newopenjob/openjobs | OpenJobs | 1.0.0 | Search open jobs read directly from company careers pages. Free, read-only, no… |
-| 2026-12-05 06:36:48 | com.nightfallradar/mcp | Nightfall Radar SEC Share-Supply MCP | 1.1.0 | SEC EDGAR shelf, ATM & registration status for 5,401 US and FPI tickers via rem… |
-| 2026-12-05 06:36:50 | [com.edmedprices/ed-prices](https://github.com/founden-bot/edmedprices-mcp) | EDmedPrices.com: US ED medication cash… | 1.0.0 | US cash prices for sildenafil, tadalafil, Viagra, Cialis, vardenafil, and avana… |
-| 2026-12-05 06:43:07 | com.clanstation/clanstation | ClanStation | 1.0.0 | Family organizer: shared calendar, lists, meal plan, recipes, kids' chores and… |
-| 2026-12-05 06:43:08 | net.sovereigninsights.hooks/catalyst-mesh | Sovereign Catalyst Mesh — SEC 13F, Form… | 1.0.0 | Real-time SEC 13F, Form D & 8-K catalyst mesh with metered MCP (3 free calls ->… |
-| 2026-12-05 06:50:29 | io.fchq/fchq | FCHQ | 1.2.0 | Fortnite Creative analytics: island stats, genres, trending maps, creators, Dis… |
-| 2026-12-05 06:52:53 | io.github.ProjectFactor/integer-factorization-bounties | FACTOR — Integer Factorization Bounties | 1.1.0 | Find integer factorization bounties, retrieve disclosed factors, and request ne… |
-| 2026-12-05 06:55:41 | ai.gen23/gen23 | GEN23 | 1.0.0 | Digital sales rooms: create and edit offer pages, playbooks and knowledge for y… |
-| 2026-12-05 06:59:32 | io.github.alik472/aipictureanswer | AI Picture Answer | 1.0.0 | Solve STEM, math, and homework questions from images or text via AI Picture Ans… |
-| 2026-12-05 06:59:32 | io.github.alik472/botdir | BotDir | 1.0.0 | Search AI bots, messaging agents, supported platforms, and automation recipes o… |
-| 2026-12-05 06:59:33 | io.github.alik472/flashslides | FlashSlides | 1.0.0 | Generate PowerPoint (.pptx) presentations from topics, outlines, YouTube links,… |
-| 2026-12-05 06:59:34 | io.github.alik472/indexmywebsite | IndexMyWebsite | 1.0.0 | Submit URLs to Google and Bing IndexNow, sync XML sitemaps, and check index sta… |
-| 2026-12-05 06:59:34 | io.github.alik472/masin-az | Masin.az | 1.0.0 | Search car listings, license plates, makes, models, and dealers on Azerbaijan's… |
-| 2026-12-05 06:59:35 | io.github.alik472/mymarket-az | MyMarket.az | 1.0.0 | Search classifieds listings, categories, and local stores on Azerbaijan's MyMar… |
-| 2026-12-05 06:59:36 | io.github.alik472/openclawdir | OpenClaw Directory | 1.0.0 | Search AI agent skills, categories, and featured tools in OpenClaw Directory. |
-| 2026-12-05 06:59:36 | io.github.alik472/plainastro | PlainAstro | 1.0.0 | Verified ephemeris birth charts, synastry, planetary transits, Saturn/Solar ret… |
-| 2026-12-05 06:59:37 | io.github.alik472/solocatalog | SoloCatalog | 1.0.0 | OEM automotive parts catalogue, VIN decoding, diagrams, and genuine part number… |
-| 2026-12-05 06:59:38 | io.github.alik472/vincode | VinCode | 1.0.0 | Free VIN decoder, Copart and IAA auction fee calculators, and car import cost e… |
-| 2026-12-05 07:03:09 | com.quicksoftpro.efile/quickefile | QuickEfile | 1.0.0 | Prepare and check IRS 1099 filings with your AI agent. You pay and send; the ag… |
-| 2026-12-05 07:06:00 | in.cabschennai/city-cabs | City Cabs | 2.0.0 | Taxi fares, airport transfers, vehicle specifications and booking policies for… |
-| 2026-12-05 07:11:10 | [io.github.Jambo-company/runenv-agent-guard](https://github.com/Jambo-company/runenv-agent-guard) | RunEnv Agent Guard | 0.3.0 | Governed GitHub, Kubernetes, and non-prod PostgreSQL rotations without exposing… |
-| 2026-12-05 07:13:52 | [io.github.zaka337/sitepulse](https://github.com/zaka337/sitepulse) |  | 0.2.0 | Check a website's health: security headers, SEO, performance, accessibility and… |
-| 2026-12-05 07:15:25 | app.vercel.telarapp/telar | Telar | 0.3.0 | Your projects with your AI inside: Kanban, infinite canvas and design studio. R… |
-| 2026-12-05 07:15:40 | com.rapitekgo/mcp | RapitekGO | 2.244.1 | Manage RapitekGO websites from Claude or ChatGPT. OAuth sign-in required. |
-| 2026-12-05 07:17:37 | [io.github.codesbykhairannoor/thismyown-mcp](https://github.com/codesbykhairannoor/thismyown-mcp) | ThisMyOwn Privacy Suite MCP | 1.3.1 | Local-first, zero-upload MCP server (31 tools) for PDFs, Sharp images, QR/barco… |
+| 2026-12-05 07:22:39 | app.subvention/mcp | Subvention.app | 1.0.0 | Eligibility search for Canadian public funding (grants, loans, tax credits), bu… |
+| 2026-12-05 07:23:22 | [io.usefulapi/cflow](https://github.com/m190/usefulapi-mcp) | Cflow MCP by usefulapi | 1.0.0 | Read workflows and records, submit and approve records, add comments in Cflow. |
+| 2026-12-05 07:23:22 | [io.usefulapi/planday](https://github.com/m190/usefulapi-mcp) | Planday MCP by usefulapi | 1.0.0 | Read shifts and absences; create draft shifts, approve or deny absence requests… |
+| 2026-12-05 07:23:22 | [io.usefulapi/xubio](https://github.com/m190/usefulapi-mcp) | Xubio MCP by usefulapi | 1.0.0 | Read sales and purchase vouchers, stock, customers and accounts in Xubio. |
+| 2026-12-05 07:23:22 | [io.usefulapi/lokalise](https://github.com/m190/usefulapi-mcp) | Lokalise MCP by usefulapi | 1.0.0 | Read projects, keys, translations and tasks; update translations in Lokalise. |
+| 2026-12-05 07:23:22 | [io.usefulapi/expensify](https://github.com/m190/usefulapi-mcp) | Expensify MCP by usefulapi | 1.0.0 | List policies, export and download reports, create expenses in Expensify. |
+| 2026-12-05 07:24:27 | [io.github.benthepythondev00/linkedin-posts](https://github.com/benthepythondev00/apify-web-data-mcp) | LinkedIn Posts & Comments | 1.0.0 | LinkedIn posts with their comments, reactions and author as JSON. No login. |
+| 2026-12-05 07:33:03 | io.github.yc-droid/kevscout | KevScout | 1.0.0 | Check if a CVE is in CISA's Known Exploited Vulnerabilities catalog, with due d… |
+| 2026-12-05 07:33:04 | io.github.yc-droid/releasescout | ReleaseScout | 1.0.0 | Release history of npm, PyPI, crates, Go, Maven, NuGet and RubyGems packages. |
+| 2026-12-05 07:33:05 | io.github.yc-droid/holidayscout | HolidayScout | 1.0.0 | Public holidays for 248 countries (2020-2035), with holiday and business-day ch… |
+| 2026-12-05 07:33:06 | io.github.yc-droid/geoscout | GeoScout | 1.0.0 | Geocode a US street address to latitude/longitude, county and census tract via… |
+| 2026-12-05 07:33:07 | io.github.yc-droid/timescout | TimeScout | 1.0.0 | Current or converted local time, UTC offset and DST for any IANA time zone or c… |
+| 2026-12-05 07:33:08 | io.github.yc-droid/schemascout | SchemaScout | 1.0.0 | Validate JSON data against a JSON Schema (drafts 4, 7, 2019-09, 2020-12) with e… |
+| 2026-12-05 07:33:10 | io.github.yc-droid/healthscout | HealthScout | 1.0.0 | Open-source package health: deprecation, advisories, release cadence, OpenSSF S… |
+| 2026-12-05 07:33:11 | io.github.yc-droid/reposcout | RepoScout | 1.0.0 | Public facts for a GitHub repository: stars, license, archived, last push, late… |
+| 2026-12-05 07:33:12 | io.github.yc-droid/registryscout | RegistryScout | 1.0.0 | Look up a company's legal entity record (LEI, registration number, status) from… |
+| 2026-12-05 07:33:13 | io.github.yc-droid/profilescout | ProfileScout | 1.0.0 | Company profile from Wikidata: industry, founded, HQ, CEO, employees, stock lis… |
+| 2026-12-05 07:33:37 | [io.github.datharnu/xing](https://github.com/datharnu/xing) | Xing | 0.1.0 | Submit and verify request-only agent payments on X Layer. |
+| 2026-12-05 07:36:20 | [io.github.tsvillain/pglens](https://github.com/tsvillain/pglens) | pglens | 3.8.1 | Read-only Postgres for coding agents. Writes wait in a queue until you approve… |
+| 2026-12-05 07:36:46 | com.okaytorun/okaytorun | okaytorun | 1.0.0 | Google Ads, Search Console, GA4 and more for AI agents. Changes are staged for… |
+| 2026-12-05 07:38:55 | com.fizvizz/planner | Fizvizz planner | 1.0.0 | Free tools for meetup organisers: run of show, networking rounds, bingo, name t… |
+| 2026-12-05 07:41:56 | net.roomreserve/hotels | RoomReserve | 1.0.0 | Search hotels, check live room prices and availability, and get a checkout link… |
+| 2026-12-05 07:42:14 | [io.github.MichielDeRuiter/sandboxapi-mcp](https://github.com/sandboxapi/sandboxapi-mcp) | SandboxAPI | 4.2.0 | Execute code in 12 languages in isolated gVisor sandboxes via RapidAPI. |
+| 2026-12-05 07:42:45 | [io.github.VitruvianSoftware/vitruvian-desktop-relay-mcp](https://github.com/VitruvianSoftware/vitruvian-core) | Vitruvian Desktop Relay MCP | 0.1.1 | Check on and control Vitruvian Desktop Relay on this Mac. Needs the vrelay conn… |
+| 2026-12-05 07:45:05 | com.cubelv/taiwan-restaurants | Taiwan Restaurants | 1.0.0 | Restaurants in Taiwan by area, cuisine, price and occasion, with phones, websit… |
+| 2026-12-05 07:47:38 | [app.sagamail/sagamail](https://github.com/vohux-dev/sagamail-plugin) | SagaMail | 0.2.5 | Local-first macOS email search, Today Briefing, attachment text, and triage via… |
+| 2026-12-05 07:49:11 | [io.github.benthepythondev00/redfin-rental-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Redfin Rental Scraper & Rent Change Mon… | 1.0.0 | Redfin rentals by city or ZIP as JSON: rent, beds, baths, sqft, amenities, phot… |
+| 2026-12-05 07:53:21 | ai.findonline/findonline | FindOnline | 1.0.0 | Read and set up outreach Campaigns in a FindOnline workspace. Sign in with your… |
+| 2026-12-05 07:56:59 | [io.github.Hostino-ai/hostino](https://github.com/Hostino-ai/hostino-mcp) | Hostino | 1.0.0 | Manage Hostino hosting, domains, DNS, SSL, WordPress, Node.js deploys, GPU, inv… |
+| 2026-12-05 08:03:40 | [io.github.AlexanderTar/routemate](https://github.com/AlexanderTar/routemate-mcp) | RouteMate | 0.1.0 | London journey options with live and planned disruption, lift and step-free iss… |
+| 2026-12-05 08:03:59 | in.onthehills/connector | On The Hills | 1.0.0 | What's on in India's hill towns: events, workshops and experiences, with dates,… |
+| 2026-12-05 08:11:22 | com.itinerisresort/booking | Itineris Resort | 1.0.0 | Live availability and quotes for Itineris Resort trulli suites in Alberobello,… |
 
 ## Data source
 
