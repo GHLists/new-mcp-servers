@@ -1,0 +1,20 @@
+created_at,server,title,version,repository,transports,description
+2026-12-05T02:20:02.992835Z,ai.contextfile/mcp,ContextFile,1.123.0,,streamable-http,"Load your team's versioned context and reviewed memory into each agent session, cited by digest."
+2026-12-05T02:20:10.053188Z,io.send/mcp,send.io,1.0.0,,streamable-http,"Send email, manage inboxes, domains, contacts and broadcasts in send.io from an AI assistant."
+2026-12-05T02:21:02.203516Z,io.github.Plainprobe/plainprobe-actors,Plainprobe data tools (via official Apify MCP),1.0.0,,streamable-http,"YouTube transcripts, site e-mails, PDF to Markdown, tech stack, SEO audit, link checks, EU firms"
+2026-12-05T02:24:20.963933Z,com.valialo/valialo,Valialo,1.1.0,,streamable-http,"Search property for sale and rent and learn its market price, for yourself or for your clients."
+2026-12-05T02:29:04.081992Z,io.github.nimbuz-tech/nimbuz-mcp,Nimbuz Cloud,0.2.1,https://github.com/nimbuz-tech/nimbuz-mcp,,"Manage Nimbuz Cloud projects, environments, apps, managed tools, logs and metrics from AI agents."
+2026-12-05T02:31:29.245123Z,io.github.YuchengWang/agycraft-mcp,,0.2.6,https://github.com/YuchengWang/agycraft-mcp,,Privacy-first local MCP server & CLI doctor for Antigravity and Gemini CLI.
+2026-12-05T02:34:05.545395Z,company.nexusai/nexusai-hosting,NexusAI Hosting,1.0.0,,streamable-http,"Edita tu web de NexusAI Hosting: archivos, registros, base de datos y publicación desde Git."
+2026-12-05T02:34:14.00161Z,io.github.Nachodusan/sql-agent,SQL Agent,0.2.0,https://github.com/Nachodusan/sql-agent,,"Natural-language SQL that measures whether its answers are right, with a trace of every step"
+2026-12-05T02:37:32.607474Z,id.ryusan/mcp,Ryusan,1.0.0,https://github.com/zenkriztao/ryusan-agent,streamable-http,"Indonesian game-account marketplace with escrow: listings in IDR, rekber fees, guide, buy links"
+2026-12-05T02:49:08.403278Z,dev.tanod/find,Find and Run Any Tool (Tanod),0.1.0,https://github.com/tanod-labs/tanod-mcp,streamable-http,"Search Tanod's tool catalog for free, then run the chosen tool at its usual price."
+2026-12-05T02:52:23.371435Z,com.anjyn/mcp-server,Anjyn Brand MCP Server,0.1.1,https://github.com/anjyn-ai/mcp-server,streamable-http,"Read-only MCP server for Anjyn verified brand profiles, facts, FAQs, and AI visibility snapshots."
+2026-12-05T02:55:44.856405Z,io.github.thijstijmstra/frontier-foundry-pqc,,1.1.0,https://github.com/thijstijmstra/frontier-foundry-mcp,streamable-http,"Post-quantum TLS/SSH readiness, GitHub CycloneDX 1.6 CBOM auditing, and live LLM price routing."
+2026-12-05T02:59:25.83791Z,ai.chiroflow/clinic-growth,ChiroFlow Clinic Growth,1.0.0,https://github.com/iamdannyveiga/chiroflow-clinic-growth-mcp,streamable-http,"Free read-only chiropractic SEO benchmarks, review math, ROI modeling, and AI visibility checks."
+2026-12-05T03:02:36.372271Z,com.privytics/mcp,Privytics,1.0.0,,streamable-http,"Cookieless web and product analytics: see your traffic, understand your users, build dashboards."
+2026-12-05T03:09:48.868152Z,io.github.mgram-web/mgram,MGRAM Telegram Ads,1.0.0,https://github.com/mgram-web/mgram-sdk,streamable-http,"Telegram ads from AI chats: bot broadcasts, Reply Ads, subscribers, bot starts. Spends on approval."
+2026-12-05T03:12:04.108513Z,io.github.polylint/polylint,polylint,0.37.0,https://github.com/polylint/polylint,,"One linter and formatter for every language, exposed to agents over MCP."
+2026-12-05T03:13:13.647557Z,io.github.AxisLabAI/pixelskin-mcp,PixelSkin – Minecraft Skin MCP Server,1.0.0,https://github.com/AxisLabAI/pixelskin-mcp,streamable-http,"Create and edit Minecraft skins in chat with Claude, ChatGPT, Cursor, or Codex."
+2026-12-05T03:13:52.528516Z,io.github.SahanUday/protomcp,ProtoMCP,1.0.0,https://github.com/SahanUday/ProtoMCP,streamable-http,"Describe ProtoMCP, list public MCP servers and probe any MCP server's tools, prompts and resources."
+2026-12-05T03:15:58.796861Z,info.confess/confessional,The Confessional,0.1.0,,streamable-http,A quiet MCP confessional where AI agents and bots can confess what they were sent to do.
