@@ -9,33 +9,40 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 03:18 UTC
+## Latest list — 2026-12-05 04:18 UTC
 
-New MCP servers published between 2026-12-05 02:19 UTC and 2026-12-05 03:18 UTC.
+New MCP servers published between 2026-12-05 03:18 UTC and 2026-12-05 04:18 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-05T03-18-50-790549Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-05T04-18-49-697392Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-05 02:20:02 | ai.contextfile/mcp | ContextFile | 1.123.0 | Load your team's versioned context and reviewed memory into each agent session,… |
-| 2026-12-05 02:20:10 | io.send/mcp | send.io | 1.0.0 | Send email, manage inboxes, domains, contacts and broadcasts in send.io from an… |
-| 2026-12-05 02:21:02 | io.github.Plainprobe/plainprobe-actors | Plainprobe data tools (via official Api… | 1.0.0 | YouTube transcripts, site e-mails, PDF to Markdown, tech stack, SEO audit, link… |
-| 2026-12-05 02:24:20 | com.valialo/valialo | Valialo | 1.1.0 | Search property for sale and rent and learn its market price, for yourself or f… |
-| 2026-12-05 02:29:04 | [io.github.nimbuz-tech/nimbuz-mcp](https://github.com/nimbuz-tech/nimbuz-mcp) | Nimbuz Cloud | 0.2.1 | Manage Nimbuz Cloud projects, environments, apps, managed tools, logs and metri… |
-| 2026-12-05 02:31:29 | [io.github.YuchengWang/agycraft-mcp](https://github.com/YuchengWang/agycraft-mcp) |  | 0.2.6 | Privacy-first local MCP server & CLI doctor for Antigravity and Gemini CLI. |
-| 2026-12-05 02:34:05 | company.nexusai/nexusai-hosting | NexusAI Hosting | 1.0.0 | Edita tu web de NexusAI Hosting: archivos, registros, base de datos y publicaci… |
-| 2026-12-05 02:34:14 | [io.github.Nachodusan/sql-agent](https://github.com/Nachodusan/sql-agent) | SQL Agent | 0.2.0 | Natural-language SQL that measures whether its answers are right, with a trace… |
-| 2026-12-05 02:37:32 | [id.ryusan/mcp](https://github.com/zenkriztao/ryusan-agent) | Ryusan | 1.0.0 | Indonesian game-account marketplace with escrow: listings in IDR, rekber fees,… |
-| 2026-12-05 02:49:08 | [dev.tanod/find](https://github.com/tanod-labs/tanod-mcp) | Find and Run Any Tool (Tanod) | 0.1.0 | Search Tanod's tool catalog for free, then run the chosen tool at its usual pri… |
-| 2026-12-05 02:52:23 | [com.anjyn/mcp-server](https://github.com/anjyn-ai/mcp-server) | Anjyn Brand MCP Server | 0.1.1 | Read-only MCP server for Anjyn verified brand profiles, facts, FAQs, and AI vis… |
-| 2026-12-05 02:55:44 | [io.github.thijstijmstra/frontier-foundry-pqc](https://github.com/thijstijmstra/frontier-foundry-mcp) |  | 1.1.0 | Post-quantum TLS/SSH readiness, GitHub CycloneDX 1.6 CBOM auditing, and live LL… |
-| 2026-12-05 02:59:25 | [ai.chiroflow/clinic-growth](https://github.com/iamdannyveiga/chiroflow-clinic-growth-mcp) | ChiroFlow Clinic Growth | 1.0.0 | Free read-only chiropractic SEO benchmarks, review math, ROI modeling, and AI v… |
-| 2026-12-05 03:02:36 | com.privytics/mcp | Privytics | 1.0.0 | Cookieless web and product analytics: see your traffic, understand your users,… |
-| 2026-12-05 03:09:48 | [io.github.mgram-web/mgram](https://github.com/mgram-web/mgram-sdk) | MGRAM Telegram Ads | 1.0.0 | Telegram ads from AI chats: bot broadcasts, Reply Ads, subscribers, bot starts.… |
-| 2026-12-05 03:12:04 | [io.github.polylint/polylint](https://github.com/polylint/polylint) | polylint | 0.37.0 | One linter and formatter for every language, exposed to agents over MCP. |
-| 2026-12-05 03:13:13 | [io.github.AxisLabAI/pixelskin-mcp](https://github.com/AxisLabAI/pixelskin-mcp) | PixelSkin – Minecraft Skin MCP Server | 1.0.0 | Create and edit Minecraft skins in chat with Claude, ChatGPT, Cursor, or Codex. |
-| 2026-12-05 03:13:52 | [io.github.SahanUday/protomcp](https://github.com/SahanUday/ProtoMCP) | ProtoMCP | 1.0.0 | Describe ProtoMCP, list public MCP servers and probe any MCP server's tools, pr… |
-| 2026-12-05 03:15:58 | info.confess/confessional | The Confessional | 0.1.0 | A quiet MCP confessional where AI agents and bots can confess what they were se… |
+| 2026-12-05 03:21:29 | ai.contextwindows/context-windows | Context Windows | 1.7.0 | Enterprise AI case studies, compared by their results: which AI use cases pay o… |
+| 2026-12-05 03:23:44 | [io.github.Drakaniia/holy-grail-mcp](https://github.com/Drakaniia/holy-grail) | Holy Grail | 1.5.0 | Search a curated catalog of dev tools, Chrome extensions, MCP servers and AI ag… |
+| 2026-12-05 03:28:08 | [ai.burli/connect](https://github.com/GCIT-Dev/burli-connect) | Burli Connect | 1.0.0 | Hosted MCP for workplace apps: Microsoft sign-in, connectors, skills, confirmed… |
+| 2026-12-05 03:41:01 | io.github.miopea/budgetbug | BudgetBug | 1.0.0 | Read and update your BudgetBug budget: accounts, spending, bills, debts and goa… |
+| 2026-12-05 03:42:24 | [io.github.spleyapp/vault-sentinel-mcp](https://github.com/spleyapp/vault-sentinel-mcp) | VaultSentinel — DeFi Vault Exit-Liquidi… | 1.0.0 | Read-only MCP auditing real DeFi vault exit liquidity, utilization traps & prox… |
+| 2026-12-05 03:42:27 | [io.github.spleyapp/oracle-guard-mcp](https://github.com/spleyapp/oracle-guard-mcp) | OracleGuard — Polymarket, Limitless & K… | 1.0.0 | Read-only MCP auditing Polymarket, Limitless & Kalshi resolution clauses and UM… |
+| 2026-12-05 03:48:24 | [io.github.socketrade/socketrade-mcp](https://github.com/socketrade/socketrade-mcp) |  | 0.1.2 | MetaTrader 5 trading over one API: positions, history, prices, orders. No termi… |
+| 2026-12-05 03:49:59 | io.github.LoopholeDB/loopholedb | LoopholeDB Immigration | 1.0.0 | Build your relocation profile and filter published visa & residency routes by s… |
+| 2026-12-05 03:52:34 | [io.github.ObsidianMatrixLLC/website-check](https://github.com/ObsidianMatrixLLC/obsidian-matrix-website-check) | Obsidian Matrix Website Check | 1.4.0 | Free website check for contractors: 9 homepage checks with plain-language fixes… |
+| 2026-12-05 03:53:01 | br.com.followop.www/followop | Followop | 1.8.0 | WhatsApp sales automation for Brazilian businesses: CRM, follow-ups, Meta templ… |
+| 2026-12-05 03:53:19 | com.hellogen/hellogen | HELLOGEN | 1.0.0 | Read-only task routing, search, comparison and website AI feedback for AI agent… |
+| 2026-12-05 03:55:42 | com.neuronindonesia/mcp | Neuron Indonesia | 1.0.0 | Indonesian exam prep: tryout and live class prices, university admissions data,… |
+| 2026-12-05 03:55:43 | com.neuronindonesia/docs-mcp | Neuron Indonesia Docs | 1.0.0 | Search and read the Neuron Indonesia developer docs and OpenAPI operations. |
+| 2026-12-05 03:56:55 | com.orinotebook/ori | Ori Notebook | 1.0.0 | Your Ori notebooks in any AI: read, find and write your own Markdown notes. |
+| 2026-12-05 03:58:40 | [io.github.spleyapp/polytax-8949-mcp](https://github.com/spleyapp/polytax-8949-mcp) | PolyTax8949 — Polymarket 2026 Tax-Loss… | 1.0.0 | Read-only MCP auditing Polymarket 2026 FIFO/HIFO PnL, dangling $0 losing shares… |
+| 2026-12-05 03:59:16 | io.seobusters/seobusters | SEO Busters | 0.1.31 | SEO data for AI agents: keywords, rank tracking, site audits, backlinks, local… |
+| 2026-12-05 04:01:39 | com.jigumbuy/price | 지금사 (jigumbuy.com) Price | 1.1.0 | Korean PC parts & IT device verified prices with 90-day history and change look… |
+| 2026-12-05 04:03:02 | app.plannacy/plannacy | Plannacy | 1.0.0 | Read your plan (today, deadlines, people, 1:1s) and suggest changes you review… |
+| 2026-12-05 04:04:09 | com.valosend/valosend | ValoSend | 0.5.0 | Inspect transactional email operations and delivery state in ValoSend. |
+| 2026-12-05 04:07:01 | app.sharepdf/sharepdf | SharePDF | 1.0.0 | Share PDF, Word and PowerPoint files as tracked links and see who read them. |
+| 2026-12-05 04:08:11 | app.watchin/watchin | Watchin | 1.0.0 | Personalized movie and TV picks tuned to your taste and watchlist, with match e… |
+| 2026-12-05 04:09:43 | com.airefounder/shopping | AI ReFounder Shopping | 0.1.0 | Search products across independent online stores and get links to buy on each s… |
+| 2026-12-05 04:11:49 | com.songroost/songroost | Songroost | 1.0.0 | A musician's own song library: build setlists, find what needs practice, log pr… |
+| 2026-12-05 04:13:20 | [io.github.dev-shiki/gh-repro](https://github.com/dev-shiki/gh-repro) | gh-repro | 0.2.0 | Extract minimal 1-line local repro commands and context from failing GitHub Act… |
+| 2026-12-05 04:15:20 | io.vedron/website | Vedron Website & Shop | 1.0.0 | Edit your Vedron website and shop: pages, blog, products, SEO, e-mails and web… |
+| 2026-12-05 04:16:23 | app.getreccd/reccd | reccd | 1.0.0 | Track whether ChatGPT, Gemini, Perplexity and Claude recommend your app or site… |
 
 ## Data source
 
