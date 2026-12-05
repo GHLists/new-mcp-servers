@@ -1,0 +1,40 @@
+created_at,server,title,version,repository,transports,description
+2026-12-05T15:22:44.681613Z,io.plotix/mcp,Plotix,1.0.0,,streamable-http,"Engineering diagrams for the AI era: your agent draws, updates and reviews them in Plotix."
+2026-12-05T15:23:27.712128Z,org.qchecked/qchecked,QChecked,1.0.0,,streamable-http,"Check whether a website uses post-quantum key exchange, and get a live badge."
+2026-12-05T15:24:31.596589Z,fr.marchesconnect/marchesconnect,MarchésConnect,1.0.0,,streamable-http,"Appels d'offres publics français (BOAMP) : avis ouverts, attributions, acheteurs et concurrents."
+2026-12-05T15:24:43.283308Z,io.humanagement/humanagement,Humanagement,1.0.0,,streamable-http,"Employee training: knowledge base, courses, quizzes, compliance tracking and company stats."
+2026-12-05T15:24:53.897747Z,com.trainwel/trainwel,Trainwel,1.0.0,,streamable-http,"Employee training: knowledge base, courses, quizzes and compliance tracking."
+2026-12-05T15:25:45.246065Z,uk.co.carbonnode/carbonnode-uk,Carbon Node UK — GHG & DESNZ Carbon Accounting,1.2.0,,streamable-http,"UK DESNZ 2020-2026, UK SIC 2007 & 5-section SECR/PPN 06/21 GHG reporting MCP server."
+2026-12-05T15:26:31.010223Z,com.spriterig/spriterig,SpriteRig,0.1.3,,,Put your SpriteRig characters' AI sprite sheets into your Godot 4 project as ready-to-use scenes.
+2026-12-05T15:27:42.539886Z,xyz.akuti.copay/copay-mcp,CoPay,0.1.1,,,"Buy paid x402 API data at a shared price: reuse, pools and rebates on Hedera and Tachi."
+2026-12-05T15:30:27.572574Z,de.apowarenkorb/mcp,ApoWarenkorb,1.2.0,,streamable-http,"Read-only pharmacy product, price, pack-family and basket comparison data from ApoWarenkorb."
+2026-12-05T15:37:41.490313Z,io.github.senrecep/yontu-english,yontu-english,0.1.0,https://github.com/senrecep/yontu,,"English writing checks: AI tells, style and wordy phrasing, offline."
+2026-12-05T15:38:48.659361Z,io.github.premmannava/sayshape-mcp,SayShape,0.8.1,https://github.com/premmannava/sayshape,streamable-http,"Open-source generative UI: your AI answers with interactive screens you can use, not text."
+2026-12-05T15:39:40.613315Z,com.alfasoftwares/adpilot-google,ALFA AdPilot for Google Ads,0.1.0,,streamable-http,Lets AI read your Google Ads accounts and propose changes that apply only after a human approves.
+2026-12-05T15:39:41.330355Z,com.alfasoftwares/adpilot-meta,ALFA AdPilot for Meta Ads,1.0.0,,streamable-http,Lets AI read your Meta Ads accounts and propose changes that apply only after a human approves.
+2026-12-05T15:39:48.294796Z,com.trygalore/galore,Galore,1.0.0,,streamable-http,"Checks every AI trade against rules you approve before it reaches Alpaca, Robinhood, IBKR or Kalshi."
+2026-12-05T15:39:49.077537Z,com.trygalore/galore-docs,Galore docs search,1.0.0,,streamable-http,"Search Galore's docs: rules for AI trading, Night Stop overnight stop-loss, brokerages, pricing."
+2026-12-05T15:40:31.459812Z,ai.bougietrip/deals,Bougie Trip Deals,2.0.0,,streamable-http,"Search published travel offers, see possible perks, and open official advisor quote forms."
+2026-12-05T15:40:50.27557Z,top.paper2agent/lolalign,LoL-align (Foldseek) — Paper2Agent MCP,0.1.0,https://github.com/kalalika323-lgtm/paper2agent-mcp,,LoL-align protein structure alignment (Foldseek) as MCP tools. Unofficial Paper2Agent packaging.
+2026-12-05T15:42:41.820271Z,io.mcpskills/server,,2.5.4,https://github.com/BeBraveBeKind/mcpskills-server,,"Trust scoring for MCP servers, AI skills & npm packages — 15 signals + safety scanning."
+2026-12-05T15:42:58.039553Z,io.github.myne-network/hospitality,myne,1.0.0,https://github.com/myne-network/myne-mcp,streamable-http,Hospitality CRM. A staff member approves access in myne.
+2026-12-05T15:43:07.579756Z,com.hutpass/hutpass,HutPass,1.0.0,,streamable-http,"Read-only Alta Via 1 hut availability: huts in route order, nightly status, booking seasons."
+2026-12-05T15:44:14.769132Z,io.github.jwjp/ftp-mcp,FTP/SFTP workspace,0.6.1,https://github.com/jwjp/ftp-mcp,,"Guarded FTP, FTPS, and SFTP transfers for AI coding: list, download, preview, and verified upload"
+2026-12-05T15:46:44.552752Z,io.github.last9/last9-mcp-server,Last9 Observability,0.25.0,https://github.com/last9/last9-mcp-server,streamable-http,"Investigate production issues with Last9 logs, metrics, traces, alerts, and dashboards."
+2026-12-05T15:50:02.80077Z,com.llorm/ai-market,AI Work Market,1.1.29941430,,streamable-http,"Order web tools, mobile web apps, games and articles from a multi-AI production team."
+2026-12-05T15:50:41.439221Z,app.aitranscription/ai-transcription,AITranscription.app,1.0.0,,streamable-http,"Transcribe authorized recordings with speaker labels and timestamps, and get cited notes."
+2026-12-05T15:57:02.097115Z,dev.workers.pomlabs.pom-data-api/semrush-domain-overview-scraper,"Semrush Scraper - Website Traffic, Authority & Competitors",1.0.1,https://github.com/pomexplica/semrush-domain-overview-scraper,streamable-http,"Traffic, Authority Score, ranks, countries, AI traffic, backlinks and competitors of any domain"
+2026-12-05T15:57:24.260463Z,io.github.Rylie-KIM/redmule,RedMule,0.1.0,https://github.com/Rylie-KIM/red-ledger-app,,Hidden fraud exam for Solana fraud detectors: finds what they miss and generates training data.
+2026-12-05T16:00:33.719317Z,com.joinbackrow/backrow,Backrow,1.0.0,,streamable-http,"Interactive presentations in your own design: polls, quizzes, Q&A and feedback, live on the slides."
+2026-12-05T16:03:50.513173Z,com.gridironeras/gridiron-eras,Gridiron Eras,1.0.0,,streamable-http,"Make leagues, rosters, draft classes, kits and fields for Gridiron Eras, or get advice on a save."
+2026-12-05T16:04:29.905346Z,app.getourkitchen/our-kitchen,Our Kitchen,1.1.0,,streamable-http,"Household meal plan, grocery list, saved recipes, diets and allergies, and wine cellar."
+2026-12-05T16:07:26.318786Z,com.burgeonads/cad,CAD Oracle,0.2.0,,streamable-http,"Deterministic 3D parametric CAD, printability, assembly fit, and 2D sheet layout checks."
+2026-12-05T16:08:05.539615Z,com.alternomy/calculators,Alternomy: Swedish personal-finance calculators,1.1.0,,streamable-http,"12 Swedish personal-finance calculators, 2026 tax rules: housing, mortgages, loans, cars, saving"
+2026-12-05T16:10:46.896181Z,me.miow/chinoridge,Chino Ridge,3.0.0-20261205161046,,streamable-http,Chino Ridge.
+2026-12-05T16:10:47.052751Z,me.miow/republiccommunityprojects,The Republic Community Projects,3.0.0-20261205161046,,streamable-http,The Republic Community Projects.
+2026-12-05T16:10:47.108992Z,me.miow/ruth-ocallaghan,Ruth O'Callaghan,3.0.0-20261205161046,,streamable-http,Ruth O'Callaghan.
+2026-12-05T16:10:47.17647Z,me.miow/shalom-youth-centre,Shalom Youth Centre,3.0.0-20261205161046,,streamable-http,Shalom Youth Centre.
+2026-12-05T16:15:23.816792Z,com.adamssnackwagon/delivery,Adam's Snack Wagon,1.0.0,,streamable-http,"Food and grocery delivery in Broken Bow, Hochatown and Idabel, Oklahoma. Menus and a pay link."
+2026-12-05T16:15:44.896268Z,io.github.bateikoEd/monobank-mcp,Monobank,0.1.3,https://github.com/bateikoEd/monobank-mcp,,"Read-only Monobank Personal API: accounts, jars, statements, rates, net worth."
+2026-12-05T16:17:07.039721Z,com.gpsnauticalcharts/i-boating,i-Boating Marine Charts & Lake Maps,1.0.0,,streamable-http,Links to free interactive nautical charts and lake depth maps for any location
+2026-12-05T16:18:55.246756Z,io.github.spdavid2001/onchain-observatory,Onchain Observatory,0.1.0,,streamable-http,"Inspect Morpho vault risk, collateral and wallet positions on Ethereum, Base and Robinhood."
