@@ -9,40 +9,40 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 04:18 UTC
+## Latest list — 2026-12-05 05:19 UTC
 
-New MCP servers published between 2026-12-05 03:18 UTC and 2026-12-05 04:18 UTC.
+New MCP servers published between 2026-12-05 04:18 UTC and 2026-12-05 05:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-05T04-18-49-697392Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-05T05-19-11-25034Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-05 03:21:29 | ai.contextwindows/context-windows | Context Windows | 1.7.0 | Enterprise AI case studies, compared by their results: which AI use cases pay o… |
-| 2026-12-05 03:23:44 | [io.github.Drakaniia/holy-grail-mcp](https://github.com/Drakaniia/holy-grail) | Holy Grail | 1.5.0 | Search a curated catalog of dev tools, Chrome extensions, MCP servers and AI ag… |
-| 2026-12-05 03:28:08 | [ai.burli/connect](https://github.com/GCIT-Dev/burli-connect) | Burli Connect | 1.0.0 | Hosted MCP for workplace apps: Microsoft sign-in, connectors, skills, confirmed… |
-| 2026-12-05 03:41:01 | io.github.miopea/budgetbug | BudgetBug | 1.0.0 | Read and update your BudgetBug budget: accounts, spending, bills, debts and goa… |
-| 2026-12-05 03:42:24 | [io.github.spleyapp/vault-sentinel-mcp](https://github.com/spleyapp/vault-sentinel-mcp) | VaultSentinel — DeFi Vault Exit-Liquidi… | 1.0.0 | Read-only MCP auditing real DeFi vault exit liquidity, utilization traps & prox… |
-| 2026-12-05 03:42:27 | [io.github.spleyapp/oracle-guard-mcp](https://github.com/spleyapp/oracle-guard-mcp) | OracleGuard — Polymarket, Limitless & K… | 1.0.0 | Read-only MCP auditing Polymarket, Limitless & Kalshi resolution clauses and UM… |
-| 2026-12-05 03:48:24 | [io.github.socketrade/socketrade-mcp](https://github.com/socketrade/socketrade-mcp) |  | 0.1.2 | MetaTrader 5 trading over one API: positions, history, prices, orders. No termi… |
-| 2026-12-05 03:49:59 | io.github.LoopholeDB/loopholedb | LoopholeDB Immigration | 1.0.0 | Build your relocation profile and filter published visa & residency routes by s… |
-| 2026-12-05 03:52:34 | [io.github.ObsidianMatrixLLC/website-check](https://github.com/ObsidianMatrixLLC/obsidian-matrix-website-check) | Obsidian Matrix Website Check | 1.4.0 | Free website check for contractors: 9 homepage checks with plain-language fixes… |
-| 2026-12-05 03:53:01 | br.com.followop.www/followop | Followop | 1.8.0 | WhatsApp sales automation for Brazilian businesses: CRM, follow-ups, Meta templ… |
-| 2026-12-05 03:53:19 | com.hellogen/hellogen | HELLOGEN | 1.0.0 | Read-only task routing, search, comparison and website AI feedback for AI agent… |
-| 2026-12-05 03:55:42 | com.neuronindonesia/mcp | Neuron Indonesia | 1.0.0 | Indonesian exam prep: tryout and live class prices, university admissions data,… |
-| 2026-12-05 03:55:43 | com.neuronindonesia/docs-mcp | Neuron Indonesia Docs | 1.0.0 | Search and read the Neuron Indonesia developer docs and OpenAPI operations. |
-| 2026-12-05 03:56:55 | com.orinotebook/ori | Ori Notebook | 1.0.0 | Your Ori notebooks in any AI: read, find and write your own Markdown notes. |
-| 2026-12-05 03:58:40 | [io.github.spleyapp/polytax-8949-mcp](https://github.com/spleyapp/polytax-8949-mcp) | PolyTax8949 — Polymarket 2026 Tax-Loss… | 1.0.0 | Read-only MCP auditing Polymarket 2026 FIFO/HIFO PnL, dangling $0 losing shares… |
-| 2026-12-05 03:59:16 | io.seobusters/seobusters | SEO Busters | 0.1.31 | SEO data for AI agents: keywords, rank tracking, site audits, backlinks, local… |
-| 2026-12-05 04:01:39 | com.jigumbuy/price | 지금사 (jigumbuy.com) Price | 1.1.0 | Korean PC parts & IT device verified prices with 90-day history and change look… |
-| 2026-12-05 04:03:02 | app.plannacy/plannacy | Plannacy | 1.0.0 | Read your plan (today, deadlines, people, 1:1s) and suggest changes you review… |
-| 2026-12-05 04:04:09 | com.valosend/valosend | ValoSend | 0.5.0 | Inspect transactional email operations and delivery state in ValoSend. |
-| 2026-12-05 04:07:01 | app.sharepdf/sharepdf | SharePDF | 1.0.0 | Share PDF, Word and PowerPoint files as tracked links and see who read them. |
-| 2026-12-05 04:08:11 | app.watchin/watchin | Watchin | 1.0.0 | Personalized movie and TV picks tuned to your taste and watchlist, with match e… |
-| 2026-12-05 04:09:43 | com.airefounder/shopping | AI ReFounder Shopping | 0.1.0 | Search products across independent online stores and get links to buy on each s… |
-| 2026-12-05 04:11:49 | com.songroost/songroost | Songroost | 1.0.0 | A musician's own song library: build setlists, find what needs practice, log pr… |
-| 2026-12-05 04:13:20 | [io.github.dev-shiki/gh-repro](https://github.com/dev-shiki/gh-repro) | gh-repro | 0.2.0 | Extract minimal 1-line local repro commands and context from failing GitHub Act… |
-| 2026-12-05 04:15:20 | io.vedron/website | Vedron Website & Shop | 1.0.0 | Edit your Vedron website and shop: pages, blog, products, SEO, e-mails and web… |
-| 2026-12-05 04:16:23 | app.getreccd/reccd | reccd | 1.0.0 | Track whether ChatGPT, Gemini, Perplexity and Claude recommend your app or site… |
+| 2026-12-05 04:22:16 | [io.github.benhassine-clarityone/clarityone-publishing](https://github.com/benhassine-clarityone/clarityone-mcp) | ClarityOne Publishing | 1.0.0 | Primary-source scriptures, nondual classics, Free Books, and store links from C… |
+| 2026-12-05 04:25:52 | com.instantlocalhost/instantlocalhost | instantlocalhost | 1.1.1 | Share localhost on a public HTTPS URL over SSH; read, inspect and replay the re… |
+| 2026-12-05 04:29:35 | org.cybertantra/night-desk | Cybertantra · The Night Desk | 3.0.0 | Hermetic Tarot, Seven Terraces, guided Tantra, Horary charts, and declassified… |
+| 2026-12-05 04:35:00 | net.videoto3d/video-to-3d | Video to 3D | 1.0.0 | Build textured 3D models from studio uploads or written descriptions over an OA… |
+| 2026-12-05 04:38:49 | io.mangagen/mangagen | MangaGen: script to manga, comics and a… | 1.0.0 | Turn a script into manga and comic pages and voiced anime clips, with consisten… |
+| 2026-12-05 04:38:51 | [io.github.linjiejim/turnery](https://github.com/linjiejim/turnery) |  | 1.0.0 | Parametric CAD for coding agents: feature tree, kernel-checked requirements. Ne… |
+| 2026-12-05 04:39:30 | [com.baaaton/mcp-server](https://github.com/stevepark0826/baaaton-mcp-server) | BaaaTON Sovereign Safety Oracle | 1.1.1 | AI agent & MCP safety oracle: verify AAA/AA/BLACKLIST ratings across 5,000+ ago… |
+| 2026-12-05 04:44:05 | [ai.sessionist/sessionist](https://github.com/sessionist/sessionist) | Sessionist | 0.2.1 | Debug AI agents from local OpenTelemetry traces: each run's exact prompts, repl… |
+| 2026-12-05 04:45:08 | love.brainmatch/love-mcp | Love MCP by Brain Match | 0.1.0 | Optional relationship questions and profile/privacy guidance. Personal matching… |
+| 2026-12-05 04:47:14 | [io.github.Wlegend369/signalnodes-mcp](https://github.com/Wlegend369/signalnodes-mcp-toolkit) | SignalNodes Compliance & Market Intelli… | 1.0.0 | Read-only Apify MCP suite: e-commerce GMC audit, Polymarket/Kalshi intel & doma… |
+| 2026-12-05 04:50:40 | com.cortexagent/architect | Cortex Architect | 0.1.0 | The living architecture model of your system: rules, decisions and plans for co… |
+| 2026-12-05 04:52:53 | [io.github.spanishflu-est1918/cybertantra-night-desk](https://github.com/spanishflu-est1918/cybertantra-oracle) | Cybertantra · The Night Desk Oracle | 1.0.0 | Hermetic, Astronomical & CIA CRV Oracle for AI agents (27 MCP tools, Stripe MPP… |
+| 2026-12-05 04:53:57 | [com.kamrapms/mcp](https://github.com/Kamra-PMS/kamra-pms) | Kamra PMS | 2.8.6 | Run a hotel from an AI assistant: bookings, check-in, billing, housekeeping, ni… |
+| 2026-12-05 04:54:04 | [io.github.violetclaire/witness-receipts](https://github.com/violetclaire/popcorn-temporal-anchor) | Witness Receipts — POPCORN | 0.1.0 | Witness service for agents: signed receipts, third-party attestation, timestamp… |
+| 2026-12-05 04:58:03 | report.deploy/registry | DEPLOY: the physical AI registry | 1.2.0 | Sourced records on robots, robotaxis, humanoids, makers, deployments, incidents… |
+| 2026-12-05 05:02:41 | [ai.semavex/vexon](https://github.com/semavex-ai/vexon-mcp) | Vexon by Semavex | 1.0.0 | Vexon, the AI agent in Semavex, answers questions in plain language about your… |
+| 2026-12-05 05:05:37 | [io.github.shakeelamjid/innernet](https://github.com/shakeelamjid/innernet-protocol) | INNERNET Agent Services | 1.0.0-rc.7.1 | Encrypted exchange, memory, approvals and proofs. Paid calls require wallet or… |
+| 2026-12-05 05:08:12 | io.github.wisekit001/company-jobs-feed | Company Jobs Feed: Greenhouse, Lever, A… | 1.0.0 | Search open jobs across 15,000+ company career boards, or watch named companies… |
+| 2026-12-05 05:08:12 | io.github.wisekit001/website-intel | Website Tech Stack, Contacts, Domain &… | 1.0.0 | Tech stack, published contact details, domain expiry and screenshots for any li… |
+| 2026-12-05 05:08:13 | io.github.wisekit001/ai-search-visibility | AI Search Visibility Tracker (via Apify) | 1.0.0 | Check if ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention an… |
+| 2026-12-05 05:08:13 | io.github.wisekit001/shopify-store-research | Shopify Store Finder & Price Monitor (v… | 1.0.0 | Find Shopify stores by niche and country; track any store's products, prices an… |
+| 2026-12-05 05:08:13 | io.github.wisekit001/competitor-ads | Competitor Ads: Meta & Google Ad Librar… | 1.0.0 | Ads a competitor runs in the Meta and Google ad libraries, with how long each a… |
+| 2026-12-05 05:11:58 | [io.github.gamal215/mizan](https://github.com/gamal215/mizan) | Mizan · ميزان | 1.1.0 | Verify Quran quotes and hadith citations in Arabic content before publishing. O… |
+| 2026-12-05 05:13:38 | [io.github.SDerrode/markov-ts](https://github.com/SDerrode/markov-ts) | markov-ts | 0.4.0 | Hidden, pairwise and triplet Markov chains for time series: filtering, forecast… |
+| 2026-12-05 05:17:51 | com.pitchlane/pitchlane | Pitchlane | 1.0.0 | Create personalized video campaigns, add leads, approve a test video and render… |
+| 2026-12-05 05:18:28 | com.tradera/marketplace | Tradera | 1.0.0 | Search, bid, buy, keep a wishlist and draft listings on Tradera, Sweden's onlin… |
 
 ## Data source
 
