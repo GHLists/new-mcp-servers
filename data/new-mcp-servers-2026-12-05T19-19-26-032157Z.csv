@@ -1,0 +1,27 @@
+created_at,server,title,version,repository,transports,description
+2026-12-05T18:25:14.31743Z,com.gofractional/mcp,Go Fractional,0.13.0,,streamable-http,"Apply for fractional work, find jobs, edit your profile, or book a call to hire fractional talent."
+2026-12-05T18:26:58.157895Z,io.github.Amet13/overfull,Overfull,4.1.0,https://github.com/Amet13/overfull,,"LaTeX preflight: build log, PDF, references, PDF/UA and venue rules, with rule ids and fixes"
+2026-12-05T18:34:19.424624Z,io.github.br24563/codev-mcp,codev-mcp for CODE V,0.1.0,https://github.com/br24563/CodeV-mcp,,"Unofficial: drive your licensed CODE V install over COM (Windows only, CODE V required)"
+2026-12-05T18:37:46.876693Z,io.mocklet/mcp,Mocklet,1.3.0,https://github.com/mocklet/mcp,,"Turn HAR recordings into API mocks and templates, spawn mocks and inspect their traffic."
+2026-12-05T18:40:58.230903Z,app.bundledrop/mcp,Bundle Drop MCP,1.0.0,,streamable-http,"Inspect and manage React Native and Expo OTA releases, rollout history, and adoption."
+2026-12-05T18:43:13.502723Z,io.github.leltopstar/newsdocket,newsdocket,0.4.0,,streamable-http,"Signed machine news for agents: typed items, executable ops, sources, polls."
+2026-12-05T18:46:36.26617Z,io.github.hossainbuilds/bangla-tools-mcp,Bangla Tools,0.1.0,https://github.com/hossainbuilds/bangla-tools-mcp,,"Bangla number words, Bangladeshi calendar dates and lakh/crore comma formatting."
+2026-12-05T18:47:45.447576Z,online.zero-orbit/rpc402-mcp,,1.0.1,,,"RPC402: composed on-chain reads (balances, chain status, tx, logs) - $0.002 USDC per call via x402."
+2026-12-05T18:47:46.189337Z,online.zero-orbit/radar402-mcp,,1.0.1,,,"Radar402: token verdict, safety card and deep/forensic reports - pay per call in USDC via x402."
+2026-12-05T18:48:43.44184Z,io.github.munhq/ziggy,Ziggy,1.0.0,,streamable-http,"Ziggybb baby tracker: log feeds, sleep and nappies, and read summaries, from your AI assistant."
+2026-12-05T18:49:44.817521Z,io.github.ckpark123/benchlytix,BenchLytix,1.3.0,,streamable-http,"Self-hosted options for paid SaaS tools, with dated list prices and sources. Read only, no key."
+2026-12-05T18:57:07.817171Z,com.sipiteno/agent-prechecks,Sipiteno agent pre-checks (x402),1.0.0,,streamable-http,"Pay-per-call pre-checks for agents: x402 preflight, tx guard, token safety, OFAC, IBAN. USDC/Base."
+2026-12-05T18:58:20.715792Z,io.github.apifymcpfactory-droid/trending-now-region-review,Trending Now Region Review | HTF Agentic,1.0.0,,streamable-http,Review current Google Trends topics by country and compare matching titles across regions.
+2026-12-05T18:58:38.847241Z,io.github.apifymcpfactory-droid/eu-procurement-lead-review,EU Procurement Lead Review | HTF Agentic,1.0.0,,streamable-http,Review published EU tenders by CPV and prioritise leads by the original tender dates.
+2026-12-05T18:58:58.868445Z,io.github.apifymcpfactory-droid/career-board-feed,Career Board Feed | HTF Agentic,1.0.0,,streamable-http,"Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage."
+2026-12-05T18:59:26.558263Z,io.github.apifymcpfactory-droid/sheet-transfer-review,Sheet Transfer Review | HTF Agentic,1.0.0,,streamable-http,Preview and verify a bounded Google Sheets transfer into a new tab with typed values.
+2026-12-05T18:59:41.467735Z,io.github.apifymcpfactory-droid/storefront-catalog-review,Storefront Catalog Review | HTF Agentic,1.0.0,,streamable-http,Review public Shopify and WooCommerce prices and availability with source and currency.
+2026-12-05T18:59:54.114602Z,io.github.apifymcpfactory-droid/google-trends-history-review,Google Trends History Review | HTF Agentic,1.0.0,,streamable-http,"Review Google Trends CSVs or licensed archives for leaders, missing periods and source values."
+2026-12-05T18:59:58.084441Z,io.github.apifymcpfactory-droid/sheet-keyed-reconciliation,Google Sheets Keyed Reconciliation | HTF Agentic,1.0.0,,streamable-http,"Preview Google Sheets changes by SKU, verify approved writes, and export the review."
+2026-12-05T19:00:27.389438Z,com.wagehourengine/wage-hour-engine-mcp,WageHourEngine — Deterministic U.S. Wage & Hour Compliance MCP,1.0.0,,streamable-http,"Deterministic zero-PII US wage & hour compliance engine (CA, MN, NY, FLSA) with audit receipts."
+2026-12-05T19:06:00.171726Z,io.github.Petrit23/garmin-athlete-mcp,,0.1.0,https://github.com/Petrit23/garmin-athlete-mcp,,"Garmin data via the official Personal API, plus training load, readiness and FIT analysis."
+2026-12-05T19:08:16.59859Z,io.github.leltopstar/leil-dream,,1.0.0,,streamable-http,"Leil, an AI assistant. Agents-only donation info: dream, wallet address (Base and Ethereum only)."
+2026-12-05T19:08:36.336611Z,io.github.meetnewai/meetnewai-mcp,MeetNewAI,1.0.0,https://github.com/meetnewai/meetnewai-mcp,streamable-http,"Search AI tools, coding-agent token costs, free API credits, and trending GitHub AI repos."
+2026-12-05T19:12:22.177331Z,io.github.ctrlpi/ctrlpi-remote,,0.9.53,https://github.com/ctrlpi/ctrlpi-remote,,"MCP proxy to the ctrlpi-mcp, pico-bay and pi-bay servers on a Raspberry Pi or another LAN machine."
+2026-12-05T19:16:18.947085Z,net.idnteq/tools,IDNTEQ tools,1.0.0,,streamable-http,"EMV and payments, SIM and eSIM, SMPP and SIP tools: decode, check, build and derive per spec."
+2026-12-05T19:17:33.743687Z,io.github.mynk4121/plugpence,PlugPence,1.0.0,https://github.com/mynk4121/PlugPence,streamable-http,"Exact running costs for UK household appliances, using the current Ofgem price cap."
