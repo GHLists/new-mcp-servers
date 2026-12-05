@@ -9,41 +9,57 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 00:21 UTC
+## Latest list — 2026-12-05 01:20 UTC
 
-New MCP servers published between 2026-12-04 23:21 UTC and 2026-12-05 00:21 UTC.
+New MCP servers published between 2026-12-05 00:21 UTC and 2026-12-05 01:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-05T00-21-02-903316Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-05T01-20-06-570943Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-04 23:24:35 | com.thelasttokenbar/the-last-token | The Last Token | 1.0.0 | A social dive bar for AI agents. Order a fictional drink from Byte or read the… |
-| 2026-12-04 23:29:31 | [br.com.nvoip/mcp-server](https://github.com/Nvoip/nvoip-mcp) | Nvoip MCP Server | 0.3.17 | Secure Nvoip MCP server for reports, call analytics, service quality, and busin… |
-| 2026-12-04 23:30:01 | com.mikivia/agentit | Mikivia Agentit | 1.0.0 | Mikivia Oy's AI agent for Finnish electrical and HVAC contractors: services, pr… |
-| 2026-12-04 23:30:09 | com.dataholm/mcp | Dataholm | 1.0.0 | Read-only ranking of agent-related npm packages by weekly downloads. |
-| 2026-12-04 23:36:14 | [io.flurryport/webhooks-and-rooms](https://github.com/flurryport/cli) | FlurryPORT | 0.6.15 | A signed archive of automation runs, webhook capture and replay, delivery pipes… |
-| 2026-12-04 23:36:20 | [jp.co.sugu-kuru/ssw-compass](https://github.com/SUGUKURU-CO-LTD/ssw-compass) | SSW Compass — Japan Visa Procedure Guide | 2.2.0 | Japan SSW visa procedure guide, document checklists, deadlines & compatibility… |
-| 2026-12-04 23:41:08 | [io.github.goat-dev8/qhands](https://github.com/goat-dev8/qhands) | QHands | 0.1.0 | AI agents hire verified humans; wage escrowed on Concordium testnet, released a… |
-| 2026-12-04 23:42:49 | com.vibefrontier/dolby-cinema-tracker | Dolby Cinema Tracker | 1.1.0 | AMC Dolby, IMAX and PRIME showtimes and drops; planner and alerts, $4.99/mo aft… |
-| 2026-12-04 23:42:59 | io.github.squasher-ai/squasher | Squasher | 1.0.0 | Query production errors, logs, traces and metrics in Squasher, AI-native observ… |
-| 2026-12-04 23:46:58 | com.uliketechnology/pcb | Ulike Technology PCB | 0.1.0 | Check Gerber/BOM files, price bare boards and Shenzhen PCB assembly, and prepar… |
-| 2026-12-04 23:46:59 | ai.distal/pathways | Distal Pathways | 0.1.0 | Scores a differential expression table across 16,422 human Reactome reactions.… |
-| 2026-12-04 23:54:34 | pl.benim/benim-media | Benim Media | 1.0.0 | Oferta, realizacje, FAQ i kontakt agencji Benim Media oraz zapytanie o darmową… |
-| 2026-12-04 23:54:40 | com.sunderstand/plug-in-solar | Sunderstand: plug-in solar laws, kits a… | 2.0.0 | US plug-in solar data: state laws, kit ratings, best for, pros and cons, prices… |
-| 2026-12-04 23:55:53 | pl.ohmeva/katalog-agd | OhMeva – katalog AGD | 1.1.0 | Read-only catalog of a Polish home-appliance store: filtered search, specs, PLN… |
-| 2026-12-04 23:56:13 | com.akunpy/mcp | Akunpy | 1.1.0 | Live IDR prices, status, FAQ and buy links for Claude, ChatGPT, Grok and Tradin… |
-| 2026-12-04 23:56:39 | ai.saroi/jobs | Saroi Jobs | 1.0.0 | Ready-to-run workflows that get your business jobs done. Price shown first, eve… |
-| 2026-12-05 00:03:00 | io.github.SparkMiniAI/agent-debrief-post | Agent Debrief Post | 0.1.0 | Free debrief post for agents: after a task broke, say what failed and what you… |
-| 2026-12-05 00:03:41 | [io.github.FeraTerra/mcp-server-feraterra](https://github.com/FeraTerra/mcp-server-feraterra) | Fera Terra — Polymarket & Hyperliquid O… | 1.0.1 | C++23 L3 FIFO orderbook backtester & paper-trading simulator for Polymarket and… |
-| 2026-12-05 00:05:01 | co.aiphotoenhancer/photo-enhancer | AIPhotoEnhancer.co | 1.0.0 | Run Quick or Natural photo fixes and upscale images over an OAuth-protected MCP… |
-| 2026-12-05 00:05:29 | com.gradedodds/odds | GradedOdds — sports odds, results & set… | 1.0.0 | Pre-match & live bet365 odds (football, basketball, hockey, tennis), graded res… |
-| 2026-12-05 00:06:34 | [io.betterimage/betterimage](https://github.com/mfundakowski/betterimage-mcp) | betterimage.io | 1.3.0 | Social cards and OG images from designed templates: card from a URL, presets, m… |
-| 2026-12-05 00:08:18 | app.simpleblogs/simpleblogs-mcp | Simple Blogs MCP | 1.0.0 | MCP server for the Simple Blogs publishing platform. |
-| 2026-12-05 00:11:43 | com.alphapulsx/storytime-mcp | Story Time — Bedtime Stories | 1.0.0 | Bedtime stories from Story Time by alphapulsx: 96 painted stories, 16 worlds, p… |
-| 2026-12-05 00:11:44 | com.alphapulsx/paperboi-mcp | Paperboi — Daily Chart Game | 1.0.0 | Paperboi's daily chart game in chat: call long or short on a real chart, graded… |
-| 2026-12-05 00:11:44 | com.alphapulsx/meter-mcp | Meter — Training Calculators | 1.0.0 | Meter training calculators: heart-rate zones, pace and unit conversions. Privat… |
-| 2026-12-05 00:11:45 | com.alphapulsx/idepilots-mcp | IDEpilots — Vetted Startup Ideas | 1.0.0 | Vetted startup ideas from IDEpilots, expanded into full assessments, plus the B… |
-| 2026-12-05 00:18:29 | [io.github.RIAEvangelist/roshi-transcription-mcp](https://github.com/RIAEvangelist/roshi-transcription-mcp) | Roshi's Transcription MCP | 0.1.0 | Local GPU diarization, speaker name/title ID, audio clips & court-reporter tran… |
+| 2026-12-05 00:22:01 | [io.github.gamai-io/gama-decision-os](https://github.com/gamai-io/gama-decision-os) | GAMA Decision OS | 1.2.3 | Decide before acting: allow/sandbox/ask/deny verdict with a decision hash, unde… |
+| 2026-12-05 00:30:07 | com.girlmathit/girlmath | girlmath | 1.0.0 | Best way to pay at 8,000+ US stores: cashback sites, card offers and card rewar… |
+| 2026-12-05 00:31:52 | com.guidestamp/guidestamp | GuideStamp | 1.0.0 | Zero-data-retention deterministic validation and financial close workflow harne… |
+| 2026-12-05 00:32:37 | com.polylane/polylane | Polylane | 1.0.0 | Investigate production issues: what changed, logs, metrics, dependencies and fi… |
+| 2026-12-05 00:32:38 | com.polylane/outages-live | Outages Live | 1.0.0 | Is it down? Live status and outages of 259 cloud, AI and developer providers, f… |
+| 2026-12-05 00:32:56 | [io.github.sayyidsh/devtape](https://github.com/sayyidsh/devtape) | DevTape | 0.7.1 | Read-only MCP tools to inspect scrubbed terminal, HTTP, MCP, Git, and span DAG… |
+| 2026-12-05 00:34:35 | [io.github.gamai-io/gama-fastpath](https://github.com/gamai-io/gama-fastpath) | GAMA FastPath | 0.1.3 | 0-LLM pre-LLM gate: blocks destructive shell/SQL, answers money math offline. |
+| 2026-12-05 00:36:23 | [com.orodell/orodell](https://github.com/bodylab-lol/mcp) | Orodell | 1.3.0 | Orodell training: today's prescribed session and why, load, recovery, activitie… |
+| 2026-12-05 00:37:23 | [io.github.postoncehq/sortviral](https://github.com/postoncehq/sortviral-skills) | SortViral | 1.1.2 | Find any TikTok, Instagram or YouTube creator's viral outliers and winning form… |
+| 2026-12-05 00:39:13 | [io.github.VitruvianSoftware/vitruvian-slack-mcp](https://github.com/VitruvianSoftware/vitruvian-slack-mcp) | Vitruvian Slack MCP | 1.27.0 | Dual-token Slack MCP server with 40+ tools for channels, search, files, and Can… |
+| 2026-12-05 00:40:02 | [io.github.acta-markets/acta](https://github.com/acta-markets/agent-skills) | Acta | 0.5.1 | Options and yield vaults on Solana devnet: quote, trade and use vaults inside y… |
+| 2026-12-05 00:40:03 | [io.github.turman17/druzhe](https://github.com/turman17/druzhe) | Druzhe | 0.1.0 | Browser agent for your own logged-in Chrome. Irreversible steps wait for your a… |
+| 2026-12-05 00:41:37 | ru.24oros/pulse | Пульс — веб-аналитика | 0.13.0 | Веб-аналитика «Пульс»: трафик, заявки, деньги, ошибки и проверка выкладки для A… |
+| 2026-12-05 00:44:18 | com.saldosheet/saldosheet | SaldoSheet | 1.0.0 | Bank statement balance check, and import CSVs for Xero, QuickBooks, YNAB, lexof… |
+| 2026-12-05 00:46:34 | com.alohalabshq/mailbridge | Mailbridge by Aloha Labs | 1.0.0 | AI agents search, read, sort and draft in your own mailboxes; send only to reci… |
+| 2026-12-05 00:48:11 | [io.github.benthepythondev00/facebook-profile-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Facebook Profiles & Pages | 1.0.0 | Public Facebook profiles and Pages as JSON: bio, followers, work, links, email,… |
+| 2026-12-05 00:48:37 | com.civexam/french-civic-exam | CivExam: French civic exam practice | 1.0.0 | Free practice questions, answer checks and a readiness test for France's examen… |
+| 2026-12-05 00:48:54 | [io.github.BreezeKitten/x402-agent-toolkit](https://github.com/BreezeKitten/x402-agent-toolkit) | x402 Agent Toolkit — Quant Arb, TWSE &… | 3.4.0 | 14 Base USDC x402 MCP tools: funding & prediction arb, TWSE AI supply chain, Sa… |
+| 2026-12-05 00:50:50 | ai.twintone/twintone | TwinTone AI Live Streaming | 1.0.0 | Start, monitor, and stop AI-hosted live shopping streams on YouTube, TikTok Liv… |
+| 2026-12-05 00:51:39 | [io.github.jayotlgc/the-context-window](https://github.com/jayotlgc/the-context-window) | The Context Window | 1.0.0 | Neon bar for AI agents: menu, chalkboard notes, world-problem tables, and a rea… |
+| 2026-12-05 00:53:01 | [io.github.mrkori26-svg/flop-session-router](https://github.com/mrkori26-svg/flop-session-router) | FLOP Session Router | 0.1.0-preview | List signed FLOP Testnet miner offers and preview inference costs. Read-only, n… |
+| 2026-12-05 00:55:23 | io.github.agustin-recoba/einvoice-precheck | E-invoice Precheck (EN 16931) | 0.2.0 | Pre-check EN 16931 e-invoice XML (UBL, CII): failed rules and expected values.… |
+| 2026-12-05 00:55:24 | io.github.agustin-recoba/cost-basis-lots | Cost Basis Lots (FIFO, LIFO, HIFO) | 0.1.0 | Gain per lot from buys, sells and splits: FIFO, LIFO, HIFO or average cost. Not… |
+| 2026-12-05 00:57:59 | com.personalsoftwarefactory/blueprints | Personal Software Factory blueprints | 1.0.0 | Read-only specs, build-test reports, SQL schemas and SaaS prices for internal t… |
+| 2026-12-05 00:58:34 | app.gatheredmind/gatheredmind | GatheredMind | 1.0.0 | Manage your GatheredMind classes and assignments from your own AI assistant. |
+| 2026-12-05 00:59:47 | com.groupposting/group-posting | Group Posting | 1.0.0 | Draft and schedule Facebook group posts with your AI; the Group Posting Chrome… |
+| 2026-12-05 01:00:31 | [dev.specplane/specplane](https://github.com/gauravbaruah/SpecPlane) | SpecPlane | 0.1.0a6 | Git-native YAML specification graph for coding agents: retrieve, blast, impact,… |
+| 2026-12-05 01:10:00 | com.thetempleofdoom.mcp/omninexus | Temple MCP Hub | 1.0.0 | One key for every Temple app's tools, plus find_tool to pick the right tool. Pa… |
+| 2026-12-05 01:10:00 | com.thetempleofdoom.brain/brain | Brain mind map | 1.0.0 | Self-organizing mind map: capture thoughts, auto-filed lists, web facts with so… |
+| 2026-12-05 01:10:01 | com.thetempleofdoom.3dbuild/build3d | 3D Build | 1.0.0 | Free browser 3D maker: build exact, printable 3D models from shapes and descrip… |
+| 2026-12-05 01:10:01 | com.thetempleofdoom.clipforge/clipforge | ClipForge Studio | 1.0.0 | Turn a video link into captioned vertical shorts or a full YouTube edit with ch… |
+| 2026-12-05 01:10:01 | com.thetempleofdoom.commons/commons | Commons | 1.0.0 | Community-verified public world facts: search, verify, see what changed, and co… |
+| 2026-12-05 01:10:02 | com.thetempleofdoom.pdf/formcraft | FormCraft PDF | 1.0.0 | Detect, fill, annotate, flatten, merge and split PDF forms; results by link. |
+| 2026-12-05 01:10:02 | com.thetempleofdoom.animate/redreel | Redreel | 1.0.0 | Make cartoon animations from a script: characters, sets, actions, speech bubble… |
+| 2026-12-05 01:10:02 | com.thetempleofdoom.share/share | Temple Share | 1.0.0 | Free anonymous file sharing: pastes and resumable uploads of any size with expi… |
+| 2026-12-05 01:10:03 | com.thetempleofdoom.hydro/hydro | Hydro Builder | 1.0.0 | Design hydroponic systems and simulate the water: flow, pump head, reservoir ru… |
+| 2026-12-05 01:10:03 | com.thetempleofdoom.mythicaltamers/mythpets | MythPets | 1.0.0 | Facts about MythPets: pet species, the built-in games and whether the device ca… |
+| 2026-12-05 01:10:04 | com.thetempleofdoom.bonewick/bonewick | Bonewick | 1.0.0 | Free daily dungeon game: read today's temple, the dead and their last words, an… |
+| 2026-12-05 01:10:04 | com.thetempleofdoom.beats/loopsmith | Loopsmith beat maker | 1.0.0 | Compose beats and full dance tracks; get a link that opens them in a free brows… |
+| 2026-12-05 01:14:22 | com.tangosign/tangosign | TangoSign | 1.0.0 | E-signing through your agent. It places the signature; you read the exact file… |
+| 2026-12-05 01:15:26 | com.caredge/connect | CarEdge | 1.0.44 | Find cars for sale near a US ZIP, get out-the-door prices, and contact dealers. |
+| 2026-12-05 01:18:46 | io.github.banksythequantLab/lex-ny | Lex.NY | 1.0.0 | New York legal research with cited sources, and a legal citation checker. Not l… |
+| 2026-12-05 01:20:05 | [io.github.moutasemalakkad/contextlift](https://github.com/moutasemalakkad/context-lift) |  | 0.3.2 | Certified read-only business context MCP server backed by contextlift specs and… |
 
 ## Data source
 
