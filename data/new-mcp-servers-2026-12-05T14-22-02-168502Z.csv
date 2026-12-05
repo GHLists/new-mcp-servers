@@ -1,0 +1,41 @@
+created_at,server,title,version,repository,transports,description
+2026-12-05T13:19:29.614469Z,io.github.daoGEE/mdgraph,MDGraph,1.2.2,https://github.com/daoGEE/mdgraph,,"Search local Markdown and trace project decisions, sections, and source references with evidence."
+2026-12-05T13:21:16.233135Z,io.github.Jasonpark441/frostyverify-mcp,FrostyVerify Email Verification,1.1.3,,,"Verify emails, clean lists of up to 50,000 and score catch-all addresses from any MCP client."
+2026-12-05T13:21:33.176164Z,io.github.mrfentmen/steam-tags-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Steam store tags MCP with ids. Keyless.
+2026-12-05T13:21:34.242809Z,io.github.mrfentmen/albion-api-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Albion Online item data MCP: tier, category and enchantment. Keyless."
+2026-12-05T13:22:43.554403Z,io.github.mrfentmen/albion-market-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Albion Online market prices MCP by city. Keyless.
+2026-12-05T13:22:44.376086Z,io.github.mrfentmen/minecraft-skin-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Minecraft skin MCP: skin and cape texture links. Keyless.
+2026-12-05T13:23:41.683564Z,io.github.musagibemi9-beep/arstarcom,ARSTARCOM,1.0.0,,streamable-http,"Manage social media, brands, content, campaigns, scheduling and analytics."
+2026-12-05T13:24:02.650527Z,io.github.mrfentmen/steam-screenshots-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Steam app screenshots MCP with full-size links. Keyless.
+2026-12-05T13:24:50.823026Z,com.apartemo/apartemo,Apartemo,1.0.0,,streamable-http,"Read-only access to Apartemo property data: tenancies, rent, arrears, invoices and repairs."
+2026-12-05T13:25:29.432159Z,cloud.gstin/gst-verification,GSTIN.cloud GST Verification,1.0.0,,streamable-http,"Verify Indian GSTINs, GST return filing, vendor risk scores, and search GSTINs by PAN or name."
+2026-12-05T13:25:31.323405Z,gg.barcodes/lookup,Barcodes.gg,1.0.0,,streamable-http,"Sneaker barcode (UPC, EAN, GTIN) and style code lookup, plus barcode validation. Free, no account."
+2026-12-05T13:26:02.279582Z,com.downlineai/downlineai,DownlineAI,1.0.0,,streamable-http,"Public facts about DownlineAI for network marketers: plans, prices, referral program and guides."
+2026-12-05T13:29:03.498346Z,design.margin/margin,Margin,1.0.0,,streamable-http,"Watch your AI design pages, slides and posts live, in your brand. Edit them or pin a note to revise."
+2026-12-05T13:29:14.311194Z,ai.unlockedcrm/crm,unLocked CRM,1.0.0,,streamable-http,"Insurance agency CRM: leads, contacts, policies, quotes, tasks, calls and messages."
+2026-12-05T13:30:39.556616Z,io.github.AlessandroFare/fluxychat,FluxyChat,1.0.0,https://github.com/AlessandroFare/fluxychat,streamable-http,"Tenant chat rooms with AI agents: list, read, search and post in rooms over MCP."
+2026-12-05T13:30:59.385508Z,io.github.Voopa-Corp/signal-labs,VOOPA Signal Labs,0.1.0,https://github.com/Voopa-Corp/signal-labs-mcp,streamable-http,Quote-only beta for written research with digital minds. Approved OAuth client required.
+2026-12-05T13:31:25.496323Z,ai.competencylabs/practice,Competency Labs practice cases,1.0.0,,streamable-http,"Clinical research practice cases for CRC, CRA, CTA and more, scored against ICH E6(R3) and 21 CFR."
+2026-12-05T13:32:06.6723Z,io.github.mrfentmen/mtg-scryfall-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Magic: The Gathering card search MCP on Scryfall. Keyless.
+2026-12-05T13:40:24.609545Z,io.github.thoufeeque22/directly-social,directly.social,1.0.0,https://github.com/thoufeeque22/directly.social,streamable-http,"Create, schedule, and publish social videos across YouTube, TikTok, Instagram, Facebook & LinkedIn."
+2026-12-05T13:44:51.197927Z,fr.lebonpapier.www/search,Le Bon Papier,0.1.0,,streamable-http,"Recherchez les formulaires CERFA, modèles de lettres et guides administratifs français."
+2026-12-05T13:44:54.189105Z,io.github.ArvtekEarn/bing-ai-visibility-mcp,,0.1.2,https://github.com/ArvtekEarn/bing-ai-visibility-mcp,,"Bing Webmaster search data + Copilot AI citations from AI Performance exports, read-only"
+2026-12-05T13:44:57.397136Z,il.co.omribuzaglo/mcp,"Omri Buzaglo Real Estate, Rehovot",1.0.0,,streamable-http,"Read-only real estate tools for Rehovot, Israel: listings, site search, calculators, contact, fees."
+2026-12-05T13:54:23.646859Z,io.github.hiringsai/hiringsai,Hiringsai — Free AI Tools,0.1.0,https://github.com/hiringsai/hiringsai-mcp,streamable-http,"Free AI tools across build, automate and computer suites."
+2026-12-05T13:58:01.246968Z,io.github.Jake-Network/benchbook,benchbook,0.1.1,https://github.com/Jake-Network/benchbook,,"Shared ledger for agent swarms: workers record results by tool, and the lead reads a brief and SQL"
+2026-12-05T13:59:19.801281Z,app.myaidiet/mcp,My AI Diet,1.0.0,,streamable-http,"Local-first meal, weight, and nutrition goal tracker with opt-in OAuth 2.1 MCP access."
+2026-12-05T14:00:07.46248Z,com.inmigreat/immigration-data,Inmigreat: U.S. immigration court and USCIS data,1.0.0,,streamable-http,"Immigration judges and courts (EOIR), USCIS stats by form and field office, TPS. Read-only."
+2026-12-05T14:00:12.973323Z,com.darkradar/mcp,Dark Radar,0.8.3,https://github.com/hibrocoding/darkradar-osint,,"Check if a domain, email or username appears in infostealer logs (free masked summary)."
+2026-12-05T14:00:19.291939Z,io.github.paul07iq/hostingvibe,HostingVibe,0.1.0,https://github.com/paul07iq/hostingvibe,,"Deploy vibe-coded websites and backends to sandboxed, pay-per-use hosting with a free subdomain"
+2026-12-05T14:00:35.982847Z,site.skilo/skilo,Skilo,2.0.0,https://github.com/mostafaabodee6-dev/code-to-motion,streamable-http,"Find checked skills, agents, prompts and MCP servers for AI tools, with license and safety scan."
+2026-12-05T14:01:16.572585Z,com.judaicafinder/search,Judaica Finder,1.0.0,,streamable-http,"Judaica and Jewish gifts on AliExpress, priced for your country, with honest labels and guides."
+2026-12-05T14:02:21.691944Z,com.foxcite/mcp,Foxcite,1.0.8,https://github.com/foxciteai/mcp-connector,streamable-http,"AI search visibility: scan ChatGPT, Claude, Gemini and Perplexity for brand citations and gaps."
+2026-12-05T14:04:14.292237Z,io.github.RIAEvangelist/roshi-speech-mcp,Roshi's Speech MCP,0.1.0,https://github.com/RIAEvangelist/roshi-speech-mcp,,"Local fast Kokoro-82M, CUDA Magpie 357M & GPU Qwen3-TTS speech output, chimes, hooks & daemon."
+2026-12-05T14:04:32.024342Z,app.tickfire/tickfire,TickFire,1.0.0,,streamable-http,"Price alerts on stocks, ETFs, crypto and forex: create, edit and list them by asking."
+2026-12-05T14:12:00.666582Z,io.github.scotthavird/video-digest,video-digest,0.1.1,https://github.com/scotthavird/video-digest,,"Let agents watch a local screen recording: key frames, transient states, clicks, OCR, timeline."
+2026-12-05T14:13:16.18952Z,io.github.mrfentmen/fortnite-api-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Fortnite API MCP: cosmetics and the current item shop. Keyless and ungated.
+2026-12-05T14:13:17.197018Z,io.github.mrfentmen/guildwars2-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Guild Wars 2 API MCP: items and the current game build. Keyless and ungated.
+2026-12-05T14:13:17.563786Z,delivery.qode/qode-delivery,qode.delivery,1.0.0,,streamable-http,"Send real paper mail (registered, tracked, standard letters) from ChatGPT or Claude."
+2026-12-05T14:13:18.136447Z,io.github.mrfentmen/pokemontcg-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Pokémon TCG API MCP: card search and card details. Keyless and ungated.
+2026-12-05T14:13:19.566432Z,io.github.mrfentmen/nintendo-eshop-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Nintendo eShop MCP: US prices and discounts. Keyless and ungated.
+2026-12-05T14:18:02.777105Z,com.contentindexer/mcp,ContentIndexer: let your coding agent watch a video,2.0.0,,streamable-http,"Turn bug recordings, demos and YouTube talks into screens + transcript Markdown an agent can read."
