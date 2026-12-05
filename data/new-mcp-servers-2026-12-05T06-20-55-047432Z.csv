@@ -1,0 +1,12 @@
+created_at,server,title,version,repository,transports,description
+2026-12-05T05:29:10.497262Z,io.github.luckystore1/mutantgate,,1.0.0,https://github.com/luckystore1/mutantgate,,"Diff-scoped mutation testing for PRs: score only changed lines, list surviving mutants, gate CI."
+2026-12-05T05:31:14.091957Z,io.github.RIAEvangelist/roshi-recorder-mcp,Roshi's Recorder MCP,0.1.1,https://github.com/RIAEvangelist/roshi-recorder-mcp,,"Google Recorder & local audio vault MCP: search, play, clip, sync, watch & archive recordings."
+2026-12-05T05:38:07.11757Z,com.gaugedb/steam-games,GaugeDB,0.1.0,,streamable-http,"Steam game lookups: player counts, reviews, regional prices, deals and comparisons."
+2026-12-05T05:42:23.874451Z,com.lychhee/lychhee,Lychhee,1.0.0,,streamable-http,"Generate AI video, images, voiceovers and music with your Lychhee credits, price quoted first."
+2026-12-05T05:47:25.570664Z,io.github.nlog2n/uucut,uucut cutting optimizer,1.0.0,https://github.com/nlog2n/uucut-api,streamable-http,"Cutting optimizer for rectangular parts on stock sheets: kerf, trim, edge banding, grain, offcuts."
+2026-12-05T05:53:45.887144Z,io.github.kaizen-brands/helpers,Helpers / MyHelpers,0.1.0,https://github.com/kaizen-brands/helpers-agent,streamable-http; streamable-http,"Search verified domestic helpers, estimate legal kasambahay salaries, and read hiring guides."
+2026-12-05T06:01:19.824289Z,io.github.mingjing-me/bazi-engine,八字排盘底座 · bazi-engine,0.2.0,https://github.com/mingjing-me/bazi-engine,,八字排盘事实层：四柱/真太阳时/农历闰月/晚子时双口径/排盘反查/六爻装卦。只排盘不占断。BaZi charting engine — facts layer only.
+2026-12-05T06:13:24.23046Z,ai.marketsensor/research,MarketSensor,1.0.0,https://github.com/stanleysheng1987-tech/marketsensor-mcp,streamable-http,"US stock and ETF research, market breadth and published reports with your MarketSensor account."
+2026-12-05T06:17:04.238288Z,gift.giver/wreath,기버 화환 보내기 · Giver wreath & flower delivery (Korea),1.0.0,https://github.com/simpler2023/giver-mcp,streamable-http,"화환 보내기: 근조화환·축하화환·개업화분 가격, 식장 반입 규칙, 주문서 링크. Korean wreath delivery."
+2026-12-05T06:18:24.913504Z,com.opentreasureai/catalog,Open Treasure,1.0.0,https://github.com/ken-fs/opentreasureai-mcp,streamable-http,"Read-only catalog of Open Treasure AI video, image & text models, credit estimator, and pricing."
+2026-12-05T06:19:45.86826Z,io.github.alik472/plansend,PlanSend,0.1.0,https://github.com/alik472/plansend-cli,streamable-http,Approval-first social media scheduler across 9 networks with no-login client review links.
