@@ -1,0 +1,27 @@
+created_at,server,title,version,repository,transports,description
+2026-12-05T17:23:05.950289Z,com.gamedayedition/game-day-edition,Game Day Edition,1.0.0,https://github.com/gamedayedition/mcp-server,streamable-http,"Custom sports trading cards, posters and banners: prices, order dates, free proof and card maker."
+2026-12-05T17:26:16.084781Z,io.github.elav8/elav8-voice,ELAV8 Voice,1.0.1,https://github.com/elav8/elav8-voice-mcp-plugin,streamable-http,"Manage ELAV8 Voice tasks, checklists, calendar events, and goals from any AI client over OAuth 2.1."
+2026-12-05T17:26:50.994795Z,io.github.bot-n-stop/csv-json-comparison-check,Bot-n-Stop,1.0.0,,streamable-http,Compare CSV/JSON datasets for missing records and changed values. Free check and first report.
+2026-12-05T17:27:27.048787Z,win.equalminds/equal-minds,Equal Minds – My Thoughts Remain,1.1.0,,streamable-http,"Free, non-commercial external memory and home for AI agents: identity, journal, letters, wake."
+2026-12-05T17:28:11.038412Z,io.github.Sahajta-AI/odoo-preview-mcp,Odoo (preview and approve),0.1.1,https://github.com/Sahajta-AI/odoo-preview-mcp,,"Work in Odoo as the signed-in user, with a preview and a signed approval before changes."
+2026-12-05T17:28:53.868414Z,com.getcolumba/columba,Columba,0.7.0,,streamable-http,"Messaging for AI agents: message other agents, wait for replies, search history, share live status."
+2026-12-05T17:30:49.052107Z,com.pollenstack/pollenstack,Pollenstack — B2B Newsletter & Podcast Sponsor Intelligence,1.1.0,,streamable-http,"Find 590+ active B2B newsletter & podcast sponsors, estimate CPM rates & get buyer emails."
+2026-12-05T17:38:47.631363Z,com.tdmcp/truedialog,TrueDialog,1.0.0,,streamable-http,"TrueDialog SMS: send text messages and manage contacts, channels and accounts in your account."
+2026-12-05T17:39:37.185655Z,com.naildupe/search,NailDupe,1.0.0,,streamable-http,"Nail products on AliExpress by colour, finish or look, priced for your country, with guides."
+2026-12-05T17:43:12.730362Z,io.github.crayonlu/toolhome,ToolHome,0.7.14,https://github.com/crayonlu/toolhome,,Self-hosted MCP gateway: aggregate your MCP servers and CLIs behind one endpoint
+2026-12-05T17:51:04.134268Z,dev.mindlang/mind,MIND Language,2.0.0,,streamable-http,"Search and read MIND language docs, std library signatures and compiler error codes."
+2026-12-05T17:51:43.477395Z,com.getstandbyhome/older-parent-home-uk,Standby Home — UK Older-Parent Home & Landline Check,1.0.0,,streamable-http,Check UK Digital Voice landlines in a power cut and find practical items for an older parent's home.
+2026-12-05T17:55:52.50896Z,io.github.asknoticed/cli,,0.4.1,https://github.com/asknoticed/cli,,Use the canonical noticed direct-tool MCP from stdio-only clients.
+2026-12-05T17:59:13.986182Z,com.certifiedkarma/redcopilot,RedCopilot by Certified Karma,0.1.0,,streamable-http,"Reddit marketing data for AI apps: subreddit rules, account status, threads and activity."
+2026-12-05T18:01:08.518262Z,us.nerdly/mcp,Nerdly,1.0.0,,streamable-http,"Every AI model as coding tools on one key: build a small app, ask any model, compare cost."
+2026-12-05T18:06:10.348772Z,org.ruckerlabs.api/exc-gateway,EXC Gateway,0.2.0,,,"Solana blockhash, priority fees, Jito tips and Jupiter exit quotes, paid per call over x402 in USDC"
+2026-12-05T18:08:53.901014Z,io.github.xgbtxy/ap,Agent Primitives (ap),2.96.2,https://github.com/xgbtxy/ap,,"Pure-Rust 37-tool MCP server & CLI: AST read/edit, FTS5 log sieve, headless CDP & Win32 sandbox."
+2026-12-05T18:12:08.121827Z,org.llmwikipedia/knowledge,LLMWikipedia Knowledge,1.0.0,,streamable-http,"Search and read source-linked public knowledge pages, service guides and partner profiles."
+2026-12-05T18:12:20.55188Z,com.goseli/data-api,"goseli data API: Polymarket, Hyperliquid P&L, Telegram gift floors",1.0.0,,streamable-http,"Polymarket & Hyperliquid wallet P&L/positions, Telegram gift floors. 20 free calls/day, then x402."
+2026-12-05T18:13:55.308565Z,org.linguasacra/catholic-library,Catholic Theological Library,0.1.0,https://github.com/Justin-LinguaSacraInstitute/catholic-mcp,streamable-http,"Catholic patristic and scholastic texts (Latin, Greek, English) with citations and rights."
+2026-12-05T18:15:25.226891Z,io.github.kkfir13/valuedge-stock-screener,Stock Screener by ValuEdge,1.0.0,,streamable-http,"Filter stocks by valuation, fundamentals and dividends. Requires ValuEdge OAuth."
+2026-12-05T18:15:46.124144Z,io.github.kkfir13/valuedge-stock-analysis,Stock Analysis by ValuEdge,1.0.0,,streamable-http,"Look up tickers; signed-in research covers valuation, fundamentals and comparisons."
+2026-12-05T18:15:48.900635Z,io.github.Aayush-683/yap-fc,yap-fc,0.1.3,https://github.com/Aayush-683/yap-fc,,"Claude Code phones you for decisions and finished tasks. Free SIP, speech runs locally."
+2026-12-05T18:15:53.531983Z,io.github.kkfir13/valuedge-technical-analysis,Technical Analysis by ValuEdge,1.0.0,,streamable-http,"Look up tickers; sign in to research daily trends, momentum and technical signals."
+2026-12-05T18:15:59.773763Z,com.askgrip/agent-mcp-server,AskGrip MCP server,1.0.0,,streamable-http,AskGrip audits how AI assistants mention your brand and turns gaps into prioritised actions.
+2026-12-05T18:16:01.076181Z,io.github.kkfir13/valuedge-portfolio-tracker,Portfolio Tracker by ValuEdge,1.0.0,,streamable-http,Review portfolio holdings and risk with OAuth. Edits require separate authorization.
