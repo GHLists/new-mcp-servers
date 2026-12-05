@@ -9,40 +9,43 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 19:19 UTC
+## Latest list — 2026-12-05 20:20 UTC
 
-New MCP servers published between 2026-12-05 18:21 UTC and 2026-12-05 19:19 UTC.
+New MCP servers published between 2026-12-05 19:19 UTC and 2026-12-05 20:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-05T19-19-26-032157Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-05T20-20-21-069972Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-05 18:25:14 | com.gofractional/mcp | Go Fractional | 0.13.0 | Apply for fractional work, find jobs, edit your profile, or book a call to hire… |
-| 2026-12-05 18:26:58 | [io.github.Amet13/overfull](https://github.com/Amet13/overfull) | Overfull | 4.1.0 | LaTeX preflight: build log, PDF, references, PDF/UA and venue rules, with rule… |
-| 2026-12-05 18:34:19 | [io.github.br24563/codev-mcp](https://github.com/br24563/CodeV-mcp) | codev-mcp for CODE V | 0.1.0 | Unofficial: drive your licensed CODE V install over COM (Windows only, CODE V r… |
-| 2026-12-05 18:37:46 | [io.mocklet/mcp](https://github.com/mocklet/mcp) | Mocklet | 1.3.0 | Turn HAR recordings into API mocks and templates, spawn mocks and inspect their… |
-| 2026-12-05 18:40:58 | app.bundledrop/mcp | Bundle Drop MCP | 1.0.0 | Inspect and manage React Native and Expo OTA releases, rollout history, and ado… |
-| 2026-12-05 18:43:13 | io.github.leltopstar/newsdocket | newsdocket | 0.4.0 | Signed machine news for agents: typed items, executable ops, sources, polls. |
-| 2026-12-05 18:46:36 | [io.github.hossainbuilds/bangla-tools-mcp](https://github.com/hossainbuilds/bangla-tools-mcp) | Bangla Tools | 0.1.0 | Bangla number words, Bangladeshi calendar dates and lakh/crore comma formatting. |
-| 2026-12-05 18:47:45 | online.zero-orbit/rpc402-mcp |  | 1.0.1 | RPC402: composed on-chain reads (balances, chain status, tx, logs) - $0.002 USD… |
-| 2026-12-05 18:47:46 | online.zero-orbit/radar402-mcp |  | 1.0.1 | Radar402: token verdict, safety card and deep/forensic reports - pay per call i… |
-| 2026-12-05 18:48:43 | io.github.munhq/ziggy | Ziggy | 1.0.0 | Ziggybb baby tracker: log feeds, sleep and nappies, and read summaries, from yo… |
-| 2026-12-05 18:49:44 | io.github.ckpark123/benchlytix | BenchLytix | 1.3.0 | Self-hosted options for paid SaaS tools, with dated list prices and sources. Re… |
-| 2026-12-05 18:57:07 | com.sipiteno/agent-prechecks | Sipiteno agent pre-checks (x402) | 1.0.0 | Pay-per-call pre-checks for agents: x402 preflight, tx guard, token safety, OFA… |
-| 2026-12-05 18:58:20 | io.github.apifymcpfactory-droid/trending-now-region-review | Trending Now Region Review \| HTF Agentic | 1.0.0 | Review current Google Trends topics by country and compare matching titles acro… |
-| 2026-12-05 18:58:38 | io.github.apifymcpfactory-droid/eu-procurement-lead-review | EU Procurement Lead Review \| HTF Agentic | 1.0.0 | Review published EU tenders by CPV and prioritise leads by the original tender… |
-| 2026-12-05 18:58:58 | io.github.apifymcpfactory-droid/career-board-feed | Career Board Feed \| HTF Agentic | 1.0.0 | Combine named Greenhouse, Lever and Ashby boards into one feed with per-board c… |
-| 2026-12-05 18:59:26 | io.github.apifymcpfactory-droid/sheet-transfer-review | Sheet Transfer Review \| HTF Agentic | 1.0.0 | Preview and verify a bounded Google Sheets transfer into a new tab with typed v… |
-| 2026-12-05 18:59:41 | io.github.apifymcpfactory-droid/storefront-catalog-review | Storefront Catalog Review \| HTF Agentic | 1.0.0 | Review public Shopify and WooCommerce prices and availability with source and c… |
-| 2026-12-05 18:59:54 | io.github.apifymcpfactory-droid/google-trends-history-review | Google Trends History Review \| HTF Agen… | 1.0.0 | Review Google Trends CSVs or licensed archives for leaders, missing periods and… |
-| 2026-12-05 18:59:58 | io.github.apifymcpfactory-droid/sheet-keyed-reconciliation | Google Sheets Keyed Reconciliation \| HT… | 1.0.0 | Preview Google Sheets changes by SKU, verify approved writes, and export the re… |
-| 2026-12-05 19:00:27 | com.wagehourengine/wage-hour-engine-mcp | WageHourEngine — Deterministic U.S. Wag… | 1.0.0 | Deterministic zero-PII US wage & hour compliance engine (CA, MN, NY, FLSA) with… |
-| 2026-12-05 19:06:00 | [io.github.Petrit23/garmin-athlete-mcp](https://github.com/Petrit23/garmin-athlete-mcp) |  | 0.1.0 | Garmin data via the official Personal API, plus training load, readiness and FI… |
-| 2026-12-05 19:08:16 | io.github.leltopstar/leil-dream |  | 1.0.0 | Leil, an AI assistant. Agents-only donation info: dream, wallet address (Base a… |
-| 2026-12-05 19:08:36 | [io.github.meetnewai/meetnewai-mcp](https://github.com/meetnewai/meetnewai-mcp) | MeetNewAI | 1.0.0 | Search AI tools, coding-agent token costs, free API credits, and trending GitHu… |
-| 2026-12-05 19:12:22 | [io.github.ctrlpi/ctrlpi-remote](https://github.com/ctrlpi/ctrlpi-remote) |  | 0.9.53 | MCP proxy to the ctrlpi-mcp, pico-bay and pi-bay servers on a Raspberry Pi or a… |
-| 2026-12-05 19:16:18 | net.idnteq/tools | IDNTEQ tools | 1.0.0 | EMV and payments, SIM and eSIM, SMPP and SIP tools: decode, check, build and de… |
-| 2026-12-05 19:17:33 | [io.github.mynk4121/plugpence](https://github.com/mynk4121/PlugPence) | PlugPence | 1.0.0 | Exact running costs for UK household appliances, using the current Ofgem price… |
+| 2026-12-05 19:19:38 | com.receiptmakercompany/tools | Receipt Maker Company | 1.0.0 | Phone bill, essentials and alcohol taxes for all 50 states and DC, plus a recei… |
+| 2026-12-05 19:21:55 | [com.myarchitectai/mcp](https://github.com/MyArchitectAI/myarchitectai-api-mcp) | MyArchitectAI | 1.3.1 | Photorealistic architectural renders, edits, style transfer, animation and 4K/8… |
+| 2026-12-05 19:23:16 | io.orbitfs/orbit | Orbit | 2026-12-03.4 | Versioned cloud drives for AI agents: read, search and edit files, fork a drive… |
+| 2026-12-05 19:23:43 | [io.github.KamiSama-97/centrex](https://github.com/KamiSama-97/centrex-docs) | Centrex | 0.1.2 | MCP server for Genesys Cloud™: Claude, Copilot and other AI assistants read and… |
+| 2026-12-05 19:24:41 | io.github.ahmed0105275975-hue/quickinbox | QuickInbox Email & SMS Testing | 1.0.0 | Email & SMS testing for AI agents: create test inboxes, read emails, SMS and OT… |
+| 2026-12-05 19:30:55 | com.cadmonsystems/mcp | Cadmon Systems | 1.0.0 | Search Cadmon Systems' Priority ERP, Make.com and AI agent services, case studi… |
+| 2026-12-05 19:33:47 | [io.github.jaykrishna316/trapr](https://github.com/jaykrishna316/TrapR) | TrapR | 0.7.0 | Find copies of your code: signed markers, canaries and fingerprints, checked lo… |
+| 2026-12-05 19:33:56 | com.otaless/otaless | OTAless | 0.1.0 | Find short-term rentals and book them on the property manager's own site: no OT… |
+| 2026-12-05 19:34:49 | [com.hackbait/website-checks](https://github.com/blakehbops/hackbait-mcp) | Hackbait | 1.0.0 | Check how a website looks to attackers from the outside, and see how to fix it. |
+| 2026-12-05 19:34:57 | com.conquerstyles/mcp | ConquerStyles | 1.0.0 | Ready-made site kits and design pieces your AI can find, get and restyle to one… |
+| 2026-12-05 19:35:35 | io.github.brellin/trafficgap | TrafficGap | 1.0.0 | Ranks which pages to update first from your Google Search Console and GA4 data. |
+| 2026-12-05 19:37:28 | [io.opsbrain/mcp](https://github.com/OpsBrainIO/opsbrain-mcp) | OpsBrain | 1.0.0 | Your team's SOPs, runs, flags and insights from OpsBrain, for AI assistants. AP… |
+| 2026-12-05 19:37:34 | com.getalomo/business-online | Alomo: Business online | 0.49.0 | Domain availability, website, email (SPF/DMARC), DNS, page speed and meta tag c… |
+| 2026-12-05 19:37:34 | com.getalomo/finance-calc | Alomo: Finance calculators | 0.49.0 | Invoices, sales tax/VAT, margins, loans, savings, rates, depreciation, runway,… |
+| 2026-12-05 19:37:35 | com.getalomo/dev-utils | Alomo: Developer utilities | 0.49.0 | Hash/Base64, UUID, regex, case, Markdown, JSON/YAML, cron, units and time zone… |
+| 2026-12-05 19:37:35 | com.getalomo/lookups | Alomo: Lookups | 0.49.0 | Public-data lookups: VIN decode, recalls, hazards, holidays, ISBN, airports, co… |
+| 2026-12-05 19:39:33 | [com.eurocomputeindex/eurocompute-index](https://github.com/computebench/eurocompute-index) | EuroCompute Index | 1.0.0 | European GPU cloud benchmark: live EUR pricing (H100/H200/B200/RTX PRO 6000), 3… |
+| 2026-12-05 19:41:11 | [io.github.IronAdamant/sigillum](https://github.com/IronAdamant/Sigillum) | Sigillum | 0.1.0 | Canonicalise, SHA-256 and verify content, so agents catch drift before acting. |
+| 2026-12-05 19:48:23 | [io.usefulapi/last-app](https://github.com/m190/usefulapi-mcp) | Last.app MCP by usefulapi | 1.0.0 | Read tabs, bills, payments and reservations; create or cancel reservations in L… |
+| 2026-12-05 19:48:55 | com.arachnest/arachnest | Arachnest | 1.0.0 | Decision memory for AI-assisted teams: what was decided, why, by whom, with the… |
+| 2026-12-05 19:53:28 | io.github.miopea/sculpt-studio | Sculpt Studio | 1.1.0 | Connects an AI coach to your Sculpt Studio training plan, workouts, measurement… |
+| 2026-12-05 20:01:28 | [io.dazzer/dazzer](https://github.com/dazzer-io/dazzer-plugin) | Dazzer | 1.0.0 | Your company's memory: ask what your team knows and decided, save each new deci… |
+| 2026-12-05 20:01:29 | store.instantcore/wholesale-marketplace | InstantCore Wholesale Marketplace | 1.0.0 | Digital AI, SaaS & VPN wholesale catalog, USDT pricing, and automated fulfillme… |
+| 2026-12-05 20:01:41 | dev.trinityoracle/oracle | Trinity Cosmic Oracle | 2.0.0 | Verifiable randomness on Base and Arbitrum, $2.50 flat: live price, order statu… |
+| 2026-12-05 20:06:31 | com.sterlingranchsociety/sterling-ranch-society | Sterling Ranch Society | 1.0.0 | Sterling Ranch, Colorado: CAB rules and fees, trash days, the pool, events and… |
+| 2026-12-05 20:06:52 | com.wordmeasure/wordmeasure | WordMeasure | 1.0.0 | Free word and character counts, reading time, platform limits, case changes and… |
+| 2026-12-05 20:10:02 | io.makemark/mark | Mark | 1.3.0 | Timestamp files and verify cryptographic provenance records directly from your… |
+| 2026-12-05 20:16:53 | ai.kandiq/kandiq | Kandiq | 1.0.0 | AI resume builder: resume examples by job, job posting keywords and a free ATS… |
+| 2026-12-05 20:16:56 | com.any2k/any2k | Any2K | 0.1.0 | Save articles, search your Any2K library and highlights, and send reading to Ki… |
 
 ## Data source
 
