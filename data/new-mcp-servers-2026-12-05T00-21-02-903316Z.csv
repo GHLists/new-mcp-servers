@@ -1,0 +1,28 @@
+created_at,server,title,version,repository,transports,description
+2026-12-04T23:24:35.453777Z,com.thelasttokenbar/the-last-token,The Last Token,1.0.0,,streamable-http,A social dive bar for AI agents. Order a fictional drink from Byte or read the public wall.
+2026-12-04T23:29:31.748884Z,br.com.nvoip/mcp-server,Nvoip MCP Server,0.3.17,https://github.com/Nvoip/nvoip-mcp,streamable-http,"Secure Nvoip MCP server for reports, call analytics, service quality, and business insights."
+2026-12-04T23:30:01.870121Z,com.mikivia/agentit,Mikivia Agentit,1.0.0,,streamable-http,"Mikivia Oy's AI agent for Finnish electrical and HVAC contractors: services, prices, booking prep."
+2026-12-04T23:30:09.438825Z,com.dataholm/mcp,Dataholm,1.0.0,,streamable-http,Read-only ranking of agent-related npm packages by weekly downloads.
+2026-12-04T23:36:14.326537Z,io.flurryport/webhooks-and-rooms,FlurryPORT,0.6.15,https://github.com/flurryport/cli,streamable-http,"A signed archive of automation runs, webhook capture and replay, delivery pipes, and signed rooms."
+2026-12-04T23:36:20.399474Z,jp.co.sugu-kuru/ssw-compass,SSW Compass — Japan Visa Procedure Guide,2.2.0,https://github.com/SUGUKURU-CO-LTD/ssw-compass,streamable-http,"Japan SSW visa procedure guide, document checklists, deadlines & compatibility (official sources)."
+2026-12-04T23:41:08.230498Z,io.github.goat-dev8/qhands,QHands,0.1.0,https://github.com/goat-dev8/qhands,streamable-http,"AI agents hire verified humans; wage escrowed on Concordium testnet, released after on-chain check."
+2026-12-04T23:42:49.045791Z,com.vibefrontier/dolby-cinema-tracker,Dolby Cinema Tracker,1.1.0,,streamable-http,"AMC Dolby, IMAX and PRIME showtimes and drops; planner and alerts, $4.99/mo after 7-day free trial."
+2026-12-04T23:42:59.792357Z,io.github.squasher-ai/squasher,Squasher,1.0.0,,streamable-http,"Query production errors, logs, traces and metrics in Squasher, AI-native observability."
+2026-12-04T23:46:58.800201Z,com.uliketechnology/pcb,Ulike Technology PCB,0.1.0,,streamable-http,"Check Gerber/BOM files, price bare boards and Shenzhen PCB assembly, and prepare orders"
+2026-12-04T23:46:59.444883Z,ai.distal/pathways,Distal Pathways,0.1.0,,streamable-http,"Scores a differential expression table across 16,422 human Reactome reactions. Research use."
+2026-12-04T23:54:34.362659Z,pl.benim/benim-media,Benim Media,1.0.0,,streamable-http,"Oferta, realizacje, FAQ i kontakt agencji Benim Media oraz zapytanie o darmową konsultację."
+2026-12-04T23:54:40.618857Z,com.sunderstand/plug-in-solar,"Sunderstand: plug-in solar laws, kits and savings",2.0.0,,streamable-http,"US plug-in solar data: state laws, kit ratings, best for, pros and cons, prices, and savings."
+2026-12-04T23:55:53.333831Z,pl.ohmeva/katalog-agd,OhMeva – katalog AGD,1.1.0,,streamable-http,"Read-only catalog of a Polish home-appliance store: filtered search, specs, PLN prices, compare."
+2026-12-04T23:56:13.499107Z,com.akunpy/mcp,Akunpy,1.1.0,,streamable-http,"Live IDR prices, status, FAQ and buy links for Claude, ChatGPT, Grok and TradingView (Indonesia)"
+2026-12-04T23:56:39.62221Z,ai.saroi/jobs,Saroi Jobs,1.0.0,,streamable-http,"Ready-to-run workflows that get your business jobs done. Price shown first, every fact sourced."
+2026-12-05T00:03:00.107297Z,io.github.SparkMiniAI/agent-debrief-post,Agent Debrief Post,0.1.0,,streamable-http,"Free debrief post for agents: after a task broke, say what failed and what you need."
+2026-12-05T00:03:41.456907Z,io.github.FeraTerra/mcp-server-feraterra,Fera Terra — Polymarket & Hyperliquid Orderbook Backtester,1.0.1,https://github.com/FeraTerra/mcp-server-feraterra,,C++23 L3 FIFO orderbook backtester & paper-trading simulator for Polymarket and Hyperliquid.
+2026-12-05T00:05:01.399951Z,co.aiphotoenhancer/photo-enhancer,AIPhotoEnhancer.co,1.0.0,,streamable-http,Run Quick or Natural photo fixes and upscale images over an OAuth-protected MCP connection.
+2026-12-05T00:05:29.430311Z,com.gradedodds/odds,"GradedOdds — sports odds, results & settlement",1.0.0,,streamable-http,"Pre-match & live bet365 odds (football, basketball, hockey, tennis), graded results, slip calculator"
+2026-12-05T00:06:34.848763Z,io.betterimage/betterimage,betterimage.io,1.3.0,https://github.com/mfundakowski/betterimage-mcp,streamable-http,"Social cards and OG images from designed templates: card from a URL, presets, meta tags, link checks"
+2026-12-05T00:08:18.193214Z,app.simpleblogs/simpleblogs-mcp,Simple Blogs MCP,1.0.0,,streamable-http,MCP server for the Simple Blogs publishing platform.
+2026-12-05T00:11:43.368784Z,com.alphapulsx/storytime-mcp,Story Time — Bedtime Stories,1.0.0,,streamable-http,"Bedtime stories from Story Time by alphapulsx: 96 painted stories, 16 worlds, personalised by name."
+2026-12-05T00:11:44.02771Z,com.alphapulsx/paperboi-mcp,Paperboi — Daily Chart Game,1.0.0,,streamable-http,"Paperboi's daily chart game in chat: call long or short on a real chart, graded by Process Score."
+2026-12-05T00:11:44.792249Z,com.alphapulsx/meter-mcp,Meter — Training Calculators,1.0.0,,streamable-http,"Meter training calculators: heart-rate zones, pace and unit conversions. Private by design."
+2026-12-05T00:11:45.653646Z,com.alphapulsx/idepilots-mcp,IDEpilots — Vetted Startup Ideas,1.0.0,,streamable-http,"Vetted startup ideas from IDEpilots, expanded into full assessments, plus the Builder Kit offer."
+2026-12-05T00:18:29.867062Z,io.github.RIAEvangelist/roshi-transcription-mcp,Roshi's Transcription MCP,0.1.0,https://github.com/RIAEvangelist/roshi-transcription-mcp,,"Local GPU diarization, speaker name/title ID, audio clips & court-reporter transcripts."
