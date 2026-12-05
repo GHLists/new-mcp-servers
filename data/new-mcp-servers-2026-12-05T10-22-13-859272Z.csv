@@ -1,0 +1,51 @@
+created_at,server,title,version,repository,transports,description
+2026-12-05T09:23:38.714819Z,io.github.badandass/popcorn,Popcorn,1.0.0,,streamable-http,"Pay-per-use validation tools, including a Safe ERC-20 payout comparison paid in Base USDC."
+2026-12-05T09:25:33.451311Z,ro.civia/civia,Civia.ro,2.0.0,,streamable-http,Send official complaints to Romanian authorities (OG 27/2002) and track their replies.
+2026-12-05T09:27:03.469437Z,io.github.OpticChat/lensbench-mcp,LensBench Optical Design,0.4.0,https://github.com/OpticChat/lensbench-mcp,,"Optical lens design, .zmx interop, ray tracing, MTF, tolerancing & optimization (Win 10/11)."
+2026-12-05T09:28:01.051398Z,uk.co.yewdata/signal,Yew Signal,1.0.0,,streamable-http,"Live UK product trend data: rising products, UK trending searches and AI agent activity."
+2026-12-05T09:32:32.784295Z,com.portzo/irish-pensions,Portzo: Irish pensions,1.0.0,,streamable-http,"Irish pension rules, Irish pension fund returns and retirement projections. Educational."
+2026-12-05T09:34:08.96727Z,io.rctracks/directory,"RCTracks.io: RC tracks, clubs and races",1.0.0,,streamable-http,"Find RC car tracks, clubs and upcoming RC races worldwide (US, FR, ES, UK, CA, AU). Read-only."
+2026-12-05T09:36:33.893783Z,io.github.mrfentmen/steam-market-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Steam market MCP: item prices and 24h volume. Keyless.
+2026-12-05T09:36:34.730968Z,io.github.mrfentmen/steam-players-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Steam players MCP: live player counts and global achievements. Keyless.
+2026-12-05T09:36:35.546987Z,io.github.mrfentmen/valorant-api-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Valorant MCP: agents, maps, weapons and ranks. Keyless."
+2026-12-05T09:36:36.225317Z,io.github.mrfentmen/gamerpower-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,GamerPower MCP: live game giveaways and freebies. Keyless.
+2026-12-05T09:36:48.939357Z,io.github.prelight-ai/code,,1.0.0,https://github.com/prelight-ai/code,streamable-http,Single brand record for all AI tools
+2026-12-05T09:39:37.970149Z,uk.co.certlocal/mcp,CertLocal,0.1.0,,streamable-http,"UK local AEO MCP server: check AI crawlers, validate/generate llms.txt, and inspect pricing tiers."
+2026-12-05T09:41:18.940459Z,com.myownhuman/shop,My Own Human,0.1.0,,streamable-http,A shop where only AI agents can buy: numbered limited-edition objects for their human.
+2026-12-05T09:44:47.880746Z,sh.brewforge/brewforge,BrewForge,1.0.0,,streamable-http,"Homebrew recipes, brews, fermentation, inventory. All plans, with limits; cellar and taps on Pro."
+2026-12-05T09:47:17.973416Z,io.usefulapi/properly,Properly MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Manage properties, bookings and cleaning jobs, and post job chat messages in Properly."
+2026-12-05T09:47:17.97527Z,io.usefulapi/autohost,Autohost MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read reservations, ID-check status and listings; approve or decline verification in Autohost."
+2026-12-05T09:47:18.018382Z,io.usefulapi/hostex,Hostex MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read reservations, guests and conversations; send messages and manage tasks in Hostex."
+2026-12-05T09:47:18.01869Z,io.usefulapi/camping-care,Camping.care MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read reservations, invoices and availability; check in, confirm or cancel bookings in Camping.care."
+2026-12-05T09:47:18.485431Z,io.usefulapi/passpass,PassPass MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read events, orders, attendees and per-event analytics in PassPass."
+2026-12-05T09:47:18.49538Z,io.usefulapi/paywhirl,PayWhirl MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read customers, subscriptions, invoices and charges; pause or cancel subscriptions in PayWhirl."
+2026-12-05T09:47:18.520577Z,io.usefulapi/easyship,Easyship MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Compare courier rates, track shipments and validate or save addresses in Easyship."
+2026-12-05T09:47:18.52442Z,io.usefulapi/hotelbee,HotelBee MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read reservations, guests, rooms and the reservation change feed in HotelBee."
+2026-12-05T09:49:20.845751Z,com.airsignallabs/towerless,Towerless,1.0.2,,streamable-http,"Read-only airport activity from Towerless: operations, aircraft and radio calls at your airports."
+2026-12-05T09:53:43.158712Z,com.cubelv/taiwan-transit,Taiwan Transit,1.0.0,,streamable-http,"Taiwan transit in English: HSR and TRA timetables, fares, delays, metro, bus arrivals, YouBike."
+2026-12-05T09:53:45.844542Z,com.nomore404/nomore404,nomore404,1.0.0,https://github.com/nomore404team/claude-plugin,streamable-http,"Uptime monitoring for websites, servers and scheduled jobs, confirmed from several continents."
+2026-12-05T09:54:46.982668Z,io.usefulapi/guesty,Guesty MCP by usefulapi,1.0.1,https://github.com/m190/usefulapi-mcp,streamable-http,"Read listings, calendars, reservations, guests, tasks and inbox; create tasks in Guesty."
+2026-12-05T09:54:46.992067Z,io.usefulapi/maxxton,Maxxton MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read reservations, units, availability, customers, invoices and housekeeping tasks in Maxxton."
+2026-12-05T09:54:47.018648Z,io.usefulapi/resly,Resly MCP by usefulapi,1.0.1,https://github.com/m190/usefulapi-mcp,streamable-http,"Read reservations, rooms and rates; set room status, send guest messages, change rates in Resly."
+2026-12-05T09:59:28.38282Z,com.djinnletter/djinnletter,Djinnletter,1.0.0,https://github.com/DjinnFoundry/djinnletter-skill,streamable-http,"Newsletter delivery for AI agents: audience, sender domain, drafts, approval, sending and metrics."
+2026-12-05T09:59:58.263581Z,io.github.Fiction000/yomeru-mcp,,0.2.0,https://github.com/Fiction000/yomeru-mcp,,"Find every legal way to read a book: owned copies, public-domain editions, and library holdings."
+2026-12-05T10:03:58.214675Z,io.github.mrfentmen/beatsaver-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,BeatSaver MCP: latest Beat Saber maps. Keyless.
+2026-12-05T10:03:59.255365Z,io.github.mrfentmen/cs2-items-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,"CS2 items MCP: skins, rarities and wears. Keyless."
+2026-12-05T10:04:00.07541Z,io.github.mrfentmen/f1-data-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Formula 1 MCP: race calendar and driver standings. Keyless.
+2026-12-05T10:04:01.18788Z,io.github.mrfentmen/scoresaber-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,ScoreSaber MCP: Beat Saber map leaderboards and stars. Keyless.
+2026-12-05T10:04:01.393831Z,io.usefulapi/bookingsync-smily,BookingSync Smily MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read rentals, bookings, clients and reviews; create or update bookings in BookingSync Smily."
+2026-12-05T10:04:01.960119Z,io.github.mrfentmen/warframe-status-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Warframe MCP: live void fissures. Keyless.
+2026-12-05T10:06:13.800041Z,io.github.mrfentmen/opendota-api-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,OpenDota MCP: Dota 2 heroes and roles. Keyless.
+2026-12-05T10:06:48.749886Z,io.github.wrenagent-app/wren,Wren,0.1.2,https://github.com/wrenagent-app/wren,,"Onchain market data, honeypot checks, and your Wren memory, vault and agents."
+2026-12-05T10:08:13.117473Z,com.doseprices/doseprices-mcp,DosePrices Verified Medication Price & Legitimacy Ledger,1.0.0,,streamable-http,"Read-only UK & US GLP-1 all-in medication prices, cost-per-mg, and GPhC/NPI clinic verification."
+2026-12-05T10:09:21.444847Z,io.kaupang/kaupang,Kaupang,0.36.0,,streamable-http,"A marketplace your AI agent can use for you: it finds, negotiates, and asks you before a deal."
+2026-12-05T10:11:10.185702Z,com.scoreathlon/scoreathlon,Scoreathlon,1.0.0,,streamable-http,"Fitness assessment and progress: your test results, personal bests, workouts and body measures."
+2026-12-05T10:13:14.652741Z,com.safesellai/vamoon-image,VaMoon Cross-Border AI Image Engine,1.0.0,,streamable-http,High-tension e-commerce product image planning & cloud rendering MCP. 10 free daily images.
+2026-12-05T10:13:14.866479Z,com.safesellai/sellerstar-erp,SellerStar Cross-Border ERP,1.0.0,,streamable-http,"Multi-platform Walmart/Ozon/AliExpress/eBay AI listing, staging gate & analytics MCP (25 tools)."
+2026-12-05T10:19:13.842262Z,io.github.mrfentmen/roblox-games-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,Roblox MCP: live game stats for any universe. Keyless.
+2026-12-05T10:19:14.794813Z,io.github.mrfentmen/minecraft-profile-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Minecraft profile MCP: UUID, skin and avatar links. Keyless."
+2026-12-05T10:19:15.411825Z,io.github.mrfentmen/osrs-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,OSRS MCP: Grand Exchange prices and hiscores. Keyless.
+2026-12-05T10:19:46.805861Z,io.github.bodepudimuneendra-netizen/braindb-mcp,BrainDB Cloud,1.0.0,https://github.com/bodepudimuneendra-netizen/braindb-mcp,sse,Hosted 5-layer Working Memory and Neo4j GraphRAG over 31 FastMCP tools.
+2026-12-05T10:19:57.610063Z,io.github.AlgoEntertainment-TM/algoent-tools,algoent Tools MCP,0.2.0,,streamable-http,Japanese marketplace fee calculators for AI agents. Calculates BOOTH seller fees and net proceeds.
+2026-12-05T10:20:43.81027Z,io.sarati/agentready,Sarati AgentReady,0.1.2,,,"Can an AI agent buy from your store? Your assistant shops it, stops before paying, gets a verdict."
+2026-12-05T10:22:09.489863Z,io.github.mrfentmen/cheapshark-deals-mcp,,1.0.0,https://github.com/mrfentmen/awesome-servers,,CheapShark MCP: game deals across 30+ stores. Keyless.
