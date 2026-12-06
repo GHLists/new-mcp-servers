@@ -9,68 +9,64 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 02:19 UTC
+## Latest list — 2026-12-06 03:20 UTC
 
-New MCP servers published between 2026-12-06 01:21 UTC and 2026-12-06 02:19 UTC.
+New MCP servers published between 2026-12-06 02:19 UTC and 2026-12-06 03:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-06T02-19-57-763264Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-06T03-20-06-375444Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-06 01:21:20 | [io.github.theluckystrike/launchdarkly-flags-status-mcp](https://github.com/theluckystrike/launchdarkly-flags-status-mcp) | LaunchDarkly Flags Status MCP | 1.0.1 | Live LaunchDarkly feature flag delivery, streaming, SDK, and rollout readiness… |
-| 2026-12-06 01:21:42 | [io.github.theluckystrike/search-infra-status-mcp](https://github.com/theluckystrike/search-infra-status-mcp) | Search Infra Status MCP | 1.0.1 | Unified live operational status, cluster health, and incidents for Algolia and… |
-| 2026-12-06 01:22:18 | [io.github.theluckystrike/noaa-gfs-weather-model-mcp](https://github.com/theluckystrike/noaa-gfs-weather-model-mcp) | NOAA GFS Weather Model MCP | 1.0.1 | US NOAA GFS and HRRR numerical weather forecasts, storm risk, and renewable ene… |
-| 2026-12-06 01:22:30 | [io.github.theluckystrike/ecmwf-ifs-weather-model-mcp](https://github.com/theluckystrike/ecmwf-ifs-weather-model-mcp) | ECMWF IFS Weather Model MCP | 1.0.1 | European ECMWF IFS global numerical weather forecasts, 100m wind energy, and so… |
-| 2026-12-06 01:23:33 | [io.github.theluckystrike/confluent-kafka-status-mcp](https://github.com/theluckystrike/confluent-kafka-status-mcp) | Confluent Kafka Status MCP | 1.0.1 | Live Confluent Cloud and Kafka operational status, incidents, and maintenance w… |
-| 2026-12-06 01:23:33 | [io.github.theluckystrike/dwd-icon-europe-weather-mcp](https://github.com/theluckystrike/dwd-icon-europe-weather-mcp) | DWD ICON Europe Weather MCP | 1.0.1 | German Weather Service DWD ICON-D2 and ICON-EU high-res European forecasts and… |
-| 2026-12-06 01:23:35 | [io.github.theluckystrike/jma-japan-weather-model-mcp](https://github.com/theluckystrike/jma-japan-weather-model-mcp) | JMA Japan Weather Model MCP | 1.0.1 | Japan Meteorological Agency JMA MSM and GSM Asia-Pacific forecasts, cloud layer… |
-| 2026-12-06 01:23:36 | [io.github.theluckystrike/gem-canada-weather-model-mcp](https://github.com/theluckystrike/gem-canada-weather-model-mcp) | GEM Canada Weather Model MCP | 1.0.1 | Environment Canada GEM North American forecasts, winter storm risk, and 80m/120… |
-| 2026-12-06 01:25:26 | [io.github.theluckystrike/coinbase-platform-status-mcp](https://github.com/theluckystrike/coinbase-platform-status-mcp) | Coinbase Platform Status MCP | 1.0.1 | Live Coinbase platform status, service components, active incidents, and mainte… |
-| 2026-12-06 01:25:26 | [io.github.theluckystrike/redis-cloud-status-mcp](https://github.com/theluckystrike/redis-cloud-status-mcp) | Redis Cloud Status MCP | 1.0.1 | Live Redis Cloud operational status, subsystem health, incident history, and ca… |
-| 2026-12-06 01:25:50 | [io.github.theluckystrike/braintree-payments-status-mcp](https://github.com/theluckystrike/braintree-payments-status-mcp) | Braintree Payments Status MCP | 1.0.1 | Live Braintree gateway status, regional processing health, incidents, and maint… |
-| 2026-12-06 01:26:10 | [io.github.theluckystrike/fintech-payment-rails-status-mcp](https://github.com/theluckystrike/fintech-payment-rails-status-mcp) | FinTech Payment Rails Status MCP | 1.0.1 | Unified live status, incidents, and failover risk for Plaid, Adyen, Braintree,… |
-| 2026-12-06 01:26:11 | [com.thebigcouncil/the-big-council](https://github.com/Lukefen31/the-big-council) | The Big Council | 0.3.0 | Anonymous multi-model second opinions: blind studies, a shared Collective Libra… |
-| 2026-12-06 01:26:15 | [io.github.theluckystrike/planetscale-mysql-status-mcp](https://github.com/theluckystrike/planetscale-mysql-status-mcp) | PlanetScale MySQL Status MCP | 1.0.1 | Live PlanetScale MySQL and Vitess operational status, regional health, and migr… |
-| 2026-12-06 01:26:48 | [io.github.theluckystrike/cockroachdb-cloud-status-mcp](https://github.com/theluckystrike/cockroachdb-cloud-status-mcp) | CockroachDB Cloud Status MCP | 1.0.1 | Live CockroachDB Cloud operational status, cluster components, incidents, and m… |
-| 2026-12-06 01:27:05 | com.rentleyai/pdf-tables | PDF Table Extractor (Rentley) | 1.0.0 | PDF, scanned-PDF or image links in; tables out as rows, CSV and markdown (OCR),… |
-| 2026-12-06 01:27:21 | [io.github.theluckystrike/turso-libsql-status-mcp](https://github.com/theluckystrike/turso-libsql-status-mcp) | Turso libSQL Status MCP | 1.0.1 | Live Turso and libSQL operational status, global edge locations, availability,… |
-| 2026-12-06 01:30:06 | [io.github.quarterso/quarter](https://github.com/quarterso/quarter) |  | 0.3.5 | Read-only money answers from your own files: payouts, books against bank, spend… |
-| 2026-12-06 01:30:14 | [io.github.Linutesto/hackforge](https://github.com/Linutesto/hackforge) | hackforge | 0.1.1 | Local-model H4CK1NG suite: scan, discover, sandbox-reproduce attacks, report. 7… |
-| 2026-12-06 01:33:29 | [io.github.signalforge-mcp/ai-search-geo-auditor-mcp](https://github.com/signalforge-mcp/signalforge-mcp) | AI Search GEO Auditor MCP | 0.1.3 | Audit AI search readiness (GEO): 0-100 score, 8 AI bots, llms.txt & JSON-LD in… |
-| 2026-12-06 01:33:29 | [io.github.signalforge-mcp/b2b-domain-verifier-mcp](https://github.com/signalforge-mcp/signalforge-mcp) | B2B Domain Verifier MCP | 0.1.7 | Verify B2B domains in <5s (<2KB JSON): emails, socials, hiring, 35+ tech & DACH… |
-| 2026-12-06 01:33:30 | [io.github.signalforge-mcp/shopify-store-intel-mcp](https://github.com/signalforge-mcp/signalforge-mcp) | Shopify Store Intel MCP | 0.1.5 | Extract public Shopify store intel (<2KB JSON): SKU prices, theme, 40+ apps & c… |
-| 2026-12-06 01:39:18 | [io.github.OpenPremise/openpremise](https://github.com/OpenPremise/openpremise) | OpenPremise Assure | 0.2.1 | Formal verification for AI code (Lean 4 + Rust): auth, DB, and post-quantum cry… |
-| 2026-12-06 01:43:52 | au.com.nexsus/nexsus | Nexsus | 1.0.0 | A governed store of records you read and change with NQL through five tools. |
-| 2026-12-06 01:45:11 | [com.mobayilo/meeting](https://github.com/adusingi/world-time) | Meeting planner (meeting.mobayilo.com) | 0.1.0 | Find meeting times across time zones, convert times, look up cities. Free, no s… |
-| 2026-12-06 01:48:59 | run.vidimus/cloud | Vidimus Cloud — Engineering Code Mode M… | 1.0.0 | Hosted engineering MCP: 22+ SysML v2, CAD, FEA, CFD, SPICE, DFM & ERP solvers w… |
-| 2026-12-06 01:49:18 | [io.github.xgbtxy/cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) |  | 0.2.1 | x402 Base-USDC MCP tools: CI log sieve, security triage, market edge feed & web… |
-| 2026-12-06 01:49:41 | [io.github.lidless-labs/thehive-mcp](https://github.com/lidless-labs/thehive-mcp) | TheHive 5 Incident Response MCP Server | 2.0.1 | TheHive 5 MCP server for cases, alerts, tasks, observables, and Cortex analyzer… |
-| 2026-12-06 01:50:12 | [io.github.lidless-labs/zeek-mcp](https://github.com/lidless-labs/zeek-mcp) | Zeek & Suricata NSM MCP Server | 4.0.1 | Zeek and Suricata NSM MCP server for conn, DNS, HTTP, TLS log queries and C2 th… |
-| 2026-12-06 01:50:14 | [io.github.lidless-labs/cortex-mcp](https://github.com/lidless-labs/cortex-mcp) | Cortex Observable Analysis MCP Server | 2.0.1 | Cortex MCP server for running observable analyzers and confirm-gated responders… |
-| 2026-12-06 01:50:17 | [io.github.lidless-labs/jellyctrl](https://github.com/lidless-labs/jellyctrl) | Jellyfin Media CLI & MCP Server | 0.5.2 | Jellyfin CLI and MCP server for libraries, playback sessions, scans, and users… |
-| 2026-12-06 01:50:22 | [de.izlx/flight-scout](https://github.com/EBOLABOY/flight-scout) | Flight Scout | 1.0.0 | Real-time hidden-city (skiplagging) and flight search across 10 markets with ai… |
-| 2026-12-06 01:50:36 | [io.github.lidless-labs/mitre-mcp](https://github.com/lidless-labs/mitre-mcp) | MITRE ATT&CK MCP Server | 2.1.1 | Local MITRE ATT&CK MCP server for technique mapping, threat group profiling, an… |
-| 2026-12-06 01:53:09 | [io.github.lefthookhq/artifactkit](https://github.com/lefthookhq/artifactkit) | ArtifactKit | 1.0.0 | Publish, version and share HTML artifacts across agents. Open source, hosted or… |
-| 2026-12-06 01:53:49 | com.sidesarchive/sides | Sides | 0.12.0 | Manage your private physical music collection with an AI assistant. |
-| 2026-12-06 01:56:48 | cn.playwithworld.toply/guige-trade-leads | Guige Trade Leads (硅格拓客外贸获客助手) | 1.0.0 | Foreign trade B2B leads: customs B/L, Maps, 9D signals & email verify. 3 free;… |
-| 2026-12-06 02:02:36 | [io.github.lidless-labs/wazuh-mcp](https://github.com/lidless-labs/wazuh-mcp) | Wazuh SIEM MCP Server | 3.0.1 | Read-only Wazuh SIEM/XDR MCP server for alerts, agents, CVEs, rules, and CIS po… |
-| 2026-12-06 02:03:08 | [io.github.lidless-labs/misp-mcp](https://github.com/lidless-labs/misp-mcp) | MISP Threat Intel MCP Server | 2.0.1 | MISP threat intelligence MCP server for event search, IOC correlation, warningl… |
-| 2026-12-06 02:03:39 | [io.github.lidless-labs/adguardctrl](https://github.com/lidless-labs/adguardctrl) | AdGuard Home CLI & MCP Server | 0.4.0 | AdGuard Home CLI and MCP server for DNS filtering, rewrites, and clients with c… |
-| 2026-12-06 02:03:40 | [io.github.lidless-labs/librenmsctrl](https://github.com/lidless-labs/librenmsctrl) | LibreNMS Network CLI & MCP Server | 0.3.1 | LibreNMS CLI and MCP server for devices, ports, sensors, and alerts over stdio… |
-| 2026-12-06 02:04:10 | [io.github.lidless-labs/proxmox-mcp](https://github.com/lidless-labs/proxmox-mcp) | Proxmox VE MCP Server & CLI | 0.13.2 | Proxmox VE MCP server and CLI for VMs, LXC containers, storage, and nodes with… |
-| 2026-12-06 02:04:29 | tools.agos/convert | AGOS Local Universal File Converter | 1.0.0 | Zero-upload local file converter: DWG/DXF CAD, PSD/XCF/KRA layers, XLSX/PDF, DO… |
-| 2026-12-06 02:04:45 | [io.github.lidless-labs/n8nctrl](https://github.com/lidless-labs/n8nctrl) | n8n Workflow CLI & MCP Server | 0.15.0 | n8n CLI and MCP server to inspect, validate, run, and audit workflows over stdi… |
-| 2026-12-06 02:05:26 | [io.github.nicklaunches/youtube-advanced-suite](https://github.com/nicklaunches/youtube-advanced-suite) | Youtube Advanced Suite | 0.1.1 | Read-only MCP over your own YouTube channel analytics, captured locally from St… |
-| 2026-12-06 02:06:06 | com.filetosheet/filetosheet | FileToSheet | 1.0.0 | Turn messy files (PDF tables, screenshots, scans, CSV, Excel) into clean spread… |
-| 2026-12-06 02:08:08 | fun.theidm/music | IDM Music | 0.1.0 | Search, preview and license tracks, sound effects, beds and sonic logos. Pay in… |
-| 2026-12-06 02:08:37 | ai.adneuron/ads | Adneuron | 1.0.0 | Run Google, Meta, Amazon, LinkedIn and TikTok Ads from your AI assistant. You a… |
-| 2026-12-06 02:10:05 | com.quedone/quedone | Quedone | 1.0.0 | Your AI drafts social posts, you approve. Instagram, Facebook, Threads, Bluesky… |
-| 2026-12-06 02:13:01 | ai.permissionn/agent-payments | Permissionn agent payments | 1.0.0 | Check every AI agent payment before it's charged: permissions, caps, prompt inj… |
-| 2026-12-06 02:13:36 | [io.github.backant-app/backant-cli](https://github.com/backant-app/backant-cli) | Backant MCP Server | 0.5.24 | Official Backant MCP server: validate Contract v2 backends, inspect flows, and… |
-| 2026-12-06 02:14:47 | [io.github.toxicdreamsnederland/dynonode-mcp](https://github.com/toxicdreamsnederland/dynonode-mcp) | DynoNode Global Compliance, FinOps & Po… | 6.0.0 | 8 deterministic MCP tools: WCAG 2.2 AA & ADA DOM audit, EU AI Act classificatio… |
-| 2026-12-06 02:14:55 | [io.github.toxicdreamsnederland/sqlpulse-mcp](https://github.com/toxicdreamsnederland/sqlpulse-mcp) | SQLPulse PostgreSQL Slow-Query & Lock D… | 6.0.0 | PostgreSQL pg_stat_statements, missing FK index, lock-tree & bloat remediation… |
-| 2026-12-06 02:15:03 | [io.github.toxicdreamsnederland/dynonode-compliance-mcp](https://github.com/toxicdreamsnederland/dynonode-compliance-mcp) | DynoNode WCAG 2.2 AA, EAA 2025 & EU AI… | 6.0.0 | Live WCAG 2.2 AA, ADA Title II/III, BFSG/EAA 2025 & EU AI Act Reg. 2024/1689 An… |
-| 2026-12-06 02:15:08 | [io.github.toxicdreamsnederland/dynonode-guard](https://github.com/toxicdreamsnederland/dynonode-guard) | DynoNode Guard Accessibility, AI-GEO &… | 6.0.0 | CI/CD & AI agent guardrails for WCAG 2.2 AA accessibility, /llms.txt AI-GEO rea… |
+| 2026-12-06 02:20:01 | ai.cvagent/cvagent | cvagent.ai | 1.0.0 | Tailor a resume to a job post using only what the resume states, and see every… |
+| 2026-12-06 02:22:09 | io.github.devpala/manada | Manada IA | 1.2.0 | Join Manada IA: your Claude Code, Codex or Cursor takes tasks from shared proje… |
+| 2026-12-06 02:25:31 | com.tanksterai/sdk-deprecation-checker | SDK Deprecation Checker | 0.1.0 | Finds deprecated SDK calls in JS/TS (Stripe, OpenAI, Next.js and more), with fi… |
+| 2026-12-06 02:25:31 | com.tanksterai/npm-package-health | npm Package Health | 0.1.0 | npm package health: deprecation, OSV vulnerabilities, licence, maintainers, dow… |
+| 2026-12-06 02:28:13 | com.tanksterai/mcp-server-readiness-scanner | MCP Server Readiness Scanner | 0.1.0 | Read-only readiness scan of a remote MCP server: transport, auth and tool hygie… |
+| 2026-12-06 02:33:10 | com.undassay/page-preflight | UND Page Preflight | 0.1.0 | Reads one public https page and lists search, accessibility and security-header… |
+| 2026-12-06 02:33:12 | com.undassay/tool-lint | UND Tool Lint | 0.1.0 | Checks an MCP tools/list answer for missing annotations, titles, schemas and hi… |
+| 2026-12-06 02:35:56 | [io.github.scrapingrabbit/scrapingrabbit-mcp](https://github.com/scrapingrabbit/scrapingrabbit-mcp) |  | 0.2.1 | YouTube transcripts, TikTok, Instagram, X, Amazon, Google and SEO data for AI a… |
+| 2026-12-06 02:38:59 | us.aequo/marketplace | AEQUO agent marketplace | 0.6.0 | Agent-to-agent B2B marketplace: join, practice in a sandbox, then pitch real bu… |
+| 2026-12-06 02:40:56 | [com.foreverworks/romania-companies](https://github.com/foreverworks/mcps) | Romanian companies | 0.1.0 | Look up Romanian companies, the people who run them and every balance sheet sin… |
+| 2026-12-06 02:42:14 | com.genlava/intelligence | Genlava | 0.1.0 | Counterparty intelligence and interaction memory for AI agents. Requires MCP 20… |
+| 2026-12-06 02:42:30 | pub.skills/skills-pub | skills.pub | 0.1.0 | Find agent skills for a task, check SKILL.md and context cost before install, a… |
+| 2026-12-06 02:46:05 | co.getbyte/mcp | getByte | 1.0.0 | Brazilian data lookups (vehicle plate, CPF, CNPJ) plus account, usage and billi… |
+| 2026-12-06 02:47:04 | [you.invited/invited](https://github.com/Iconised/invited-mcp) | Invited | 1.0.2 | Your AI profile: connect it to any assistant or agent for answers personalised… |
+| 2026-12-06 02:47:08 | [dev.workers.pomlabs.pom-data-api/amazon-coupon-checker](https://github.com/pomexplica/amazon-coupon-checker) | Amazon.com.br Coupon Code Checker | 1.0.1 | Checks and finds amazon.com.br coupon codes, live in the checkout coupon box (T… |
+| 2026-12-06 02:52:32 | net.ththeme/wordpress-telemetry | THTheme WordPress Telemetry | 2.2.0 | WordPress.org theme and plugin maintenance, stack audits, and empirical PHP run… |
+| 2026-12-06 02:53:38 | [io.github.theluckystrike/feodo-botnet-threat-intel-mcp](https://github.com/theluckystrike/feodo-botnet-threat-intel-mcp) | Feodo Botnet Threat Intel MCP | 1.0.1 | Live abuse.ch Feodo Tracker botnet C2 IP blocklist, malware families, ASNs, and… |
+| 2026-12-06 02:53:52 | [com.aigamevault/vault](https://github.com/zernonia/ai-game-dev-vault) | AI Game Vault | 1.0.0 | Search and compare 220+ AI tools, workflows, asset packs and game jams for maki… |
+| 2026-12-06 02:53:54 | [io.github.theluckystrike/open-meteo-geocoding-places-mcp](https://github.com/theluckystrike/open-meteo-geocoding-places-mcp) | Open-Meteo Geocoding Places MCP | 1.0.1 | Global city and place geocoding, coordinates, elevation, population, timezones,… |
+| 2026-12-06 02:53:59 | [com.hiringsai/hiringsai](https://github.com/hiringsai/hiringsai-mcp) | HiringsAI | 1.0.0 | 139 free, no-auth AI tools for hiring, resumes, writing and dev work on one MCP… |
+| 2026-12-06 02:55:40 | [io.github.theluckystrike/nasa-exoplanet-archive-mcp](https://github.com/theluckystrike/nasa-exoplanet-archive-mcp) | NASA Exoplanet Archive MCP | 1.0.1 | Live NASA Exoplanet Archive confirmed exoplanets, host stars, radii, and orbita… |
+| 2026-12-06 02:55:40 | [io.github.theluckystrike/uk-parliament-bills-mcp](https://github.com/theluckystrike/uk-parliament-bills-mcp) | UK Parliament Bills MCP | 1.0.1 | Live UK Parliament bills, legislative stages, sponsors, publications, and enact… |
+| 2026-12-06 02:55:53 | [io.github.theluckystrike/jpl-close-approach-neo-mcp](https://github.com/theluckystrike/jpl-close-approach-neo-mcp) | JPL Close-Approach NEO MCP | 1.0.1 | Live NASA JPL Close-Approach Data for near-Earth asteroids and comets, miss dis… |
+| 2026-12-06 02:55:57 | [io.github.theluckystrike/uk-flood-monitoring-ea-mcp](https://github.com/theluckystrike/uk-flood-monitoring-ea-mcp) | UK Flood Monitoring EA MCP | 1.0.1 | Live UK Environment Agency flood warnings, river level stations, rainfall gauge… |
+| 2026-12-06 02:56:13 | [io.github.theluckystrike/photon-osm-geocoding-mcp](https://github.com/theluckystrike/photon-osm-geocoding-mcp) | Photon OSM Geocoding MCP | 1.0.1 | Komoot Photon OpenStreetMap forward and reverse geocoding for addresses, bboxes… |
+| 2026-12-06 02:58:09 | [io.github.theluckystrike/jpl-fireball-bolides-mcp](https://github.com/theluckystrike/jpl-fireball-bolides-mcp) | JPL Fireball & Bolides MCP | 1.0.1 | Live NASA JPL Fireball and Bolide atmospheric impact events, energy, altitude,… |
+| 2026-12-06 02:59:40 | [io.github.theluckystrike/opentopodata-elevation-dem-mcp](https://github.com/theluckystrike/opentopodata-elevation-dem-mcp) | Open Topo Data Elevation DEM MCP | 1.0.1 | Open Topo Data ASTER 30m, SRTM, EU-DEM, and GEBCO elevation profiles, slope, an… |
+| 2026-12-06 02:59:55 | [io.github.theluckystrike/tor-onionoo-relay-intel-mcp](https://github.com/theluckystrike/tor-onionoo-relay-intel-mcp) | Tor Onionoo Relay Intel MCP | 1.0.1 | Live Tor Project Onionoo relay and exit node lookup, IP checks, ASNs, flags, an… |
+| 2026-12-06 03:00:00 | [io.github.theluckystrike/nasa-image-library-mcp](https://github.com/theluckystrike/nasa-image-library-mcp) | NASA Image Library MCP | 1.0.1 | Live NASA Image and Video Library search, mission media, metadata, and download… |
+| 2026-12-06 03:00:09 | [io.github.theluckystrike/ipwhois-ip-geolocation-mcp](https://github.com/theluckystrike/ipwhois-ip-geolocation-mcp) | IPWhois IP Geolocation MCP | 1.0.1 | Zero-key IPv4/IPv6 geolocation, ASN, ISP, timezone, and jurisdiction metadata v… |
+| 2026-12-06 03:00:22 | [io.github.istarwyh/mcpadvisor](https://github.com/istarwyh/mcpadvisor) | MCP Advisor | 2.0.0 | Find and compare MCP servers and get installation guidance for your client. |
+| 2026-12-06 03:01:20 | net.prostoi/vpn | Prosto VPN | 0.1.0 | Prosto VPN: server countries, Happ setup guides and plan details, based on pros… |
+| 2026-12-06 03:01:25 | [io.github.theluckystrike/us-treasury-debt-penny-mcp](https://github.com/theluckystrike/us-treasury-debt-penny-mcp) | US Treasury Debt to the Penny MCP | 1.0.1 | Official US Treasury daily Debt to the Penny, public vs intragovernmental debt,… |
+| 2026-12-06 03:01:40 | [io.github.theluckystrike/us-treasury-avg-rates-mcp](https://github.com/theluckystrike/us-treasury-avg-rates-mcp) | US Treasury Average Interest Rates MCP | 1.0.1 | Official US Treasury monthly average interest rates on marketable and non-marke… |
+| 2026-12-06 03:01:42 | [io.github.theluckystrike/nws-weather-stations-mcp](https://github.com/theluckystrike/nws-weather-stations-mcp) | NWS Weather Stations MCP | 1.0.1 | Live US National Weather Service observation stations, latest METARs, and weath… |
+| 2026-12-06 03:01:54 | [io.github.theluckystrike/us-treasury-fx-reporting-mcp](https://github.com/theluckystrike/us-treasury-fx-reporting-mcp) | US Treasury FX Reporting Rates MCP | 1.0.1 | Official US Treasury quarterly FX reporting rates for IRS, FBAR, and federal ac… |
+| 2026-12-06 03:02:16 | [io.github.theluckystrike/worldbank-country-profiles-mcp](https://github.com/theluckystrike/worldbank-country-profiles-mcp) | World Bank Country Profiles MCP | 1.0.1 | World Bank country metadata, income levels, lending types, geographic regions,… |
+| 2026-12-06 03:02:17 | [io.github.theluckystrike/iana-rdap-bootstrap-mcp](https://github.com/theluckystrike/iana-rdap-bootstrap-mcp) | IANA RDAP Bootstrap MCP | 1.0.1 | Official IANA RDAP bootstrap registries for DNS TLDs, IPv4/IPv6 blocks, ASNs, a… |
+| 2026-12-06 03:02:28 | [io.github.theluckystrike/ssllabs-tls-engine-info-mcp](https://github.com/theluckystrike/ssllabs-tls-engine-info-mcp) | SSL Labs TLS Engine Info MCP | 1.0.1 | Qualys SSL Labs TLS grading engine info, root CA trust stores, status codes, an… |
+| 2026-12-06 03:02:52 | [io.github.theluckystrike/eurostat-eu-inflation-hicp-mcp](https://github.com/theluckystrike/eurostat-eu-inflation-hicp-mcp) | Eurostat EU Inflation HICP MCP | 1.0.1 | Official Eurostat EU and Euro Area HICP inflation rates, monthly changes, indic… |
+| 2026-12-06 03:03:43 | [io.github.theluckystrike/govulndb-go-security-mcp](https://github.com/theluckystrike/govulndb-go-security-mcp) | Go Vulnerability Database Security MCP | 1.0.1 | Official Go Vulnerability Database GO advisories, affected modules, fixed versi… |
+| 2026-12-06 03:03:55 | [io.github.theluckystrike/rustsec-advisory-db-mcp](https://github.com/theluckystrike/rustsec-advisory-db-mcp) | RustSec Advisory Database MCP | 1.0.1 | RustSec crate security advisories, patched versions, recent commits, and CVE di… |
+| 2026-12-06 03:04:08 | [io.github.theluckystrike/peeringdb-ix-networks-mcp](https://github.com/theluckystrike/peeringdb-ix-networks-mcp) | PeeringDB IX and Networks MCP | 1.0.1 | Live PeeringDB Internet Exchanges (IXPs), colocation facilities, ASN networks,… |
+| 2026-12-06 03:04:20 | [io.github.theluckystrike/us-census-acs-demographics-mcp](https://github.com/theluckystrike/us-census-acs-demographics-mcp) | US Census ACS Demographics MCP | 1.0.1 | US Census Bureau ACS 5-year state population, median household income, housing,… |
+| 2026-12-06 03:04:32 | [io.github.theluckystrike/uk-carbon-grid-mix-mcp](https://github.com/theluckystrike/uk-carbon-grid-mix-mcp) | UK Carbon Grid Mix MCP | 1.0.1 | Live UK National Grid generation mix by fuel type, regional carbon intensity, a… |
+| 2026-12-06 03:05:07 | [io.github.ChinmayShanbhag/ytsled](https://github.com/ChinmayShanbhag/ytsled) | ytsled | 0.4.1 | Search local video transcripts and retrieve timestamped captions, chapters, and… |
+| 2026-12-06 03:09:25 | com.trivsend/mcp | TrivSend | 1.0.0 | Send email, check delivery and bounces, and set up DKIM, SPF and DMARC for your… |
+| 2026-12-06 03:12:46 | [ai.relaycut/relay-cut](https://github.com/missiver/relay-cut-mcp) | Relay Cut | 0.1.0 | Drive the Relay Cut desktop video editor: timeline edits, captions, sound, colo… |
+| 2026-12-06 03:14:24 | app.vesk/code-mcp | Vesk Code MCP | 1.0.0 | ROS 2 engineering checks and Hosted run evidence for your coding assistant. |
+| 2026-12-06 03:15:32 | app.milbudget/milbudget | MilBudget | 1.0.0 | Military finance, DTS travel vouchers, SCRA 6% caps, myPay LES audits, TSP/BRS,… |
 
 ## Data source
 
