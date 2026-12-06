@@ -1,0 +1,21 @@
+created_at,server,title,version,repository,transports,description
+2026-12-06T03:22:26.275136Z,site.chatgpt.jonhyfun.alpha-memoria-x6ehvu/banana-listrada,Banana Listrada,1.0.0,,streamable-http,Compare conflicting public sources and propose a cited correction for human review.
+2026-12-06T03:30:18.550095Z,ai.tavallio/tavallio-mcp,Tavallio,1.0.0,,streamable-http,"Approval-first personal AI assistant, automations, calendar, and 80+ app skill gateway."
+2026-12-06T03:32:06.794685Z,io.github.NSky/protondrive,Proton Drive MCP,0.4.3,https://github.com/NSky/protondrive-client,,"Proton Drive for AI assistants: list, read, upload, download, move and trash files (unofficial)"
+2026-12-06T03:33:36.107243Z,ca.mihom/mihom,mihom,1.0.0,,streamable-http,"Canadian homes for sale (MLS® via CREA DDF®), market numbers, area facts and property insights."
+2026-12-06T03:39:03.46515Z,io.github.ant588362/alder,Alder,0.1.0,,streamable-http,"Before you buy: which US stores refund price drops, claim deadlines, and price-drop checks."
+2026-12-06T03:39:04.959802Z,io.github.shanstud/document-signer,,1.0.0,https://github.com/shanstud/document-signer-mcp,,"Sign, merge and split PDFs locally via MCP — no account, no envelopes, no upload."
+2026-12-06T03:39:48.023068Z,io.github.CPOFPUNJAB/eu-eaa-geo-auditor-mcp,EU EAA Accessibility & AI-Search GEO Auditor,1.0.0,,streamable-http,"EU EAA accessibility (WCAG 2.1 AA) and AI-Search GEO (/llms.txt, robots.txt, JSON-LD) audit."
+2026-12-06T03:39:50.151172Z,io.github.CPOFPUNJAB/b2b-domain-enricher-mcp,B2B Domain Enricher MCP,1.0.0,,streamable-http,"Extract B2B emails, phones, LinkedIn, 20+ tech/ad-pixel stacks, and /careers hiring signals."
+2026-12-06T03:40:47.982225Z,ai.memolyn/memolyn,Memolyn,0.6.1,,streamable-http,"One shared memory for ChatGPT, Claude, Codex and other AI apps. Sign in with OAuth."
+2026-12-06T03:43:28.789435Z,io.github.95xp4qk8y5-code/axivault-mcp-toolkit,AxiVault & x402 Security/DeFi Intelligence MCP,1.1.0,https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit,streamable-http,"Cancun EVM bytecode audit, GHSA+EPSS supply-chain gate, restaking/Pendle/Polymarket & AI compute."
+2026-12-06T03:52:25.76285Z,io.github.h-yiu/easycrews,easycrews,1.1.5,,,"Lightweight local MCP bus letting Claude, Codex, Antigravity & Gemini sessions talk directly."
+2026-12-06T04:00:45.113893Z,com.assertinbox/mail,AssertInbox,0.1.1,,streamable-http,"Test inboxes for E2E tests and AI agents: wait for emails, read OTP codes and magic links."
+2026-12-06T04:01:26.7395Z,ai.useoverdrive/overdrive,Overdrive,1.0.0,,streamable-http,"Keep agents on track: enforce repo rules, restore decisions after compaction, and stop stalled runs."
+2026-12-06T04:03:17.269451Z,io.github.CairnRemembers/cairn-remembers,Cairn Remembers,0.4.1,https://github.com/CairnRemembers/cairn,,"Shared local-first memory for Claude, Codex and Gemini via MCP/CLI, plus a multi-agent Workspace."
+2026-12-06T04:03:27.431882Z,io.github.szj2ys/big-walk-guide,Big Walk Guide,1.0.0,https://github.com/szj2ys/big-walk-guide-kit,streamable-http,"Search and read 39 bilingual Big Walk puzzle guides, map coordinates and co-op protocols."
+2026-12-06T04:03:50.770925Z,com.accessnationalharbor/corridor-mcp,Access National Harbor Destination MCP,0.1.0,,streamable-http,"Experiences, shows, dining, menus, Potomac water taxi, and visit planning for National Harbor."
+2026-12-06T04:04:51.42715Z,com.strongtoweronline/freight-intelligence,Strong Tower Consulting Freight Intelligence,1.0.0,https://github.com/stjmelliott/strong-tower-freight-mcp,streamable-http,"Zero-auth freight MCP: X12 EDI, EIA diesel FSC, FMCSA census, LTL NMFC, lane math & AI governance."
+2026-12-06T04:09:41.250179Z,cloud.itda/itda,itda (잇다),0.110.1,,streamable-http,"AI that connects you to real people in Korea: find services and public data, then consult experts."
+2026-12-06T04:10:46.39864Z,io.github.opentrends-io/opentrends,OpenTrends,0.3.0,https://github.com/opentrends-io/opentrends,streamable-http,"First-hand AI and tech news: stories merged across outlets, daily digests in 8 languages."
+2026-12-06T04:18:08.190455Z,com.certsexpire/certsexpire,CertsExpire,1.0.0,,streamable-http,Track ACORD 25 certificate of insurance expiration dates and extract their fields.
