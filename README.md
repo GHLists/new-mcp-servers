@@ -9,51 +9,53 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 17:21 UTC
+## Latest list — 2026-12-06 18:20 UTC
 
-New MCP servers published between 2026-12-06 16:19 UTC and 2026-12-06 17:21 UTC.
+New MCP servers published between 2026-12-06 17:21 UTC and 2026-12-06 18:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-06T17-21-28-052968Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-06T18-20-32-772122Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-06 16:21:39 | app.tellfix/tellfix | Tellfix | 1.0.1 | Read, search and triage the bug reports and feature requests your users send th… |
-| 2026-12-06 16:21:58 | [com.dealportrait/mcp](https://github.com/dealportrait/dealportrait-mcp) | DealPortrait | 1.5.0 | Create co-branded B2B sales proposals, interactive ROI pitches, and digital sal… |
-| 2026-12-06 16:22:58 | com.wysebridge/patent-bar | Wysebridge Patent Bar Study | 1.0.0 | Free USPTO Patent Bar study: released exam questions with model answers, MPEP s… |
-| 2026-12-06 16:22:58 | com.wysebridge/mcp | Wysebridge Patent Bar & Patent Practiti… | 1.1.0 | Patent Bar prep, MPEP, patent jobs, and USPTO practitioner data since 2006. Pay… |
-| 2026-12-06 16:29:55 | com.suremedico/dental-network | SureMedico Dental Network | 1.0.0 | Live dental jobs, visiting consultants, used equipment, courses and suppliers f… |
-| 2026-12-06 16:33:45 | studio.linguamusica/lingua-musica | Lingua Musica | 1.0.0 | Learn a language through songs: lyrics, word meanings, worksheets and daily les… |
-| 2026-12-06 16:35:53 | app.focus100/focus | Focus 100 | 1.0.0 | Let your AI assistant read, add and complete tasks in your Focus 100 to-do app. |
-| 2026-12-06 16:36:01 | kr.woodle/open-wiki | 오픈위키 (Open Wiki AI) | 1.0.0 | Korean learning wiki: search and read sourced articles on math, science, tech a… |
-| 2026-12-06 16:37:59 | [io.github.normahubcc/mcpsheriff](https://github.com/normahubcc/mcpsheriff) | mcpsheriff | 2.0.2 | Offline zero-LLM MCP security auditor: 40 rules for configs, skills, hooks, OAu… |
-| 2026-12-06 16:38:38 | [io.github.nhule9279/unslop-channel](https://github.com/nhule9279/unslop-channel) | Unslop: AI Channel Check | 0.1.3 | Check faceless and AI-assisted YouTube channels against YouTube's monetization… |
-| 2026-12-06 16:38:58 | [io.github.baires/dynocap](https://github.com/baires/dynocap) | DynoCap | 0.5.0 | Run Linux tasks on an Apple Silicon Mac with a signed DynoCap CLI and prepared… |
-| 2026-12-06 16:39:27 | ai.extraordinaire/perla | Perla | 0.3.0 | Perla: start, follow and draft work requests for a person. A person approves ev… |
-| 2026-12-06 16:40:00 | io.github.CPOFPUNJAB/domain-whois-ssl-dmarc-mcp | Domain WHOIS, SSL Expiry, DMARC, SPF &… | 1.0.0 | ICANN RDAP/WHOIS expiry, live SSL cert expiry, recursive SPF, DMARC, DKIM & BIM… |
-| 2026-12-06 16:41:33 | [io.github.Co-DNA/codna](https://github.com/Co-DNA/codna) | CoDNA knowledge base | 0.1.0 | Self-hosted team knowledge base; each AI tool acts with the permissions of its… |
-| 2026-12-06 16:42:03 | dev.workers.ryu-7f5.quantforge-hub/dataset-etl-dedupe-normalizer | Dataset, CSV & JSONL Merge, Dedupe & LL… | 1.0.0 | Merge, dedupe, redact PII, validate schemas, and format CSV/TSV/JSON/JSONL for… |
-| 2026-12-06 16:42:04 | dev.workers.ryu-7f5.quantforge-hub/tech-stack-security-headers-auditor | Web Tech Stack & HTTP Security Headers… | 1.0.0 | Detect 60+ web tech stacks and grade OWASP/RFC HTTP security headers (A+ to F)… |
-| 2026-12-06 16:42:05 | dev.workers.ryu-7f5.quantforge-hub/academic-research-papers-mcp | Academic Research Papers, Citations & P… | 1.0.0 | Search papers, citations & preprints across OpenAlex, Crossref, arXiv & PubMed… |
-| 2026-12-06 16:42:16 | com.showhubco/showhub | ShowHub | 1.0.0 | Turn a podcast, YouTube channel, or music catalog into a website with a page fo… |
-| 2026-12-06 16:43:39 | com.altumediastudios.chain/maxialchain | MaxialChain | 0.1.1 | Safety tools for paying AI agents: token scam check, safe swaps, tx dry-run, Aa… |
-| 2026-12-06 16:45:52 | ai.olud/olud | olud.ai | 1.0.0 | Search 12,000+ open-source AI projects, model prices and open-source alternativ… |
-| 2026-12-06 16:46:37 | dev.seenby/analytics | Seenby | 1.0.0 | Web analytics an agent sets up alone, with no account: visitors, sources and AI… |
-| 2026-12-06 16:47:01 | [com.bellyfed/mcp](https://github.com/BellyFed/bellyfed-mcp) | BellyFed | 1.0.0 | Connect to BellyFed trips, itinerary checks, prep lists, spending, places, and… |
-| 2026-12-06 16:47:18 | studio.xarmotion/xarmotion | XarMotion Studio | 1.0.0 | Motion design library for your AI: 98 films with prompts, 9 styles, fonts, SFX… |
-| 2026-12-06 16:49:50 | ai.writingtools/writingtools-ai | WritingTools.ai | 1.0.0 | Read, create, publish, and delete WritingTools.ai editor drafts from your AI as… |
-| 2026-12-06 16:49:54 | dev.beforebuild/before-build | Before Build | 0.9.0-beta.7 | Check a proposed software build for existing features, products, APIs and hybri… |
-| 2026-12-06 16:51:22 | [io.github.maciejwitalinski/provenance](https://github.com/maciejwitalinski/Provenance) |  | 0.1.0 | Self-hosted registry of household devices, receipts, warranties, OCR and FTS5 s… |
-| 2026-12-06 16:53:13 | app.airbin.mcp/airbin | Airbin | 1.0.0 | Your Airbin AI cloud in any AI app: ask about files, search, pictures, songs, r… |
-| 2026-12-06 17:02:20 | com.arenarete/arena-rete | Arena Rete | 1.0.0 | Italian football: Serie A, B, C fixtures, results, standings, TV channels, top… |
-| 2026-12-06 17:02:43 | space.number7/natural-rubber-weather | Summer Natural Rubber Weather · 天然橡胶产区天气 | 1.30.0 | Weekly rain and forecast revisions with sources for Thailand, Indonesia, India… |
-| 2026-12-06 17:05:01 | io.github.erlancarreira/desktopmcp | DesktopMCP | 2.1.0 | Control your PC from any MCP client: files, browser tabs, screenshots and a sec… |
-| 2026-12-06 17:06:16 | [co.tuvora/tuvora](https://github.com/paradox-kush/tuvora-claude-plugin) | Tuvora: tidy your own IPTV playlists an… | 1.0.0 | Manage your Tuvora player account: tidy your own playlists, hide, pin and group… |
-| 2026-12-06 17:10:46 | [io.github.bradley0710/shipvet](https://github.com/bradley0710/shipvet) | shipvet Pre-Flight Security Gate | 0.3.1 | Local-first AI code, slopsquatting, secret, and MCP rug-pull security scanner. |
-| 2026-12-06 17:11:29 | com.emailprices/prices | Email Prices | 1.0.0 | Daily prices of 22 email marketing platforms, read from their own pricing pages… |
-| 2026-12-06 17:11:50 | [io.github.ffschrattenecker/tm1-mcp-server](https://github.com/ffschrattenecker/tm1-mcp-server) | TM1 MCP Server | 11.3.2 | MCP server for IBM Planning Analytics / TM1 — cubes, dimensions, cells, TI, rul… |
-| 2026-12-06 17:13:01 | app.baylark/baylark | Baylark | 1.0.0 | Baylark is a money plan app for couples and families, made by Linnet Legacies. |
-| 2026-12-06 17:15:27 | [io.github.dakisxxx-oss/dungmark](https://github.com/dakisxxx-oss/dungmark) | dungmark | 0.2.0 | Convert files and URLs to Markdown for LLMs. Local stdio MCP server. |
-| 2026-12-06 17:20:56 | com.veraxguard.api/company-registry | VeraxGuard Company Registry | 0.2.0 | Official company registry data for agents: verify a firm exists, its status, le… |
+| 2026-12-06 17:27:14 | [io.github.aistoragedepot-admin/aistoragedepot-mcp](https://github.com/AIStorageDepot/aistoragedepot-mcp) | AIStorageDepot | 0.7.0 | Prompt, rules, skills & docs library over MCP. No token = read-only sample of t… |
+| 2026-12-06 17:29:07 | [ng.estreat/ndpa-reference](https://github.com/NijTeck/estreat-ndpa-mcp) | Estreat NDPA 2023 and GAID 2025 Referen… | 1.0.0 | Nigeria NDPA 2023 and GAID 2025 Schedule 2 CAR checklists, 72h WAT breach clock… |
+| 2026-12-06 17:30:00 | [io.github.3356153957/missionplanner-mcp](https://github.com/3356153957/missionplanner-mcp) | Mission Planner MCP | 0.4.0 | Mission Planner-style ArduPilot control for AI: parameters, missions, guided mo… |
+| 2026-12-06 17:30:02 | dev.healthcare/mcp | healthcare.dev | 0.1.0 | Remote MCP for US healthcare data: ICD-10, HCPCS, NDC, RxNorm, NPI, Medicare co… |
+| 2026-12-06 17:30:32 | [com.wyresup/wyrenet-mcp](https://github.com/ihyatafsir/wyrenet-mcp) | WyreNet & WyreSup MCP | 1.2.0 | Free MCP: 120 KhalilAlgoWorks AI/SWE algorithms, 246 Classical EPUBs & #agent-m… |
+| 2026-12-06 17:31:11 | [io.github.Code-Ninety/claude-bedrock-mcp-server](https://github.com/Code-Ninety/claude-bedrock-mcp-server) | Claude on AWS Bedrock MCP Server | 1.0.0 | Governed Claude on AWS Bedrock MCP server with Decimal cost budgets, guardrails… |
+| 2026-12-06 17:31:32 | [io.github.sight-picture/roslyn-mcp](https://github.com/sight-picture/Roslyn-Backed-MCP) |  | 5.3.0 | Local-first MCP server for semantic C# analysis & refactoring via Roslyn & MSBu… |
+| 2026-12-06 17:35:33 | [io.github.garrywilliamss/animatecaptions](https://github.com/garrywilliamss/animatecaptions-mcp-server) | AnimateCaptions | 0.1.0 | Add animated word-by-word captions to videos (TikTok/Reels/Shorts style) and ge… |
+| 2026-12-06 17:37:01 | [com.pacificcoastroofs/roof-estimate](https://github.com/JeremyCartier1990/HomeFirstRoofing) | Pacific Coast Roofs Estimate | 1.0.0 | Budget roof estimates for California homeowners. |
+| 2026-12-06 17:38:28 | com.peakvisor/topomcp | PeakVisor TopoMCP: Mountain Intelligence | 0.7.0 | Plan hikes and ski tours on a 3D mountain map, check snow and avalanche reports… |
+| 2026-12-06 17:38:50 | [io.github.OrionArchitekton/orion-browser-oss](https://github.com/OrionArchitekton/orion-browser-oss) | orion-browser | 0.1.1 | Signed-in Chrome browsers for AI agents: one per identity, leased to one agent… |
+| 2026-12-06 17:43:26 | com.precisionalgorithms/markets | Precision Algorithms Markets | 1.0.0 | Research Kalshi and Polymarket prediction markets with Precision's market intel… |
+| 2026-12-06 17:44:54 | io.github.ybonda/stasho | Stasho | 0.51.0 | One memory for all your AI apps: save whole pages, find them by words or meanin… |
+| 2026-12-06 17:46:56 | in.arakhne/mcp | Arakhne | 1.0.0 | Custom printed tees and hoodies in India: names in any script, your own art, or… |
+| 2026-12-06 17:48:12 | [io.github.levykit/ci-cost-check](https://github.com/levykit/ci-cost-check) | Levykit CI Cost Check | 1.0.0 | Reads GitHub Actions workflow YAML and reports CI cost risks with paste-ready f… |
+| 2026-12-06 17:50:35 | io.github.Stayfinmatch/skdatalabs-b2b-mcp | SK Data Labs Official B2B Lead Registri… | 1.0.1 | Search 26+ official US, UK, EU & CA B2B registries (SEC RIAs, Lawyers, Doctors)… |
+| 2026-12-06 17:51:30 | [com.nursingmastery/employers](https://github.com/Awhitter/nursing-mastery-employers-plugin) | Nursing Mastery for Employers | 1.0.0 | Live US nurse hiring market pay, hospital page audits, ATS routing, and direct-… |
+| 2026-12-06 17:51:40 | art.renderra/dub | Renderra Dub | 1.0.0 | Dub a video ad into 20 languages with a studio voice. $0.15 per language, per s… |
+| 2026-12-06 17:51:41 | art.renderra/subtitles | Renderra Subtitles | 1.0.0 | Add captions to a video: burned in or as .srt/.vtt files, in 20 languages. From… |
+| 2026-12-06 17:51:49 | ink.lap/human-tasks |  | 1.0.1 | Hire a real human in China for physical tasks: price checks, supplier visits, p… |
+| 2026-12-06 17:51:51 | ink.lap/amazon-listing-tools |  | 1.0.1 | Deterministic Amazon listing tools: 75-char title optimizer, listing audit, FBA… |
+| 2026-12-06 17:52:08 | studio.prescient/site | Prescient | 1.0.0 | Read-only access to prescient.studio: search pages, services, case studies and… |
+| 2026-12-06 17:52:38 | io.ip-api/ipapiio | IP-API.io | 1.0.0 | IP geolocation, network context and email validation. Lookup tools require an a… |
+| 2026-12-06 18:00:49 | com.commentfile/youtube-comments | Commentfile: YouTube comments | 1.0.0 | Read the comments and replies of any public YouTube video or Short. Hosted, no… |
+| 2026-12-06 18:02:43 | [io.github.CraftCamp1/google-trends-fast-scraper](https://github.com/CraftCamp1/apify-mcp-servers) | Google Trends Scraper: Daily Trending S… | 1.0.0 | Scrape Google Trends daily searches, search volumes, autocomplete & HN/Wiki vel… |
+| 2026-12-06 18:02:43 | [io.github.CraftCamp1/keyword-autocomplete-scraper](https://github.com/CraftCamp1/apify-mcp-servers) | Google Autocomplete Scraper: Keyword Su… | 1.0.0 | Scrape keyword autocomplete from Google, YouTube, Bing, Amazon & DuckDuckGo via… |
+| 2026-12-06 18:02:45 | [io.github.CraftCamp1/website-markdown-rag-crawler](https://github.com/CraftCamp1/apify-mcp-servers) | Website Content Crawler to Markdown: Do… | 1.0.0 | Crawl websites, docs, sitemaps & llms.txt into clean GFM Markdown & RAG chunks… |
+| 2026-12-06 18:02:45 | [io.github.CraftCamp1/youtube-channel-video-scraper](https://github.com/CraftCamp1/apify-mcp-servers) | YouTube Channel Scraper: Videos, Playli… | 1.0.0 | Scrape YouTube channels, @handles, playlists, views, likes & subscriber stats v… |
+| 2026-12-06 18:02:45 | [io.github.CraftCamp1/youtube-transcript-scraper](https://github.com/CraftCamp1/apify-mcp-servers) | YouTube Transcript Scraper API: Subtitl… | 1.0.0 | Extract YouTube captions, timestamps, SRT subtitles & RAG Markdown chunks via M… |
+| 2026-12-06 18:04:19 | com.viktoriabud/catalog | ViktoriaBud — building materials store | 1.0.0 | Search ViktoriaBud (Ukraine) building materials: prices in UAH, live stock, pro… |
+| 2026-12-06 18:08:37 | il.co.danmedia/mcp | Dan Media (Shopify agency, Israel) | 1.0.0 | Dan Media Shopify agency: services, prices, case studies, site search and proje… |
+| 2026-12-06 18:08:37 | il.co.danmedia/docs | Dan Media guides | 1.0.0 | Search and read Dan Media's Shopify guides for Israeli merchants. |
+| 2026-12-06 18:10:25 | com.isonyma/isonyma | isonyma | 0.1.0 | Detect account farms, multi-accounting and free trial abuse in AI apps and SaaS. |
+| 2026-12-06 18:13:01 | com.zenmanage/mcp-server | Zenmanage | 0.1.0 | MCP server exposing Zenmanage feature-flag reads and writes to AI assistants. |
+| 2026-12-06 18:14:42 | com.astramiga/astrology | Astramiga | 1.1.0 | Astrology computed, not guessed: birth charts, compatibility, transits, houses,… |
+| 2026-12-06 18:15:36 | [io.github.JACOO-17/missionplanner-mcp](https://github.com/JACOO-17/missionplanner-mcp) | Mission Planner MCP | 0.4.1 | Mission Planner-style ArduPilot control for AI: parameters, missions, guided mo… |
+| 2026-12-06 18:18:41 | xyz.quantumatlas/cleanroom-hub | Clean-Room Web & Proof | 1.0.0 | Read public web pages and documents safely, blur private details, and get times… |
+| 2026-12-06 18:18:41 | xyz.quantumatlas/watch-hub | Watchdog & Alerts | 1.0.0 | Watch public pages, coastal water levels, and outdoor weather so you get alerte… |
+| 2026-12-06 18:18:41 | xyz.quantumatlas/approvals-hub | Human Approval Gate | 1.0.0 | Pause important assistant actions for quick human sign-off with review links an… |
 
 ## Data source
 
