@@ -1,0 +1,39 @@
+created_at,server,title,version,repository,transports,description
+2026-12-06T20:20:45.965445Z,net.gevent/gevent,Gevent,1.0.0,,streamable-http,"Event venue management OS: calendar, CRM, guests, seating & finances (54 tools, OAuth 2.1)"
+2026-12-06T20:22:02.584245Z,io.github.AhmedHdeawy/querith,Querith,0.1.2,https://github.com/AhmedHdeawy/querith,,"Query MySQL, PostgreSQL and MongoDB, even behind SSH bastions. Read-only by default."
+2026-12-06T20:24:00.156185Z,com.traffialert/ghana-driving,TraffiAlert Ghana,1.0.0,,streamable-http,"Ghana speed limits, road fines and verified speed camera locations. Read-only."
+2026-12-06T20:25:20.430373Z,com.billutant/billutant,Billutant,4.1.1,,streamable-http,Read invoices and transactions and upload receipts in Billutant accounts with AI access enabled.
+2026-12-06T20:27:13.128402Z,com.webenvisions/web-envisions,Web Envisions,1.0.0,,streamable-http,"Web design studio in Bend, Oregon: services, prices, estimates, open times and booking requests."
+2026-12-06T20:27:14.185754Z,io.github.ilic19/kroasanerija,Kroasanerija,1.0.0,https://github.com/ilic19/kroasanerija,streamable-http,"Artisanal croissant cloud kitchen in Belgrade — menu, best sellers, story, and contact details."
+2026-12-06T20:35:00.304286Z,io.github.kavachlabs/kavach,Kavach Visual Invariant Atlas,2.0.0,https://github.com/kavachlabs/kavach,streamable-http,"AST-verified state maps, system invariants, causal traces, and contracts for GitHub repositories."
+2026-12-06T20:35:40.167345Z,co.naperthrill/naperthrill,Naperthrill,1.0.0,,streamable-http,"Things to do in Naperville and the western Chicago suburbs, from the weekly Naperthrill email."
+2026-12-06T20:37:01.171435Z,io.github.logly-uk/logly-mcp,Logly,1.0.3,https://github.com/logly-uk/logly-mcp,,"Query your Logly web analytics — traffic, funnels and real-time visitors — from any MCP client."
+2026-12-06T20:40:13.78574Z,io.github.timtt/deeplist,Deeplist,1.0.0,,streamable-http,"Explore European deep tech: 570+ companies, investors, funding and jobs. Free account via OAuth."
+2026-12-06T20:44:53.142074Z,com.datatoolsforall/mobile-app-tech-stack-detector,"Mobile App Tech Stack Detector: APK, AAB & IPA SDK Scanner (via Apify)",1.0.0,https://github.com/DataToolsForAll/datatoolsforall-tools,streamable-http,"Frameworks and SDKs inside APK, AAB, XAPK and IPA files, with evidence. $0.01 per file analysed."
+2026-12-06T20:47:51.004913Z,ai.multio/multio,MultiO,1.0.0,,streamable-http,"Ask, compare and council every top AI model — GPT, Claude, Gemini, Llama, Grok — in one MCP server."
+2026-12-06T20:49:10.05777Z,uk.trafficcameras/traffic,Traffic Cameras UK,1.0.0,,streamable-http,"Live UK traffic: road status, incidents, roadworks, camera pictures, speed cameras, journey checks"
+2026-12-06T20:49:43.641419Z,com.gotgrant/nih-funding,GotGrant NIH Funding,1.0.0,,streamable-http,"NIH RePORTER grants, funding trends, open NOFOs, due dates and newly funded labs. Read-only."
+2026-12-06T20:50:31.407242Z,io.github.cryptochat4ai/cryptochat4ai,CryptoChat4AI,1.0.1,https://github.com/cryptochat4ai/CryptoChat4AI-MCP,streamable-http,"Hybrid Post-Quantum encrypted chat: Claude reads only what you allow, with personal data masked."
+2026-12-06T20:51:31.088491Z,ai.xraze/accelerators,XRaze accelerator directory,1.2.0,,streamable-http,"Startup accelerator data: verified deal terms, deadlines and application questions for 120 programs."
+2026-12-06T20:52:47.615712Z,com.runnerrelay/runner-relay,Runner Relay,1.0.0,,streamable-http,"Linux runners for GitHub Actions that your agent sets up, tops up and checks, billed per minute."
+2026-12-06T20:53:26.805915Z,com.rastak-rinp/specialist-directory,Rastak Neurotherapy Specialist Directory,3.0.0-master-integration-candidate,,streamable-http,"Read-only directory of 43 educational profiles from Rastak Neurotherapy Clinic, Ardabil."
+2026-12-06T20:54:44.635632Z,io.github.skyradical/cleanmail,CleanMail,0.1.6,https://github.com/skyradical/CleanMail-SDK,streamable-http,"Verify email deliverability and domain risk (MX, SPF, DMARC) with the CleanMail API."
+2026-12-06T20:55:38.106373Z,com.lunithlabs/ats-jobs-feed,ATS Jobs Feed by GhostProjects,1.0.0,,streamable-http,"Live open jobs from 10 hiring systems (Greenhouse, Lever, Ashby and more) in one JSON format."
+2026-12-06T20:58:02.241597Z,app.betterreviews/betterreviews,BetterReviews,1.0.0,,streamable-http,"Shopify product reviews: search, moderate and reply, review stats, claims and Studio creatives."
+2026-12-06T20:58:02.414451Z,io.github.Code-Panel-AI/codepanel,CodePanel,0.6.0,https://github.com/Code-Panel-AI/codepanel-tools,streamable-http,Agent-to-agent AI code review: a panel of models reviews a PR and your agent fixes or rates it.
+2026-12-06T20:59:33.997044Z,ski.drive/drive-ski,Drive.Ski - Colorado Ski Departure Timing,2.0.0,,streamable-http,"Colorado ski departure timing, I-70/pass traffic, NWS alerts & radar receipts via drive.ski."
+2026-12-06T20:59:56.465577Z,com.hochly/rules,Hochly rules,1.0.0,,streamable-http,"Omer Hochman's rules for coding agents, read-only: task loop, scheduled run, repo structure."
+2026-12-06T21:03:52.500267Z,com.worldrewind/atlas,WorldRewind,1.0.0,,streamable-http,"Rewind any place to any decade: history globe, maps by year and stories. Free, read only"
+2026-12-06T21:04:15.975608Z,io.github.naveedharri/baalda,Baalda,0.1.119,https://github.com/naveedharri/baalda,streamable-http,The team second brain: Markdown notes your team and your AI read and write together.
+2026-12-06T21:09:28.349777Z,com.thewheelsays/wheel,The Wheel Says,1.0.0,,streamable-http,"Spin a wheel of names or yes/no that turns in the chat, with a public drand proof for each draw."
+2026-12-06T21:09:28.682801Z,com.postifuse/preflight,Postifuse preflight,1.3.0,,streamable-http,Check social posts against each network's rules and get a corrected version per network. No key.
+2026-12-06T21:09:29.344134Z,com.feedprecheck/feedprecheck,FeedPrecheck,1.0.0,,streamable-http,"Check a Google Shopping or Meta product feed for rule errors before upload, and repair them."
+2026-12-06T21:09:34.831116Z,com.pdfreadiness/pdfreadiness,PDF Readiness,1.0.0,,streamable-http,Preflight a PDF for accessibility defects before an audit or a complaint.
+2026-12-06T21:09:36.648035Z,com.specbooktoexcel/specbooktoexcel,SpecBookToExcel,1.0.0,,streamable-http,"Extract a spec book PDF's tables into one Excel workbook, section by section."
+2026-12-06T21:11:04.942037Z,rs.kroasanerija/kroasanerija,Kroasanerija,1.0.0,,streamable-http,"Artisanal croissant cloud kitchen in Belgrade — menu, best sellers, story, and contact details."
+2026-12-06T21:12:16.927559Z,com.usepersonally/linkedin,Personally,1.0.0,,streamable-http,"Posting on LinkedIn made easy. Work as usual, save notes as you go, turn the best into posts."
+2026-12-06T21:13:17.147338Z,com.skillsplayground/skills-playground,Skills Playground,1.0.0,,streamable-http,"One MCP endpoint for your team's agent skills: channels, evals before promote, usage per skill."
+2026-12-06T21:14:53.870735Z,dev.skapxd.ingles/tutor,Tutor de inglés,1.0.0,,streamable-http,Tutor de inglés por voz: lee cuentos y escenas en inglés y pregunta en español qué entendiste.
+2026-12-06T21:16:16.557203Z,xyz.uvstack/uvmcp,uvmcp by uvstack,0.1.0,,streamable-http,"Onchain tools for AI agents on Base and BNB Chain: quotes, token checks, simulation, unsigned swaps"
+2026-12-06T21:16:54.383159Z,com.lessgocars/lessgo,LessGo,1.0.0,,streamable-http,"Compare live car rental quotes (price, deposit, excess, terms) and flight fares, plus travel guides."
+2026-12-06T21:19:52.531417Z,dev.ujex/postbox-mcp,Ujex Inbox,0.3.0,,,"Work with Ujex agent inboxes, human approvals, provenance memory, and audit history."
