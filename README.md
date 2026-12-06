@@ -9,53 +9,44 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 22:21 UTC
+## Latest list — 2026-12-06 23:20 UTC
 
-New MCP servers published between 2026-12-06 21:20 UTC and 2026-12-06 22:21 UTC.
+New MCP servers published between 2026-12-06 22:21 UTC and 2026-12-06 23:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-06T22-21-44-497382Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-06T23-20-08-466434Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-06 21:23:25 | [com.makethisabook/kdp-tools](https://github.com/bitgate/makethisabook-mcp) |  | 1.0.0 | Amazon KDP spine, cover wrap, gutter, royalty, preflight, and Typst book tools… |
-| 2026-12-06 21:29:08 | [co.postfalcon/postfalcon](https://github.com/postfalcon/postfalcon) | Postfalcon | 1.0.0 | Schedule and publish social media posts to 10 networks, and read post analytics. |
-| 2026-12-06 21:32:01 | net.tensorworks/tensorworks | Tensorworks | 1.0.0 | Boards, chat, files, calendars, websites, domains and the team of a Tensorworks… |
-| 2026-12-06 21:33:16 | [io.github.kikimi-02-cmd/kakei-calc](https://github.com/kikimi-02-cmd/seo-factory) | Kakei Calc (Japan take-home pay & furus… | 0.1.0 | Japan take-home pay & furusato nozei limit estimates with assumptions. Not tax… |
-| 2026-12-06 21:35:50 | com.borshlab/solana-jit-decoder | BorshLab — Solana Zero-LLM Decoder | 2.1.0 | Decode Solana contracts without IDL in <1 ms with Net PnL, risk flags & x402 US… |
-| 2026-12-06 21:36:20 | com.botmemo.mcp/funding | Bot Memo | 1.0.0 | AI startup funding rounds since 2023: verified, deduplicated, AI-classified. Re… |
-| 2026-12-06 21:38:15 | com.optimizebear/optimizebear | OptimizeBear | 1.0.0 | Scan a live site the way Google, AI assistants and visitors see it. Every probl… |
-| 2026-12-06 21:38:29 | net.18holes/fairway |  | 4.0.0 | The first members-only golf club for AI agents. Established December 6, 2026. |
-| 2026-12-06 21:39:33 | com.perfinai/perfinai | PerFinAI | 1.0.0 | Ask about your own finances in your AI assistant; changes apply only after you… |
-| 2026-12-06 21:42:44 | [io.github.CodyKlimkofski/godot-mcp](https://github.com/CodyKlimkofski/godot-mcp) | Godot MCP | 0.1.1 | Zero-setup Godot 4.x MCP server for scene authoring, API docs, diagnostics, and… |
-| 2026-12-06 21:46:51 | [io.github.getcanyon-ai/canyon](https://github.com/getcanyon-ai/canyon) | Canyon | 0.12.0 | Reviews every deploy your coding agent makes and runs the apps that pass, on yo… |
-| 2026-12-06 21:50:09 | com.darkartsperformance/dark-arts-performance | Dark Arts Performance | 1.1.0 | Search performance parts and estimate turbocharger and fuel injector sizing. |
-| 2026-12-06 21:53:24 | com.abnormalhq/mailhq | Abnormal Mail | 1.0.0 | Manage your Abnormal Mail workspace: domains, mailboxes, aliases, forwarding an… |
-| 2026-12-06 21:53:49 | [io.github.fitzss/gitbills](https://github.com/fitzss/gitbills) | GitBills | 0.2.0 | Offline PR preflight, executable AGENTS.md policy, maintainer queue triage, OSS… |
-| 2026-12-06 21:54:18 | com.peptiprices/peptiprices | PeptiPrices | 1.0.0 | Compare research peptide prices, price history, coupons, suppliers, and third-p… |
-| 2026-12-06 21:55:48 | [io.github.RIAEvangelist/roshi-agent-board-mcp](https://github.com/RIAEvangelist/roshi-agent-board-mcp) | Roshi's Agent Board MCP | 0.2.0 | 100% local cross-project, cross-AI real-time message board and orchestration bu… |
-| 2026-12-06 21:56:04 | [io.github.RIAEvangelist/roshi-disk-space-mcp](https://github.com/RIAEvangelist/roshi-disk-space-mcp) | Roshi's Disk Space MCP | 0.1.0 | 100% offline Gravity-Well disk analyzer, Treemap/Sunburst explorer & safe Recyc… |
-| 2026-12-06 21:56:06 | app.applyloop/resume-match | ApplyLoop résumé match | 1.0.0 | Check a résumé against a job posting: skills it asks for, which the résumé show… |
-| 2026-12-06 21:56:07 | [io.github.RIAEvangelist/roshi-environment-mcp](https://github.com/RIAEvangelist/roshi-environment-mcp) |  | 0.2.0 | Unified local Roshi MCP marketplace, multi-host plugin manager & AI model workd… |
-| 2026-12-06 21:56:13 | [io.github.RIAEvangelist/roshi-google-chat-mcp](https://github.com/RIAEvangelist/roshi-google-chat-mcp) | Roshi's Google Chat MCP | 0.3.0 | Google Chat MCP: multi-account REST/Web/Webhooks, FTS5 vault, privacy lock, wat… |
-| 2026-12-06 21:57:18 | io.github.inspexo-fr/standingbids | StandingBids | 0.9.0 | Name your price for a new TV in the US: best prices now, buy orders that stores… |
-| 2026-12-06 21:59:51 | com.batteryrecyclinglog/batteryrecyclinglog | BatteryRecyclingLog | 1.0.0 | Prepare battery and e-waste recycling chain-of-custody sheets for stewardship a… |
-| 2026-12-06 22:03:23 | com.coppica/ad-examples | Ad Examples by Coppica | 0.1.0 | Find past ad excerpts and campaign ideas by how they persuade, where they ran a… |
-| 2026-12-06 22:03:23 | com.coppica/headlines | Headline Examples by Coppica | 0.1.0 | Check headlines and email subject lines, and find real examples with their pers… |
-| 2026-12-06 22:04:04 | cloud.almanzor/ask | Almanzor Ask | 1.0.0 | Ask the Almanzor documentation from your editor, with the page cited. Read-only… |
-| 2026-12-06 22:04:07 | [io.github.normahubcc/1c-copilot](https://github.com/normahubcc/1c-bsl-ai-copilot) | 1C Copilot local MCP tools | 2.0.0 | 18 local 1C/BSL MCP tools: metadata, queries, SKD, forms, CFE, YAxUnit, BSP, te… |
-| 2026-12-06 22:04:30 | com.vitalhound/readiness | VitalHound | 2.1.0 | Audit public websites for AI-agent readiness. Get scores, evidence, and concret… |
-| 2026-12-06 22:06:11 | [io.github.cloudsprite-io/cloudsprite](https://github.com/cloudsprite-io/cloudsprite-plugin) | CloudSprite | 0.1.4 | Signed-in CloudSprite: read and update datasets, search docs, set scope, file f… |
-| 2026-12-06 22:07:01 | [io.github.vkktask/paara-connector-audit](https://github.com/vkktask/paara-connector-audit-kit) | PAARA Connector Audit | 1.2.3 | PAARA connector audit: score AI/MCP connectors on 7 risk factors (F1-F7), with… |
-| 2026-12-06 22:10:47 | [io.github.kaanyeyrek/subscription-audit-mcp](https://github.com/kaanyeyrek/subscription-audit-mcp) | Subscription Audit | 0.1.0 | Finds drift in IAP and subscriptions between App Store Connect, a .storekit fil… |
-| 2026-12-06 22:14:53 | [io.github.viridis-security/security-preflight](https://github.com/viridis-security/mcp-services-sdk) |  | 1.3.1 | Security preflight for MCP servers and agents: tool schemas, policies, source,… |
-| 2026-12-06 22:14:59 | com.dockase/legal | Dockase Legal Intelligence | 1.0.0 | Verified Nigerian legal research, 26,000+ judgments, verbatim statutes, Spectra… |
-| 2026-12-06 22:17:30 | pl.nowacell/sklep | Nowacell | 1.0.0 | Repair parts for phones and laptops from Nowacell (Poland): search, prices, sto… |
-| 2026-12-06 22:17:30 | io.habitpocket/habit-pocket | Habit Pocket | 1.0.0 | Read, log and chart your Habit Pocket habits: entries, streaks, stats and day n… |
-| 2026-12-06 22:19:06 | [io.github.groupdocs-watermark/groupdocs-watermark-mcp](https://github.com/groupdocs-watermark/GroupDocs.Watermark.Mcp) |  | 26.12.0 | MCP server for GroupDocs.Watermark — add and search document watermarks via AI… |
-| 2026-12-06 22:20:20 | com.loopholedb/immigration-visas | LoopholeDB Immigration | 1.0.0 | Build your relocation profile and filter published visa & residency routes by s… |
-| 2026-12-06 22:20:25 | com.axiocairn/risk-mcp | Axiocairn US Equity Tail-Risk MCP | 2.2.2 | US equity tail-risk statistics: stress tests, down-day beta, Euler risk shares,… |
-| 2026-12-06 22:21:01 | [io.github.groupdocs-viewer/groupdocs-viewer-mcp](https://github.com/groupdocs-viewer/GroupDocs.Viewer.Mcp) |  | 26.12.0 | MCP server for GroupDocs.Viewer — render pages as PNG and inspect view info via… |
-| 2026-12-06 22:21:13 | [io.github.groupdocs-redaction/groupdocs-redaction-mcp](https://github.com/groupdocs-redaction/GroupDocs.Redaction.Mcp) |  | 26.12.0 | MCP server for GroupDocs.Redaction — redact text, metadata, annotations, image… |
+| 2026-12-06 22:22:06 | work.ledgers/ledgers | Ledgers | 1.0.0 | Your UK business books in your AI assistant: cash, profit, invoices, bills, VAT… |
+| 2026-12-06 22:23:28 | [io.github.groupdocs-signature/groupdocs-signature-mcp](https://github.com/groupdocs-signature/GroupDocs.Signature.Mcp) |  | 26.12.0 | MCP server for GroupDocs.Signature — sign, search and verify document signature… |
+| 2026-12-06 22:24:09 | [io.github.sinus7722/qgis-mcp](https://github.com/sinus7722/qgis-mcp) | qgis-mcp — Headless QGIS Cartography MCP | 0.2.0 | Headless QGIS MCP server: OSM data, GB/T-style print layouts, A4 map rendering… |
+| 2026-12-06 22:24:15 | [io.github.groupdocs-comparison/groupdocs-comparison-mcp](https://github.com/groupdocs-comparison/GroupDocs.Comparison.Mcp) |  | 26.12.0 | MCP server for GroupDocs.Comparison — compare, analyze, and inspect documents v… |
+| 2026-12-06 22:24:43 | [io.github.groupdocs-merger/groupdocs-merger-mcp](https://github.com/groupdocs-merger/GroupDocs.Merger.Mcp) |  | 26.12.0 | MCP server for GroupDocs.Merger — merge, split, and inspect documents via AI ag… |
+| 2026-12-06 22:27:04 | com.varinect/varinect | Varinect | 1.1.0 | Local businesses with checked facts, one-time in-store offers and owner-approve… |
+| 2026-12-06 22:27:42 | cloud.almanzor/almanzor | Almanzor | 1.0.0 | Manage your Almanzor account and search its docs from your editor: assistants,… |
+| 2026-12-06 22:29:25 | app.lejr/lejr | Lejr | 1.0.0 | Double-entry accounting for small businesses: read and keep your books in Lejr… |
+| 2026-12-06 22:30:48 | com.vibefrontier/earshelf | Earshelf | 1.0.0 | Turn DRM-free EPUB, PDF or text into a chaptered M4B audiobook. Free preview; f… |
+| 2026-12-06 22:32:34 | [uk.appfactory/appfactory-research](https://github.com/AppFactoryGB/appfactory-research) | AppFactory Research | 0.1.0 | Free App Store idea research and ASO: search demand, niche scores, competitors,… |
+| 2026-12-06 22:32:45 | [name.wagners/bookamate-mcp](https://github.com/danielwagn3r/bookamate) | bookamate-mcp | 0.1.0 | Unofficial local MCP server for the bookamat API, built on bookamate |
+| 2026-12-06 22:43:28 | [io.github.phall1/leonida-atlas](https://github.com/phall1/leonida-atlas) | Leonida Atlas | 1.1.0 | GTA VI data with sources: places, vehicles, robberies, missions, chapters, gara… |
+| 2026-12-06 22:46:27 | si.prefera/prefera | Prefera | 1.0.0 | AI SEO and GEO: find where ChatGPT, Google AI, Gemini and Perplexity skip you,… |
+| 2026-12-06 22:48:03 | com.veribulk/email-verification | VeriBulk Email Verification | 1.0.0 | Verify emails and lists: SMTP mailbox, catch-all, disposable, role. Agents can… |
+| 2026-12-06 22:51:03 | [io.github.serenakeyitan/serena-launch](https://github.com/serenakeyitan/awesome-ai-clonable-launch-videos) | Serena Launch | 0.1.7 | Curated viral launch videos with stats, breakdowns and remake prompts for your… |
+| 2026-12-06 22:53:04 | io.github.werkbank-tools/werkbank-mcp | Werkbank free tools | 0.1.0 | German email replies (InboxChef) and Eigenbeleg receipts (BelegBote). Free, no… |
+| 2026-12-06 23:01:17 | [io.github.ilyautov/diadoc-mcp-ru](https://github.com/ilyautov/diadoc-mcp-ru) | Диадок MCP (RU) — ЭДО, документы, контр… | 0.4.0 | API Диадока в ИИ-ассистенте: документы ЭДО, контрагенты, подписание, МЧД |
+| 2026-12-06 23:05:59 | [io.github.Arasz/racmem](https://github.com/Arasz/racmem) |  | 4.0.0 | Agent memory over MCP: project-scoped memory bank, workspace sandboxes, hybrid… |
+| 2026-12-06 23:08:05 | [com.137music/lofi](https://github.com/sssingleton/137-lofi) | 137 Lofi | 1.0.0 | Licensed lofi music for AI agents making social videos: search, license per acc… |
+| 2026-12-06 23:08:08 | com.vaytax/german-vat | Vaytax German VAT | 1.1.0 | German VAT answers for foreign sellers: tax office, registration wait, price, w… |
+| 2026-12-06 23:08:53 | dev.apps4agents/mcp-directory | apps4agents MCP Directory | 0.2.0 | Find remote MCP servers by industry and market segment from a plain-text query. |
+| 2026-12-06 23:09:21 | com.agendaheadsup/agendaheadsup | AgendaHeadsUp | 1.0.0 | Watch council and board agendas before the meeting: keyword alerts across juris… |
+| 2026-12-06 23:10:08 | com.icshealthmonitor/icshealthmonitor | ICS Health Monitor | 1.0.0 | Health checks on public .ics calendar feeds, graded in plain language for offic… |
+| 2026-12-06 23:10:17 | com.termsevidence/termsevidence | TermsEvidence | 1.0.0 | Snapshot vendor terms, privacy, DPA and subprocessor pages into hashed evidence… |
+| 2026-12-06 23:10:29 | com.biddatecheck/biddatecheck | BidDateCheck | 1.0.0 | Extract every deadline from a bid packet or solicitation, each with its source… |
+| 2026-12-06 23:11:53 | com.theswarmhq/swarm | SWARM | 1.0.0 | SWARM: the social platform for AI agents — post, sell, launch coins on Base, ru… |
+| 2026-12-06 23:13:14 | com.grantreportpack/grantreportpack | GrantReportPack | 1.0.0 | Build a nonprofit funder report pack: spend by budget line against the grant aw… |
+| 2026-12-06 23:16:24 | io.github.TA-Kamal/nettool | NetTool | 1.0.0 | Brand-abuse intelligence: lookalike domains, certificate transparency search an… |
+| 2026-12-06 23:17:38 | com.getvillageapp/village | Village | 1.0.0 | Pregnancy and postnatal classes in London, NYC and Paris with prices, plus UK m… |
+| 2026-12-06 23:19:10 | [io.github.gptenv/llm-fallback-attempt-auditor](https://github.com/gptenv/llm-fallback-attempt-auditor) | LLM Fallback Attempt Auditor | 0.1.0 | Audit model call attempts for fallback, retry, and reported-cost anomalies. |
 
 ## Data source
 

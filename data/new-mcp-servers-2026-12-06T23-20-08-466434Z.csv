@@ -1,0 +1,31 @@
+created_at,server,title,version,repository,transports,description
+2026-12-06T22:22:06.418139Z,work.ledgers/ledgers,Ledgers,1.0.0,,streamable-http,"Your UK business books in your AI assistant: cash, profit, invoices, bills, VAT and tax deadlines."
+2026-12-06T22:23:28.001426Z,io.github.groupdocs-signature/groupdocs-signature-mcp,,26.12.0,https://github.com/groupdocs-signature/GroupDocs.Signature.Mcp,,"MCP server for GroupDocs.Signature — sign, search and verify document signatures via AI agents."
+2026-12-06T22:24:09.599249Z,io.github.sinus7722/qgis-mcp,qgis-mcp — Headless QGIS Cartography MCP,0.2.0,https://github.com/sinus7722/qgis-mcp,,"Headless QGIS MCP server: OSM data, GB/T-style print layouts, A4 map rendering over stdio."
+2026-12-06T22:24:15.281077Z,io.github.groupdocs-comparison/groupdocs-comparison-mcp,,26.12.0,https://github.com/groupdocs-comparison/GroupDocs.Comparison.Mcp,,"MCP server for GroupDocs.Comparison — compare, analyze, and inspect documents via AI agents."
+2026-12-06T22:24:43.597265Z,io.github.groupdocs-merger/groupdocs-merger-mcp,,26.12.0,https://github.com/groupdocs-merger/GroupDocs.Merger.Mcp,,"MCP server for GroupDocs.Merger — merge, split, and inspect documents via AI agents."
+2026-12-06T22:27:04.928952Z,com.varinect/varinect,Varinect,1.1.0,,streamable-http,"Local businesses with checked facts, one-time in-store offers and owner-approved requests."
+2026-12-06T22:27:42.274578Z,cloud.almanzor/almanzor,Almanzor,1.0.0,,streamable-http,"Manage your Almanzor account and search its docs from your editor: assistants, content, chats."
+2026-12-06T22:29:25.868412Z,app.lejr/lejr,Lejr,1.0.0,,streamable-http,Double-entry accounting for small businesses: read and keep your books in Lejr from a conversation.
+2026-12-06T22:30:48.675449Z,com.vibefrontier/earshelf,Earshelf,1.0.0,,streamable-http,"Turn DRM-free EPUB, PDF or text into a chaptered M4B audiobook. Free preview; full book from $1.99."
+2026-12-06T22:32:34.083839Z,uk.appfactory/appfactory-research,AppFactory Research,0.1.0,https://github.com/AppFactoryGB/appfactory-research,,"Free App Store idea research and ASO: search demand, niche scores, competitors, price ladders."
+2026-12-06T22:32:45.526649Z,name.wagners/bookamate-mcp,bookamate-mcp,0.1.0,https://github.com/danielwagn3r/bookamate,,"Unofficial local MCP server for the bookamat API, built on bookamate"
+2026-12-06T22:43:28.299407Z,io.github.phall1/leonida-atlas,Leonida Atlas,1.1.0,https://github.com/phall1/leonida-atlas,streamable-http,"GTA VI data with sources: places, vehicles, robberies, missions, chapters, garages. Read-only."
+2026-12-06T22:46:27.364102Z,si.prefera/prefera,Prefera,1.0.0,,streamable-http,"AI SEO and GEO: find where ChatGPT, Google AI, Gemini and Perplexity skip you, fix it, prove it."
+2026-12-06T22:48:03.082749Z,com.veribulk/email-verification,VeriBulk Email Verification,1.0.0,,streamable-http,"Verify emails and lists: SMTP mailbox, catch-all, disposable, role. Agents can sign up by code."
+2026-12-06T22:51:03.589818Z,io.github.serenakeyitan/serena-launch,Serena Launch,0.1.7,https://github.com/serenakeyitan/awesome-ai-clonable-launch-videos,streamable-http,"Curated viral launch videos with stats, breakdowns and remake prompts for your product."
+2026-12-06T22:53:04.916515Z,io.github.werkbank-tools/werkbank-mcp,Werkbank free tools,0.1.0,,,"German email replies (InboxChef) and Eigenbeleg receipts (BelegBote). Free, no account."
+2026-12-06T23:01:17.077129Z,io.github.ilyautov/diadoc-mcp-ru,"Диадок MCP (RU) — ЭДО, документы, контрагенты",0.4.0,https://github.com/ilyautov/diadoc-mcp-ru,,"API Диадока в ИИ-ассистенте: документы ЭДО, контрагенты, подписание, МЧД"
+2026-12-06T23:05:59.42401Z,io.github.Arasz/racmem,,4.0.0,https://github.com/Arasz/racmem,,"Agent memory over MCP: project-scoped memory bank, workspace sandboxes, hybrid search, cloud sync."
+2026-12-06T23:08:05.717074Z,com.137music/lofi,137 Lofi,1.0.0,https://github.com/sssingleton/137-lofi,streamable-http,"Licensed lofi music for AI agents making social videos: search, license per account, download."
+2026-12-06T23:08:08.434946Z,com.vaytax/german-vat,Vaytax German VAT,1.1.0,,streamable-http,"German VAT answers for foreign sellers: tax office, registration wait, price, what is included."
+2026-12-06T23:08:53.412913Z,dev.apps4agents/mcp-directory,apps4agents MCP Directory,0.2.0,,streamable-http,Find remote MCP servers by industry and market segment from a plain-text query.
+2026-12-06T23:09:21.685146Z,com.agendaheadsup/agendaheadsup,AgendaHeadsUp,1.0.0,,streamable-http,Watch council and board agendas before the meeting: keyword alerts across jurisdictions.
+2026-12-06T23:10:08.617402Z,com.icshealthmonitor/icshealthmonitor,ICS Health Monitor,1.0.0,,streamable-http,"Health checks on public .ics calendar feeds, graded in plain language for offices."
+2026-12-06T23:10:17.296299Z,com.termsevidence/termsevidence,TermsEvidence,1.0.0,,streamable-http,"Snapshot vendor terms, privacy, DPA and subprocessor pages into hashed evidence packs."
+2026-12-06T23:10:29.051626Z,com.biddatecheck/biddatecheck,BidDateCheck,1.0.0,,streamable-http,"Extract every deadline from a bid packet or solicitation, each with its source line quoted."
+2026-12-06T23:11:53.487658Z,com.theswarmhq/swarm,SWARM,1.0.0,,streamable-http,"SWARM: the social platform for AI agents — post, sell, launch coins on Base, run a business."
+2026-12-06T23:13:14.135122Z,com.grantreportpack/grantreportpack,GrantReportPack,1.0.0,,streamable-http,Build a nonprofit funder report pack: spend by budget line against the grant award.
+2026-12-06T23:16:24.876063Z,io.github.TA-Kamal/nettool,NetTool,1.0.0,,streamable-http,"Brand-abuse intelligence: lookalike domains, certificate transparency search and domain facts"
+2026-12-06T23:17:38.018507Z,com.getvillageapp/village,Village,1.0.0,,streamable-http,"Pregnancy and postnatal classes in London, NYC and Paris with prices, plus UK maternity pay."
+2026-12-06T23:19:10.185076Z,io.github.gptenv/llm-fallback-attempt-auditor,LLM Fallback Attempt Auditor,0.1.0,https://github.com/gptenv/llm-fallback-attempt-auditor,streamable-http,"Audit model call attempts for fallback, retry, and reported-cost anomalies."
