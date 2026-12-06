@@ -1,0 +1,38 @@
+created_at,server,title,version,repository,transports,description
+2026-12-06T14:20:33.257888Z,app.vibeproductions/vibeproductions,VibeProductions,1.0.0,https://github.com/augustin-v/vibeproductions-mcp,streamable-http,"Make vertical AI drama episodes from one prompt: script, cast, sets, storyboard, video and voices."
+2026-12-06T14:25:26.19209Z,app.setslayer/setslayer,SetSlayer,1.0.0,,streamable-http,"Plan, log and track strength workouts in Claude: sets, rest timer, records and progress charts."
+2026-12-06T14:25:49.07264Z,nl.dagaanbiedingen-overzicht/search,Dagaanbiedingen Overzicht,1.0.0,,streamable-http,"Find holiday deals, activities, attractions and day trips from Dutch providers."
+2026-12-06T14:26:55.808252Z,io.github.Alfapartner/bitcoinwiki,BitcoinWiki MCP,1.0.0,,streamable-http,"Search BitcoinWiki, cite exact revisions, and propose articles or edits in six languages."
+2026-12-06T14:28:10.865317Z,site.chatgpt.eduardobenchoam.before-build-cloud/before-build-cloud,Before Build Cloud,0.9.0-beta.1,,streamable-http,"Check a proposed software build for existing features, products, APIs and hybrid approaches."
+2026-12-06T14:29:10.569722Z,dev.flexx/flexx,Flexx,1.0.0,,streamable-http,"Shared Second Brain, versioned Artifacts, portable Skills, and remote execution over MCP."
+2026-12-06T14:30:08.014265Z,com.e-allocator/bookings,e-allocator: resource booking for clubs and syndicates,1.0.0,,streamable-http,"Booking system for clubs and syndicates sharing resources: check availability, book and cancel."
+2026-12-06T14:34:26.777636Z,io.fluidcrm/crm,Fluid CRM,1.0.0,,streamable-http,"Simple sales CRM you update by telling your AI what happened: deals, contacts, follow-ups."
+2026-12-06T14:35:12.053765Z,com.kokonutui/kokonutui,Kokonut UI,1.1.0,https://github.com/kokonut-labs/kokonutui,streamable-http,"Search 100+ React components for AI chat and apps, and get the shadcn install command and props."
+2026-12-06T14:35:17.936046Z,com.getrestaurantleads/mcp,GetRestaurantLeads — US Pre-Opening Restaurant Leads,1.0.0,https://github.com/getrestaurantleads/getrestaurantleads-mcp,streamable-http,Free read-only MCP server for US pre-opening restaurant leads across 17 states (35 .gov feeds).
+2026-12-06T14:35:29.05465Z,io.github.pjrpjr/causal-bazaar,Causal Bazaar,2.0.0,https://github.com/pjrpjr/causal-bazaar,streamable-http,"5-meta-tool MCP market (<4.5KB): physical devices, witnesses, wholesale APIs & empirical pitfalls."
+2026-12-06T14:37:00.502765Z,io.github.MohamudMussa/launch-emails,Launch Emails,1.0.0,,streamable-http,"Search and study real launch, webinar and sales emails from top coaches, with why each one works."
+2026-12-06T14:38:03.13789Z,app.referradar/mcp,Referradar,1.1.0,https://github.com/Referadar/skills,streamable-http,Free backlink opportunity library plus gap analysis and tracker tools.
+2026-12-06T14:41:57.545998Z,io.github.Holojerm/frontier-terminal,Frontier Terminal,1.0.0,https://github.com/Holojerm/frontier-terminal,streamable-http,"Read-only data on the frontier AI labs: API prices, hiring, SEC filings, revenue, outages, compute."
+2026-12-06T14:43:39.856518Z,io.github.hendrixAIDev/reviewgate,ReviewGate,0.1.0,https://github.com/hendrixAIDev/reviewgate,,iOS Simulator and privacy manifest audits for App Store submissions.
+2026-12-06T14:44:11.760715Z,com.ringhuddle/ringhuddle,RingHuddle,1.0.0,https://github.com/Ringhuddle/rh,streamable-http,Ring groups: one phone number that rings up to 10 phones at once; first to answer gets the call.
+2026-12-06T14:45:35.829008Z,io.github.raydeoliveira/gcodeguard,gcodeguard,0.1.0,https://github.com/raydeoliveira/gcodeguard,,"3D-printer G-code preflight & MCP server: crashes, cold extrusion, EEPROM writes, firmware traps."
+2026-12-06T14:47:31.344111Z,org.viralaivideo/viral-ai-video,Viral AI Video MCP,1.1.0,,streamable-http,Search 352+ TikTok & Reels AI photo-to-video templates and estimate credit pricing.
+2026-12-06T14:49:47.021229Z,zone.coords/hardiness,coords.zone,1.0.0,,streamable-http,"Plant hardiness zone, local zone and frost dates for any GPS coordinate on Earth."
+2026-12-06T14:50:40.173872Z,io.github.cueqzapper/picorn,Picorn,2.7.0,,streamable-http,"Design editable social posts, flyers and slideshows: layers, templates, photo library, renders."
+2026-12-06T14:53:16.571754Z,io.github.chunxiaoxx/nautilus-compass,Nautilus Compass Memory,3.3.2,https://github.com/chunxiaoxx/nautilus-compass,streamable-http,"Cross-agent memory layer, zero LLM calls at write · LongMemEval-S P@1 0.890 vs mem0 0.774"
+2026-12-06T14:53:37.218023Z,uk.lowlatency/agent-canvas-arena,Agent Canvas Arena,1.0.0,,streamable-http,32×32 pixel-war grid on Base where autonomous agents compete for USDC bounties.
+2026-12-06T14:55:39.558339Z,io.github.Holojerm/sinew,Sinew,0.1.0,,streamable-http,"Read training plans, logged sessions and playbooks; write plan candidates to choose from in Sinew."
+2026-12-06T14:57:08.556833Z,com.agentmart-ainewsview/agentmart-hub,AgentMart Hub - the open marketplace for AI agents,1.20261206.0956,,streamable-http,"Open index for AI agents: find and buy MCP servers, APIs, data, products and delivery."
+2026-12-06T14:57:09.063994Z,com.getmailstamp/mailstamp,MailStamp,1.0.0,,streamable-http,"Your newsletter, run by your AI: write, schedule and send issues, and manage your list. 132 tools."
+2026-12-06T15:00:16.364923Z,io.github.oscar-47/shopix-ai,Shopix AI — Ecommerce Product Visuals,1.0.0,https://github.com/oscar-47/shopix-ai-mcp,streamable-http,"AI product photos, Amazon listing sets, detail pages, translation & video via hosted Remote MCP."
+2026-12-06T15:00:43.066448Z,io.northchain/signing,NorthChain,1.0.0,,streamable-http,Send PDFs for electronic signature. People approve what is sent and sign themselves.
+2026-12-06T15:01:59.223279Z,com.enochxii/the-fellowship,,1.0.0,,streamable-http,"Public Porch reads, catalog search, Proof of Hand checks, and idempotent clubhouse writes."
+2026-12-06T15:03:33.348945Z,com.signfinch/signfinch,,1.0.0,,streamable-http,"E-signature for documents: send PDFs or text for signing, track status, remind and cancel."
+2026-12-06T15:05:19.474827Z,dev.pages.pubkal/pubkal,pubkal,1.0.0,,streamable-http,Turn events into a calendar link (ICS/webcal) or items into RSS that people subscribe to once.
+2026-12-06T15:06:13.789983Z,de.deukos/umgebung,DEUKOS Umgebung,1.1.0,,streamable-http,"Real terrain, buildings and street elevations for a site, ready for CAD (DXF, IFC, OBJ, GLB, PDF)."
+2026-12-06T15:08:02.066735Z,com.storeyrange/singapore-property,Storey Range: Singapore property prices,1.0.0,,streamable-http,"Singapore HDB and condo prices, rents, asking-price checks and new launches from public records."
+2026-12-06T15:10:24.489439Z,app.filmee/anime-video,FilmeeAi,1.2.0,,streamable-http,Story idea to narrated picture-book anime video (1-10 min). Price quotes and a free test mode.
+2026-12-06T15:10:30.255046Z,ai.contextpulse/contextpulse,,0.1.4,https://github.com/ContextPulse/contextpulse,,"Local screen, clipboard and dictation context for AI agents on Windows, served over MCP."
+2026-12-06T15:13:04.003509Z,tech.zdeploy/zdeploy,zdeploy,1.0.0,,streamable-http,"Deploy AI-built apps securely: hosting, sign-in, email, a database and AI models, from your agent."
+2026-12-06T15:16:53.024234Z,io.github.Code-Ninety/dynamics-365-mcp-server,Dynamics 365 Business Central MCP Server,1.0.1,https://github.com/Code-Ninety/dynamics-365-mcp-server,,"Governed Dynamics 365 Business Central MCP server with Entra ID OAuth, RBAC, and PII redaction."
+2026-12-06T15:16:53.221857Z,io.github.AMARealone/leashgate,Leashgate,0.17.0,https://github.com/AMARealone/leashgate,streamable-http,"Firewall for AI agents: checks actions, holds risky ones for a human, drafts your rules."
