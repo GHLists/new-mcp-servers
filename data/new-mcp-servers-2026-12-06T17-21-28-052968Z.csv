@@ -1,0 +1,38 @@
+created_at,server,title,version,repository,transports,description
+2026-12-06T16:21:39.495027Z,app.tellfix/tellfix,Tellfix,1.0.1,,streamable-http,"Read, search and triage the bug reports and feature requests your users send through Tellfix."
+2026-12-06T16:21:58.349014Z,com.dealportrait/mcp,DealPortrait,1.5.0,https://github.com/dealportrait/dealportrait-mcp,streamable-http,"Create co-branded B2B sales proposals, interactive ROI pitches, and digital sales rooms."
+2026-12-06T16:22:58.406506Z,com.wysebridge/patent-bar,Wysebridge Patent Bar Study,1.0.0,,streamable-http; streamable-http,"Free USPTO Patent Bar study: released exam questions with model answers, MPEP search, study plans."
+2026-12-06T16:22:58.500372Z,com.wysebridge/mcp,Wysebridge Patent Bar & Patent Practitioner Data,1.1.0,,streamable-http,"Patent Bar prep, MPEP, patent jobs, and USPTO practitioner data since 2006. Pay per call: x402, MPP."
+2026-12-06T16:29:55.269789Z,com.suremedico/dental-network,SureMedico Dental Network,1.0.0,,streamable-http,"Live dental jobs, visiting consultants, used equipment, courses and suppliers from SureMedico."
+2026-12-06T16:33:45.813655Z,studio.linguamusica/lingua-musica,Lingua Musica,1.0.0,,streamable-http,"Learn a language through songs: lyrics, word meanings, worksheets and daily lessons in your chat."
+2026-12-06T16:35:53.644355Z,app.focus100/focus,Focus 100,1.0.0,,streamable-http,"Let your AI assistant read, add and complete tasks in your Focus 100 to-do app."
+2026-12-06T16:36:01.44418Z,kr.woodle/open-wiki,오픈위키 (Open Wiki AI),1.0.0,,streamable-http,"Korean learning wiki: search and read sourced articles on math, science, tech and more."
+2026-12-06T16:37:59.879306Z,io.github.normahubcc/mcpsheriff,mcpsheriff,2.0.2,https://github.com/normahubcc/mcpsheriff,,"Offline zero-LLM MCP security auditor: 40 rules for configs, skills, hooks, OAuth & drift."
+2026-12-06T16:38:38.64781Z,io.github.nhule9279/unslop-channel,Unslop: AI Channel Check,0.1.3,https://github.com/nhule9279/unslop-channel,,Check faceless and AI-assisted YouTube channels against YouTube's monetization policies. Local.
+2026-12-06T16:38:58.492163Z,io.github.baires/dynocap,DynoCap,0.5.0,https://github.com/baires/dynocap,,Run Linux tasks on an Apple Silicon Mac with a signed DynoCap CLI and prepared runtime.
+2026-12-06T16:39:27.783464Z,ai.extraordinaire/perla,Perla,0.3.0,,streamable-http,"Perla: start, follow and draft work requests for a person. A person approves everything."
+2026-12-06T16:40:00.323622Z,io.github.CPOFPUNJAB/domain-whois-ssl-dmarc-mcp,"Domain WHOIS, SSL Expiry, DMARC, SPF & DKIM Auditor MCP",1.0.0,,streamable-http,"ICANN RDAP/WHOIS expiry, live SSL cert expiry, recursive SPF, DMARC, DKIM & BIMI auditor."
+2026-12-06T16:41:33.706365Z,io.github.Co-DNA/codna,CoDNA knowledge base,0.1.0,https://github.com/Co-DNA/codna,streamable-http,Self-hosted team knowledge base; each AI tool acts with the permissions of its signed-in person.
+2026-12-06T16:42:03.242548Z,dev.workers.ryu-7f5.quantforge-hub/dataset-etl-dedupe-normalizer,"Dataset, CSV & JSONL Merge, Dedupe & LLM Normalizer MCP",1.0.0,,streamable-http,"Merge, dedupe, redact PII, validate schemas, and format CSV/TSV/JSON/JSONL for LLM pipelines."
+2026-12-06T16:42:04.424853Z,dev.workers.ryu-7f5.quantforge-hub/tech-stack-security-headers-auditor,Web Tech Stack & HTTP Security Headers Auditor MCP,1.0.0,,streamable-http,Detect 60+ web tech stacks and grade OWASP/RFC HTTP security headers (A+ to F) with CI gates.
+2026-12-06T16:42:05.098786Z,dev.workers.ryu-7f5.quantforge-hub/academic-research-papers-mcp,"Academic Research Papers, Citations & Preprints MCP",1.0.0,,streamable-http,"Search papers, citations & preprints across OpenAlex, Crossref, arXiv & PubMed (PII-free)."
+2026-12-06T16:42:16.180619Z,com.showhubco/showhub,ShowHub,1.0.0,,streamable-http,"Turn a podcast, YouTube channel, or music catalog into a website with a page for every episode."
+2026-12-06T16:43:39.194273Z,com.altumediastudios.chain/maxialchain,MaxialChain,0.1.1,,,"Safety tools for paying AI agents: token scam check, safe swaps, tx dry-run, Aave alarm (x402)"
+2026-12-06T16:45:52.049932Z,ai.olud/olud,olud.ai,1.0.0,,streamable-http,"Search 12,000+ open-source AI projects, model prices and open-source alternatives."
+2026-12-06T16:46:37.719759Z,dev.seenby/analytics,Seenby,1.0.0,,streamable-http,"Web analytics an agent sets up alone, with no account: visitors, sources and AI robot reads."
+2026-12-06T16:47:01.450027Z,com.bellyfed/mcp,BellyFed,1.0.0,https://github.com/BellyFed/bellyfed-mcp,streamable-http,"Connect to BellyFed trips, itinerary checks, prep lists, spending, places, and private food notes."
+2026-12-06T16:47:18.741285Z,studio.xarmotion/xarmotion,XarMotion Studio,1.0.0,,streamable-http,"Motion design library for your AI: 98 films with prompts, 9 styles, fonts, SFX and effects."
+2026-12-06T16:49:50.029833Z,ai.writingtools/writingtools-ai,WritingTools.ai,1.0.0,,streamable-http,"Read, create, publish, and delete WritingTools.ai editor drafts from your AI assistant."
+2026-12-06T16:49:54.737209Z,dev.beforebuild/before-build,Before Build,0.9.0-beta.7,,streamable-http,"Check a proposed software build for existing features, products, APIs and hybrid approaches."
+2026-12-06T16:51:22.356536Z,io.github.maciejwitalinski/provenance,,0.1.0,https://github.com/maciejwitalinski/Provenance,,"Self-hosted registry of household devices, receipts, warranties, OCR and FTS5 search."
+2026-12-06T16:53:13.385986Z,app.airbin.mcp/airbin,Airbin,1.0.0,,streamable-http,"Your Airbin AI cloud in any AI app: ask about files, search, pictures, songs, reminders."
+2026-12-06T17:02:20.037612Z,com.arenarete/arena-rete,Arena Rete,1.0.0,,streamable-http,"Italian football: Serie A, B, C fixtures, results, standings, TV channels, top scorers, club news."
+2026-12-06T17:02:43.593384Z,space.number7/natural-rubber-weather,Summer Natural Rubber Weather · 天然橡胶产区天气,1.30.0,,streamable-http,"Weekly rain and forecast revisions with sources for Thailand, Indonesia, India and Ivory Coast."
+2026-12-06T17:05:01.347992Z,io.github.erlancarreira/desktopmcp,DesktopMCP,2.1.0,,streamable-http,"Control your PC from any MCP client: files, browser tabs, screenshots and a secure vault."
+2026-12-06T17:06:16.039274Z,co.tuvora/tuvora,Tuvora: tidy your own IPTV playlists and Live TV,1.0.0,https://github.com/paradox-kush/tuvora-claude-plugin,streamable-http,"Manage your Tuvora player account: tidy your own playlists, hide, pin and group Live TV channels."
+2026-12-06T17:10:46.405832Z,io.github.bradley0710/shipvet,shipvet Pre-Flight Security Gate,0.3.1,https://github.com/bradley0710/shipvet,,"Local-first AI code, slopsquatting, secret, and MCP rug-pull security scanner."
+2026-12-06T17:11:29.327876Z,com.emailprices/prices,Email Prices,1.0.0,,streamable-http,"Daily prices of 22 email marketing platforms, read from their own pricing pages. Free, no key."
+2026-12-06T17:11:50.918632Z,io.github.ffschrattenecker/tm1-mcp-server,TM1 MCP Server,11.3.2,https://github.com/ffschrattenecker/tm1-mcp-server,,"MCP server for IBM Planning Analytics / TM1 — cubes, dimensions, cells, TI, rules & audits."
+2026-12-06T17:13:01.726699Z,app.baylark/baylark,Baylark,1.0.0,,streamable-http,"Baylark is a money plan app for couples and families, made by Linnet Legacies."
+2026-12-06T17:15:27.414403Z,io.github.dakisxxx-oss/dungmark,dungmark,0.2.0,https://github.com/dakisxxx-oss/dungmark,,Convert files and URLs to Markdown for LLMs. Local stdio MCP server.
+2026-12-06T17:20:56.245815Z,com.veraxguard.api/company-registry,VeraxGuard Company Registry,0.2.0,,streamable-http,"Official company registry data for agents: verify a firm exists, its status, legal form and address."
