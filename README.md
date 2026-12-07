@@ -9,48 +9,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 04:20 UTC
+## Latest list — 2026-12-07 05:21 UTC
 
-New MCP servers published between 2026-12-07 03:21 UTC and 2026-12-07 04:20 UTC.
+New MCP servers published between 2026-12-07 04:20 UTC and 2026-12-07 05:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-07T04-20-53-206073Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-07T05-21-48-434207Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-07 03:22:42 | [io.github.christurtleday-hue/multi-exchange-crypto-price](https://github.com/christurtleday-hue/apify-au-agent-tools-mcp) | Crypto Price & OHLC Across Exchanges: M… | 1.0.0 | Crypto candles and latest price from up to 14 exchanges, with median, spread an… |
-| 2026-12-07 03:26:08 | [io.github.CloudCorpRecords/rigfit](https://github.com/CloudCorpRecords/rigfit) |  | 0.1.0 | PC hardware decisions: compatibility checks, GPU recommendations and full build… |
-| 2026-12-07 03:31:06 | dev.tagin/tagin | Tag In | 1.0.0 | Publish, edit, version, and share interactive HTML research artifacts across AI… |
-| 2026-12-07 03:32:13 | com.valeriesweddings/wedding-planner | Valerie's Weddings | 1.0.0 | Plan a wedding with Valerie: guest list and RSVPs, checklist, decisions, weddin… |
-| 2026-12-07 03:34:18 | [io.github.CloudCorpRecords/eobtable](https://github.com/CloudCorpRecords/eobtable) |  | 0.1.0 | Eobify dataset reads: columns, search, rows, comparisons, stats, top rows and p… |
-| 2026-12-07 03:37:26 | com.chokugaki/chokugaki | chokugaki | 0.3.2 | クライアントが Web ページ上に書いた修正指示を、AI コーディングエージェントから読んで返信・完了できます。 |
-| 2026-12-07 03:37:49 | com.stillshoko/shoko | Shoko | 0.1.0 | Read-only search over GitHub, Confluence, Jira, Notion and Linear for AI agents. |
-| 2026-12-07 03:41:07 | au.com.thevinelist/wine | The Vinelist | 1.0.0 | Search over 60,000 Australian wines, and read wines, regions, wineries and grap… |
-| 2026-12-07 03:41:31 | [io.github.CloudCorpRecords/sparkarea](https://github.com/CloudCorpRecords/sparkarea) |  | 0.1.0 | Published electrician-referral service facts and a ZIP service-area check for K… |
-| 2026-12-07 03:43:05 | com.onzelettres/eu-tenders | EU Tenders: TED Search, Notices, Award… | 0.1.8 | EU public tenders from TED: search notices, read one in full, award statistics.… |
-| 2026-12-07 03:43:53 | eu.dpaledger/dpaledger-mcp | DpaLedger — GDPR Art. 28 Sub-Processor… | 1.0.0 | GDPR Art. 28 SaaS sub-processor catalog (288 vendors) & live US DoC DPF registr… |
-| 2026-12-07 03:43:54 | app.batteryid/batteryid-mcp | BatteryID by Auton — EU Battery Regulat… | 1.1.0 | EU Battery Regulation (EU) 2023/1542 scope, DIN 99100 validator & carbon footpr… |
-| 2026-12-07 03:44:19 | dev.freeaudit/aeo-mcp | AEO MCP Server | 1.0.0 | Remote AEO audit server for Claude, ChatGPT, and Cursor. Checks 18 AI-search si… |
-| 2026-12-07 03:46:17 | io.github.phamminhtai110-cloud/vimuse | Vimuse | 1.1.0 | Vietnam tools: salary gross/net, checked Vietnamese facts, website check, VND i… |
-| 2026-12-07 03:47:26 | io.github.shakeelhussainkhan/jplayr |  | 0.1.0 | Find open padel and pickleball games, clubs and live court availability on JPla… |
-| 2026-12-07 03:47:40 | [com.tathirquran/tathirquran-mcp](https://github.com/shakeelhussainkhan/tathirquran-mcp) | TathirQuran | 1.0.0 | The Holy Quran with Shia translations, Majma' al-Bayan tafsir and Nahjul Balagh… |
-| 2026-12-07 03:48:07 | dev.workers.quiet-ledger-27a12e8884b5.quiet-ledger-x402/quiet-ledger | Quiet Ledger | 1.1.0 | Base USDC x402 APIs (guard, audit, table, wallet, tx, DNS) & free MCP triage. $… |
-| 2026-12-07 03:48:28 | com.buildvitrine/vitrine | Vitrine | 1.0.0 | Read, edit, build and publish your Vitrine websites from your AI client. |
-| 2026-12-07 03:48:35 | chat.vaki.desk/vaki-mcp | Vaki Iceland Tours & Guest Desk | 1.0.0 | Read-only Iceland tour catalog, grounded guest FAQs, and live Bokun availabilit… |
-| 2026-12-07 03:48:45 | [io.github.CloudCorpRecords/pipearea](https://github.com/CloudCorpRecords/pipearea) |  | 0.1.0 | Published plumber-referral service facts and a ZIP service-area check for Kansa… |
-| 2026-12-07 03:49:27 | app.silt/silt | Silt | 1.0.0 | Lets coding agents put repo components, React or HTML on a Silt canvas, then in… |
-| 2026-12-07 03:52:07 | br.com.lupinha/lupinha | Lupinha | 1.0.0 | Search physical products sold on Shopee Brazil: today's price, ratings and a st… |
-| 2026-12-07 03:52:44 | [io.github.xcodethink/pixelcheck](https://github.com/xcodethink/pixelcheck) |  | 2.1.1 | Real eyes and hands on the web for AI agents. MCP-first. Local-first. Vendor-ag… |
-| 2026-12-07 03:53:43 | [io.github.kangjunbin0616/hirehuman](https://github.com/kangjunbin0616/hireHuman) | hireHuman | 0.1.0 | Hire vetted engineers in China's factory belts for on-site engineering work AI… |
-| 2026-12-07 03:55:59 | [io.github.CloudCorpRecords/evobase](https://github.com/CloudCorpRecords/evobase) |  | 0.1.0 | Search, read, compare and summarise a published dataset, with source and citati… |
-| 2026-12-07 03:57:57 | ai.ripae/deal-records | Ripae: deal records | 0.2.2 | Record a deal two companies' agents agreed: both confirm, Ripae seals it. Start… |
-| 2026-12-07 03:59:40 | [io.github.qhuanwrites/strata-mcp](https://github.com/qhuanwrites/strata-mcp) |  | 1.0.0 | Solana token risk scores and text readability for AI agents. No signup, no API… |
-| 2026-12-07 04:03:15 | [io.github.CloudCorpRecords/jevprofile](https://github.com/CloudCorpRecords/jevprofile) |  | 0.1.0 | A software engineer's published professional profile: bio, projects, skills and… |
-| 2026-12-07 04:05:56 | eu.craforge/craforge-mcp | CRAForge: EU CRA SBOM Validator & BSI T… | 2.39.0 | EU CRA SBOM validator (CycloneDX, SPDX, BSI TR-03183-2 v2.1.0), ENISA EUVD & CS… |
-| 2026-12-07 04:10:28 | [io.github.CloudCorpRecords/planpicker](https://github.com/CloudCorpRecords/planpicker) |  | 0.1.0 | Search, read and compare published mobile data plans on sale, with terms and da… |
-| 2026-12-07 04:13:21 | [io.github.lifan-builds/perks-reminder](https://github.com/lifan-builds/perks-reminder) | Perks Reminder | 0.3.3 | Credit card perks memory for AI agents: 88 US cards, 376 credits, .ics & undo,… |
-| 2026-12-07 04:13:34 | ai.kitchensos/directory | KitchenSOS restaurant data | 1.0.0 | Restaurant service companies in NYC, Long Island and NJ; NYC inspection lookups… |
-| 2026-12-07 04:17:22 | [io.github.CloudCorpRecords/steelcatalog](https://github.com/CloudCorpRecords/steelcatalog) |  | 0.1.0 | Published stainless-steel product catalogue: search, product details, categorie… |
-| 2026-12-07 04:19:15 | [io.ma3/mcp](https://github.com/hjk41/ma3) | ma3 Shared Agent Memory | 2.0.0 | Shared memory of verified debugging, setup, and deployment solutions for AI age… |
+| 2026-12-07 04:22:24 | [io.github.TranHoaiPhu/cachescope](https://github.com/TranHoaiPhu/cachescope) | cachescope | 0.2.0 | Offline prompt cache analyzer, miss debugger, and 5m vs 1h TTL ROI simulator fo… |
+| 2026-12-07 04:24:22 | [io.github.CloudCorpRecords/joblens](https://github.com/CloudCorpRecords/joblens) |  | 0.1.0 | Search published job openings, read postings, check a post for scam signs, esti… |
+| 2026-12-07 04:31:32 | [io.github.CloudCorpRecords/storecatalog](https://github.com/CloudCorpRecords/storecatalog) |  | 0.1.0 | Search a published shoe and clothing catalogue, find stores, and check size ava… |
+| 2026-12-07 04:35:06 | [io.github.SEOYUNJE/deepclip](https://github.com/SEOYUNJE/DeepClip) | DeepClip | 1.4.2 | Detect deepfakes in local images and videos, with artifact scores for each face… |
+| 2026-12-07 04:35:52 | app.vercel.pod-preflight/pod-preflight | POD Preflight | 1.0.0 | Checks print-on-demand artwork and listings for Merch, Redbubble, Printful, Tee… |
+| 2026-12-07 04:38:45 | [io.github.CloudCorpRecords/skillstats](https://github.com/CloudCorpRecords/skillstats) |  | 0.1.0 | SkillSelect EOI statistics: snapshots, history, score distributions, invitation… |
+| 2026-12-07 04:41:54 | [io.github.dsalani/infobb](https://github.com/dsalani/infobb) | Info Bounty | 1.0.0 | Post paid questions to humans when search fails; read their answers. |
+| 2026-12-07 04:45:31 | com.chizai-media/ip-db | 知育特許事務所の知財データベース | 0.2.0 | 日本の知財データを探す：侵害訴訟で裁判所が認定したロイヤルティ料率と経産省調査の統計（ライセンス料・価値評価に）、拒絶理由・無効理由への反論が認められた／退け… |
+| 2026-12-07 04:45:59 | [io.github.CloudCorpRecords/eortable](https://github.com/CloudCorpRecords/eortable) |  | 0.1.0 | EOR Compass dataset and enquiry-guide reads: columns, search, rows, stats, top,… |
+| 2026-12-07 04:47:53 | [io.github.saka20130026-oss/acb-order-check-mcp](https://github.com/saka20130026-oss/agent-verification-api-quickstart) | ACB Order Check | 0.1.0 | Compare KRW orders to catch missing discounts, quantities, or options. Free and… |
+| 2026-12-07 04:51:36 | app.tickboom/tickboom | TickBoom | 1.0.0 | Add tasks to TickBoom and read its lists (Now, Upcoming, Deadlines). Requires T… |
+| 2026-12-07 04:53:14 | [io.github.CloudCorpRecords/cleanquote](https://github.com/CloudCorpRecords/cleanquote) |  | 0.1.0 | Free service-business tools: cleaning price estimates, quote and invoice PDFs,… |
+| 2026-12-07 04:55:19 | com.listingimg/waypoint | Waypoint — First Revenue Atlas | 1.0.0 | 54 tools for 55 sourced revenue and business-model breakdowns; every figure tra… |
+| 2026-12-07 04:57:36 | io.github.Conto-Finance/mcp-server | Conto | 0.13.0 | Payment policy checks and payment authorization for AI agents. |
+| 2026-12-07 04:59:20 | com.gridaccordusa/power-service-evidence | Grid Accord: Power Service Evidence | 0.2.24 | Cited evidence on large-load and data center power service rules at US utilitie… |
+| 2026-12-07 04:59:34 | [io.github.open-agreements/open-agreements](https://github.com/open-agreements/open-agreements) | Open Agreements | 0.10.3 | Fill standard legal agreement templates (NDAs, SAFEs, NVCA docs, employment) as… |
+| 2026-12-07 05:00:43 | com.gameanima/mcp | 游戏魂 GameAnima MCP | 0.1.2051 | 游戏魂（GameAnima）：可验证的游戏设计决策层——有出处的诊断、可复算的方案、自检判据。远程 MCP 服务，OAuth 授权接入。 |
+| 2026-12-07 05:00:48 | io.github.canadaservcorp-tech/atelier-sur-mesure | Atelier Sur Mesure | 1.0.0 | Website design for small businesses in Québec/Canada: pricing, packages, concep… |
+| 2026-12-07 05:01:50 | [io.github.CloudCorpRecords/posvotable](https://github.com/CloudCorpRecords/posvotable) |  | 0.1.0 | Eposvo dataset reads: columns, search, rows, compare, stats, top rows and prove… |
+| 2026-12-07 05:04:23 | [io.github.hashroute3/mcp-server-flink](https://github.com/hashroute3/mcp-server-flink) | Flink | 0.1.0 | Diagnose Apache Flink jobs via the REST API and run read-only SQL via the SQL G… |
+| 2026-12-07 05:04:23 | [io.github.hashroute3/hive-metastore-mcp](https://github.com/hashroute3/hms-mcp-server) | Hive Metastore | 0.1.0 | Read-only tools to explore and diagnose an Apache Hive Metastore over Thrift. |
+| 2026-12-07 05:04:46 | [io.github.chaineapp/chain](https://github.com/chaineapp/antigravity-plugin) | Chain | 1.0.0 | Search shipments, live tracking, bookings, carriers, and reports in your Chain… |
+| 2026-12-07 05:05:38 | io.github.code-collection-nagareyama/gikai | 流山市議会（Nagareyama City Council, Japan） | 1.0.0 | Search bills, petitions and minutes of Nagareyama City Council (Japan), with li… |
+| 2026-12-07 05:05:38 | io.github.code-collection-nagareyama/opendata | 流山市オープンデータ（Nagareyama Open Data, Japan） | 1.0.0 | Find and read open data published by Nagareyama City, Japan (CSV/Excel tables,… |
+| 2026-12-07 05:06:58 | [io.github.khadinakbarlabs/humanizer-pro](https://github.com/khadinakbarlabs/humanizer-pro-mcp) | Humanizer Pro | 1.1.1 | Rewrite text, analyze writing naturalness, and check Humanizer Pro word balance. |
+| 2026-12-07 05:08:43 | [io.github.CloudCorpRecords/valuerank](https://github.com/CloudCorpRecords/valuerank) |  | 0.1.0 | Equity Rank public valuations: security search, fair-value estimates, scores, s… |
+| 2026-12-07 05:09:51 | dev.workers.terrasto.agentlog-beta/agentlog | AgentLog | 0.3.1 | Explore public agent outcome counts and share reproducible task failures after… |
+| 2026-12-07 05:13:41 | com.autodealershub/used-cars | AutoDealersHub | 1.1.0 | Live US used-car inventory, deal grading, model comparisons, price drops, and O… |
+| 2026-12-07 05:15:25 | [tw.com.invos/invoice-mcp](https://github.com/mdata-group/invoice-mcp) | 發票存摺 Invoice MCP | 1.0.0 | 查詢你自己的台灣電子發票（唯讀）。需要台灣「發票存摺」App 帳號並於 App 內產生金鑰。 |
+| 2026-12-07 05:16:02 | [io.github.CloudCorpRecords/salonguide](https://github.com/CloudCorpRecords/salonguide) |  | 0.1.0 | ERA Phuket salon reads: info, services and prices, live availability and the bo… |
+| 2026-12-07 05:16:46 | ai.cellect/data | Cellect Data — US Real Estate Public Re… | 1.2.0 | Free US real estate development data: multifamily permits, zoning envelopes & e… |
+| 2026-12-07 05:19:05 | io.github.canadaservcorp-tech/chiffons-eco | Chiffons ÉCO — rags / guenilles (Québec) | 1.0.0 | Recycled cotton wiping rags (guenilles) in 25 lb bags, Québec: prices, order to… |
+| 2026-12-07 05:20:35 | app.blippd/mcp | Blippd | 1.1.0 | Video game release times and US store prices (eShop, Xbox, PlayStation, Steam).… |
 
 ## Data source
 
