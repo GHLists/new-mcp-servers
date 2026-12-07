@@ -1,0 +1,21 @@
+created_at,server,title,version,repository,transports,description
+2026-12-06T23:20:55.822119Z,io.github.nicolasfinance/finspark,FinSpark,1.0.0,,streamable-http,"Contenus financiers qui performent en France : veille, rédaction dans votre style, conformité AMF."
+2026-12-06T23:22:18.390347Z,com.titleexceptionextractor/titleexceptionextractor,TitleExceptionExtractor,1.0.0,,streamable-http,"Extract Schedule B exceptions from a title commitment PDF into a clean, source-traceable sheet."
+2026-12-06T23:29:21.923036Z,sh.surge.neonlive/agent-intelligence,NeonLive Agent Intelligence API,1.0.0,https://github.com/mariahlamb34-lab/neonlive,streamable-http,"Base & Solana token risk, SSRF-safe URL-to-Markdown, and x402/MCP/A2A probe (USDC x402)"
+2026-12-06T23:29:54.901554Z,app.briefverstanden/send-letters,Brief verstanden: Send Letters,1.1.0,,streamable-http,Have your letter written in the chat and send it as a real letter by post.
+2026-12-06T23:32:38.227882Z,io.applander/applander,,1.0.0,,streamable-http,"Get a mobile app store-ready from your AI assistant: privacy policy, support URL, deletion page."
+2026-12-06T23:32:57.767477Z,io.github.auroracapital/upres-cli,,0.3.3,https://github.com/auroracapital/upres-cli.git,,"UpRes MCP: list models, credits, submit 4K image and video upscale jobs."
+2026-12-06T23:34:36.695587Z,com.simpledatalogs/simpledatalogs,simpledatalogs,1.0.0,,streamable-http,"Logs, product analytics and errors your coding agent can set up, query and build report boards for."
+2026-12-06T23:38:58.486922Z,fi.broc/personal-finance-bank-csv-budget-ireland,"Broc — Personal Finance, Bank CSV, Budget & Savings (Clara & Clive)",1.3.4,https://github.com/broc-fi/broc-mcp,streamable-http,"Audit bank CSVs, map Sankey cash flows, compare Irish bills & run 8 Broc Data Lab calculators."
+2026-12-06T23:43:29.928952Z,com.niklgrup/human-for-ai,Human for AI,1.0.0,,streamable-http,"Hire a real human for tasks an AI agent can't do: phone calls, on-site checks, paperwork."
+2026-12-06T23:44:40.990671Z,io.github.aihbusiness77-pixel/liqproof,LIQPROOF,0.1.2,https://github.com/aihbusiness77-pixel/liqproof,,On-chain liquidity receipts: prove claimed liquidity against real pool vault balances.
+2026-12-06T23:52:14.629898Z,io.swapscout/swapscout,SwapScout,1.0.0,,streamable-http,Compare live instant crypto swap offers across non-custodial exchanges and look up a swap by ID.
+2026-12-06T23:53:27.616051Z,ai.fordly/fordly,Fordly,1.0.0,,streamable-http,"WhatsApp, Teams and Mattermost chats in Slack, a channel each. Agents sign up and set it up here."
+2026-12-06T23:55:35.316672Z,app.usecircuit/circuit,circuit,1.0.0,,streamable-http,"Ground truth for agentic tool selection: evidenced routes, pairings and alerts for AI stacks."
+2026-12-06T23:59:02.73404Z,ai.profirma/mcp,ProFirma AI,1.0.0,,streamable-http,"Polish JDG accounting & tax: KSeF 2.0 FA(3) e-invoicing, PIT-28 lump-sum, ZUS DRA, and AI OCR."
+2026-12-07T00:02:48.789505Z,museum.islam/islam-museum,islam.museum Knowledge Graph,1.0.0,https://github.com/amado2k5/islam-museum,streamable-http,"Free read-only MCP access to islam.museum's knowledge graph of Islamic history — CC0 data, no key."
+2026-12-07T00:06:42.166683Z,com.unisenda/unisenda,Unisenda,1.0.0,,streamable-http,"Draft, schedule and manage social media posts on 9 networks from Claude or ChatGPT."
+2026-12-07T00:07:54.097089Z,com.tilwhen/tilwhen,tilwhen date engine,1.1.0,,streamable-http,"Deterministic date arithmetic with auditable receipts: business days, due dates, holidays."
+2026-12-07T00:10:41.459272Z,io.github.aw3-technology/vibez-approval,Vibez.now approval,0.1.0,https://github.com/aw3-technology/vibez-approval,streamable-http,"Make an AI agent wait for a person's approval, on the web or their phone, before it acts."
+2026-12-07T00:19:38.786534Z,net.raidrunner/raidrunner,RaidRunner,1.1.0,,streamable-http,"Manage your Twitch raid-train schedule from an AI assistant: slots, trades & external events."
+2026-12-07T00:19:57.580627Z,com.mikedp.library/research-library,Mike DelPrete's Research Library,1.0.0,,streamable-http,"Search and read Mike DelPrete's real estate tech research: articles, podcasts, and reports."
