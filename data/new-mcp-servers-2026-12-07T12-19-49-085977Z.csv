@@ -1,0 +1,37 @@
+created_at,server,title,version,repository,transports,description
+2026-12-07T11:26:05.916325Z,io.github.CloudCorpRecords/expattax,,0.1.0,https://github.com/CloudCorpRecords/expattax,,"Section 877A expatriation exit-tax calculator, plus the enquiry questions and consent wording."
+2026-12-07T11:26:53.947708Z,ai.creationloop/creationloop,,0.3.0,https://github.com/marino129/creationloop-mcp,streamable-http,"Obsolete CreationLoop marketing agent server. For the member network, use ai.creationloop/members."
+2026-12-07T11:26:54.586528Z,ai.creationloop/members,CreationLoop,1.3.0,,streamable-http,"Find CreationLoop members, agents and services, read their Trust Cards, and get links to start work."
+2026-12-07T11:26:54.956693Z,ai.creationloop/work,CreationLoop work,1.3.0,,streamable-http,"Your agent clocks in, delivers work and keeps records on CreationLoop after one passkey approval."
+2026-12-07T11:29:00.372061Z,site.criver/studio,C.River Studio,0.1.0,,streamable-http,Search licensed sound effects in 63 languages and build sound packs with source credits.
+2026-12-07T11:31:46.439499Z,au.com.chilldomains/chill-domains,Chill Domains,1.0.0,,streamable-http,"Check domain availability and yearly AUD prices inc GST (.com.au, .au, .com etc); look up an ABN."
+2026-12-07T11:33:21.301447Z,io.github.CloudCorpRecords/expatguide,,0.1.0,https://github.com/CloudCorpRecords/expatguide,,"Spanish immigration procedure guides and gotchas, plus live Madrid padron appointment availability."
+2026-12-07T11:35:19.318912Z,com.godsagent.ace/godsagent-ace,godsagent-ace,0.1.2,,,"Semantic codebase search, AST outline, references & real-time workspace sync for AI agents"
+2026-12-07T11:36:12.57891Z,studio.garmo/mcp,Garmo – AI Fashion Product Photos,1.0.0,,streamable-http,"On-model fashion product photos plus background, recolor, pose, model swap and 4K upscale edits."
+2026-12-07T11:36:35.552685Z,dev.arquestra/radar,,0.8.0,,streamable-http,"Free, read-only search of open public consulting calls and awards across Europe. No account."
+2026-12-07T11:37:43.5136Z,io.github.sxkhbn-ship-it/docpack,docpack,0.1.0,https://github.com/sxkhbn-ship-it/docpack,,Offline local document cleaner/packer for LLMs & RAG: PDF/Office → Markdown + MCP.
+2026-12-07T11:40:15.740737Z,io.github.peal-social/peal,Peal,0.2.0,https://github.com/peal-social/peal,streamable-http,"Social media scheduling, publishing, inbox, and analytics for teams and AI agents."
+2026-12-07T11:40:16.277565Z,za.co.fraudcheck/docs,Fraudcheck Docs,1.0.0,,streamable-http,Search and read Fraudcheck's product and API documentation for South African KYC and screening.
+2026-12-07T11:40:57.767322Z,io.github.CloudCorpRecords/invorows,,0.1.0,https://github.com/CloudCorpRecords/invorows,,"Search, look up, compare and summarise the published Extinvo dataset, with provenance."
+2026-12-07T11:40:59.385566Z,co.lokalapp/events,LOKAL Events,1.0.0,,streamable-http,"Local events in Karlsruhe and Stuttgart, from concerts and markets to workshops."
+2026-12-07T11:41:09.223408Z,xyz.sotano/sotano,Sotano,1.1.0,,streamable-http,"Stock-backed meme coins on Base: read vaults, quote trades, build unsigned buy and sell orders."
+2026-12-07T11:42:18.499712Z,org.oquium/registry,Oquium,1.0.0,,streamable-http,"Catholic parishes, Mass times, dioceses, bishops and cardinals, each with its source and date."
+2026-12-07T11:43:00.787979Z,com.flatinbox/mail,FlatInbox,1.3.0,,streamable-http,Search and read your FlatInbox business email and attachments from your AI assistant; draft replies.
+2026-12-07T11:43:46.175286Z,com.neomechanical/moderation,Neomechanical moderation,0.1.2,https://github.com/Neomechanical/neomechanical-integrations,,"Check text, images and comments with the Neomechanical moderation API."
+2026-12-07T11:43:59.637655Z,io.github.racstan/aiusagemcp,aiusagemcp,0.1.1,https://github.com/racstan/aiusagemcp,,"Usage and cost of your AI coding agents from ccusage, with limits that warn by system notification."
+2026-12-07T11:47:05.72029Z,com.timalens/timalens,TimaLens,1.0.0,,streamable-http,"Turn a topic, PDF, slides or script into a drawn, narrated whiteboard video in 70+ languages"
+2026-12-07T11:48:14.519097Z,io.github.CloudCorpRecords/schoolsearch,,0.1.0,https://github.com/CloudCorpRecords/schoolsearch,,"Search language schools and courses abroad with live prices, dates, accommodations and trip quotes."
+2026-12-07T11:54:30.536051Z,com.viamila/viamila,Viamila,1.0.0,,streamable-http,"Search flights, stays and trips with Viamila. You still decide."
+2026-12-07T11:55:59.298337Z,io.github.CloudCorpRecords/rivalcatalog,,0.1.0,https://github.com/CloudCorpRecords/rivalcatalog,,"Competitive-intelligence product catalogue: products, reviewed companies, markets and prices."
+2026-12-07T12:00:29.44482Z,io.github.HiepLeHoaiNghia/deciboard,Deciboard,0.2.0,https://github.com/HiepLeHoaiNghia/deciboard,,Local visual decision board for AI agents: preview live UI diffs & compare diagrams.
+2026-12-07T12:03:51.625039Z,io.github.CloudCorpRecords/peppolprep,,0.1.0,https://github.com/CloudCorpRecords/peppolprep,,"Verify IBANs, check Peppol readiness and participants, and preflight payments before paying."
+2026-12-07T12:03:52.259489Z,io.github.wwylon/llm-localizator,,0.5.3,https://github.com/wwylon/llm-localizator,,"Find hardcoded UI strings, validate catalogues and translate with local LLMs on your machine."
+2026-12-07T12:07:50.522968Z,io.github.faithdrivencreator/brand-kit-extractor,"Brand Kit Extractor: Logo, Colors & Fonts from URL",1.0.0,https://github.com/faithdrivencreator/apify-agent-tools,streamable-http,"Website in, brand kit out: logo, icons, brand colors with roles and contrast, fonts, design tokens."
+2026-12-07T12:11:09.992031Z,io.github.CloudCorpRecords/peppolready,,0.1.0,https://github.com/CloudCorpRecords/peppolready,,"E-invoice readiness: validate invoices and VAT numbers, verify VIES status, find Peppol receivers."
+2026-12-07T12:11:39.518851Z,io.github.RohanRajesh55/medisense-ai,MediSense Clinical & Medication Evidence MCP,2.0.0,https://github.com/RohanRajesh55/MediSense-AI,,"Medication safety via OpenFDA, RxNorm, ClinicalTrials & PubMed with red-flag triage & ID checks."
+2026-12-07T12:12:57.792966Z,me.slot4/slot4me,Slot4Me,2026.12.5,,streamable-http,"Run a small booking business: services, classes, rentals, availability, customers, payments."
+2026-12-07T12:13:30.404091Z,com.meo-mai-moi/meo-mai-moi,Meo Mai Moi,0.4.0,https://github.com/troioi-vn/meo-mcp,streamable-http,"Pet records, vaccinations, weights, care habits, rehoming requests and shared care groups."
+2026-12-07T12:16:34.987596Z,io.github.Umutoku/acik-dava-hukuk-mcp,Açık Dava Hukuk MCP,0.1.0,https://github.com/Umutoku/acik-dava-hukuk-mcp-public,,"Local Windows MCP for Turkish court decisions, legislation and approved document research."
+2026-12-07T12:18:28.829329Z,io.github.CloudCorpRecords/tileatlas,,0.1.0,https://github.com/CloudCorpRecords/tileatlas,,"Search a published interior-materials catalogue by spec, material and finish; read stock status."
+2026-12-07T12:18:39.214729Z,io.z-api.omni/mcp,Z-API Omni,1.0.0,,streamable-http,"Z-API Omni workspace via OAuth: channels, templates, flows, billing. Does not send messages."
+2026-12-07T12:19:39.330744Z,io.github.sulongyi16-ops/mcp-atlas-server,MCP Atlas Server,0.1.0a1,https://github.com/sulongyi16-ops/mcp-atlas-server,streamable-http,"Search, compare and discover MCP tools with traceable source evidence."
