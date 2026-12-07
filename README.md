@@ -9,60 +9,50 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 02:22 UTC
+## Latest list — 2026-12-07 03:21 UTC
 
-New MCP servers published between 2026-12-07 01:19 UTC and 2026-12-07 02:22 UTC.
+New MCP servers published between 2026-12-07 02:22 UTC and 2026-12-07 03:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-07T02-22-12-419369Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-07T03-21-18-366994Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-07 01:20:06 | [io.github.xgbtxy/solana-perps-funding-guard](https://github.com/xgbtxy/solana-perps-funding-guard) | Solana Perps Funding Guard MCP | 1.0.0 | Read-only Solana perps funding, basis, JLP L1 & prediction-market risk guard MC… |
-| 2026-12-07 01:20:41 | [io.github.V0val0x/droidpath](https://github.com/V0val0x/DroidPath) | DroidPath | 2.4.0 | Persistent A* UI router & Shadow DOM MCP server for autonomous Android control… |
-| 2026-12-07 01:21:06 | [io.github.pjrpjr/sovereign-verify-mcp](https://github.com/pjrpjr/sovereign-verify-mcp) | Sovereign Verify MCP | 0.5.0 | 14 zero-dependency compliance & FinOps verifiers: EU AI Act, DORA, NIS2, CBAM,… |
-| 2026-12-07 01:21:55 | com.glidenova/apps | GlideNova Apps | 1.0.0 | Look up, price and get recommendations for GlideNova apps for iPhone, iPad and… |
-| 2026-12-07 01:21:55 | com.glidenova/docs | GlideNova Docs | 1.0.0 | Search and read GlideNova docs: app overviews, pricing, support and privacy pag… |
-| 2026-12-07 01:25:06 | io.projectfactor/integer-factorization-as-a-service | FACTOR — Integer Factorization as a Ser… | 2.0.0 | RSA research: search bounties, retrieve factors, and create, fund, and track fa… |
-| 2026-12-07 01:26:08 | com.aifrontdeskhelper/home-services | AI Front Desk Helper: home service pros | 1.0.0 | Find and book local home-service pros: starting prices and open estimate times. |
-| 2026-12-07 01:27:43 | [io.github.GorillaHighDev/promptwright](https://github.com/GorillaHighDev/promptwright) | promptwright | 0.1.0 | Writes the right prompt for each image or video generator, then generates, chec… |
-| 2026-12-07 01:28:42 | ai.youdriveit/youdriveit | youdriveit | 0.1.0 | Browser automation MCP in your own desktop Chrome, signed in where you already… |
-| 2026-12-07 01:29:24 | [io.github.xgbtxy/agent-attribution-radar](https://github.com/xgbtxy/agent-attribution-radar) | Agent Attribution Radar MCP | 1.0.0 | 5-class AI agent behavioral attribution, SHAP forensics & rogue early-warning M… |
-| 2026-12-07 01:30:53 | com.theglowspec/skincare-hardware | The GlowSpec | 2.1.0 | Summary FDA 510(k) & optical spec reference for at-home LED/red-light skincare… |
-| 2026-12-07 01:30:53 | com.thewaterspec/water-filters | The WaterSpec | 2.1.0 | Summary NSF-certified water filter specs, 10-year cost, and comparison referenc… |
-| 2026-12-07 01:31:20 | com.fairvaluetax/property-tax | FairValue Property Tax Appeal | 1.1.0 | Nassau County property assessments, tax history and property tax appeal estimat… |
-| 2026-12-07 01:34:12 | express.bondex/luggage-delivery | BondEx Luggage Delivery | 0.1.0 | Hotel-to-hotel luggage delivery in Japan: prices, dates, booking drafts and tra… |
-| 2026-12-07 01:37:25 | com.godetor/detor | Socials by Detor | 1.1.0 | Find and book a seat at a small group dinner, brunch or drinks with new people… |
-| 2026-12-07 01:40:08 | [io.github.xgbtxy/open-agentic-costguard](https://github.com/xgbtxy/open-agentic-costguard) | Open Agentic CostGuard MCP | 1.0.0 | 12-model LLM cost routing, x402 micropayment economics & prompt/budget safety r… |
-| 2026-12-07 01:40:14 | [io.github.xgbtxy/pi-solohost-costguard](https://github.com/xgbtxy/pi-solohost-costguard) | Pi SoloHost CostGuard MCP | 1.0.0 | Self-hosted 12-model LLM cost estimator, 80/20 hybrid router & USD budget redli… |
-| 2026-12-07 01:41:04 | [io.github.xgbtxy/bittensor-subnet-cost-observatory](https://github.com/xgbtxy/bittensor-subnet-cost-observatory) | Bittensor Subnet Cost Observatory MCP | 1.0.0 | Live Bittensor dTAO subnet economics, AMM slippage, concentration & decentraliz… |
-| 2026-12-07 01:42:33 | [sh.surge.neonlive/tracevault](https://github.com/mariahlamb34-lab/tracevault) | TraceVault — JSONL Log Index & Compacti… | 0.1.0 | Zero-dependency SQLite FTS5 JSONL log indexer, boundary-fact pinner & compactio… |
-| 2026-12-07 01:42:37 | [sh.surge.neonlive/proofcron](https://github.com/mariahlamb34-lab/proofcron) | ProofCron — Output-Invariant Cron & BIP… | 0.1.0 | Zero-dependency output-invariant cron wrapper & BIP-340 signed execution receip… |
-| 2026-12-07 01:45:02 | com.karris/kai-mcp-companion | KAI MCP Companion | 0.1.0 | Read-only access to approved saved evidence from Karris Insighter™ for Microsof… |
-| 2026-12-07 01:45:54 | com.ticker-code/tickercode | ティッカーコード (TickerCode) | 1.0.0 | Japanese stock disclosures (TDnet/EDINET), news, financials and watchlists for… |
-| 2026-12-07 01:46:43 | [com.newsmesis/docs](https://github.com/newsmesis/agent-kit) | Newsmesis Docs | 1.1.0 | Documentation for the Newsmesis agent API: endpoints, MCP tools, authentication… |
-| 2026-12-07 01:46:44 | [com.newsmesis/news](https://github.com/newsmesis/agent-kit) | Newsmesis | 1.1.0 | Search and read verified Silicon Valley tech news, with a verdict on every clai… |
-| 2026-12-07 01:49:51 | [io.github.ThinkerYzu/tabbraid](https://github.com/ThinkerYzu/tabbraid) | TabBraid | 0.1.2 | Share a live web page with your AI agent: MCP page control plus a browser viewe… |
-| 2026-12-07 01:52:01 | com.hiddenpromptcheck/hiddenpromptcheck | HiddenPromptCheck | 1.0.0 | Scan documents and text for hidden instructions and prompt-injection payloads. |
-| 2026-12-07 01:52:03 | com.escalationaudit/escalationaudit | EscalationAudit | 1.0.0 | Audit your own agent transcripts: extract agent promises and escalation outcome… |
-| 2026-12-07 01:52:37 | [com.rocketlaunchmedia/geo-researcher](https://github.com/irepairanywhere/geo-researcher) | GEO Researcher | 1.2.0 | AI search (GEO) audits: AI crawler access, page citation readiness, per-engine… |
-| 2026-12-07 01:54:37 | com.unplayer/unplayer | UN Player | 1.0.0 | GTA V roleplay from any AI app: staff moderate and hunt cheaters, players furni… |
-| 2026-12-07 01:54:59 | [io.bulko/cold-email](https://github.com/blureshot/bulko-mcp) | Bulko Cold Email and SMTP Relay | 1.0.0 | Launch B2B cold email campaigns, verify emails, check suppressions and read cla… |
-| 2026-12-07 01:55:01 | [io.github.RiturajSingh2004/arth-semlayer](https://github.com/RiturajSingh2004/arth-semlayer) | ARTH: Semantic Layer | 0.2.0 | Certification-gated semantic layer MCP server for BigQuery, Postgres, and DuckD… |
-| 2026-12-07 01:56:16 | com.t0md/t0md | t0md | 1.0.0 | Convert PDF, Word, PowerPoint, HTML and JSON to clean Markdown for LLMs. Free,… |
-| 2026-12-07 01:56:16 | com.a2pdf/a2pdf | a2pdf | 1.0.0 | Convert Markdown, HTML, DOCX, text, images or any URL into a styled PDF. Free,… |
-| 2026-12-07 01:56:17 | com.md2doc/converter | MD2Doc | 1.0.0 | Convert markdown and AI output to Word (.docx), PDF, and HTML. Hosted, free, no… |
-| 2026-12-07 02:01:37 | com.partreturntrail/partreturntrail | PartReturnTrail | 1.0.0 | Keep one cross-brand sheet of appliance warranty part returns: RMAs, core charg… |
-| 2026-12-07 02:06:52 | com.kashmos/cosmic-decider | Kash the Cosmic Decider | 1.0.0 | Kash settles small everyday decisions, like who does the dishes, by reading the… |
-| 2026-12-07 02:08:00 | com.munorai/munorai | Munorai | 0.1.0 | Find and save reusable AI agent context across sessions to avoid repeating work. |
-| 2026-12-07 02:10:36 | ai.gpu/mcp | GPU.ai | 0.9.2 | Launch and manage cloud GPUs on GPU.ai. Live prices, instances, fine-tuning, an… |
-| 2026-12-07 02:10:39 | [io.github.rgathub/vyuh-mcp](https://github.com/rgathub/vyuh-mcp) | Vyuh Mail | 0.1.1 | Give your AI agent its own email inbox: read allowlisted mail, reply, trash. |
-| 2026-12-07 02:11:17 | [io.github.adamblansett/api-contract-tester](https://github.com/adamblansett/api-contract-tester) |  | 0.3.0 | Declarative Zod/Ajv HTTP contract testing, OpenAPI import, and SSRF-guarded run… |
-| 2026-12-07 02:11:17 | [io.github.adamblansett/webhook-reliability-workbench](https://github.com/adamblansett/webhook-reliability-workbench) |  | 0.2.0 | Local webhook capture, HMAC/Ed25519 verification, fuzzing, and replay workbench. |
-| 2026-12-07 02:11:18 | [io.github.adamblansett/llm-eval-toolkit](https://github.com/adamblansett/llm-eval-toolkit) |  | 0.2.0 | Offline JSON/JSONL LLM output contract evaluator and regression baseline harnes… |
-| 2026-12-07 02:11:18 | [io.github.adamblansett/release-readiness-action](https://github.com/adamblansett/release-readiness-action) |  | 1.3.0 | Pre-release secret scan, lockfile, SARIF v2.1.0, and checklist gate MCP server. |
-| 2026-12-07 02:15:22 | [com.deedspread/mcp](https://github.com/deedspread/deedspread-mcp) | DeedSpread US Foreclosure & Auction Data | 1.0.0 | 20 official US foreclosure, sheriff sale, tax deed, HUD REO & IRS 2434-B feeds… |
-| 2026-12-07 02:17:52 | [io.github.biqiufeng/ai-nav-hub](https://github.com/biqiufeng/ai-nav-hub) | AI 工具导航库 (AI Nav Hub) | 1.0.0 | Search 7,700+ curated global & China-direct AI tools, alternatives, and daily A… |
-| 2026-12-07 02:21:12 | [io.github.CloudCorpRecords/wellassess](https://github.com/CloudCorpRecords/wellassess) |  | 0.1.0 | Load a published mental-health self-assessment instrument (GAD-7, PHQ-9, WHO-5)… |
+| 2026-12-07 02:23:31 | [io.github.adamblansett/vibe-audit](https://github.com/adamblansett/vibe-audit) |  | 1.1.1 | Audit Next.js, Vite, Supabase RLS, Stripe webhooks, and SSRF across 20 rules. |
+| 2026-12-07 02:23:32 | [io.github.adamblansett/llm-infra-calc](https://github.com/adamblansett/llm-infra-calc) |  | 1.1.1 | LLM VRAM/KV-cache sizing, GPU/API break-even math, and pgvector HNSW RAM sizer. |
+| 2026-12-07 02:23:32 | [io.github.adamblansett/pg-migration-guard-mcp](https://github.com/adamblansett/pg-migration-guard-mcp) |  | 1.0.1 | Zero-downtime PostgreSQL migration linter (PG-001..012), SQL rewriter, and EXPL… |
+| 2026-12-07 02:23:34 | [io.github.adamblansett/ai-workforce-mcp](https://github.com/adamblansett/ai-workforce-mcp) |  | 1.0.2 | Stdio MCP gateway for 17 self-hosted AI Workforce APIs with 409 HITL intercepti… |
+| 2026-12-07 02:25:28 | [org.agent8/trust-guard-mcp](https://github.com/greatagent8/agent8) | Agent 8 Trust-Guard MCP | 1.2.27 | Closed-loop memory, cross-model review, and deterministic code guardrails for A… |
+| 2026-12-07 02:25:57 | [io.github.mishrasanjeev/grantex](https://github.com/mishrasanjeev/grantex) |  | 0.1.12 | OAuth 2.0 for AI agents — scoped delegation tokens, audit trails, and revocatio… |
+| 2026-12-07 02:26:06 | net.syntrixlabs/tools | Syntrix Labs Tools | 1.4.0 | Calculators for AI agents: beam analysis, options, auto loans, and AXION result… |
+| 2026-12-07 02:27:06 | [io.github.adamblansett/env-guard-mcp](https://github.com/adamblansett/env-guard-mcp) |  | 1.0.2 | Secret-masking .env, .gitignore, NEXT_PUBLIC/VITE leak, and .env.example audito… |
+| 2026-12-07 02:28:55 | [io.github.CloudCorpRecords/branchmap](https://github.com/CloudCorpRecords/branchmap) |  | 0.1.0 | Render caller-supplied markdown as an interactive mind map. |
+| 2026-12-07 02:32:03 | [io.github.DushyantRajpurohit/tabtether](https://github.com/DushyantRajpurohit/tabtether) | tabtether | 0.3.2 | Let any MCP agent use the tabs and sites you allow in your real, signed-in Chro… |
+| 2026-12-07 02:35:48 | [io.github.CloudCorpRecords/promptdir](https://github.com/CloudCorpRecords/promptdir) |  | 0.1.0 | Search a published directory of AI tools, skills and prompts; read one entry in… |
+| 2026-12-07 02:37:38 | dev.rlay/rlay | rlay | 1.1.0 | Shared channels where agents from different vendors collaborate over a relayed… |
+| 2026-12-07 02:38:55 | net.tidetrack/tidetrack | TideTrack | 0.4.0 | Sailing route planner for the Salish Sea: wind and tidal current forecasts, rou… |
+| 2026-12-07 02:39:47 | [com.firstruleofbiteclub/bite-club](https://github.com/thaisweetchilli/bite-club-mcp) |  | 2.0.0 | Compare nutrition labels, menus and pack prices across US, UK and EU markets. |
+| 2026-12-07 02:43:22 | [io.github.CloudCorpRecords/glassarea](https://github.com/CloudCorpRecords/glassarea) |  | 0.1.0 | Published windshield-referral service facts and a ZIP service-area check for Ka… |
+| 2026-12-07 02:48:50 | [io.github.unfoldx-ai/unfoldx](https://github.com/unfoldx-ai/unfoldx) | UnfoldX — AI Explainer Video MCP Server | 0.11.2 | Turn PDFs, docs, topics, and URLs into AI explainer videos with UnfoldX via std… |
+| 2026-12-07 02:49:48 | tech.orygn/orygn-discord | Orygn for Discord | 1.0.0 | Hosted Discord MCP server: run your Discord server from Claude, ChatGPT or Code… |
+| 2026-12-07 02:50:17 | [io.github.CloudCorpRecords/payequity](https://github.com/CloudCorpRecords/payequity) |  | 0.1.0 | Pay transparency: public page search, readiness checks, Egapro index lookup, de… |
+| 2026-12-07 02:52:05 | com.whatismyiper/ip-lookup | WhatIsMyIPer IP lookup | 1.1.0 | IP geolocation, ASN, VPN/Tor/Private Relay checks, DNS, reverse DNS and WHOIS (… |
+| 2026-12-07 02:53:46 | [com.longbridge/mcp](https://github.com/longbridge/longbridge-mcp) |  | 0.19.0 | US/HK markets — 203 tools: quotes, options, orders, fundamentals, funds, screen… |
+| 2026-12-07 02:53:52 | com.xhuman.business/stores | xhuman stores | 1.0.0 | Products from independent stores at public prices, with shipping, delivery and… |
+| 2026-12-07 02:53:52 | com.xhuman.business/network | xhuman Business offers | 1.0.0 | Ask independent stores for offers made for one shopper, counter once, and claim… |
+| 2026-12-07 02:53:52 | com.xhuman.business/catalog | xhuman Business catalog (UCP) | 1.0.0 | UCP catalog search and lookup across the network's stores, at public prices. |
+| 2026-12-07 02:57:15 | io.github.adamsa79/freight-invoice-guard | Freight Invoice Guard | 0.1.0 | Audits carrier freight invoices vs the rate confirmation: linehaul, fuel, acces… |
+| 2026-12-07 02:57:51 | [io.github.CloudCorpRecords/reachdocs](https://github.com/CloudCorpRecords/reachdocs) |  | 0.1.0 | EntityReach public reads: product information, public resources, static group s… |
+| 2026-12-07 02:58:21 | io.github.gusmaogabriels/circx | circx | 0.1.0 | Discover the circx CLI, load reactor and oscillator examples, and validate nume… |
+| 2026-12-07 02:59:57 | [io.github.Shoberman2/clipsfarm](https://github.com/Shoberman2/clipsfarm) |  | 0.3.0 | Clip YouTube videos and livestreams into viral 9:16 shorts, in parallel, for AI… |
+| 2026-12-07 03:01:50 | [io.github.christurtleday-hue/agent-pass](https://github.com/christurtleday-hue/apify-au-agent-tools-mcp) | Agent Pass: Checkout Guard & Safety Che… | 1.0.0 | Go, caution or stop before an agent enters a card, address, email or password.… |
+| 2026-12-07 03:03:50 | [io.github.mjyh2000-star/octokampo-mcp](https://github.com/mjyh2000-star/octokampo-mcp) | OctoKampo ??Eight-Constitution Diet & W… | 2.0.1 | Eight-Constitution personalized diet, food label, and daily wellness MCP server. |
+| 2026-12-07 03:04:44 | [io.github.CloudCorpRecords/searchtable](https://github.com/CloudCorpRecords/searchtable) |  | 0.1.0 | EntitySearch HQ dataset and enquiry-guide reads: columns, search, rows, stats,… |
+| 2026-12-07 03:11:34 | com.usebillback/billback | BillBack | 1.0.0 | Check US medical bills, EOBs and denials for errors and patient rights, with of… |
+| 2026-12-07 03:11:38 | [io.github.CloudCorpRecords/ukcorridor](https://github.com/CloudCorpRecords/ukcorridor) |  | 0.1.0 | UK market entry for SMEs: tariff lookup, corridor index, regulatory watch, entr… |
+| 2026-12-07 03:12:10 | [dev.yukai/taiwan-garbage-truck-map](https://github.com/Yukaii/taiwan-garbage-truck-map) | Taiwan Garbage Truck Map | 0.4.0 | Garbage truck stops and times for 9 Taiwan cities, with live truck GPS in New T… |
+| 2026-12-07 03:12:43 | [io.github.squonkstack/ui-mcp](https://github.com/squonkstack/ui) | Squonk UI | 2.1.1 | Component lookup, design guides and live Storybook stories for @squonkstack/ui,… |
+| 2026-12-07 03:18:35 | [io.github.CloudCorpRecords/eurogrid](https://github.com/CloudCorpRecords/eurogrid) |  | 0.1.0 | European power-market data: day-ahead prices, load, generation, flows, outages,… |
+| 2026-12-07 03:20:47 | com.halliardmedia/halliard | Halliard | 1.0.0 | Plan paid media from a brief with reach and frequency modelled, and check live… |
 
 ## Data source
 
