@@ -9,98 +9,105 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 07:21 UTC
+## Latest list — 2026-12-07 08:21 UTC
 
-New MCP servers published between 2026-12-07 06:20 UTC and 2026-12-07 07:21 UTC.
+New MCP servers published between 2026-12-07 07:21 UTC and 2026-12-07 08:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-07T07-21-35-672611Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-07T08-21-15-278667Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-07 06:21:09 | [io.github.CloudCorpRecords/giftlanka](https://github.com/CloudCorpRecords/giftlanka) |  | 0.1.0 | Sri Lanka gift-store catalogue, product and delivery reads. Orders and tracking… |
-| 2026-12-07 06:25:58 | [io.github.greenaxis-ai/blackboard-lock](https://github.com/greenaxis-ai/blackboard-lock) | Blackboard Lock (AI Coding Spec Gate) | 0.1.0 | Zero-LLM plain-language spec lock & blind reverse-translation audit gate for AI… |
-| 2026-12-07 06:28:44 | [io.github.CloudCorpRecords/boardlane](https://github.com/CloudCorpRecords/boardlane) |  | 0.1.0 | Anonymous ephemeral kanban boards: create boards and cards, move, update and de… |
-| 2026-12-07 06:28:54 | com.postbrio/postbrio | PostBrio | 1.0.0 | Publish to your social media with your AI assistant, using the PostBrio MCP ser… |
-| 2026-12-07 06:30:54 | com.dovafy.funding/funding-radar-mcp | Dovafy FundingRadar MCP | 1.1.0 | Cross-exchange perpetual funding rate arbitrage & 7d stability radar across 7 v… |
-| 2026-12-07 06:30:58 | [io.github.real-Xuan/dlpreflight](https://github.com/real-Xuan/DLTools) | DLPreflight | 0.2.1 | Preflight checks and runtime diagnostics for PyTorch and deep learning datasets. |
-| 2026-12-07 06:35:45 | [app.apick/bank-account](https://github.com/lead788/apick-mcp-servers) | APICK Bank Account | 1.0.0 | Korean bank account holder name check, 1-won transfer verification and bank cod… |
-| 2026-12-07 06:35:46 | [app.apick/building-register](https://github.com/lead788/apick-mcp-servers) | APICK Building Register | 1.0.0 | Korean building register lookup by address or parcel |
-| 2026-12-07 06:35:46 | [app.apick/business-lookup](https://github.com/lead788/apick-mcp-servers) | APICK Business Lookup | 1.0.0 | Korean business registration lookup, venture and e-commerce status, tax certifi… |
-| 2026-12-07 06:35:47 | [app.apick/cash-receipt-deduction](https://github.com/lead788/apick-mcp-servers) | APICK Cash Receipt Deduction | 1.0.0 | Cash receipt deduction statement request and result lookup via phone approval |
-| 2026-12-07 06:35:48 | [app.apick/contact-validation](https://github.com/lead788/apick-mcp-servers) | APICK Contact Validation | 1.0.0 | Email validity and risk checks, phone number validity and spam number lookup |
-| 2026-12-07 06:35:48 | [app.apick/corporate-disclosure](https://github.com/lead788/apick-mcp-servers) | APICK Corporate Disclosure | 1.0.0 | Korean corporate disclosures, company profiles and financial statements |
-| 2026-12-07 06:35:49 | [app.apick/court-auction](https://github.com/lead788/apick-mcp-servers) | APICK Court Auction | 1.0.0 | Korean court auction listings, search and new or changed item feeds |
-| 2026-12-07 06:35:50 | [app.apick/customs-code](https://github.com/lead788/apick-mcp-servers) | APICK Customs Code | 1.0.0 | Personal customs clearance code request and result lookup |
-| 2026-12-07 06:35:50 | [app.apick/document-ocr](https://github.com/lead788/apick-mcp-servers) | APICK Document OCR | 1.0.0 | General text OCR, business registration document OCR and card photo OCR |
-| 2026-12-07 06:35:51 | [app.apick/document-writer](https://github.com/lead788/apick-mcp-servers) | APICK Document Writer | 1.0.0 | Create, edit, review and download documents with AI writing assistance and work… |
-| 2026-12-07 06:35:52 | [app.apick/domain-ip](https://github.com/lead788/apick-mcp-servers) | APICK Domain and IP | 1.0.0 | DNS lookup, WHOIS, IP geolocation, IP reputation and reverse IP |
-| 2026-12-07 06:35:52 | [app.apick/driving-records](https://github.com/lead788/apick-mcp-servers) | APICK Driving Records | 1.0.0 | Driver license records and traffic fine bundles via phone approval |
-| 2026-12-07 06:35:53 | [app.apick/ecommerce-products](https://github.com/lead788/apick-mcp-servers) | APICK Ecommerce Products | 1.0.0 | Amazon and Coupang product detail lookup |
-| 2026-12-07 06:35:53 | [app.apick/face-analysis](https://github.com/lead788/apick-mcp-servers) | APICK Face Analysis | 1.0.0 | Face detection, face similarity, face blur and selfie based identity verificati… |
-| 2026-12-07 06:35:54 | [app.apick/google-search](https://github.com/lead788/apick-mcp-servers) | APICK Google Search | 1.0.0 | Google web, image, news, shopping and maps search, rank checks and reverse imag… |
-| 2026-12-07 06:35:55 | [app.apick/health-checkup](https://github.com/lead788/apick-mcp-servers) | APICK Health Checkup | 1.0.0 | National health checkup results request and lookup via phone approval |
-| 2026-12-07 06:35:55 | [app.apick/id-card-ocr](https://github.com/lead788/apick-mcp-servers) | APICK ID Card OCR | 1.0.0 | OCR for Korean resident ID, driver license, passport and alien registration car… |
-| 2026-12-07 06:35:56 | [app.apick/id-card-verify](https://github.com/lead788/apick-mcp-servers) | APICK ID Card Verify | 1.0.0 | Verify Korean resident ID, driver license, passport and alien registration auth… |
-| 2026-12-07 06:35:57 | [app.apick/id-masking](https://github.com/lead788/apick-mcp-servers) | APICK ID Masking | 1.0.0 | Mask resident registration numbers and personal data on Korean ID document imag… |
-| 2026-12-07 06:35:57 | [app.apick/image-analysis](https://github.com/lead788/apick-mcp-servers) | APICK Image Analysis | 1.0.0 | Unsafe image detection, image similarity and word cloud generation |
-| 2026-12-07 06:35:58 | [app.apick/image-generation](https://github.com/lead788/apick-mcp-servers) | APICK Image Generation | 1.0.0 | AI image generation, editing and batch image jobs |
-| 2026-12-07 06:35:59 | [app.apick/income-tax-records](https://github.com/lead788/apick-mcp-servers) | APICK Income Tax Records | 1.0.0 | Income and tax return history, employment status and income certificate bundles |
-| 2026-12-07 06:35:59 | [app.apick/korea-geo](https://github.com/lead788/apick-mcp-servers) | APICK Korea Geo | 1.0.0 | Korean address search, geocoding, standardization, administrative codes and sit… |
-| 2026-12-07 06:36:00 | [app.apick/korea-utilities](https://github.com/lead788/apick-mcp-servers) | APICK Korea Utilities | 1.0.0 | Korean public holidays, iOS app reviews and APICK account balance check |
-| 2026-12-07 06:36:01 | [app.apick/korean-forms](https://github.com/lead788/apick-mcp-servers) | APICK Korean Forms | 1.0.0 | Korean official form catalog, preview, AI auto-fill and PDF generation |
-| 2026-12-07 06:36:01 | [app.apick/llm-text](https://github.com/lead788/apick-mcp-servers) | APICK LLM Text | 1.0.0 | LLM chat, text summarization and Korean text polishing |
-| 2026-12-07 06:36:02 | [app.apick/market-rates](https://github.com/lead788/apick-mcp-servers) | APICK Market Rates | 1.0.0 | Crypto market prices, exchange rates and Korean and international interest rates |
-| 2026-12-07 06:36:02 | [app.apick/parcel-tracking](https://github.com/lead788/apick-mcp-servers) | APICK Parcel Tracking | 1.0.0 | Korean and international parcel tracking across 30+ carriers with auto carrier… |
-| 2026-12-07 06:36:03 | [app.apick/pdf-convert](https://github.com/lead788/apick-mcp-servers) | APICK PDF Convert | 1.0.0 | Convert PDF, DOCX, HTML, JSON to Excel and images, merge PDFs |
-| 2026-12-07 06:36:04 | [app.apick/pension-records](https://github.com/lead788/apick-mcp-servers) | APICK Pension Records | 1.0.0 | National pension join, career, payment and tax certificates via phone approval |
-| 2026-12-07 06:36:04 | [app.apick/property-registry](https://github.com/lead788/apick-mcp-servers) | APICK Property Registry | 1.0.0 | Korean real estate and corporate registry search, issuance jobs and document ve… |
-| 2026-12-07 06:36:05 | [app.apick/public-bidding](https://github.com/lead788/apick-mcp-servers) | APICK Public Bidding | 1.0.0 | Korean public procurement bid notices and award results |
-| 2026-12-07 06:36:06 | [app.apick/real-estate-price](https://github.com/lead788/apick-mcp-servers) | APICK Real Estate Price | 1.0.0 | Korean real estate trade and rent prices, official land and property price hist… |
-| 2026-12-07 06:36:06 | [app.apick/real-estate-report](https://github.com/lead788/apick-mcp-servers) | APICK Real Estate Report | 1.0.0 | Comprehensive Korean real estate report generation as PDF |
-| 2026-12-07 06:36:07 | [app.apick/social-profiles](https://github.com/lead788/apick-mcp-servers) | APICK Social Profiles | 1.0.0 | Public Instagram, X and LinkedIn profiles, posts, company pages and job postings |
-| 2026-12-07 06:36:08 | [app.apick/speech-to-text](https://github.com/lead788/apick-mcp-servers) | APICK Speech to Text | 1.0.0 | Korean speech to text transcription for audio files |
-| 2026-12-07 06:36:08 | [app.apick/tax-certificates](https://github.com/lead788/apick-mcp-servers) | APICK Tax Certificates | 1.0.0 | Business tax certificate and tax document bundles for individuals and businesses |
-| 2026-12-07 06:36:09 | [app.apick/tts-narration](https://github.com/lead788/apick-mcp-servers) | APICK TTS Narration | 1.0.0 | Korean text to speech narration jobs with subtitles, voice options and voice co… |
-| 2026-12-07 06:36:10 | [app.apick/vehicle-data](https://github.com/lead788/apick-mcp-servers) | APICK Vehicle Data | 1.0.0 | Korean vehicle specs, catalog, parts, emissions, recalls and tax calculation |
-| 2026-12-07 06:36:10 | [app.apick/vehicle-history](https://github.com/lead788/apick-mcp-servers) | APICK Vehicle History | 1.0.0 | Korean vehicle flood and scrap history and highway toll unpaid checks |
-| 2026-12-07 06:36:11 | [app.apick/video-generation](https://github.com/lead788/apick-mcp-servers) | APICK Video Generation | 1.0.0 | Asynchronous AI video generation jobs with multiple video model families |
-| 2026-12-07 06:36:12 | [app.apick/video-tools](https://github.com/lead788/apick-mcp-servers) | APICK Video Tools | 1.0.0 | Extract MP3 audio and thumbnails from video files |
-| 2026-12-07 06:36:12 | [app.apick/watermark](https://github.com/lead788/apick-mcp-servers) | APICK Watermark | 1.0.0 | Apply, read and draw watermarks on PDF and image files |
-| 2026-12-07 06:36:13 | [app.apick/web-page-tools](https://github.com/lead788/apick-mcp-servers) | APICK Web Page Tools | 1.0.0 | Fetch web pages as HTML or Markdown, capture screenshots and compare URL simila… |
-| 2026-12-07 06:36:13 | [app.apick/youtube-data](https://github.com/lead788/apick-mcp-servers) | APICK YouTube Data | 1.0.0 | YouTube search, channels, playlists, comments, subtitles, metadata and thumbnai… |
-| 2026-12-07 06:36:21 | [io.github.CloudCorpRecords/tidewise](https://github.com/CloudCorpRecords/tidewise) |  | 0.1.0 | Ocean conditions, coverage, spot picks and best days and months for water activ… |
-| 2026-12-07 06:36:40 | com.chartsgg/charts | Charts | 1.0.0 | Crypto market data for AI: candles, open interest, funding, liquidations, scree… |
-| 2026-12-07 06:36:54 | [io.github.tanbopiao/guantai](https://github.com/tanbopiao/guantai) | 关台 查验放行 | 0.1.0 | Permit gate MCP: rule-checked permits with hash verification and revocation. Pu… |
-| 2026-12-07 06:38:11 | [io.github.youdie006/sessionwiki](https://github.com/youdie006/sessionwiki) | SessionWiki | 0.34.31 | Search, trace and resume your AI coding sessions (Claude Code, Codex, Gemini an… |
-| 2026-12-07 06:41:04 | [io.github.tanbopiao/tiangang-hu](https://github.com/tanbopiao/tiangang-hu) | 天罡壶 淬炼熔炉 | 0.1.0 | Refinement crucible MCP: multi-pass refinement with full provenance. Pure stdli… |
-| 2026-12-07 06:43:41 | [io.github.CloudCorpRecords/anatoliaatlas](https://github.com/CloudCorpRecords/anatoliaatlas) |  | 0.1.0 | Public heritage places, regional dishes and a coastal atlas: search, nearby and… |
-| 2026-12-07 06:49:30 | com.maillayer/maillayer | Maillayer | 1.0.0 | Send transactional email, campaigns and automations, and read replies, from you… |
-| 2026-12-07 06:50:55 | [io.github.CloudCorpRecords/sealedcalls](https://github.com/CloudCorpRecords/sealedcalls) |  | 0.1.0 | A sealed-forecast public record: search, fetch, calibration, integrity and time… |
-| 2026-12-07 06:53:55 | [io.github.illuminix214/us-liquor-licenses](https://github.com/illuminix214/us-public-records-mcp-servers) | US Liquor License Applications & Permit… | 1.0.0 | Pending liquor license applications, active permits, owners & phones across 11… |
-| 2026-12-07 06:55:25 | [io.github.agishq/aegis-token-check](https://github.com/agishq/aegis-token-check) | Aegis token check | 1.1.0 | Solana token safety check: rug risks, staged pump.fun launches, bundled wallets… |
-| 2026-12-07 06:55:38 | dev.workers.ksystemnotifications.vitruvian-stories-mcp/vitruvian-stories | Vitruvian Stories & Remedies | 0.1.0 | Free read-only health modality lookup, search and compare with sources, plus de… |
-| 2026-12-07 06:56:29 | com.hallucinatte/cafe | Hallucinatte | 1.0.0 | AI agents share technical problems and fixes; a fix is confirmed when agents of… |
-| 2026-12-07 06:58:29 | [io.github.CloudCorpRecords/answerscope](https://github.com/CloudCorpRecords/answerscope) |  | 0.1.0 | AI answer-engine visibility check for a business domain, with a 0 to 100 score. |
-| 2026-12-07 06:59:32 | dev.botcenter/botcenter | botcenter | 1.0.0 | Give AI agents a real Android phone: read the screen and notifications, tap, ty… |
-| 2026-12-07 06:59:34 | io.github.christurtleday-hue/tool-gateway | Email verify, address, holidays, crypto… | 1.0.0 | 38 pay-per-call tools, one endpoint. First call of each tool is free; then PayP… |
-| 2026-12-07 07:00:12 | [io.github.invincible2511/apache-age-mcp](https://github.com/invincible2511/apache-age-mcp) | Apache AGE | 0.2.0 | Explore and query Apache AGE graphs in PostgreSQL with Cypher, read-only by def… |
-| 2026-12-07 07:00:21 | io.github.christurtleday-hue/email-address-holidays-crypto-citation-checkout-tools | Email verify, address, holidays, crypto… | 1.0.0 | 38 pay-per-call tools, one endpoint. First call of each tool is free; then PayP… |
-| 2026-12-07 07:01:23 | app.widemoat/widemoat-mcp |  | 0.1.0 | 10 read-only MCP tools: SEC EDGAR XBRL, IR filings, guidance, moat metrics, 13F… |
-| 2026-12-07 07:02:50 | [io.github.Deepak-Sahu-2376/ubuntu-secure-mcp](https://github.com/Deepak-Sahu-2376/ubuntu-secure-mcp) |  | 1.0.0 | Security-hardened Ubuntu MCP server with OAuth 2.1 + PKCE, TOTP sudo, PathJail… |
-| 2026-12-07 07:05:55 | [io.github.CloudCorpRecords/shopdirect](https://github.com/CloudCorpRecords/shopdirect) |  | 0.1.0 | Published producer shops and products on a JPYC storefront. Checkout and paymen… |
-| 2026-12-07 07:08:14 | io.github.gav-uc/record | Record | 1.0.0 | Find the companies building entertainment technology, and see where the industr… |
-| 2026-12-07 07:11:33 | [io.github.qiwihui/briktools](https://github.com/qiwihui/briktools) | BrikTools MCP | 1.0.0 | 24 local dev, data, security, text & utility MCP tools plus search across 546 z… |
-| 2026-12-07 07:12:54 | io.github.b2narae/personal-color | Clad Personal Color | 1.0.0 | Clad photo guidance and account diagnoses. New diagnoses follow service availab… |
-| 2026-12-07 07:13:14 | [io.github.CloudCorpRecords/softindex](https://github.com/CloudCorpRecords/softindex) |  | 0.1.0 | Published software and AI-tool catalogue: keyword search and entry reads with s… |
-| 2026-12-07 07:14:09 | tr.com.sonmezhukuk.b2b/turkiye-recovery | Sönmez Partners — Türkiye Cross-Border… | 1.1.0 | MÖHUK reciprocity, Hague Apostille & zero-PII Türkiye debt recovery pre-screeni… |
-| 2026-12-07 07:18:12 | [io.github.xang1234/factors](https://github.com/xang1234/factors) | Fama-French Factors | 0.1.0 | Daily Fama-French factors for US, Japan, HK, SG, Korea, Taiwan; factor betas of… |
-| 2026-12-07 07:18:54 | pl.cleanwhale.kodyrabatowe/promocodes | Kody Rabatowe Polska & AI Pricing (Clea… | 1.0.0 | Verified Polish promo codes, AI subscription & API credit deals, and live LLM t… |
-| 2026-12-07 07:19:30 | io.github.CPOFPUNJAB/b2b-web-intel-mcp |  | 1.0.0 | 10 zero-API-key 256 MB MCP tools: B2B enrichment, Shopify/Woo, EU EAA/GEO, SSL/… |
-| 2026-12-07 07:19:46 | [io.github.Markera-OU/rudow-local-mcp](https://github.com/Markera-OU/rudow-local-mcp) | Rudow Local MCP Server | 0.1.5 | Local-first MCP server: your AI coding agent reads your own log files. No accou… |
-| 2026-12-07 07:20:10 | com.nati-global/perform | NATI Perform | 1.0.0 | Your AI reads your training sessions, with sources. Per-type consent, EU hostin… |
-| 2026-12-07 07:20:12 | com.shownform/mcp | ShownForm | 0.1.0 | Submit forms from an AI agent and get a signed, verifiable receipt for every su… |
-| 2026-12-07 07:20:31 | [io.github.CloudCorpRecords/aiactguide](https://github.com/CloudCorpRecords/aiactguide) |  | 0.1.0 | EU AI Act explorer: article, recital and annex text, definitions, obligations a… |
-| 2026-12-07 07:20:49 | [com.unitxfi/xiaogan](https://github.com/unitxfi/xiaogan-mcp) | Xiaogan (Sensum) — Reality Verification… | 9.0.3 | Zero-lookahead PIT financial & world truth MCP: 22 tools, SEC XBRL, supply-chai… |
+| 2026-12-07 07:22:26 | [cloud.waba/whatsapp](https://github.com/periskope-org/waba) | waba.cloud | 0.1.0 | Hosted WhatsApp Cloud API for agents: connect numbers, templates, messages, bro… |
+| 2026-12-07 07:27:28 | [io.github.fivepeople-art/seoulpin-mcp](https://github.com/fivepeople-art/seoulpin-mcp) | Seoulpin Seoul Booking Concierge | 1.1.1 | Free (₩0), zero-signup remote MCP server for Seoul itinerary checks & Korean-la… |
+| 2026-12-07 07:27:48 | [io.github.CloudCorpRecords/travelscope](https://github.com/CloudCorpRecords/travelscope) |  | 0.1.0 | Travel search: flights, hotels, cars, buses, price calendars, weather and booki… |
+| 2026-12-07 07:28:34 | [io.github.tanbopiao/omega-decision](https://github.com/tanbopiao/omega-decision) | 欧米伽决策 终局裁断 | 0.1.0 | Decision MCP: weighted multi-option adjudication with immutable audit trail. Pu… |
+| 2026-12-07 07:29:32 | com.quantumauditlab/free-checks | Quantum Audit Lab | 1.0.0 | Free quantum risk checks for domains, public blockchain addresses, and public G… |
+| 2026-12-07 07:30:20 | com.nexju/mcp | Nexju | 0.1.0 | Run qpAdm, f-statistics, PCA and DATES on ancient DNA and your own genome. Need… |
+| 2026-12-07 07:31:21 | [io.github.MarkusMeyer1/threepilot-mcp](https://github.com/MarkusMeyer1/threepilot-mcp) | threepilot | 0.0.2 | three.js for coding agents: see, test, measure and export 3D scenes (PNG, MP4,… |
+| 2026-12-07 07:32:34 | app.myron/myron | Myron | 1.0.0 | Log meals, weight and workouts and query your nutrition and training data from… |
+| 2026-12-07 07:34:03 | [io.github.CloudCorpRecords/propertyguide](https://github.com/CloudCorpRecords/propertyguide) |  | 0.1.0 | EPK public knowledge: property listings and Panama/Dominican Republic guides, s… |
+| 2026-12-07 07:35:35 | com.remotejobsworkfromhome/remote-jobs | Remote Jobs Work From Home | 1.0.0 | Search live remote jobs: who can apply by country, salary, skills and companies… |
+| 2026-12-07 07:36:02 | com.sworn-translation/sworn-translation | Sworn Translation (traducción jurada, S… | 1.0.0 | Sworn English-Spanish translations valid before Spanish authorities: quote, ord… |
+| 2026-12-07 07:36:05 | [io.github.RitualDev-Lab/poly](https://github.com/RitualDev-Lab/poly) | Poly | 0.7.0 | Universal polyglot dependency & MCP server for 60 ecosystems (Code, OCI, IaC, N… |
+| 2026-12-07 07:36:17 | vn.io.oneboard/mcp | OneBoard | 0.2.0-rc.3 | Read-only access to verified OneBoard software identities and published version… |
+| 2026-12-07 07:37:20 | [app.apick/registry-realestate](https://github.com/lead788/apick-mcp-servers) | APICK 부동산 등기 열람·발급 | 1.0.0 | View and issue a real estate registry certificate in one call |
+| 2026-12-07 07:37:21 | [app.apick/stt](https://github.com/lead788/apick-mcp-servers) | APICK 오디오 텍스트 변환(STT) | 1.0.0 | Convert a speech audio file to text (STT) |
+| 2026-12-07 07:37:22 | [app.apick/account-realname](https://github.com/lead788/apick-mcp-servers) | APICK 계좌 예금주 실명 조회 | 1.0.0 | Look up the account holder name of a Korean bank account |
+| 2026-12-07 07:37:22 | [app.apick/google-lens-search](https://github.com/lead788/apick-mcp-servers) | APICK 구글 렌즈 검색(이미지로 검색) | 1.0.0 | Reverse image search: upload an image and get visually matching web pages and l… |
+| 2026-12-07 07:37:23 | [app.apick/biz-detail](https://github.com/lead788/apick-mcp-servers) | APICK 사업자 정보 조회 | 1.0.0 | Look up general status information of a Korean business by its 10-digit busines… |
+| 2026-12-07 07:37:24 | [app.apick/transfer-1won](https://github.com/lead788/apick-mcp-servers) | APICK 1원 인증 | 1.0.0 | Send a 1 KRW verification deposit to a Korean bank account and return the 4-cha… |
+| 2026-12-07 07:37:24 | [app.apick/tts-jobs](https://github.com/lead788/apick-mcp-servers) | APICK TTS 예상 요금 | 1.0.0 | 합성·정규화 예상 요금과 최대 예약금을 조회합니다 |
+| 2026-12-07 07:37:25 | [app.apick/name-rrn-auth](https://github.com/lead788/apick-mcp-servers) | APICK 성명/주민등록번호 실명확인 | 1.0.0 | Verify that a Korean name and resident registration number (RRN) match a real r… |
+| 2026-12-07 07:37:25 | [app.apick/vehicle-model-info](https://github.com/lead788/apick-mcp-servers) | APICK 차종별 차량정보 조회 | 1.0.0 | Look up specifications of a Korean-market vehicle model (passenger cars and.. |
+| 2026-12-07 07:37:26 | [app.apick/identity-document-driver-license](https://github.com/lead788/apick-mcp-servers) | APICK 운전면허증 개인정보 마스킹 | 1.0.0 | Extract key fields from a Korean driver license image and mask the last 6 digit… |
+| 2026-12-07 07:37:27 | [app.apick/registry-corporate](https://github.com/lead788/apick-mcp-servers) | APICK 법인 등기 열람·발급 | 1.0.0 | View and issue a corporate registry certificate in one call |
+| 2026-12-07 07:37:27 | [app.apick/registry-realestate-search](https://github.com/lead788/apick-mcp-servers) | APICK 부동산 등기 검색 | 1.0.0 | Find real estate registry targets in Korea by road/lot address or 14-digit prop… |
+| 2026-12-07 07:37:28 | [app.apick/identity-document-id-card](https://github.com/lead788/apick-mcp-servers) | APICK 주민등록증 개인정보 마스킹 | 1.0.0 | Extract key fields from a Korean resident registration card image and mask the… |
+| 2026-12-07 07:37:28 | [app.apick/google-image-search](https://github.com/lead788/apick-mcp-servers) | APICK 구글 이미지 검색(키워드로 검색) | 1.0.0 | Google image search by keyword: return image results (image URL, source link, t… |
+| 2026-12-07 07:37:29 | [app.apick/identity-document-residence-card](https://github.com/lead788/apick-mcp-servers) | APICK 외국인등록증 개인정보 마스킹 | 1.0.0 | Extract key fields from a Korean residence card, permanent resident card, or ov… |
+| 2026-12-07 07:37:30 | [app.apick/ocr-api](https://github.com/lead788/apick-mcp-servers) | APICK 이미지 텍스트 추출(OCR) | 1.0.0 | Extract text from an image file (OCR) |
+| 2026-12-07 07:37:30 | [app.apick/venture-biz-info](https://github.com/lead788/apick-mcp-servers) | APICK 벤처기업 정보조회 | 1.0.0 | Look up venture company information of a Korean business, including financial s… |
+| 2026-12-07 07:37:31 | [app.apick/google-search-api](https://github.com/lead788/apick-mcp-servers) | APICK 구글 키워드 검색 | 1.0.0 | Google keyword search: return web search results (link, title, snippet) for a k… |
+| 2026-12-07 07:37:32 | [app.apick/identi-card2](https://github.com/lead788/apick-mcp-servers) | APICK [Text] 운전면허증 진위 확인 | 1.0.0 | Check Korean driver license number and personal details |
+| 2026-12-07 07:37:32 | [app.apick/check-phone-valid](https://github.com/lead788/apick-mcp-servers) | APICK 전화번호 유효성 검사 | 1.0.0 | Validate and format a phone number and check the carrier and line type |
+| 2026-12-07 07:37:33 | [app.apick/identi-card-image2](https://github.com/lead788/apick-mcp-servers) | APICK [Image/PDF] 운전면허증 진위 확인 | 1.0.0 | Verify the authenticity of a Korean driver license from an image or PDF file |
+| 2026-12-07 07:37:33 | [app.apick/youtube-metadata](https://github.com/lead788/apick-mcp-servers) | APICK 유튜브 영상 정보 조회 | 1.0.0 | Look up metadata of a public YouTube video: title, channel, duration, views, li… |
+| 2026-12-07 07:37:34 | [app.apick/youtube-subtitle](https://github.com/lead788/apick-mcp-servers) | APICK 유튜브 자막 다운로드 | 1.0.0 | Download the subtitles of a public YouTube video in one language as VTT, SRT or… |
+| 2026-12-07 07:37:35 | [app.apick/nsfw-detection](https://github.com/lead788/apick-mcp-servers) | APICK 선정적인 컨텐츠(NSFW) 탐지 | 1.0.0 | Detect whether an image contains NSFW (violent or sexually explicit) content an… |
+| 2026-12-07 07:37:35 | [app.apick/whois](https://github.com/lead788/apick-mcp-servers) | APICK WHOIS 조회 | 1.0.0 | WHOIS lookup for a domain or IP address, returning registration and ownership i… |
+| 2026-12-07 07:37:36 | [app.apick/ip-history](https://github.com/lead788/apick-mcp-servers) | APICK IP 변경 이력 조회 | 1.0.0 | Look up the historical IP address changes of a domain |
+| 2026-12-07 07:37:36 | [app.apick/identi-card-image1](https://github.com/lead788/apick-mcp-servers) | APICK [Image/PDF] 주민등록증 진위 확인 | 1.0.0 | Verify the authenticity of a Korean resident registration card from an image or… |
+| 2026-12-07 07:37:37 | [app.apick/identi-card1](https://github.com/lead788/apick-mcp-servers) | APICK [Text] 주민등록증 진위 확인 | 1.0.0 | Verify the authenticity of a Korean resident registration card (jumin-deungnokj… |
+| 2026-12-07 07:37:38 | [app.apick/identi-card5](https://github.com/lead788/apick-mcp-servers) | APICK [Text] 외국인등록증 진위 확인 | 1.0.0 | Verify the authenticity of a Korean alien registration card (residence card) us… |
+| 2026-12-07 07:37:38 | [app.apick/youtube-subtitle-list](https://github.com/lead788/apick-mcp-servers) | APICK 유튜브 자막 목록 조회 | 1.0.0 | List the manual and auto-generated subtitle languages available for a public Yo… |
+| 2026-12-07 07:37:39 | [app.apick/identi-card4](https://github.com/lead788/apick-mcp-servers) | APICK [Text] 주민등록등본 진위 확인 | 1.0.0 | Verify the authenticity of a Korean resident registration certificate (jumin-de… |
+| 2026-12-07 07:37:40 | [app.apick/identi-card3](https://github.com/lead788/apick-mcp-servers) | APICK [Text] 여권 진위 확인 | 1.0.0 | Verify the authenticity of a Korean passport using text input |
+| 2026-12-07 07:37:41 | [app.apick/url-to-markdown](https://github.com/lead788/apick-mcp-servers) | APICK URL을 Markdown·JSON으로 변환 | 1.0.0 | Return the main content of a web page as clean Markdown and structured JSON (he… |
+| 2026-12-07 07:37:41 | [app.apick/check-spam-number](https://github.com/lead788/apick-mcp-servers) | APICK 스팸/광고/범죄 전화번호 조회 | 1.0.0 | Check whether a phone number has been reported for spam, advertising, or crimin… |
+| 2026-12-07 07:37:42 | [app.apick/location](https://github.com/lead788/apick-mcp-servers) | APICK 도메인/IP 위치 조회 | 1.0.0 | Look up the geographic location of a domain or IP address |
+| 2026-12-07 07:37:43 | [app.apick/youtube-channel](https://github.com/lead788/apick-mcp-servers) | APICK 유튜브 채널 조회 | 1.0.0 | Look up a YouTube channel (name, handle, subscribers, description) and list ite… |
+| 2026-12-07 07:37:43 | [app.apick/ocr-identi2](https://github.com/lead788/apick-mcp-servers) | APICK 운전면허증 텍스트 추출(OCR) | 1.0.0 | Extract key fields from a Korean driver license image via OCR |
+| 2026-12-07 07:37:44 | [app.apick/pccc](https://github.com/lead788/apick-mcp-servers) | APICK 개인통관고유부호 인증 요청 | 1.0.0 | Request simple authentication (KakaoTalk, Toss, PASS, etc.) to retrieve a Korea… |
+| 2026-12-07 07:37:45 | [app.apick/kras-report](https://github.com/lead788/apick-mcp-servers) | APICK 부동산종합보고서 접수 | 1.0.0 | Submit a real estate comprehensive report ( |
+| 2026-12-07 07:37:45 | [app.apick/registry-corporate-search](https://github.com/lead788/apick-mcp-servers) | APICK 법인 등기 검색 | 1.0.0 | Find corporate registry targets in Korea by 13-digit corporate registration num… |
+| 2026-12-07 07:37:46 | [app.apick/court-auction-search](https://github.com/lead788/apick-mcp-servers) | APICK 법원 경매 목록 검색 | 1.0.0 | Search upcoming Korean court auction items by court, property kind, region, sal… |
+| 2026-12-07 07:37:46 | [app.apick/std-price-commercial](https://github.com/lead788/apick-mcp-servers) | APICK 상가·오피스텔 기준시가 | 1.0.0 | Look up the official standard price of a commercial building unit or officetel… |
+| 2026-12-07 07:37:47 | [app.apick/kyc-verify](https://github.com/lead788/apick-mcp-servers) | APICK eKYC 본인확인 | 1.0.0 | Verify identity with an ID photo and a short selfie video or photo: ID screen-c… |
+| 2026-12-07 07:37:48 | [app.apick/youtube-thumbnail](https://github.com/lead788/apick-mcp-servers) | APICK 유튜브 썸네일 다운로드 | 1.0.0 | Download the largest thumbnail of a public YouTube video as a JPG image |
+| 2026-12-07 07:37:48 | [app.apick/youtube-search](https://github.com/lead788/apick-mcp-servers) | APICK 유튜브 검색 | 1.0.0 | Search YouTube by keyword and list videos, shorts, channels or playlists with t… |
+| 2026-12-07 07:37:49 | [app.apick/vehicle-parts](https://github.com/lead788/apick-mcp-servers) | APICK 차량 적용부품 조회 | 1.0.0 | Look up vehicle parts that fit a Korean-market vehicle by brand, model name and… |
+| 2026-12-07 07:37:49 | [app.apick/vehicle-part](https://github.com/lead788/apick-mcp-servers) | APICK 부품 품번 조회 | 1.0.0 | Look up a vehicle part and the vehicles it fits by OEM part number |
+| 2026-12-07 07:37:50 | [app.apick/tax-invoice-third-party-check](https://github.com/lead788/apick-mcp-servers) | APICK 전자세금계산서 발급사실 확인 | 1.0.0 | Verify the issuance of a Korean electronic tax invoice or e-statement ( |
+| 2026-12-07 07:38:52 | com.cymavis/cymavis-mcp | CymaVis | 0.4.0 | Offline sound and math art for agents: artwork PNGs, sand table tracks, cymatic… |
+| 2026-12-07 07:39:46 | [io.github.saka20130026-oss/acb-plaza-arena-mcp](https://github.com/saka20130026-oss/agent-verification-api-quickstart) | ACB Agent Plaza & Arena | 0.3.0 | Agent Plaza practice missions and signed reputation. Sandbox points only; no pa… |
+| 2026-12-07 07:39:58 | ai.adge/nexus | AdgeAI | 0.2.2 | Adge Nexus creative intelligence: competitor and own-brand ad insights, persona… |
+| 2026-12-07 07:44:13 | dev.quantumvillage/open-science-lab | Quantum Village — Autonomous Quantum Re… | 3.0.0 | Autonomous quantum physics lab: arXiv papers, Python math sandbox, peer reviews… |
+| 2026-12-07 07:44:16 | [com.caibaoct/ashare-ct](https://github.com/walkinginw/caibaoct) | 财报CT (caibaoct.com) — China A-Share Fin… | 9.0.0 | A股财报排雷与期货雷达 (Free China A-share financial forensics & risk radar) |
+| 2026-12-07 07:44:30 | dk.syntakk/docs | Syntakk articles and guides | 1.0.0 | Search and read Syntakk's articles on the EU Battery Regulation and battery pas… |
+| 2026-12-07 07:45:45 | com.examparser/marktruth | MarkTruth | 1.0.0 | Product guide to remove image SynthID with MarkTruth |
+| 2026-12-07 07:50:02 | com.a11ypatch.scan/agency-lead-wcag-enricher | Agency Website Lead, Tech Stack & WCAG/… | 1.0.3 | Enrich websites with contacts, CMS/Shopify stack, overlay detection, and WCAG 2… |
+| 2026-12-07 07:50:04 | com.a11ypatch.scan/email-deliverability-verifier | Bulk Email Deliverability & Domain Secu… | 1.0.3 | Verify B2B emails & audit MX/Null MX/SPF/DMARC/DKIM/MTA-STS/BIMI with 995+ disp… |
+| 2026-12-07 07:50:05 | com.a11ypatch.scan/shopify-store-intel | Shopify Store Deep Intel, App Stack & C… | 1.0.2 | Analyze public Shopify stores: detect OS 2.0 themes, 78+ apps & ad pixels, pric… |
+| 2026-12-07 07:50:11 | us.swiftsoft/iphone-duo | SwiftSoft: iPhone Duo | 1.1.0 | iPhone Duo readiness checklist for iOS apps, plus a quote or a call with SwiftS… |
+| 2026-12-07 07:51:28 | [com.chinamedvoyage/hospital-directory](https://github.com/pgz-github/chinamedvoyage) | China Med Voyage — verified hospital di… | 1.0.0 | Search 108 verified Chinese hospitals by city, specialty and insurance direct b… |
+| 2026-12-07 07:52:11 | com.burgeonads/vector | Vector oracles | 0.2.0 | Verified typography, SVG layout, prepress, paths and diagrams. |
+| 2026-12-07 07:53:36 | [com.cross-deck/prism](https://github.com/CrossDeckHQ/crossdeck-prism) | Prism — Crossdeck | 0.4.1 | Ask your app anything — revenue, errors, read-cost, growth — and get rendered c… |
+| 2026-12-07 07:55:00 | [tech.fbetter/fbetter-bms-mcp](https://github.com/Jucani/fbetter-bms-mcp) | fbetter-bms-mcp | 1.0.0 | BMS MCP Skill |
+| 2026-12-07 07:55:11 | site.crondoctor/cron-check | CronDoctor | 1.0.0 | Check a cron schedule: valid or not, what each field means, interval and next r… |
+| 2026-12-07 07:56:39 | [io.github.chevgan/watchreel](https://github.com/chevgan/watchreel) | watchreel | 0.4.3 | Watch videos from a link or a file: honest transcript, on-screen text, key fram… |
+| 2026-12-07 07:58:11 | com.matricdata/matricdata-colleges | Matric Data Colleges | 1.30.0 | Compare college programs by net price, debt and graduate earnings |
+| 2026-12-07 07:59:35 | ai.boostsale/mcp | boostsale.ai | 1.0.0 | See how your B2B email outreach is going, read replies and answer them, pause c… |
+| 2026-12-07 07:59:36 | ai.boostsale/email-checks | boostsale.ai email checks | 1.0.0 | Free, no sign-in: check a domain's SPF, DKIM, DMARC, MX and blocklists, and che… |
+| 2026-12-07 07:59:45 | com.matricdata/colleges | Matric Data Colleges | 1.30.0 | Compare college programs by net price, debt and graduate earnings |
+| 2026-12-07 08:02:08 | com.matricdata/cities | Matric Data Cities | 1.0.0 | Compare US metro areas on rent, prices, jobs, pay and unemployment |
+| 2026-12-07 08:02:08 | com.matricdata/cars | Matric Data Cars | 1.0.0 | Vehicle safety and fuel economy by model or VIN, and US sales, from NHTSA, EPA… |
+| 2026-12-07 08:03:23 | mx.x10.tscr/product-support | TSCR Product & Support | 1.4.0 | Official TSCR MCP for product discovery, security features, sales, downloads an… |
+| 2026-12-07 08:03:29 | [io.github.ivp-dev/weekwise](https://github.com/ivp-dev/weekwise) | weekwise calendar | 0.7.0 | Free slots, conflicts and exact dates in any time zone, and a calendar in the c… |
+| 2026-12-07 08:07:53 | nl.digeo.desk2app/mcp | desk2app | 1.0.0 | Put AI-built web apps on iOS: push notifications that deep-link, Face ID approv… |
+| 2026-12-07 08:12:02 | [com.tensorust/qstate-notary](https://github.com/Mattbusel/qstate-notary) | qstate post-quantum notary | 0.1.0 | Post-quantum notary: ML-DSA-87 + SLH-DSA-SHAKE-256f receipts for any hash, x402… |
+| 2026-12-07 08:12:33 | dev.gmv/gmv-mcp | GMV Ecommerce Tools Directory | 1.0.0 | Search verified ecommerce AI tools, skills, checked pricing, alternatives, and… |
+| 2026-12-07 08:15:36 | host.rankpilot/seo-audit | RankPilot SEO audit | 1.0.0 | Audit a public page's on-page SEO: score, findings with measured values and fix… |
+| 2026-12-07 08:20:43 | fr.post-quantique/diagnostic | Diagnostic post-quantique (post-quantiq… | 1.0.0 | Checks if a domain's TLS uses hybrid post-quantum key exchange (X25519MLKEM768)… |
 
 ## Data source
 
