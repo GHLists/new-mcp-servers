@@ -1,0 +1,48 @@
+created_at,server,title,version,repository,transports,description
+2026-12-07T08:24:27.716691Z,ai.smartbtp/smartbtp,SmartBTP,1.0.0,,streamable-http,AI assistant for responding to construction and public-works (BTP) tenders.
+2026-12-07T08:26:09.649433Z,online.getlanding/getlanding,GetLanding,1.0.0,,streamable-http,"Generate, host and edit landing pages, connect custom domains and read form leads."
+2026-12-07T08:27:08.015765Z,africa.transfersco/fares,TransfersCO Fares,1.2.0,,streamable-http,"Fixed all-in prices for transfers, chauffeur, car hire and tours across Africa, with a booking link."
+2026-12-07T08:27:09.156401Z,africa.transfersco/transfers,TransfersCO Transfers,1.1.0,,streamable-http,Quote and book airport transfers and hourly chauffeur hire across 54 African countries.
+2026-12-07T08:27:27.329702Z,online.zero-orbit/smart402-mcp,,1.0.0,,,"Smart402: Solana smart-money tracking — curated wallet feed, PnL + score, token view. x402 USDC."
+2026-12-07T08:27:54.348553Z,io.github.AnjalLLL/ytt-studio,,1.0.0,,,"Ytt Studio for AI agents: projects, media search, exports, delivery checks, reviews"
+2026-12-07T08:29:17.059942Z,com.factanker/factanker,,1.2.0,,streamable-http,"The fact layer for AI: official numbers from 100+ sources worldwide, each with source and licence."
+2026-12-07T08:29:51.617871Z,app.mittio/mittio,Mittio,1.0.0,,streamable-http,Schedule and post videos to YouTube and Instagram. Invite-only beta: join at mittio.app
+2026-12-07T08:40:52.19486Z,com.kyntrax/public-knowledge,Kyntrax Public Knowledge,1.0.1,,streamable-http,"Read-only Kyntrax definitions, claims, evidence status and public provenance."
+2026-12-07T08:42:14.954072Z,io.github.carsxe/carsxe-mcp,CarsXE,1.2.0,https://github.com/carsxe/carsxe-mcp-server,streamable-http,"Vehicle data for agents: plate/VIN decode, recalls, market value, specs, OCR, images, OBD."
+2026-12-07T08:43:11.63369Z,lt.htl/hanse-trailer,Hanse Trailer (www.htl.lt),1.0.0,,streamable-http,"Used semi-trailers and trucks for sale, truck service, rent, wash and parts in Vilnius. Read-only."
+2026-12-07T08:43:35.996914Z,com.99helpers/hosting,99helpers,1.0.0,,streamable-http,"Host files and websites at your own address, and publish or update them from your AI assistant."
+2026-12-07T08:43:37.116777Z,pro.checksum/checksum,Checksum.pro,1.0.0,,streamable-http,"Game compliance records: lab certificates, regulator approvals and licences per game and market."
+2026-12-07T08:43:55.455028Z,io.github.CloudCorpRecords/euregister,,0.1.0,https://github.com/CloudCorpRecords/euregister,,"EU registers: free VIES VAT validation and company-register jurisdiction lookup, 10 EU registers."
+2026-12-07T08:43:56.93109Z,nl.nettool/nettool,NetTool,1.0.0,,streamable-http,"Brand-abuse intelligence: lookalike domains, certificate transparency search and domain facts"
+2026-12-07T08:45:17.853075Z,io.github.mbutov/bormotograf,Бормотограф,0.5.0,https://github.com/mbutov/bormotograf,,"Offline Russian speech for agents: speak, listen, transcribe files and calls (GigaAM, Piper)"
+2026-12-07T08:46:04.802064Z,io.github.marginsystems/stormproof,Stormproof,0.2.0,https://github.com/marginsystems/stormproof-mcp,streamable-http,"Search human-reviewed open-source MCP servers, read their checks, and submit your own MCP server."
+2026-12-07T08:46:25.223961Z,com.aidemos/catalogue,AI Demos Research,3.0.0,,streamable-http,"Search independent AI product benchmarks, compare tested outcomes, and read original evidence."
+2026-12-07T08:46:31.118438Z,io.github.shibilbasith/indialens-mcp,IndiaLens,0.1.1,https://github.com/shibilbasith/indialens-mcp,,"Daily life in India: mandi prices, weather, air quality, gold rates and pincodes"
+2026-12-07T08:46:43.714536Z,com.shinapi/shinapi,ShinAPI,1.0.0,,streamable-http,Search Japanese web pages. Returns passages with their URLs and credit lines.
+2026-12-07T08:51:00.575587Z,com.aiplanza/aiplanza,AiPlanza,1.0.0,,streamable-http,"School timetables and duty rosters: your Claude or ChatGPT reads, checks and previews changes."
+2026-12-07T08:51:40.582046Z,io.github.CloudCorpRecords/accessaudit,,0.1.0,https://github.com/CloudCorpRecords/accessaudit,,"Web accessibility audits (WCAG 2.2 AA, RGAA) of public pages, plus an EAA scope checker."
+2026-12-07T08:52:07.46768Z,ai.arknode/ark-node-ai,Ark Node AI,1.0.0,,streamable-http,"Pay-per-task AI for agents: code, writing, research, translation. Paid in sats: M-Pesa or Lightning"
+2026-12-07T08:52:13.521253Z,io.github.marginsystems/stormeval,StormEval,0.1.0,https://github.com/marginsystems/stormeval-mcp,streamable-http,"Check whether AI coding models got worse, read daily model results, run the code review benchmark."
+2026-12-07T08:53:22.069932Z,domains.karma/mcp,Karma.Domains MCP,2.9.0,,streamable-http,"Domain intelligence across auctions, expired, backorder, and buynow. Pro plan: OAuth or API key."
+2026-12-07T08:55:06.204224Z,com.memgraph/mcp-memgraph,Memgraph,0.4.3,https://github.com/memgraph/ai-toolkit,,"Run Cypher against a Memgraph graph database, explore its schema and switch databases."
+2026-12-07T08:55:25.343559Z,io.github.decivo-ug/accord,decivo Accord,0.2.4,https://github.com/decivo-ug/decivo-accord,,"Design tokens, component contracts and design decisions for coding agents, with check_change."
+2026-12-07T08:56:27.780752Z,io.github.grantalope/sharksnip,SharkAI MCP Server,1.0.0,,streamable-http,"Independent sports analytics, stadium weather, DFS and fantasy modeling by Shark Snip."
+2026-12-07T08:59:17.545129Z,io.github.CloudCorpRecords/beachatlas,,0.1.0,https://github.com/CloudCorpRecords/beachatlas,,"European beach atlas: search beaches, full profiles, sea temperatures and warmest beaches by month."
+2026-12-07T08:59:52.962416Z,live.factwire.mcp/factwire,Factwire,0.1.0,,streamable-http; streamable-http,Public-sector & market data for agents
+2026-12-07T08:59:54.429808Z,live.factwire.leads/factwire-leads,Factwire Leads,0.1.0,,streamable-http; streamable-http,"EU+UK+US permits, public tenders, expiring-contract bid briefs & company intelligence"
+2026-12-07T08:59:55.705852Z,live.factwire.markets/factwire-markets,Factwire Markets,0.1.0,,streamable-http; streamable-http,Point-in-time US & EU market intelligence for agents
+2026-12-07T09:01:14.408264Z,ai.tabibuddy/tabibuddy,TabiBuddy,1.1.0,https://github.com/marcy326/tabibuddy,streamable-http,"Plan trips together: collect places, ask companions, and build shared itineraries from chat."
+2026-12-07T09:04:36.208075Z,io.github.racstan/dejafix,dejafix,0.1.3,https://github.com/racstan/dejafix,,"A team-owned runbook of known problems and fixes, looked up by symptom, for AI coding agents."
+2026-12-07T09:04:46.730939Z,com.pdfgeny/pdf-generation,PDFGeny PDF Generation,1.0.0,https://github.com/blureshot/pdfgeny-mcp,streamable-http,"Generate PDFs from HTML, URLs or 40 templates (invoice, receipt, quote). Agents sign up by code."
+2026-12-07T09:05:54.614602Z,au.com.cheersmate/booking,Cheers Mate — Gold Coast Tradie Instant Booking,1.0.0,,streamable-http,Instant-book Gold Coast tradies & route-gap deals at $0 consumer markup via live calendar slots.
+2026-12-07T09:06:38.663113Z,io.github.CloudCorpRecords/eventtrips,,0.1.0,https://github.com/CloudCorpRecords/eventtrips,,"Event Escapes catalogue: sports and concert events, trip packages, hotels and experiences."
+2026-12-07T09:13:42.817481Z,io.github.CloudCorpRecords/eventscout,,0.1.0,https://github.com/CloudCorpRecords/eventscout,,EventMatey discovery: search public events by keyword or location and read full event details.
+2026-12-07T09:14:28.453281Z,com.wattforesight/wattforesight-data,WattForesight Data,1.0.0,,streamable-http,"China energy data: storage market data, tender records and prices, company and project registers."
+2026-12-07T09:16:15.813559Z,net.foxnose/knowledge,FoxNose Knowledge,2.1.0,,streamable-http,Every file passes 11 checks and every record write is traced and checked before your agent reads it.
+2026-12-07T09:17:51.814965Z,io.github.vstiago/direitos-br,direitos-br,0.19.0,https://github.com/vstiago/direitos-br,streamable-http,"Zero-PII Brazilian rights engine: social, CLT, INSS, consumer (CDC..ANS), SUS/health & MCP."
+2026-12-07T09:18:48.797467Z,com.amzmonitor/mcp,AmzMonitor MCP,1.0.0,,streamable-http,"Connect an AI assistant to AmzMonitor: Buy Box, seller history, BSR, reviews, keywords, and alerts."
+2026-12-07T09:19:03.783189Z,eu.goosed/goosed,Goosed,0.3.0,https://gitlab.com/petr.leitermann/goosed,streamable-http,"Minimal personal task manager with projects, tags, reminders, and hybrid semantic search."
+2026-12-07T09:20:11.43672Z,io.github.ysfdurak/pusula,Pusula – Team Task Tracker,0.7.1,https://github.com/ysfdurak/pusula-is-takip,streamable-http,"Team task tracker: overdue work, blockers, workload; create and update tasks. Turkish UI."
+2026-12-07T09:20:12.85534Z,io.github.ysfdurak/termin-olasiligi,Termin – Schedule Risk (Monte Carlo),0.2.0,https://github.com/ysfdurak/termin-olasiligi,streamable-http,"Monte Carlo schedule risk: chance to finish by a date, riskiest tasks, what-if scenarios."
+2026-12-07T09:20:43.016492Z,io.github.CloudCorpRecords/stakeguide,,0.1.0,https://github.com/CloudCorpRecords/stakeguide,,"Staking network data, Everstake company and product docs, and a staking reward estimator."
+2026-12-07T09:21:24.746909Z,ai.mooninc.domainintelligence/domain-intelligence,Domain Intelligence,1.1.0,,streamable-http,"Live domain availability checks and registrar price comparison. Free, read-only, no auth."
