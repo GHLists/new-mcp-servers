@@ -1,0 +1,35 @@
+created_at,server,title,version,repository,transports,description
+2026-12-07T03:22:42.137037Z,io.github.christurtleday-hue/multi-exchange-crypto-price,"Crypto Price & OHLC Across Exchanges: Median, Spread, Fallback",1.0.0,https://github.com/christurtleday-hue/apify-au-agent-tools-mcp,streamable-http,"Crypto candles and latest price from up to 14 exchanges, with median, spread and fallback."
+2026-12-07T03:26:08.039099Z,io.github.CloudCorpRecords/rigfit,,0.1.0,https://github.com/CloudCorpRecords/rigfit,,"PC hardware decisions: compatibility checks, GPU recommendations and full build analysis."
+2026-12-07T03:31:06.476796Z,dev.tagin/tagin,Tag In,1.0.0,,streamable-http,"Publish, edit, version, and share interactive HTML research artifacts across AI agents."
+2026-12-07T03:32:13.987709Z,com.valeriesweddings/wedding-planner,Valerie's Weddings,1.0.0,,streamable-http,"Plan a wedding with Valerie: guest list and RSVPs, checklist, decisions, wedding website and advice."
+2026-12-07T03:34:18.682843Z,io.github.CloudCorpRecords/eobtable,,0.1.0,https://github.com/CloudCorpRecords/eobtable,,"Eobify dataset reads: columns, search, rows, comparisons, stats, top rows and provenance."
+2026-12-07T03:37:26.527629Z,com.chokugaki/chokugaki,chokugaki,0.3.2,,,クライアントが Web ページ上に書いた修正指示を、AI コーディングエージェントから読んで返信・完了できます。
+2026-12-07T03:37:49.380024Z,com.stillshoko/shoko,Shoko,0.1.0,,streamable-http,"Read-only search over GitHub, Confluence, Jira, Notion and Linear for AI agents."
+2026-12-07T03:41:07.217178Z,au.com.thevinelist/wine,The Vinelist,1.0.0,,streamable-http,"Search over 60,000 Australian wines, and read wines, regions, wineries and grapes"
+2026-12-07T03:41:31.750352Z,io.github.CloudCorpRecords/sparkarea,,0.1.0,https://github.com/CloudCorpRecords/sparkarea,,Published electrician-referral service facts and a ZIP service-area check for Kansas City.
+2026-12-07T03:43:05.892169Z,com.onzelettres/eu-tenders,"EU Tenders: TED Search, Notices, Award Statistics",0.1.8,,streamable-http,"EU public tenders from TED: search notices, read one in full, award statistics. Apify token needed."
+2026-12-07T03:43:53.756Z,eu.dpaledger/dpaledger-mcp,DpaLedger — GDPR Art. 28 Sub-Processor Monitor & US DoC DPF Registry,1.0.0,,streamable-http,GDPR Art. 28 SaaS sub-processor catalog (288 vendors) & live US DoC DPF registry checks.
+2026-12-07T03:43:54.744617Z,app.batteryid/batteryid-mcp,BatteryID by Auton — EU Battery Regulation (EU) 2023/1542 Passport MCP,1.1.0,,streamable-http,"EU Battery Regulation (EU) 2023/1542 scope, DIN 99100 validator & carbon footprint tools."
+2026-12-07T03:44:19.623229Z,dev.freeaudit/aeo-mcp,AEO MCP Server,1.0.0,,streamable-http,"Remote AEO audit server for Claude, ChatGPT, and Cursor. Checks 18 AI-search signals and readiness."
+2026-12-07T03:46:17.330873Z,io.github.phamminhtai110-cloud/vimuse,Vimuse,1.1.0,,streamable-http,"Vietnam tools: salary gross/net, checked Vietnamese facts, website check, VND in words, VietQR codes"
+2026-12-07T03:47:26.383818Z,io.github.shakeelhussainkhan/jplayr,,0.1.0,,streamable-http,"Find open padel and pickleball games, clubs and live court availability on JPlayr."
+2026-12-07T03:47:40.702066Z,com.tathirquran/tathirquran-mcp,TathirQuran,1.0.0,https://github.com/shakeelhussainkhan/tathirquran-mcp,streamable-http,"The Holy Quran with Shia translations, Majma' al-Bayan tafsir and Nahjul Balagha sayings."
+2026-12-07T03:48:07.195461Z,dev.workers.quiet-ledger-27a12e8884b5.quiet-ledger-x402/quiet-ledger,Quiet Ledger,1.1.0,,streamable-http,"Base USDC x402 APIs (guard, audit, table, wallet, tx, DNS) & free MCP triage. $0.005 Base x402."
+2026-12-07T03:48:28.81724Z,com.buildvitrine/vitrine,Vitrine,1.0.0,,streamable-http,"Read, edit, build and publish your Vitrine websites from your AI client."
+2026-12-07T03:48:35.175826Z,chat.vaki.desk/vaki-mcp,Vaki Iceland Tours & Guest Desk,1.0.0,,streamable-http,"Read-only Iceland tour catalog, grounded guest FAQs, and live Bokun availability over MCP."
+2026-12-07T03:48:45.401705Z,io.github.CloudCorpRecords/pipearea,,0.1.0,https://github.com/CloudCorpRecords/pipearea,,Published plumber-referral service facts and a ZIP service-area check for Kansas City.
+2026-12-07T03:49:27.349974Z,app.silt/silt,Silt,1.0.0,,streamable-http,"Lets coding agents put repo components, React or HTML on a Silt canvas, then inspect what is there."
+2026-12-07T03:52:07.919197Z,br.com.lupinha/lupinha,Lupinha,1.0.0,,streamable-http,"Search physical products sold on Shopee Brazil: today's price, ratings and a store link."
+2026-12-07T03:52:44.855365Z,io.github.xcodethink/pixelcheck,,2.1.1,https://github.com/xcodethink/pixelcheck,,Real eyes and hands on the web for AI agents. MCP-first. Local-first. Vendor-agnostic.
+2026-12-07T03:53:43.369066Z,io.github.kangjunbin0616/hirehuman,hireHuman,0.1.0,https://github.com/kangjunbin0616/hireHuman,streamable-http,Hire vetted engineers in China's factory belts for on-site engineering work AI cannot do.
+2026-12-07T03:55:59.415062Z,io.github.CloudCorpRecords/evobase,,0.1.0,https://github.com/CloudCorpRecords/evobase,,"Search, read, compare and summarise a published dataset, with source and citation details."
+2026-12-07T03:57:57.634199Z,ai.ripae/deal-records,Ripae: deal records,0.2.2,,streamable-http,"Record a deal two companies' agents agreed: both confirm, Ripae seals it. Start with no sign-in."
+2026-12-07T03:59:40.323519Z,io.github.qhuanwrites/strata-mcp,,1.0.0,https://github.com/qhuanwrites/strata-mcp,streamable-http,"Solana token risk scores and text readability for AI agents. No signup, no API key."
+2026-12-07T04:03:15.050232Z,io.github.CloudCorpRecords/jevprofile,,0.1.0,https://github.com/CloudCorpRecords/jevprofile,,"A software engineer's published professional profile: bio, projects, skills and contacts."
+2026-12-07T04:05:56.669607Z,eu.craforge/craforge-mcp,CRAForge: EU CRA SBOM Validator & BSI TR-03183-2 MCP,2.39.0,,streamable-http,"EU CRA SBOM validator (CycloneDX, SPDX, BSI TR-03183-2 v2.1.0), ENISA EUVD & CSAF VEX tools."
+2026-12-07T04:10:28.818855Z,io.github.CloudCorpRecords/planpicker,,0.1.0,https://github.com/CloudCorpRecords/planpicker,,"Search, read and compare published mobile data plans on sale, with terms and data dates."
+2026-12-07T04:13:21.078533Z,io.github.lifan-builds/perks-reminder,Perks Reminder,0.3.3,https://github.com/lifan-builds/perks-reminder,streamable-http,"Credit card perks memory for AI agents: 88 US cards, 376 credits, .ics & undo, zero bank logins."
+2026-12-07T04:13:34.446562Z,ai.kitchensos/directory,KitchenSOS restaurant data,1.0.0,,streamable-http,"Restaurant service companies in NYC, Long Island and NJ; NYC inspection lookups; guides."
+2026-12-07T04:17:22.365712Z,io.github.CloudCorpRecords/steelcatalog,,0.1.0,https://github.com/CloudCorpRecords/steelcatalog,,"Published stainless-steel product catalogue: search, product details, categories, company info."
+2026-12-07T04:19:15.044452Z,io.ma3/mcp,ma3 Shared Agent Memory,2.0.0,https://github.com/hjk41/ma3,streamable-http,"Shared memory of verified debugging, setup, and deployment solutions for AI agents."
