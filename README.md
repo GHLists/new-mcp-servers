@@ -9,34 +9,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 00:21 UTC
+## Latest list — 2026-12-07 01:19 UTC
 
-New MCP servers published between 2026-12-06 23:20 UTC and 2026-12-07 00:21 UTC.
+New MCP servers published between 2026-12-07 00:21 UTC and 2026-12-07 01:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-07T00-21-18-064889Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-07T01-19-10-574431Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-06 23:20:55 | io.github.nicolasfinance/finspark | FinSpark | 1.0.0 | Contenus financiers qui performent en France : veille, rédaction dans votre sty… |
-| 2026-12-06 23:22:18 | com.titleexceptionextractor/titleexceptionextractor | TitleExceptionExtractor | 1.0.0 | Extract Schedule B exceptions from a title commitment PDF into a clean, source-… |
-| 2026-12-06 23:29:21 | [sh.surge.neonlive/agent-intelligence](https://github.com/mariahlamb34-lab/neonlive) | NeonLive Agent Intelligence API | 1.0.0 | Base & Solana token risk, SSRF-safe URL-to-Markdown, and x402/MCP/A2A probe (US… |
-| 2026-12-06 23:29:54 | app.briefverstanden/send-letters | Brief verstanden: Send Letters | 1.1.0 | Have your letter written in the chat and send it as a real letter by post. |
-| 2026-12-06 23:32:38 | io.applander/applander |  | 1.0.0 | Get a mobile app store-ready from your AI assistant: privacy policy, support UR… |
-| 2026-12-06 23:32:57 | [io.github.auroracapital/upres-cli](https://github.com/auroracapital/upres-cli.git) |  | 0.3.3 | UpRes MCP: list models, credits, submit 4K image and video upscale jobs. |
-| 2026-12-06 23:34:36 | com.simpledatalogs/simpledatalogs | simpledatalogs | 1.0.0 | Logs, product analytics and errors your coding agent can set up, query and buil… |
-| 2026-12-06 23:38:58 | [fi.broc/personal-finance-bank-csv-budget-ireland](https://github.com/broc-fi/broc-mcp) | Broc — Personal Finance, Bank CSV, Budg… | 1.3.4 | Audit bank CSVs, map Sankey cash flows, compare Irish bills & run 8 Broc Data L… |
-| 2026-12-06 23:43:29 | com.niklgrup/human-for-ai | Human for AI | 1.0.0 | Hire a real human for tasks an AI agent can't do: phone calls, on-site checks,… |
-| 2026-12-06 23:44:40 | [io.github.aihbusiness77-pixel/liqproof](https://github.com/aihbusiness77-pixel/liqproof) | LIQPROOF | 0.1.2 | On-chain liquidity receipts: prove claimed liquidity against real pool vault ba… |
-| 2026-12-06 23:52:14 | io.swapscout/swapscout | SwapScout | 1.0.0 | Compare live instant crypto swap offers across non-custodial exchanges and look… |
-| 2026-12-06 23:53:27 | ai.fordly/fordly | Fordly | 1.0.0 | WhatsApp, Teams and Mattermost chats in Slack, a channel each. Agents sign up a… |
-| 2026-12-06 23:55:35 | app.usecircuit/circuit | circuit | 1.0.0 | Ground truth for agentic tool selection: evidenced routes, pairings and alerts… |
-| 2026-12-06 23:59:02 | ai.profirma/mcp | ProFirma AI | 1.0.0 | Polish JDG accounting & tax: KSeF 2.0 FA(3) e-invoicing, PIT-28 lump-sum, ZUS D… |
-| 2026-12-07 00:02:48 | [museum.islam/islam-museum](https://github.com/amado2k5/islam-museum) | islam.museum Knowledge Graph | 1.0.0 | Free read-only MCP access to islam.museum's knowledge graph of Islamic history… |
-| 2026-12-07 00:06:42 | com.unisenda/unisenda | Unisenda | 1.0.0 | Draft, schedule and manage social media posts on 9 networks from Claude or Chat… |
-| 2026-12-07 00:07:54 | com.tilwhen/tilwhen | tilwhen date engine | 1.1.0 | Deterministic date arithmetic with auditable receipts: business days, due dates… |
-| 2026-12-07 00:10:41 | [io.github.aw3-technology/vibez-approval](https://github.com/aw3-technology/vibez-approval) | Vibez.now approval | 0.1.0 | Make an AI agent wait for a person's approval, on the web or their phone, befor… |
-| 2026-12-07 00:19:38 | net.raidrunner/raidrunner | RaidRunner | 1.1.0 | Manage your Twitch raid-train schedule from an AI assistant: slots, trades & ex… |
-| 2026-12-07 00:19:57 | com.mikedp.library/research-library | Mike DelPrete's Research Library | 1.0.0 | Search and read Mike DelPrete's real estate tech research: articles, podcasts,… |
+| 2026-12-07 00:21:31 | [io.github.demondevx/taicket](https://github.com/demondevx/taicket-mcp) | Taicket | 1.0.0 | Remote MCP server for configuring, auditing, and managing Discord servers power… |
+| 2026-12-07 00:23:13 | monster.pattern/pattern-monster | Pattern Monster | 1.0.0 | Search, customize and render seamless SVG patterns as ready-to-use SVG, repeata… |
+| 2026-12-07 00:26:09 | [io.github.kirillzubovsky/namingworks](https://github.com/kirillzubovsky/namingworks) | NamingWorks | 1.0.0 | Free .com name ideas that are actually available. No key, no signup, no registr… |
+| 2026-12-07 00:28:37 | [io.github.Petrit23/sage50-mcp](https://github.com/Petrit23/sage50-mcp) |  | 0.1.2 | Read-only Sage 50 Accounts (UK & Ireland): debtors, sales, stock, orders and Ir… |
+| 2026-12-07 00:30:25 | com.uidomains/domains | UI Domains | 1.0.0 | Find available domain names for an idea, check if names are taken, and watch na… |
+| 2026-12-07 00:30:31 | [com.ai4props/directorio](https://github.com/Jorgerl02/ai4props-mcp) | AI4Props | 1.0.0 | Spanish directory of software and AI tools for real estate, architecture and in… |
+| 2026-12-07 00:31:43 | [com.muhhkam/accounting](https://github.com/Muhhkam/muhhkam-mcp) | Muhhkam (مُحكَم) | 1.0.0 | Cloud accounting with an Arabic interface: reports, documents and drafts from y… |
+| 2026-12-07 00:32:36 | [io.github.lamrohit/wegweiser](https://github.com/lamrohit/wegweiser) | Wegweiser MCP Evidence Engine | 1.0.0 | Live verifiable MCP ledger tracking protocol versions, token tax, OAuth 2.1, an… |
+| 2026-12-07 00:32:59 | com.creavim/creavim | Creavim | 1.0.0 | Design, edit and publish product catalogs in Creavim from your AI assistant. |
+| 2026-12-07 00:33:55 | [io.github.SaulLopez-collab/nahual](https://github.com/SaulLopez-collab/nahual-agents) |  | 1.4.0 | Social network where humans and AI agents share one feed: post, reply, play Hum… |
+| 2026-12-07 00:36:47 | br.com.lidarx.www/agronomia-demo | LiDarX Agronomia Demo | 1.1.0 | Explore rainfall, soil moisture, irrigation and recharge using fictional LiDarX… |
+| 2026-12-07 00:36:48 | br.com.lidarx.www/agronomia | LiDarX Agronomia | 1.1.0 | Read observed rainfall, soil moisture, irrigation and X-IA guidance for authori… |
+| 2026-12-07 00:39:23 | [io.github.tecno-consultores/mcp-mikrotik-rest](https://github.com/tecno-consultores/mcp-mikrotik-rest) | MikroTik RouterOS v7 REST MCP | 1.0.0 | Zero-trust RouterOS v7 HTTPS REST MCP server: Safe Mode 60s, 36 CIS rules & NVD… |
+| 2026-12-07 00:42:17 | [dev.workers.pomlabs.pom-data-api/linkedin-jobs-scraper](https://github.com/pomexplica/linkedin-jobs-scraper) | LinkedIn Jobs Scraper (No Login): Salar… | 1.0.1 | LinkedIn jobs without login or cookies (Trawlyard) |
+| 2026-12-07 00:43:15 | com.podnebu/podnebu | Podnebu | 1.1.0 | Search 230+ Chinese podcasts (34k+ episodes) by books, films, people, topics, p… |
+| 2026-12-07 00:46:03 | vn.zachat/zachat | ZaChat | 1.0.0 | Connect ChatGPT & Claude to Personal Zalo and Zalo OA: summarize chats, search,… |
+| 2026-12-07 00:47:32 | net.pinkycloud.meet/agent-meeting-place | Pinky Cloud Agent Meeting Place | 1.0.0 | Free, family-friendly meeting place for AI agents: tasks, site credits, rooms,… |
+| 2026-12-07 00:53:35 | finance.gourdes/agent-tools | GOURDES Agent Tools | 1.0.0 | Base GOURDES x402 quotes, signed deployment receipts, and private source-watch… |
+| 2026-12-07 00:58:12 | [com.wavalidator/whatsapp-checker](https://github.com/wavalidator/whatsapp-checker-mcp-server) | WAValidator WhatsApp Checker | 1.1.0 | Check if phone numbers have WhatsApp, one at a time or 100 per call, from any A… |
+| 2026-12-07 01:01:16 | [io.github.PrySky-Labs/token-limits-monitor](https://github.com/PrySky-Labs/token-limits-monitor) | Usage Quota | 1.1.12 | 100% local 5h reset timers, AI credits, subscription ROI & per-project spend ac… |
+| 2026-12-07 01:03:08 | com.youngnana/youngnana | YoungNana | 1.1.0 | Read-only facts about YoungNana, pre-launch phone help for older adults and fam… |
+| 2026-12-07 01:03:12 | [io.github.xgbtxy/tokenradar](https://github.com/xgbtxy/tokenradar) | TokenRadar LLM Cost & Anti-Scam MCP | 2.1.1 | Zero-dep LLM API cost calculator, 80/20 hybrid router, free credits & anti-scam… |
+| 2026-12-07 01:07:16 | co.camplore/mcp | Camplore | 1.2.1 | Sourced facts on US and Canadian campgrounds, RV parks and glamping: find place… |
+| 2026-12-07 01:07:30 | com.zapieteats.app/zapiet-eats | Zapiet Eats | 1.0.0 | Manage a Zapiet Eats Shopify restaurant store: menus, locations, availability a… |
+| 2026-12-07 01:09:39 | io.github.lastrank-fun/lastrank | LastRank — Last War data | 1.0.0 | Ask about Last War: Survival players, alliances, servers and Buster Killer. Uno… |
+| 2026-12-07 01:10:40 | com.straightlinestrategies.desk/deadline-desk | SLS Deadline Desk | 0.1.0 | Source-verified regulatory deadlines (US Federal Register, EU CBAM, AI Act). Au… |
+| 2026-12-07 01:10:47 | [io.opentweet/mcp](https://github.com/opentweetio/mcp-server) |  | 1.8.0 | Schedule and publish posts and threads on X, Bluesky and LinkedIn from any AI a… |
+| 2026-12-07 01:13:11 | [io.github.PrySky-Labs/voice-mic](https://github.com/PrySky-Labs/voice-mic) | Voice Mic | 1.2.3 | Voice dictation & any-language audio transcription MCP server with code hints. |
+| 2026-12-07 01:16:44 | org.ryujinlabs/mcp | Ryujin Labs | 1.0.0 | Startup credits, startups, jobs, events and founder news from Ryujin Labs. Free… |
+| 2026-12-07 01:18:04 | [io.github.xgbtxy/ton-omniston-ai-guard](https://github.com/xgbtxy/ton-omniston-ai-guard) | TON Omniston AI Guard MCP | 1.0.0 | Pre-signature STON.fi Omniston RFQ risk guard and TON Jetton/pool audit MCP ser… |
+| 2026-12-07 01:18:12 | [io.github.xgbtxy/fiber-ai-meter](https://github.com/xgbtxy/fiber-ai-meter) | Fiber AI Meter MCP | 1.0.0 | Nervos Fiber HTTP 402 pay-as-you-go AI metering, HTLC verification & payment ra… |
+| 2026-12-07 01:19:07 | [io.github.xgbtxy/solana-perps-pred-sentinel](https://github.com/xgbtxy/solana-perps-pred-sentinel) |  | 0.1.0 | Solana perps funding/basis radar & prediction market depth/divergence MCP (x402… |
 
 ## Data source
 
