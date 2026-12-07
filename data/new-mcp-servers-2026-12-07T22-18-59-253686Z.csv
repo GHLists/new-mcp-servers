@@ -1,0 +1,28 @@
+created_at,server,title,version,repository,transports,description
+2026-12-07T21:25:07.212942Z,pro.time24/gtd,time24 GTD,1.0.0,https://github.com/vchornyy12/time-app,streamable-http,GTD inbox for AI assistants: capture action items from email and chats; you process them.
+2026-12-07T21:28:27.89591Z,io.github.ZalesMachine/gtm-os,GTM OS by ZalesMachine,1.0.0,https://github.com/ZalesMachine/gtm-os-plugin,streamable-http,"B2B outbound for Latin America from Claude: ICP, validated leads, copy and email/LinkedIn/WhatsApp"
+2026-12-07T21:28:44.09097Z,com.redcenterstudio/x402-diagnostics,Red Center Studio Diagnostics MCP (Paid),1.0.0,,streamable-http,"Paid GEO, SPOF, URL-to-Markdown, and x402 verification MCP tools via USDC on Base."
+2026-12-07T21:29:41.292475Z,com.cantdetect/cantdetect,CantDetect,1.0.0,,streamable-http,AI humanizer and AI detector: rewrite text that reads as AI and check it sentence by sentence.
+2026-12-07T21:29:54.99903Z,com.cloudvix/mcp,Cloudvix,1.0.0,https://github.com/dunakden/cloudvix,streamable-http,"Order and manage Cloudvix cloud servers (VPS) from your AI assistant, billed by the hour."
+2026-12-07T21:30:03.112523Z,ai.vitela/cotizadas,Vitela: Spanish listed companies,1.0.0,,streamable-http,"Annual accounts of Spanish listed companies: income, balance sheet, cash flow, ratios and rankings."
+2026-12-07T21:31:20.559961Z,io.github.CleanTalk/cleantalk-mcp,CleanTalk Anti-Spam,0.1.1,https://github.com/CleanTalk/cleantalk-mcp,,"Check messages, sign-ups, emails and IPs for spam with CleanTalk. No CAPTCHA, 1M+ sites blocklist."
+2026-12-07T21:42:09.713585Z,app.vercel.ai-leaders-community/mcp,AI Leaders Community,1.0.0,https://github.com/LeonMelamud/ai-leaders-community-agents,streamable-http,"Israeli AI transformation community: next meetup, events, recorded talks, call for speakers."
+2026-12-07T21:42:10.25345Z,app.vercel.ai-leaders-community/docs,AI Leaders Community Docs,1.0.0,https://github.com/LeonMelamud/ai-leaders-community-agents,streamable-http,"Search and read the AI Leaders Community developer docs: REST API, MCP, agent guides."
+2026-12-07T21:47:23.636497Z,com.classicchess/classicchess,Classic Chess,1.0.0,,streamable-http,"Search historical chess games, annotated books, player biographies, and opening statistics."
+2026-12-07T21:47:27.587244Z,com.iconicparfums.mcp/fragrance-atlas,Fragrance Atlas — by Iconic Parfums,2.1.0,,streamable-http,"Find the fragrance best for you: neutral, sourced matcher, notes, comparisons across houses."
+2026-12-07T21:49:10.554831Z,io.github.basethic/cube-tts-mcp,Cube TTS MCP,0.5.8-registry.1,https://github.com/basethic/cube-tts-mcp,,"Self-hosted British English TTS for batch and vocabulary audio, with four voices."
+2026-12-07T21:52:36.52531Z,com.bypupila/portfolio,BY PUPILA Portfolio,1.0.0,,streamable-http,"Read public BY PUPILA studio services, project documentation, and quote guidance."
+2026-12-07T21:53:19.17487Z,com.thumbnailup/thumbnailup,ThumbnailUp,0.2.0,,streamable-http,"Search real YouTube thumbnails, create and edit thumbnails, and review drafts from your AI agent."
+2026-12-07T21:56:15.248647Z,app.refscout/refscout,RefScout,1.0.0,,streamable-http,"Find, verify and cite scholarly papers: exact DOI metadata, reference-list checks, retractions."
+2026-12-07T21:58:10.367212Z,com.linkparlor/mcp,LinkParlor,1.0.0,,streamable-http,"Build and edit free link-in-bio pages: links, videos, music, contact forms, themes and analytics."
+2026-12-07T22:02:54.532952Z,io.github.leehourr/interlock-pentest,Interlock,0.2.2,https://github.com/leehourr/interlock-pentest,,"Safety-gated web-pentest MCP harness around Burp Suite — verify, don't exploit."
+2026-12-07T22:03:52.474716Z,com.ywaldo/deals,yWaldo Deals,1.0.0,,streamable-http,"Find deals at local businesses near any US place, with hours, categories and yWaldo pricing."
+2026-12-07T22:03:52.766026Z,com.ywaldo/docs,yWaldo Docs,1.0.0,,streamable-http,"Search and read yWaldo's pricing, FAQ, policies and developer docs as markdown."
+2026-12-07T22:08:24.692445Z,com.olwyno/us-vehicle-taxes-fees,Olwyno US vehicle taxes and fees,1.0.0,,streamable-http,"State and local tax and fees on a US dealer vehicle sale, each line with its source."
+2026-12-07T22:13:04.775272Z,io.github.Onse-Ops/onse,Onse,1.0.0,https://github.com/Onse-Ops/onse,streamable-http,"Self-hosted back office for holding groups: books, crypto wallets, payroll, P&L."
+2026-12-07T22:13:41.823812Z,io.github.Rtur2003/fl-mcp,FL-MCP,0.4.0,https://github.com/Rtur2003/FL-MCP,,"Control FL Studio from an AI assistant: plugins, notes, samples, .flp projects, mix and master."
+2026-12-07T22:14:40.845523Z,io.github.raydeoliveira/archivist-harness,Archivist Harness | AI Genealogy,0.1.1,https://github.com/raydeoliveira/archivist-harness,,Zero-dependency genealogy CLI & MCP server with 3x paleography freeze gating and GEDCOM firewall.
+2026-12-07T22:15:04.85098Z,app.ulukay/ulukay,Ulukay,1.0.0,,streamable-http,"Notes, tasks and projects in your Ulukay workspace: search, read, write and plan from your agent."
+2026-12-07T22:15:30.753469Z,com.prodbat/prodbat,Prodbat,0.6.0,https://github.com/prodbat/prodbat,streamable-http,Error tracking and uptime your coding agent runs. Each fix is re-checked on the live site.
+2026-12-07T22:17:16.566584Z,com.typesheet/typesheet,Typesheet,1.0.0,https://github.com/typesheet/plugins,streamable-http,"Visual brand guidelines, colors, fonts, logos, and rules your AI agents read and check over MCP."
+2026-12-07T22:17:20.423938Z,com.kzproduction.ogforge/ogforge-api,OGForge API,1.1.0,,streamable-http,"Fast SVG/PNG Open Graph & social card MCP server (8 templates, 6 themes, sub-50ms Rust resvg)."
