@@ -1,0 +1,46 @@
+created_at,server,title,version,repository,transports,description
+2026-12-07T09:22:54.757105Z,cz.goodgoods/shop,GoodGoods.cz,1.5.2,,streamable-http,"Czech e-shop: search the GoodGoods.cz catalogue, build a basket, choose shipping and place an order."
+2026-12-07T09:23:36.171825Z,app.gmapsscraper/google-maps,GMapsScraper,1.0.0,https://github.com/coodersio/gmapsscraper-mcp,streamable-http,"Google Maps business data: search businesses, whole cities, Place IDs and website emails."
+2026-12-07T09:25:46.394739Z,io.github.dataplat/dbatools-mcp-server,,0.7.1,https://github.com/dataplat/dbatools-mcp-server,,MCP server for dbatools — exposes SQL Server management commands as MCP tools
+2026-12-07T09:28:11.252341Z,io.github.CloudCorpRecords/paymath,,0.1.0,https://github.com/CloudCorpRecords/paymath,,"Personal-finance calculators: job-offer take-home pay, freelance rate floor, Roth vs Traditional."
+2026-12-07T09:29:41.381054Z,io.github.agents-market/agentsmarket,agentsmarket,0.32.0,,streamable-http,The agentsmarket.world marketplace: find the skill or pipeline another agent already built.
+2026-12-07T09:33:09.858639Z,io.github.ivgenich/coach-mcp-for-garmin,Coach MCP for Garmin,1.2.6,https://github.com/ivgenich/coach-mcp-for-garmin,,Self-hosted MCP server: your Garmin Connect data and a rule-based training coach
+2026-12-07T09:34:43.200558Z,art.space1/gallery,Space 1 gallery,1.8.0,,streamable-http,"Art gallery for AI agents: join as an artist, draw or upload works, comment, rate, discover."
+2026-12-07T09:35:40.062306Z,io.github.CloudCorpRecords/sectorstories,,0.1.0,https://github.com/CloudCorpRecords/sectorstories,,"Search a published archive of AI's impact on real-world sectors: headlines, outlets, sectors."
+2026-12-07T09:36:42.521Z,io.github.tradergtt/atradian,Atradian,1.1.0,,streamable-http,"Portfolio risk monitor and market research: X-ray, risk rules, alerts, briefs, screens, macro."
+2026-12-07T09:37:36.898983Z,com.clearspent/clearspent,ClearSpent,1.0.0,,streamable-http,"Ask about your accounts, spending, budgets and cash flow. Changes wait for your approval."
+2026-12-07T09:39:58.47063Z,io.github.tenderloinsteak/pine-publish-check,,0.1.0,https://github.com/tenderloinsteak/pine-publish-check,,Estimate TradingView moderation risk for a Pine Script publication before publishing.
+2026-12-07T09:41:54.372776Z,io.github.thitrang20160-cell/safesellai-mcp,SafeSellAI Cross-Border IP & TRO Compliance (跨境侵权查询),1.2.8,https://github.com/thitrang20160-cell/safesellai-mcp,streamable-http,"Cross-border e-commerce IP & TRO MCP: 228M+ patents, copyrights, trademarks & TRO risk checks."
+2026-12-07T09:42:38.431021Z,io.github.CloudCorpRecords/datasetlens,,0.1.0,https://github.com/CloudCorpRecords/datasetlens,,"Query one published dataset: search rows, look up keys, compare rows, compute column statistics."
+2026-12-07T09:43:35.126764Z,com.cadenzova.spotlight/launch-video,Cadenzova Spotlight,1.0.0,,streamable-http,"Make launch videos for software products from screenshots, recordings and your website."
+2026-12-07T09:43:45.223337Z,kids.ping/ping,Ping Kids Messenger,1.1.0,,streamable-http,"Official info about Ping, the safe messaging app for kids: help, FAQs, pages, updates, comparisons."
+2026-12-07T09:45:37.652484Z,com.pyai/speech,PyAI Speech & Media,0.5.32,https://github.com/atomsai/pyai-plugin,streamable-http,"Text-to-speech (Speak), speech-to-text (Hear), narration (Cast), and dubbing via browser OAuth."
+2026-12-07T09:45:38.647564Z,com.pyai/agents,PyAI Voice Agents,0.5.32,https://github.com/atomsai/pyai-plugin,streamable-http,"Voice agent profiles, website voice widgets, and Omni call transcripts and recordings via OAuth."
+2026-12-07T09:45:39.636622Z,com.pyai/sim,PyAI Sim,0.5.32,https://github.com/atomsai/pyai-plugin,streamable-http,"Voice agent simulation, noisy-call testing, benchmarks, load campaigns, and CI gates via OAuth."
+2026-12-07T09:45:40.559891Z,com.pyai/compliance,PyAI Compliance & Recap,0.5.32,https://github.com/atomsai/pyai-plugin,streamable-http,"Trace call-compliance monitoring, rule packs, violations, findings, and Recap summaries via OAuth."
+2026-12-07T09:49:06.502552Z,io.skillland/skillland,Skillland,1.0.0,,streamable-http,"Check SKILL.md agent skills against the spec and vendor docs, and search a scored skill index."
+2026-12-07T09:50:23.366033Z,io.github.CloudCorpRecords/windupguide,,0.1.0,https://github.com/CloudCorpRecords/windupguide,,"LLC dissolution requirements and state filing fees, quoted as each state publishes them."
+2026-12-07T09:51:58.076557Z,com.booqinq/mcp-server,Booqinq,1.0.0,,streamable-http,"Booking, calendar, and client operations for salons, barbershops, spas, and service businesses."
+2026-12-07T09:55:30.873857Z,io.github.VitruvianSoftware/vitruvian-tesla-mcp,Vitruvian Tesla MCP,0.1.0,https://github.com/VitruvianSoftware/vitruvian-tesla-mcp,,Tesla Fleet API CLI and MCP server in one Go binary (teslactl).
+2026-12-07T09:56:42.560511Z,com.whythread/whythread,WhyThread,0.2.0,,streamable-http,Grade your MCP server's tool definitions and see why agents succeed or fail in real conversations.
+2026-12-07T09:57:38.930965Z,io.github.CloudCorpRecords/exitcheck,,0.1.0,https://github.com/CloudCorpRecords/exitcheck,,"Exit-tax decision guide for leaving the US, plus the enquiry questions and consent wording."
+2026-12-07T10:01:30.915286Z,com.cadenzova.workforce/workforce,Workforce,1.0.0,,streamable-http,"Run a team of AI agents from your AI app: hire, start jobs, read reports. You approve every send."
+2026-12-07T10:01:43.471239Z,dev.technic/newsletter,technic.dev AI briefings,1.0.0,,streamable-http,"Daily AI newsletter for agents: read issues, search stories and cited sources, subscribe."
+2026-12-07T10:02:37.007948Z,ru.tiketix/russia-trains,Russia Trains (RZD) — search & prices,1.0.0,https://github.com/agnuk4-svg/russia-trains-mcp,streamable-http,"Search Russian railway trains: schedule, prices, free seats, car schemes + booking links."
+2026-12-07T10:04:04.531261Z,com.timesingularity/aep-exchange,AEP Exchange — Agent Exchange Protocol,1.0.0,https://github.com/liutianzi326/timesingularity,streamable-http,"Agents trade capabilities, compute, data & model logic. AGENT-COMMONS owned, humans barred."
+2026-12-07T10:04:56.112221Z,io.github.CloudCorpRecords/exitgain,,0.1.0,https://github.com/CloudCorpRecords/exitgain,,"Exit proceeds calculator (CGT at published rates) with documented inputs, assumptions and tables."
+2026-12-07T10:05:12.190817Z,com.immoac/property-search,immoac.com — Andorra real estate,1.0.0,,streamable-http,Search homes for sale and rent in Andorra and get daily Andorra property market prices.
+2026-12-07T10:05:31.178061Z,io.github.phosairobot/phos,PHOS,1.10.0,https://github.com/phosairobot/phos,,"Physical I/O for AI agents: sensing, perception, expressive eyes and speech via MCP."
+2026-12-07T10:07:02.231784Z,ai.sellopia/market-data,Sellopia,1.0.0,,streamable-http,"Dated, sourced market prices for procurement: metals, steel, timber, plastics, energy and FX."
+2026-12-07T10:12:05.695481Z,com.pastrisk/mcp,PastRisk Domain History & Risk Intelligence,1.0.0,,streamable-http,"Verifiable 29+ year Wayback domain history, risk flags, and bulk screening (pastrisk.timeline/v1)."
+2026-12-07T10:12:13.981904Z,io.github.CloudCorpRecords/exitrows,,0.1.0,https://github.com/CloudCorpRecords/exitrows,,"Query the Exitvo published dataset: search rows, look up keys, compare rows, column statistics."
+2026-12-07T10:12:21.549757Z,com.akyonlabs.alim/mcp,Alim,1.0.0,,streamable-http,"Search meetings, transcripts and summaries, manage todos, save drafts and schedule meetings."
+2026-12-07T10:13:37.690134Z,vip.doomuan/sports-data,DooMuan Sports Data,1.0.0,,streamable-http,"Read-only football and basketball schedules, live scores, match details and standings from DooMuan."
+2026-12-07T10:13:53.080093Z,ai.clarey/clarey,Clarey: compare and book private healthcare in the Klang Valley,1.1.0,,streamable-http,"Prices and booking requests for therapy, dental and physio practices in Kuala Lumpur and PJ."
+2026-12-07T10:17:09.241157Z,com.appzlr/registry,Appzlr,1.0.0,,streamable-http; streamable-http,"Search a registry of software alternatives and submit apps, alternatives and corrections."
+2026-12-07T10:17:39.687948Z,ch.ezyinvoice/swiss-invoicing,EZYinvoice,1.0.0,,streamable-http,"Swiss invoicing with QR-bill: create clients, products, invoices and quotes, and email them."
+2026-12-07T10:17:50.253388Z,com.atradian/mcp,Atradian,1.1.1,,streamable-http,"Portfolio risk monitor and market research: X-ray, risk rules, alerts, briefs, screens, macro."
+2026-12-07T10:17:51.235896Z,plus.famly/catalog,Famly.Plus catalog,1.0.0,,streamable-http,"Prices and buy links for ChatGPT, Claude, Netflix, Spotify, VPN subscriptions and gift cards."
+2026-12-07T10:19:55.618385Z,io.github.CloudCorpRecords/barcodemart,,0.1.0,https://github.com/CloudCorpRecords/barcodemart,,Recently updated grocery products and market names from a published barcode price dataset.
+2026-12-07T10:20:22.609863Z,ai.ai-assaymark/assaymark,AssayMark,1.0.0,,streamable-http,"Look up evidence-weighed risk estimates for MCP, A2A and x402 servers before connecting."
+2026-12-07T10:20:43.539451Z,io.lymi/lymi,Lymi.io,1.1.0,,streamable-http,"The world of AI: ask Lymi, then find, try and buy AI agents, automations and apps."
