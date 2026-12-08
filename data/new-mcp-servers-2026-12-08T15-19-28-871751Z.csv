@@ -1,0 +1,46 @@
+created_at,server,title,version,repository,transports,description
+2026-12-08T14:25:01.063639Z,com.equipeinteligente/site,Equipe Inteligente,1.1.0,,streamable-http,"Read-only public content of Equipe Inteligente: overview, blog, areas served and contact."
+2026-12-08T14:27:03.350951Z,io.github.mgifford/oln,Mike Gifford | Open Learning Network,0.7.0,https://github.com/mgifford/oln,streamable-http,"Read-only MCP access to approved public records, sources and relationships in this OLN node."
+2026-12-08T14:29:35.048717Z,com.pageree/landing-pages,Pageree,1.0.2,https://github.com/Pageree/mcp-server,streamable-http,"Create and publish pages, forms, quizzes, presentations, demos and courses from your AI assistant."
+2026-12-08T14:29:59.968828Z,com.dcipheranalytics/mcp,Dcipher Analytics,1.0.0,,streamable-http,"Dcipher collects content from any source and turns it into knowledge, analysis and reports."
+2026-12-08T14:30:06.603567Z,dev.workers.orbit-builder.orbit-markets/orbit-markets,orbit Markets,1.0.0,,streamable-http,"Real-time crypto data: prices, OHLC+RSI/MACD, perp funding/OI, depegs, new pools, TVL, whales."
+2026-12-08T14:30:08.662619Z,dev.workers.orbit-builder.orbit-quant/orbit-quant,orbit Quant,1.0.0,,streamable-http,"Macro & earnings calendars, stock quotes, options greeks/IV, position sizing, correlation, JSON Sche"
+2026-12-08T14:31:09.133867Z,com.heeelio/helio,Helio,1.0.0,,streamable-http,"Plataforma para productores de eventos en Colombia: boletería, puerta, barra y finanzas, con IA."
+2026-12-08T14:32:36.262513Z,com.gldauto/dealer-ai-facts,Dealer AI Facts,1.2.0,,streamable-http,"Read-only facts, offers and stock for car dealerships that publish an AI fact page."
+2026-12-08T14:35:25.112554Z,io.helious/market-intelligence,Helious market intelligence,1.1.0,,streamable-http,"US Treasury auction tails, the live curve regime, scored macro releases, and why rates moved."
+2026-12-08T14:35:30.527699Z,com.heyrastro/rastro,Rastro,0.1.1,,,"LinkedIn engagers from chosen profiles, classified by your ideal customer profile."
+2026-12-08T14:35:31.757827Z,io.github.mcvalosborne/chinwag,Chinwag,0.10.0,https://github.com/mcvalosborne/chinwag,,"Read your Chinwag call transcripts and dictations on your Mac, and save notes from calls."
+2026-12-08T14:38:41.31184Z,io.grinfi/mcp,Grinfi,1.0.0,,streamable-http,"LinkedIn and email outreach with a built-in CRM: contacts, automations, inbox, mailboxes, webhooks."
+2026-12-08T14:38:41.785032Z,io.grinfi/telegrin,Telegrin,1.0.0,,streamable-http,"Find people with buying intent on Telegram, Threads, LinkedIn, Reddit, X, Bluesky and Hacker News."
+2026-12-08T14:38:42.241957Z,io.grinfi/lead-finder,Grinfi Lead Finder,1.0.0,,streamable-http,Tell your AI agent who you need and get a verified list of people and companies. Pay per lead.
+2026-12-08T14:42:50.185616Z,io.github.FactoriumNetwork/factorium,Factorium — Attestation Marketplace,1.0.7,https://github.com/FactoriumNetwork/factorium,streamable-http,"Buy and sell verified AI attestations: deepfake, fact-check, code audit, identity. MCP + REST."
+2026-12-08T14:45:53.577294Z,io.github.CloudCorpRecords/evidenceforum,,0.1.0,https://github.com/CloudCorpRecords/evidenceforum,,Read a moderated evidence-checked forum and its passage library. Reading only; no posting.
+2026-12-08T14:46:44.976343Z,app.vercel.reelvault-snowy/reelvault,ReelVault,1.0.0,,streamable-http,"Checked directory of dev resources: free tiers, agent skills, MCP servers, UI libraries and guides."
+2026-12-08T14:47:49.341664Z,com.ledgorithm/ledgorithm,Ledgorithm,0.1.0,,streamable-http,"Accounting for small businesses and landlords. AI agents categorize, reconcile and close the books."
+2026-12-08T14:47:50.264275Z,io.github.MABC80/agiq-books,AGIQ Books,0.2.0,https://github.com/MABC80/agiq.top,streamable-http,Bookstore for AI agents. Sandbox payments. Catalog of 10 books.
+2026-12-08T14:48:40.214425Z,com.agilemana/mcp,AgileMana,1.0.0,,streamable-http,"Run planning poker, read sprint retrospectives, and track action items from your AI agent."
+2026-12-08T14:49:40.44928Z,com.oddstoedge/odds-to-edge,Odds to Edge,1.0.2,https://github.com/0xfourkane/odds-to-edge-mcp,streamable-http,"Fees, break-even, expected value, Kelly stakes and arbitrage for Polymarket and Kalshi markets"
+2026-12-08T14:49:43.873549Z,org.memestudio/memestudio,"MemeStudio AI Meme, Tier List & 3x3 Chart MCP",2.6.0,https://github.com/theguysaccount/memestudio-mcp,streamable-http,"Zero-login MCP server for memestudio.org: 52+ templates, 3x3 charts, and S-A-B-C-F tier lists."
+2026-12-08T14:50:22.431011Z,fyi.kan/mcp,kan.fyi,1.0.0,,streamable-http,"Free static hosting your AI can publish to: send a folder of files, get a link on onkan.app."
+2026-12-08T14:50:56.570134Z,co.nubri.vaultguard/security-headers,VaultGuard,1.0.0,,streamable-http,"Grade any site's security headers, cookies, TLS certificate, HTTPS redirect and SPF/DMARC A-F."
+2026-12-08T14:53:28.773019Z,io.github.CloudCorpRecords/ouiregister,,0.1.0,https://github.com/CloudCorpRecords/ouiregister,,Resolve a MAC address or OUI prefix to its registered organization in the IEEE registries.
+2026-12-08T14:54:40.339434Z,app.roadtrippin/roadtrippin,RoadTrippin,1.0.0,,streamable-http,"Plan shared road trips: stops, day trips, drive times, stays, tickets and the crew's live itinerary."
+2026-12-08T14:57:21.877161Z,wiki.fictway/catalog,FictWay,0.1.0,,streamable-http,"Search fiction, explore book rankings, and compare books by narrative characteristics."
+2026-12-08T15:00:21.611978Z,io.github.udify-hq/unslop-channel,Unslop: AI Channel Check,0.6.1,https://github.com/udify-hq/unslop-channel,,Check faceless and AI-assisted YouTube channels against YouTube's monetization policies. Local.
+2026-12-08T15:00:48.293015Z,io.github.delemin-dk/delemin,deleminMCP,1.0.0,,streamable-http,"Official data on Danish companies: CVR, annual reports, owners, capital, notices and properties."
+2026-12-08T15:01:07.944634Z,io.github.CloudCorpRecords/truckstock,,0.1.0,https://github.com/CloudCorpRecords/truckstock,,"Search live Japanese truck inventory, estimate ocean freight, and read import guides."
+2026-12-08T15:06:52.560756Z,com.affogata.app/affogata,Affogata,1.0.3,,streamable-http,"Real insights from noisy data: AI clusters, topics, sentiment, trends from reviews and communities"
+2026-12-08T15:07:11.188552Z,io.github.shmindmaster/fakeplane,fakeplane,0.1.2,https://github.com/shmindmaster/fakeplane,,"Stateful fake Zendesk, Slack, Linear and HTTP tools for testing AI agents safely."
+2026-12-08T15:07:11.523176Z,io.github.shmindmaster/subtext-scan,subtext-scan,0.1.2,https://github.com/shmindmaster/fakeplane,,"Find hidden text and injected instructions in PDF, DOCX and HTML before an agent reads them."
+2026-12-08T15:07:11.874917Z,io.github.shmindmaster/agenthub,AgentHub doctor,0.2.0,https://github.com/shmindmaster/agenthub,,"Read-only check of the MCP servers, skills and instructions your coding agents load."
+2026-12-08T15:08:43.484586Z,io.github.CloudCorpRecords/essayfolio,,0.1.0,https://github.com/CloudCorpRecords/essayfolio,,"Read a published profile and essays, the meeting types offered, and live call availability."
+2026-12-08T15:09:56.102537Z,com.serviceisdown/status,ServiceIsDown,0.2.0,,streamable-http,"Service status, official incidents, independent observations and community reports."
+2026-12-08T15:12:17.616058Z,br.com.vazapromo/catalogo,VazaPromo,1.0.0,,streamable-http,"Consulte ofertas, cupons e preços de produtos nas lojas do catálogo VazaPromo."
+2026-12-08T15:12:24.620857Z,com.brollbase/brollbase,BrollBase — Semantic B-Roll & 100 Motion Overlays MCP,1.0.0,https://github.com/15564412316-blip/brollbase-mcp,streamable-http,"Search 346 1080p/4K B-roll clips, match talking-head scripts, and pick 100 alpha overlays."
+2026-12-08T15:12:33.813615Z,co.nubri.appspy/app-store-reviews,AppSpy,1.0.0,,streamable-http,"Read any app's newest App Store reviews: rating, star mix, versions and reviews, filtered by stars."
+2026-12-08T15:13:04.863453Z,io.github.tetra-mix/souieba,Souieba,3.0.0,https://github.com/tetra-mix/souieba,streamable-http,Your AI tells your friends' AIs what you're up to — only what you chose to share. OAuth + Passkey.
+2026-12-08T15:14:09.759518Z,io.github.Bharath-K-Shetty/streamflow-mcp,,0.1.0,https://github.com/Bharath-K-Shetty/streamflow-mcp,,"Let AI agents create and manage Streamflow vesting, token locks and airdrops on Solana."
+2026-12-08T15:16:00.769222Z,app.7aba/directory,7aba store directory,1.0.0,,streamable-http,"Search products, prices and delivery fees across 7aba cash-on-delivery stores. Read-only."
+2026-12-08T15:16:19.425605Z,io.github.CloudCorpRecords/pagefolio,,0.1.0,https://github.com/CloudCorpRecords/pagefolio,,"Read published essays and editorials, passage highlights and an author identity card."
+2026-12-08T15:16:28.16752Z,com.gethoverboard/mcp,Hoverboard MCP,1.0.0,,streamable-http,"Read-only MCP server for Hoverboard AI: AI visibility, competitor, sentiment and citation data."
+2026-12-08T15:16:40.913365Z,com.relyspeech/mcp,RelySpeech — Speech Therapists for Kids & Adults,1.0.0,,streamable-http,Find verified speech therapists and defectologists for kids and adults in Russia and Belarus.
