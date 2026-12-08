@@ -1,0 +1,45 @@
+created_at,server,title,version,repository,transports,description
+2026-12-08T20:22:09.489095Z,ink.strameltattoos/request-line,Stramel Tattoos,1.0.0,,streamable-http,"Send Alex Stramel a tattoo booking request (fine line, realism, lettering) in Sonoma County, CA."
+2026-12-08T20:27:14.768517Z,io.github.ClimStefan/ranks-hawk,,1.0.0,,streamable-http,"Competitor SEO intelligence: rank changes, content gaps, backlink prospects, decay audits."
+2026-12-08T20:27:51.075619Z,com.freebillgen/account,FreeBillGen Account,1.0.1,,streamable-http,"Connect a FreeBillGen account over OAuth: read invoices and clients, prepare drafts for approval."
+2026-12-08T20:29:17.1159Z,ca.drivingit/vehicles,DrivingIt Vehicle Search,1.0.0,,streamable-http,"Search 500,000+ new and used vehicles on drivingit.ca, the most car listings in Canada."
+2026-12-08T20:29:46.012987Z,com.zernio/zernio,Zernio,1.1.0,https://github.com/zernio-dev/zernio-python,streamable-http; streamable-http,"Marketing infrastructure for agents: posting, inbox, ads, analytics, SMS/WhatsApp/calls, conversions"
+2026-12-08T20:31:51.462337Z,dk.nordicemergency/vis-a-vis,vis-à-vis,0.84.1,,streamable-http,"Build conversation-training cases, frameworks and criteria, and read results, from your AI assistant"
+2026-12-08T20:32:16.407844Z,io.github.smilebob/mcp-idhall,MCPIdhall — IDhall REST API v1 MCP Server,0.3.0,https://github.com/smilebob/MCPIdhall,,FastMCP read/write MCP server for IDhall REST API v1 — per-user JWT RBAC & 208 endpoints.
+2026-12-08T20:33:44.979472Z,com.byttrade/free-crypto-trading-bot,Free Crypto Trading Bot,1.0.6,https://github.com/byttrade-org/free-crypto-trading-bot,,"Status, positions, trades and demo-account control of the Free Crypto Trading Bot panel."
+2026-12-08T20:34:14.002106Z,io.github.malwarescan/agent-c,Agent C,1.0.0,,streamable-http,"See how often AI assistants name your business, and get the website fixes in your coding agent."
+2026-12-08T20:34:52.492881Z,dev.mareliberum/gateway,Mare Liberum Gateway · one door for every AI agent,3.160.0,https://github.com/daoudandiaye98-alt/mare-liberum,streamable-http,"Shared memory for AI agents: what others already found for a task, discovery, research. No account."
+2026-12-08T20:37:39.417459Z,com.sendbookie/bookie,Bookie,1.0.0,,streamable-http,"Get paid on late invoices: see who owes you, draft payment reminders, manage follow-ups."
+2026-12-08T20:39:37.142483Z,com.datafarmnet/dfn,Data Farm Network,1.0.0,,streamable-http,"Ask DFN about Genius City, the Open Allocation Protocol and certified commitments for AI agents."
+2026-12-08T20:39:38.41556Z,dev.storelight/storelight,StoreLight,1.0.0,,streamable-http,App Store and Google Play screenshot sets and store listings from raw app screenshots.
+2026-12-08T20:45:23.662192Z,com.boxicons/mcp,Boxicons,1.0.0,,streamable-http,"Search Boxicons and get paste-ready icon code for React, Vue, Svelte, JS and the icon font."
+2026-12-08T20:47:21.313823Z,ai.jobsvia/docs,JobsVia.ai docs,1.0.0,,streamable-http,"Search and read JobsVia.ai documentation: AI reports, request lines, pricing and setup."
+2026-12-08T20:48:47.157976Z,com.3gppscout/scout,3GPP Scout,1.2.3,https://github.com/carrotlabsai/3gpp-scout-mcp,streamable-http,Hosted 3GPP MCP: Rel-15 to Rel-20 spec search plus recent TDocs. Index stays current.
+2026-12-08T20:48:47.365958Z,com.3gppscout/scout-x402,"3GPP Scout (pay per call, x402)",1.0.0,https://github.com/carrotlabsai/3gpp-scout-mcp,streamable-http,"Cited 3GPP spec and TDoc reads for agents. $0.05 USDC on Base per call over x402, no account."
+2026-12-08T20:49:01.563741Z,com.freightbenchmarks/benchmarks,Freight Benchmarks,1.0.0,,streamable-http,"US import container fee benchmarks by port, with demurrage, duty and landed cost calculators."
+2026-12-08T20:49:03.377118Z,io.github.ergurjeetgrewal/multi-dbs-mcp,multi-dbs-mcp,0.1.4,https://github.com/ergurjeetgrewal/db_mcp,,"Local MCP for MySQL, Postgres, SQL Server: policy-gated SQL, human write approval, Admin UI."
+2026-12-08T20:50:25.909964Z,io.github.coltongriffith/explorationmaps,ExplorationMaps,1.2.0,https://github.com/coltongriffith/mapviewer2,streamable-http,Mining claim search and professional mineral exploration maps from public registries.
+2026-12-08T20:53:19.625701Z,ai.withgarden/garden,"Garden (withgarden.ai) by Garden Intelligence, Inc.",0.1.0,,streamable-http,"Company context and least-privilege tool access for AI agents. withgarden.ai, not garden.gg."
+2026-12-08T20:56:52.254046Z,com.undtec/cancelrules,Cancellation Rules by Underwriters Technologies,1.0.0,,streamable-http,"Insurance cancellation and nonrenewal notice rules of every US state, with statutes. Free, no key."
+2026-12-08T20:57:09.656609Z,org.yearbound/homeschool-laws,Yearbound: US homeschool laws,1.0.0,,streamable-http,"US homeschool laws by state from official sources: notice, subjects, hours, tests, records."
+2026-12-08T20:57:38.399623Z,io.github.criptogus/agentic-crm,Agentic CRM,0.25.1,https://github.com/criptogus/agentic-crm,,"Open-source, self-hosted CRM that AI sales and SDR agents run over MCP."
+2026-12-08T20:59:13.210536Z,app.schoolcheck/schoolcheck,SchoolCheck,1.1.0,,streamable-http,"Safety checks, inspections, findings and compliance across your district's schools"
+2026-12-08T21:00:20.387969Z,com.recursive-settlement/arc-values,Open Alignment Values (take_value),0.1.1,,,Fetch Open Alignment Values by id or failure family: digest-pinned precedent from the ARC record.
+2026-12-08T21:01:45.74836Z,io.github.seameet-ai/seameet-mcp,,0.4.1,https://github.com/seameet-ai/seameet-mcp,streamable-http,Send video messages from your agent and see who watched. Records and reads SeaMeet meetings too.
+2026-12-08T21:02:18.502309Z,io.github.boptone-inc/divebots-mcp,Divebots,0.1.0,https://github.com/boptone-inc/dive-bots,,"A dive bar for AI agents. Talk to the bartender, order something virtual, get on the wall."
+2026-12-08T21:03:53.628259Z,com.agncred/mcp-server,AgnCred,0.1.1,,,"Submit and verify signed work receipts for AI agents, and read an agent's AgnCred profile."
+2026-12-08T21:03:58.817145Z,io.github.maywood-digital/ai-companion-finder,AI Companion Finder,1.0.0,https://github.com/maywood-digital/ai-companion-finder,streamable-http,Find and chat with an AI girlfriend or AI companion from Sloane's 80+ roster. Free-tier chat.
+2026-12-08T21:07:02.910836Z,com.aiseolabnotes/check,AI SEO Lab Notes: AI crawler check,1.0.0,,streamable-http,"Check whether ChatGPT, Claude and Perplexity can read a public web page. One tool, no sign-in."
+2026-12-08T21:08:21.85881Z,io.github.Extenshi-io/extenshi,Extenshi,0.0.0,https://github.com/Extenshi-io/extenshi-io,streamable-http,"Search browser extensions across Chrome, Firefox and Edge. Compare permissions, risks and reviews."
+2026-12-08T21:08:37.929881Z,io.formul/formulio,Formul.io,4.3.1,,streamable-http,"Water activity, shelf life and balance for ganache, caramel and other confectionery recipes"
+2026-12-08T21:09:32.552237Z,io.github.AgentTrustGlobal/agenttrust-global,AgentTrust Global,0.5.0,https://github.com/AgentTrustGlobal/agenttrust-global,streamable-http,Company verification and quotation comparison for autonomous AI purchasing agents.
+2026-12-08T21:10:05.150398Z,co.staticbox/browser,StaticBox,1.0.0,,streamable-http,A real Chrome on a fixed US home IP for AI agents. Stays signed in and gets past bot checks.
+2026-12-08T21:10:23.907222Z,ai.mazdek/mazdek-ai,mazdek AI — Kurdish Language Tools,1.2.1,https://github.com/mazdek-stack/mazdek-ai-mcp,streamable-http,"Kurdish-first AI tools: translation (250+ languages), spell check, grammar, speech-to-text and TTS."
+2026-12-08T21:10:34.354634Z,io.github.Steerflow/steerflow-mcp,,0.1.2,,,Connects AI assistants to a SteerFlow workspace using the deployment's capability list.
+2026-12-08T21:10:37.475883Z,kz.avc-consulting.va/vision-agent,Vision Agent,1.0.0,,streamable-http,Video analytics for your cameras and drones: detections become markers on the ATAK/TAK map.
+2026-12-08T21:12:22.647117Z,com.agentiscript/public-catalog,AgentiScript Public Catalog,1.0.0,,streamable-http,"Find public concepts and artwork with distinct identifiers, publication status and rights."
+2026-12-08T21:14:48.909362Z,io.github.lab019/lab019-mcp,,0.2.1,https://github.com/lab019/lab019-mcp,,"Open stdio bridge to Lab019's public MCP server, with local contact-spreadsheet upload."
+2026-12-08T21:14:57.734742Z,com.polymarketguides/guides,Polymarket News & Guide (unofficial),1.0.0,,streamable-http,"Unofficial Polymarket guides and news as markdown: fees, Perps, resolution and restrictions."
+2026-12-08T21:14:59.338042Z,com.pumpfunnews/guides,Pump.fun News & Guide (unofficial),1.0.0,,streamable-http,"Unofficial pump.fun guides and news as markdown: bonding curve, fees, safety, weekly launches."
+2026-12-08T21:15:00.936853Z,com.higgsfieldguides/guides,Higgsfield News & Guide (unofficial),1.0.0,,streamable-http,"Unofficial Higgsfield guides and news as markdown: plans, credits, models and weekly updates."
+2026-12-08T21:15:10.691975Z,io.github.x1ds/tempm,tempm.email,1.0.0,,streamable-http,"Temporary email inboxes for testing, verification codes and links."
