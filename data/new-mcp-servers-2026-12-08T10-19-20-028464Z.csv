@@ -1,0 +1,36 @@
+created_at,server,title,version,repository,transports,description
+2026-12-08T09:22:42.404638Z,io.github.hchengrui9-del/quota-pilot,quota-pilot 额度管家,0.2.1,https://github.com/hchengrui9-del/quota-pilot,,国产 LLM 免费额度管家：百炼/DeepSeek 额度的本地台账 + 用量代理 + MCP server，逐模型标注额度来源并按到期日推荐先烧哪个模型。
+2026-12-08T09:27:38.970617Z,com.podskrift/podskrift,Podskrift,1.0.0,,streamable-http,Search podcasts and get transcripts of any episode.
+2026-12-08T09:28:16.468908Z,io.github.xiao0556/ruru-bazi-mcp,RURU BaZi MCP,0.1.1,https://github.com/xiao0556/ruru-bazi-mcp,,Deterministic BaZi and true solar time calculations over local MCP stdio
+2026-12-08T09:30:55.694617Z,com.magelegal/dataroom,Mage data room,0.8.0,https://github.com/magelegal/mage-dataroom-cli,streamable-http,"List, upload, organize and download documents in a Mage data room, and work its Request List."
+2026-12-08T09:32:01.300735Z,io.kompy/walmart,Kompy Walmart,1.1.0,https://github.com/kompy-io/walmart-mcp,streamable-http,"Live Walmart data for AI agents: products, search, sellers, reviews and price history."
+2026-12-08T09:36:28.098832Z,dev.seekrit/remote-mcp,seekrit — secrets for agents,0.1.1,https://github.com/mileszim/seekrit,streamable-http,Zero-knowledge secrets manager and credential broker for AI agents. Hosted metadata plane only.
+2026-12-08T09:39:03.673626Z,app.zcashswap/crypto-swap-no-kyc-mcp,Crypto Swap No KYC,1.0.0,https://github.com/zcashswap/crypto-swap-no-kyc-mcp,streamable-http,"No KYC crypto swap for agents: any pair among 600+ coins on 69 networks. Quote, swap and track."
+2026-12-08T09:39:15.811665Z,live.sporty/schedule-and-broadcasters,Sporty Sports Schedule & Official Broadcast Directory,0.2.0,,streamable-http,Search sports schedules and official broadcasters across 28 markets. Not a streaming service.
+2026-12-08T09:40:09.600229Z,dev.zolid/zolid-mcp,Zolid,0.10.4,https://github.com/Ashes47/zolid-mcp,,"Your AI agent's 3D studio: builds real 3D on your machine, live in your browser. Free, no sign-up."
+2026-12-08T09:40:25.075721Z,com.agentskilljar/agentskilljar,AgentSkillJar,0.1.0,,streamable-http,"Discover, inspect, and use AI agent skills through MCP with owner approvals and credit limits."
+2026-12-08T09:41:25.030956Z,net.incredify/badges,Incredify,1.0.0,,streamable-http,Issue Open Badges 3.0 digital badges with your organization's Incredify API key.
+2026-12-08T09:49:08.531451Z,com.moonlightclues/moonlight,Moonlight,1.0.0,https://github.com/Moonlight-Clues/moonlight,streamable-http,"Look up a disease, medicine or protein on Moonlight: what's approved, in trials, and new clues."
+2026-12-08T09:51:34.02065Z,io.github.M1Vj/stacklens-mcp,StackLens MCP,1.0.0,https://github.com/M1Vj/stacklens-mcp,streamable-http,"Deterministic tech-stack, AI-readiness, email-domain, and security-header MCP server."
+2026-12-08T09:51:43.71827Z,io.github.M1Vj/pkgguard-mcp,PkgGuard MCP,1.0.0,https://github.com/M1Vj/pkgguard-mcp,streamable-http,"Supply-chain security, OSV CVE, license & typosquatting audit MCP server with SHA-256 receipts."
+2026-12-08T09:51:51.43516Z,io.github.M1Vj/edgarpulse-mcp,EdgarPulse MCP,1.0.0,https://github.com/M1Vj/edgarpulse-mcp,streamable-http,"SEC EDGAR filings, XBRL financials, 8-K flags and GLEIF LEI checks with hashed receipts."
+2026-12-08T09:54:01.835888Z,co.hyperprobe/mcp-server,HyperProbe,1.2.34,,,"Read-only production debugging for coding agents: capture live variables, no redeploy."
+2026-12-08T09:54:29.619137Z,io.github.M1Vj/citepulse-mcp,CitePulse MCP,1.0.0,https://github.com/M1Vj/citepulse-mcp,streamable-http,"Verify academic citations, search papers and audit references with SHA-256 receipts."
+2026-12-08T09:55:49.449702Z,online.withcadence/cadence,Cadence,1.0.0,,streamable-http,Log Jira time from any MCP client. Timers and entries sync to Jira Cloud as worklogs.
+2026-12-08T09:58:50.709004Z,com.commercespine/commerce-spine,Commerce Spine,0.2.0,,streamable-http,"Your Amazon Ads and Seller Central data, approved ad changes and PPC playbook for your AI agent."
+2026-12-08T09:59:04.177566Z,eu.brewless/mcp,Brewless MCP,1.0.0,,streamable-http,Deploy and operate the Laravel apps of your Brewless organisation from your own AI client.
+2026-12-08T09:59:40.791374Z,io.github.vine-context/vine-context,Vine Context,0.3.8,https://github.com/vine-context/vine-context,,"Shared graph of claims and questions for a team's AI agents, synced peer to peer with no server."
+2026-12-08T09:59:53.888881Z,io.github.SaadRahman01/moodle-mcp,Moodle developer docs,0.4.0,https://github.com/SaadRahman01/moodle-mcp,,"Moodle dev docs, PHP API signatures, tracker issues and version support for AI coding assistants."
+2026-12-08T10:01:11.541405Z,com.nimbralis/nimbralis,Nimbralis,1.0.0,,streamable-http,"Save and retrieve addresses, travel dates, employment and education in your personal history."
+2026-12-08T10:02:25.971666Z,kz.redfiks/mcp,Redfiks — Home Repair & Handyman Specialists,1.0.0,,streamable-http,"Find verified home repair specialists, prices, and open repair jobs in KZ, KG, BY, and RU."
+2026-12-08T10:02:28.332453Z,kz.rulesay/mcp,Rulesay — Private Tutors & Online Learning,1.0.0,,streamable-http,"Find verified private tutors, lesson prices, and tutoring jobs (online & local) in KZ, KG, BY, RU."
+2026-12-08T10:02:31.097044Z,kz.relysitter/mcp,Relysitter — Verified Nannies & Babysitters,1.0.0,,streamable-http,"Find verified nannies and babysitters, hourly rates, and childcare jobs in KZ, BY, and RU."
+2026-12-08T10:02:33.408584Z,kz.redora/mcp,Redora — Private Beauty & Massage Specialists,1.0.0,,streamable-http,"Find private beauty and massage specialists, prices, and beauty jobs in KZ, KG, BY, and RU."
+2026-12-08T10:02:35.815615Z,by.redsale/mcp,Redsale — Local Services Marketplace in Belarus,1.0.0,,streamable-http,"Find verified specialists across 10+ categories (tutors, repair, beauty, cleaning) in Belarus."
+2026-12-08T10:03:42.089038Z,com.overdeduct/overdeduct,OverDeduct,2.0.0,,streamable-http,"Find, check and dispute KeHE and UNFI deductions: what needs you, documents, packets, letters."
+2026-12-08T10:03:50.177879Z,io.github.warifudev/nanovec-mcp,NanoVec Code MCP,0.9.13,https://github.com/warifudev/nanovec-code-mcp,,Multilingual concept code search and edit-impact analysis for AI coding agents. 100 free calls/mo.
+2026-12-08T10:13:52.511765Z,to.boken/boken,Boken,1.0.0,,streamable-http,"Make and update your Boken, the one page that shows your work, by asking your AI. Free."
+2026-12-08T10:14:23.059586Z,io.github.alexandre-sarfati/supacrm,supacrm,0.1.0,https://github.com/alexandre-sarfati/supacrm,streamable-http,"The CRM that fills itself. Just ask your AI. Open source, read and written over MCP. Never sends."
+2026-12-08T10:17:45.503063Z,com.meetsponsors/mcp,Meet Sponsors,1.1.0,,streamable-http,"Which brands pay which YouTube channels, verified from real sponsored videos. Free tier."
+2026-12-08T10:18:10.565607Z,io.github.dylanler/cmm-rs,Continuous Memory Machine,0.1.0,https://github.com/dylanler/cmm-rs,,"Local persistent memory for AI coding agents, with tools to remember and recall project context."
+2026-12-08T10:19:04.280607Z,io.github.aihlp/allahub-business-automation,,1.0.0,,streamable-http,"business-automation on allahub.com: AP&T Business Solutions LLC, Automation of business processes…"
