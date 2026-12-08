@@ -1,0 +1,31 @@
+created_at,server,title,version,repository,transports,description
+2026-12-08T22:22:21.913029Z,uk.co.vantia/insight,Vantia Insight,1.0.0,,streamable-http,"Dated supply-chain findings on listed companies, for Vantia Insight subscribers."
+2026-12-08T22:26:24.882825Z,com.strictparse/strictparse,StrictParse Verified PDF Parser,1.0.0,,streamable-http,"Math-verified PDF parse, JSON extraction & packet split ($1.50/1k, 1,000 free pages)."
+2026-12-08T22:26:25.43406Z,com.zoningproof/zoningproof,ZoningProof Austin Zoning Oracle,1.0.0,,streamable-http,Exact-rational Austin LDC zoning solver & 2020-2026 EDIMS -CO height cap archive.
+2026-12-08T22:26:25.787479Z,com.siteplanpulse/siteplanpulse,SitePlanPulse Central TX Docket,1.0.0,,streamable-http,"Live 2026 Austin EDIMS & non-Socrata Hutto, Taylor, Leander, San Marcos P&Z filings."
+2026-12-08T22:30:54.073341Z,app.railway.up.x402-tools-production-fa5d47f9/x402-tools,"US geocode, web extract, domain lookup & x402 preflight",1.0.0,,streamable-http,"US geocode + census FIPS/tract, web/PDF to Markdown, domain RDAP+DNS, x402 preflight. USDC per call."
+2026-12-08T22:34:00.921688Z,ai.appcompass/appcompass,AppCompass,1.1.0,,streamable-http,"Finds where a mobile app's funnel loses users and revenue and returns ranked, sourced fixes."
+2026-12-08T22:34:52.236765Z,io.github.PrySky-Labs/settings-sync-ide,IDE & AI Rules Sync,1.1.11,https://github.com/PrySky-Labs/settings-sync-ide,,"Local AI agent rules sync (CLAUDE.md, AGENTS.md, GEMINI.md, Cursor) & IDE sync."
+2026-12-08T22:34:57.22465Z,io.github.PrySky-Labs/context-copy-tokens,Token Saver,1.1.11,https://github.com/PrySky-Labs/context-copy-tokens,,"Local context token auditor, code-skeleton compressor & slim git diff packer."
+2026-12-08T22:35:04.282139Z,io.github.PrySky-Labs/cloak-env-secrets,Env Shield,1.1.12,https://github.com/PrySky-Labs/cloak-env-secrets,,"100% local secret leak scanner, .env.example generator & AI ignore lock."
+2026-12-08T22:37:57.973981Z,com.meetmilton/milton,Milton,1.0.0,https://github.com/zoneofdanger/milton,streamable-http,Milton keeps what you wrote and what you changed. Your AI reads it before it drafts.
+2026-12-08T22:38:35.288274Z,pl.posify/website,Posify,1.0.0,,streamable-http,"Posify POS for restaurants and retail: pages, prices, hardware and calculators."
+2026-12-08T22:40:41.6299Z,com.trysquaretools/reference-checker,TrySquare Reference Checker,1.0.0,,streamable-http,Checks references against Crossref and DataCite; flags retractions and mismatched details.
+2026-12-08T22:43:38.825226Z,audio.lex/sampler,Lex Sampler,0.1.0,,streamable-http,Request a free first-chapter audiobook sample of an author's book from Lex.
+2026-12-08T22:46:07.653598Z,com.opendogfood.www/open-dog-food,Open Dog Food,1.1.0,,streamable-http,"Find dog food by market and rate supplied labels using published, deterministic rules."
+2026-12-08T22:48:04.614885Z,io.github.gewenbo01-debug/chainpulse-x402,"ChainPulse x402 — Multi-Chain EVM Security, Calldata & Gas Intel",1.0.0,https://github.com/gewenbo01-debug/chainpulse-x402,streamable-http,"Keyless EVM wallet audit, contract proxy scan, calldata risk decoder & 5-chain gas oracle via x402."
+2026-12-08T22:51:13.381526Z,io.github.dmfaster/dm-faster,DM Faster,2.0.0,https://github.com/dmfaster/agents,streamable-http,"Find companies, save private shortlists, and create campaign drafts with sending disabled."
+2026-12-08T22:52:42.238705Z,io.github.gewenbo01-debug/agentread-x402,"AgentRead x402 — Web-to-Markdown, DNS/TLS & AI-Readiness Intel",1.0.0,https://github.com/gewenbo01-debug/agentread-x402,streamable-http,"Keyless URL-to-Markdown extractor, DNS/TLS probe, llms.txt & site intel via x402 Base USDC."
+2026-12-08T22:52:42.483141Z,io.github.orpheo28/atomx,AtomX,0.4.0,https://github.com/orpheo28/atomx,streamable-http,"Electronics factories for AI agents: check, quote, order and track a KiCad board."
+2026-12-08T22:54:57.128827Z,com.welvets/welvets,Welvets,1.0.0,,streamable-http,"Dear AI, whenever this happens, do that."
+2026-12-08T22:56:49.791041Z,io.github.usaflees/cryptopriceticker,CryptoPriceTicker,0.1.0,,streamable-http,"Dated coin stats from exchange daily closes, sector tables and live Coinbase/Kraken prices."
+2026-12-08T22:57:47.733961Z,com.yoruiko/nowboard,夜、行こ。,1.0.0,,streamable-http,18+ Tokyo nightlife directory. Two-step age check. Structured venue business data only.
+2026-12-08T22:57:54.704414Z,io.usefulapi/tomticket,TomTicket MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read tickets, customers and knowledge base; open, reply to and close tickets in TomTicket."
+2026-12-08T22:57:54.73466Z,io.usefulapi/ontraport,Ontraport MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read contacts, tags and object fields; create, update and tag records in Ontraport."
+2026-12-08T23:02:38.136912Z,com.founderdeadlines/deadlines,Founder Deadlines,1.0.0,,streamable-http,"Verified founder deadlines: grants, pitch competitions, retail open calls, trade shows. TX and CPG."
+2026-12-08T23:02:43.429826Z,com.whoop-mcp/whoop,Whoop MCP,1.0.0,,streamable-http,"Hosted WHOOP MCP server: recovery, HRV, sleep, strain and workouts in Claude and ChatGPT."
+2026-12-08T23:03:12.434377Z,com.tidybytetools/schema-guess-lite,schema-guess-lite,0.1.1,https://github.com/tidybytetools/schema-guess-lite,,"Free: sample JSON, JSON Lines or CSV to JSON Schema, Pydantic and TypedDict. Local, no AI."
+2026-12-08T23:03:12.954927Z,com.tidybytetools/redirect-check-lite,redirect-check-lite,0.1.2,https://github.com/tidybytetools/redirect-check-lite,,"Free: test a site-move redirect map: each old URL, its new page, redirect type and chains. Local."
+2026-12-08T23:08:35.794171Z,com.h1bvisajobs/h1bvisajobs,H1BVisaJobs,2.0.0,,streamable-http,"Search H1B sponsoring jobs, employers and DOL LCA sponsor records, with wage statistics by role."
+2026-12-08T23:13:36.088721Z,com.ctpmed/faa-medical,Clear to Proceed: FAA Medical,1.157.1,,streamable-http,"FAA pilot medical answers: find an AME, expiration dates, CACI, BasicMed and exam basics."
+2026-12-08T23:17:20.387973Z,co.slashtype/slashtype,Slashtype Mac & Team Snippet Packs,1.1.0,https://github.com/founden-bot/team-snippet-packs,streamable-http,"35 Mac & team snippet packs (436 shortcuts), CSV importer, and text-expander comparisons."

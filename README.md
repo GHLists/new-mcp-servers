@@ -9,47 +9,44 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 22:21 UTC
+## Latest list — 2026-12-08 23:20 UTC
 
-New MCP servers published between 2026-12-08 21:21 UTC and 2026-12-08 22:21 UTC.
+New MCP servers published between 2026-12-08 22:21 UTC and 2026-12-08 23:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-08T22-21-49-102193Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-08T23-20-44-50534Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-08 21:27:09 | [io.github.kingsleyonoh/spanne](https://github.com/kingsleyonoh/spanne-mcp) | Spanne: idealo competitor prices | 1.0.0 | idealo.de competitor offers, your rank and price gap per product, for German on… |
-| 2026-12-08 21:27:11 | [cl.clinelia/telemedicina](https://github.com/clinelia-salud/clinelia-skills) | Clinelia · Telemedicina Chile (Zero-PII) | 1.1.0 | Agenda en vivo, equipo RNPI, aranceles y exámenes de Clinelia (telemedicina Chi… |
-| 2026-12-08 21:27:50 | com.answergravity/answergravity | AnswerGravity | 1.0.0 | See how often AI answers name your business, take out this week's article and a… |
-| 2026-12-08 21:31:35 | [io.github.sachstoshinakamoto/markets](https://github.com/assetclaw-labs/markets-api) |  | 1.0.0 | Read-only Asset Chain (42420) market data and bridge info. Never moves funds. |
-| 2026-12-08 21:32:05 | [ru.normamcp/norma-mcp](https://github.com/mikhail302-cpu/norma-mcp) | Norma MCP | 1.0.0 | Russian law for AI: norms in the edition on a date, court practice, citation ch… |
-| 2026-12-08 21:32:19 | com.contenttosocial/contenttosocial | Contenttosocial | 1.0.0 | Agent-first social media tool: create, schedule and publish posts on five netwo… |
-| 2026-12-08 21:34:59 | [com.healthai/radar](https://github.com/thehealthai/fda-risk-radar-mcp) | Constat MCP — FDA Device Evidence Lifec… | 0.5.4 | FDA and CMS evidence for AI medical devices: 510(k), postmarket, reimbursement,… |
-| 2026-12-08 21:35:51 | ai.antiscia/parts | Antiscia | 1.0.0 | Part specs from manufacturer datasheets: every value with its source quote, URL… |
-| 2026-12-08 21:39:26 | [io.github.Rrocketter/vault-graph-mcp](https://github.com/Rrocketter/vault-graph-mcp) | Vault Graph for Obsidian | 0.2.0 | Search, read and traverse an Obsidian vault as a knowledge graph: backlinks, pa… |
-| 2026-12-08 21:41:59 | app.getparkflow/parkflow | getParkFlow | 1.0.0 | Run getParkFlow parking from AI: lot maps, residents, permits, visitor passes a… |
-| 2026-12-08 21:44:32 | [com.collegesportsapi/mcp](https://github.com/sports-data-hq/college-sports-mcp) | College Sports API | 1.0.0 | College sports data API: Division I football, basketball and baseball. REST and… |
-| 2026-12-08 21:44:41 | com.polymerlin/polymerlin | PolyMerlin | 1.0.0 | Polymarket whale wallets graded after fees, by entry price. Free record and bre… |
-| 2026-12-08 21:47:19 | [io.github.certifieddata/mcp-server](https://github.com/certifieddata/certifieddata-agent-commerce-public) | CertifiedData | 0.1.0 | Verify CertifiedData certificates and receipts, certify manifests, and run poli… |
-| 2026-12-08 21:47:55 | com.fclosure/texas-foreclosures | Fclosure: Texas foreclosure auctions | 1.0.0 | Texas foreclosure auctions from county records: search sales, read a property,… |
-| 2026-12-08 21:48:12 | [com.bluereacher/imessage](https://github.com/Blue-Reacher/bluereacher-mcp) | Blue Reacher iMessage | 1.0.0 | iMessage MCP server for sales teams and AI agents: send iMessages and read repl… |
-| 2026-12-08 21:48:24 | shop.ratelimit/mcp | ratelimit shop | 1.1.0 | Find gifts and clothes with jokes about AI and programming, and fill a cart. Th… |
-| 2026-12-08 21:51:28 | com.beatitbybedtime/short-games | Beat It By Bedtime | 1.0.0 | Find short video games by nights to beat (45-min sessions), PC deals, Game Pass… |
-| 2026-12-08 21:53:08 | cl.maoautos/mao-autos | MAO Autos | 1.1.0 | Automotora en Las Condes, Santiago de Chile: stock de autos en vivo y consignac… |
-| 2026-12-08 21:53:25 | org.momalert/mcp | Mom Alert | 1.0.0 | Mom Alert family safety app: product facts, FAQ answers, waitlist counter and j… |
-| 2026-12-08 21:53:36 | com.disify/mcp | Disify | 0.1.0 | Check emails and domains for disposable providers with the official Disify API. |
-| 2026-12-08 21:55:10 | com.foundrypadel/padel-club | Foundry Padel | 1.0.0 | Portland padel club: courts, free times, prices, open matches and events. Books… |
-| 2026-12-08 21:56:18 | app.westify/westify | Westify | 1.1.0 | Google reviews, replies, reputation, loyalty card, QR codes and WhatsApp for re… |
-| 2026-12-08 22:00:14 | io.github.faizann7/links-shelf | Links Shelf | 1.0.0 | Search and read your saved posts and links in Links Shelf from any AI assistant… |
-| 2026-12-08 22:00:58 | [io.github.sensai-academy/sensai-gsc](https://github.com/sensai-academy/sensai-gsc) | SensAI · Google Search Console | 0.2.2 | Free read-only Google Search Console MCP server and CLI for AI agents, by SensA… |
-| 2026-12-08 22:02:04 | [ai.owlray/owlray](https://github.com/CodeCarversDev/owlray-mcp) | OwlRay | 1 | Let your own AI agent produce a sourced OwlRay brief from public records. |
-| 2026-12-08 22:02:18 | com.instasnipe/deals | InstaSnipe | 1.0.0 | Your InstaSnipe feed in your own assistant: rated new eBay listings for your sa… |
-| 2026-12-08 22:03:47 | com.keptintouch/crm | Kept in Touch | 1.0.0 | Real estate CRM: people, MLS search, ListLogic pricing, contracts. Every send w… |
-| 2026-12-08 22:07:31 | [com.contextelite/earnings-calls](https://github.com/contextelite/context-elite-mcp) | Context Elite: earnings call intelligen… | 1.2.0 | What 5,000+ listed companies said on their earnings calls, sorted by business f… |
-| 2026-12-08 22:10:35 | [dev.cotlet/vinted](https://github.com/cotlet-connect/vinted-mcp) | Vinted by Cotlet | 1.0.0 | Vinted MCP server and API: offers to likers, buyer replies, stale listings, low… |
-| 2026-12-08 22:11:40 | app.railway.up.api-production-1aeed3da/workday-utility-api | Business-day math & identifier checks (… | 1.0.0 | US business days, holidays, due dates; IBAN, VIN, VAT, ISIN, LEI checksums. Pay… |
-| 2026-12-08 22:12:22 | [com.open-aristotle/openaristotle](https://github.com/SergiuDeveloper/OpenAristotle) | OpenAristotle | 0.1.0 | Fully symbolic reasoning for AI agents: Wikipedia as logical facts, every answe… |
-| 2026-12-08 22:16:26 | io.filmstills/filmstills | filmstills | 1.0.0 | Search real film stills by shot, reference image or dialogue line, and get shor… |
-| 2026-12-08 22:17:23 | com.galerimplus/listings | GalerimPlus — KKTC car listings | 1.0.0 | Cars for sale in Northern Cyprus (KKTC): listings, asking-price ranges and gall… |
+| 2026-12-08 22:22:21 | uk.co.vantia/insight | Vantia Insight | 1.0.0 | Dated supply-chain findings on listed companies, for Vantia Insight subscribers. |
+| 2026-12-08 22:26:24 | com.strictparse/strictparse | StrictParse Verified PDF Parser | 1.0.0 | Math-verified PDF parse, JSON extraction & packet split ($1.50/1k, 1,000 free p… |
+| 2026-12-08 22:26:25 | com.zoningproof/zoningproof | ZoningProof Austin Zoning Oracle | 1.0.0 | Exact-rational Austin LDC zoning solver & 2020-2026 EDIMS -CO height cap archiv… |
+| 2026-12-08 22:26:25 | com.siteplanpulse/siteplanpulse | SitePlanPulse Central TX Docket | 1.0.0 | Live 2026 Austin EDIMS & non-Socrata Hutto, Taylor, Leander, San Marcos P&Z fil… |
+| 2026-12-08 22:30:54 | app.railway.up.x402-tools-production-fa5d47f9/x402-tools | US geocode, web extract, domain lookup… | 1.0.0 | US geocode + census FIPS/tract, web/PDF to Markdown, domain RDAP+DNS, x402 pref… |
+| 2026-12-08 22:34:00 | ai.appcompass/appcompass | AppCompass | 1.1.0 | Finds where a mobile app's funnel loses users and revenue and returns ranked, s… |
+| 2026-12-08 22:34:52 | [io.github.PrySky-Labs/settings-sync-ide](https://github.com/PrySky-Labs/settings-sync-ide) | IDE & AI Rules Sync | 1.1.11 | Local AI agent rules sync (CLAUDE.md, AGENTS.md, GEMINI.md, Cursor) & IDE sync. |
+| 2026-12-08 22:34:57 | [io.github.PrySky-Labs/context-copy-tokens](https://github.com/PrySky-Labs/context-copy-tokens) | Token Saver | 1.1.11 | Local context token auditor, code-skeleton compressor & slim git diff packer. |
+| 2026-12-08 22:35:04 | [io.github.PrySky-Labs/cloak-env-secrets](https://github.com/PrySky-Labs/cloak-env-secrets) | Env Shield | 1.1.12 | 100% local secret leak scanner, .env.example generator & AI ignore lock. |
+| 2026-12-08 22:37:57 | [com.meetmilton/milton](https://github.com/zoneofdanger/milton) | Milton | 1.0.0 | Milton keeps what you wrote and what you changed. Your AI reads it before it dr… |
+| 2026-12-08 22:38:35 | pl.posify/website | Posify | 1.0.0 | Posify POS for restaurants and retail: pages, prices, hardware and calculators. |
+| 2026-12-08 22:40:41 | com.trysquaretools/reference-checker | TrySquare Reference Checker | 1.0.0 | Checks references against Crossref and DataCite; flags retractions and mismatch… |
+| 2026-12-08 22:43:38 | audio.lex/sampler | Lex Sampler | 0.1.0 | Request a free first-chapter audiobook sample of an author's book from Lex. |
+| 2026-12-08 22:46:07 | com.opendogfood.www/open-dog-food | Open Dog Food | 1.1.0 | Find dog food by market and rate supplied labels using published, deterministic… |
+| 2026-12-08 22:48:04 | [io.github.gewenbo01-debug/chainpulse-x402](https://github.com/gewenbo01-debug/chainpulse-x402) | ChainPulse x402 — Multi-Chain EVM Secur… | 1.0.0 | Keyless EVM wallet audit, contract proxy scan, calldata risk decoder & 5-chain… |
+| 2026-12-08 22:51:13 | [io.github.dmfaster/dm-faster](https://github.com/dmfaster/agents) | DM Faster | 2.0.0 | Find companies, save private shortlists, and create campaign drafts with sendin… |
+| 2026-12-08 22:52:42 | [io.github.gewenbo01-debug/agentread-x402](https://github.com/gewenbo01-debug/agentread-x402) | AgentRead x402 — Web-to-Markdown, DNS/T… | 1.0.0 | Keyless URL-to-Markdown extractor, DNS/TLS probe, llms.txt & site intel via x40… |
+| 2026-12-08 22:52:42 | [io.github.orpheo28/atomx](https://github.com/orpheo28/atomx) | AtomX | 0.4.0 | Electronics factories for AI agents: check, quote, order and track a KiCad boar… |
+| 2026-12-08 22:54:57 | com.welvets/welvets | Welvets | 1.0.0 | Dear AI, whenever this happens, do that. |
+| 2026-12-08 22:56:49 | io.github.usaflees/cryptopriceticker | CryptoPriceTicker | 0.1.0 | Dated coin stats from exchange daily closes, sector tables and live Coinbase/Kr… |
+| 2026-12-08 22:57:47 | com.yoruiko/nowboard | 夜、行こ。 | 1.0.0 | 18+ Tokyo nightlife directory. Two-step age check. Structured venue business da… |
+| 2026-12-08 22:57:54 | [io.usefulapi/tomticket](https://github.com/m190/usefulapi-mcp) | TomTicket MCP by usefulapi | 1.0.0 | Read tickets, customers and knowledge base; open, reply to and close tickets in… |
+| 2026-12-08 22:57:54 | [io.usefulapi/ontraport](https://github.com/m190/usefulapi-mcp) | Ontraport MCP by usefulapi | 1.0.0 | Read contacts, tags and object fields; create, update and tag records in Ontrap… |
+| 2026-12-08 23:02:38 | com.founderdeadlines/deadlines | Founder Deadlines | 1.0.0 | Verified founder deadlines: grants, pitch competitions, retail open calls, trad… |
+| 2026-12-08 23:02:43 | com.whoop-mcp/whoop | Whoop MCP | 1.0.0 | Hosted WHOOP MCP server: recovery, HRV, sleep, strain and workouts in Claude an… |
+| 2026-12-08 23:03:12 | [com.tidybytetools/schema-guess-lite](https://github.com/tidybytetools/schema-guess-lite) | schema-guess-lite | 0.1.1 | Free: sample JSON, JSON Lines or CSV to JSON Schema, Pydantic and TypedDict. Lo… |
+| 2026-12-08 23:03:12 | [com.tidybytetools/redirect-check-lite](https://github.com/tidybytetools/redirect-check-lite) | redirect-check-lite | 0.1.2 | Free: test a site-move redirect map: each old URL, its new page, redirect type… |
+| 2026-12-08 23:08:35 | com.h1bvisajobs/h1bvisajobs | H1BVisaJobs | 2.0.0 | Search H1B sponsoring jobs, employers and DOL LCA sponsor records, with wage st… |
+| 2026-12-08 23:13:36 | com.ctpmed/faa-medical | Clear to Proceed: FAA Medical | 1.157.1 | FAA pilot medical answers: find an AME, expiration dates, CACI, BasicMed and ex… |
+| 2026-12-08 23:17:20 | [co.slashtype/slashtype](https://github.com/founden-bot/team-snippet-packs) | Slashtype Mac & Team Snippet Packs | 1.1.0 | 35 Mac & team snippet packs (436 shortcuts), CSV importer, and text-expander co… |
 
 ## Data source
 
