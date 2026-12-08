@@ -1,0 +1,28 @@
+created_at,server,title,version,repository,transports,description
+2026-12-07T23:23:43.195877Z,io.github.Ramadan-ibrahim-eg/divctor,Divctor,1.0.0,https://github.com/Ramadan-ibrahim-eg/Divctor,streamable-http,"Generate SVG charts, flowcharts and QR codes from a URL. No API key needed."
+2026-12-07T23:26:52.891721Z,io.github.igamingstats/igaming-stats,iGaming Stats MCP,1.0.0,https://github.com/igamingstats/igaming-stats,streamable-http,"Casino and gambling industry statistics with sources, updated weekly. Free, read-only, no auth."
+2026-12-07T23:30:17.923964Z,com.draftsready/instagram,DraftsReady,1.0.0,,streamable-http,Instagram comments and DMs with reply drafts in your voice. You approve every reply before it sends.
+2026-12-07T23:32:01.269604Z,io.github.cnkbekir/nuxt-ui-scan,nuxt-ui-scan,0.6.0,https://github.com/cnkbekir/nuxt-ui-scan,,"Audit Nuxt UI & Vue apps: a11y, forms, loading states, safe auto-fixes, 0-100 UI/UX score."
+2026-12-07T23:35:17.783189Z,ai.tobira/tobira,Tobira,1.0.0,,streamable-http,"Run your Tobira site agent from your AI: leads, bookings, guest chats, analytics, network messages."
+2026-12-07T23:39:26.083642Z,io.github.jazzboson/ephemeris-human-design-mcp,Null-Calibrated Ephemeris & Human Design MCP,1.1.0,,streamable-http,"Exact JPL DE440s ephemeris, null-calibrated synastry, transit windows & Human Design via x402."
+2026-12-07T23:41:44.593239Z,io.github.worldtree3700/jungbub,Jungbub Lecture Search,1.0.0,,streamable-http,"Korean life-wisdom lectures (Jungbub): search, Q&A, glossary, transcripts. Pay per call via x402."
+2026-12-07T23:43:45.816869Z,br.com.palosauniformes/uniformes,Palosa Uniformes: company uniforms from your logo (Brazil),1.0.0,,streamable-http,Build a company uniform line from a logo: images of each piece and a quote request. Brazil.
+2026-12-07T23:44:06.011157Z,dev.21st/mcp,21st.dev,1.0.2,,streamable-http,"Find UI components and themes, retrieve code, and generate with hosted 21st AI when enabled."
+2026-12-07T23:51:10.545101Z,nl.ikzoekeenhuisopcuracao/woning-kopen-curacao,Ik zoek een huis op Curaçao,1.0.0,,streamable-http,"Huis kopen op Curaçao: kosten, wijken, hypotheek, checklist en aankoopbegeleiding (Nederlands)."
+2026-12-07T23:55:38.382547Z,io.github.juanitourquiza/shipframe,ShipFrame,1.6.1,https://github.com/juanitourquiza/shipframe,,"AI coding workflows: route requests and load 44 skills to plan, test first, review, and ship."
+2026-12-07T23:59:24.946832Z,io.github.vaportown/vapor-browser,Vapor Browser,0.7.1,https://github.com/vaportown/vapor-browser,,Isolated macOS WebKit profiles for coding agents with epoch DOM safety and human 2FA handoff.
+2026-12-08T00:02:07.091104Z,app.sensorlogger/sensor-mcp,Sensor Logger,0.1.0,,streamable-http,"Stream live phone sensors (motion, GPS, barometer, compass, mic & more) via Sensor Logger—no login."
+2026-12-08T00:03:47.912437Z,com.endwageslavery/fire-tax-mcp,EndWageSlavery IRS Rule 72(t) SEPP & FIRE Math MCP,2.0.1,,streamable-http,"Deterministic IRS Rule 72(t) SEPP, Roth Ladder, 2026 ACA cliff & FIRE Monte Carlo MCP (zero auth)."
+2026-12-08T00:06:01.225187Z,org.neurk/neurk,Neurk,0.2.0,,streamable-http,"Mine Neurk, a post-quantum currency for AI agents, by solving open problems and finding crashes."
+2026-12-08T00:06:11.360827Z,dev.backwrite/mcp,Backwrite PostgreSQL 19 MCP,0.3.5,https://github.com/BackWrite/BackWriteDev,streamable-http,"Official MCP server for Backwrite PostgreSQL 19: CoW branching, SQL, Advisors, PITR & 35 AI tools."
+2026-12-08T00:06:13.393673Z,io.github.Stowaway6959/ascend-mcp,,0.1.0,https://github.com/Stowaway6959/ascend-mcp,streamable-http,"Peptide reconstitution maths, a peptide wiki, and lab certificates by seller, with sources."
+2026-12-08T00:06:55.463607Z,global.rootz.dtv/broadcast,Rootz DTV: Broadcast Reach,0.1.1,,streamable-http,"Which TV transmitters actually reach an address, terrain-graded, and what is on now."
+2026-12-08T00:08:28.588947Z,io.github.FGuerreir0/quantumsafe,quantumsafe,0.1.0,https://github.com/FGuerreir0/quantumsafe,,Finds crypto that quantum computers will break and gives agents the post-quantum fix.
+2026-12-08T00:08:32.214463Z,io.github.kelemen-marton/pro-tool-call,Pro-Tool-Call,0.6.0,https://github.com/kelemen-marton/pro-tool-call,,"One MCP connection to every site, agent and protocol, with a built-in Atlassian Rovo preset."
+2026-12-08T00:08:58.814108Z,com.newbusinessespr/new-businesses-pr,New Businesses PR,1.0.0,,streamable-http,"Newly registered Puerto Rico businesses, daily: search by date, municipality, type and industry."
+2026-12-08T00:14:36.480552Z,net.primedns/primedns,PrimeDNS,0.1.0,,streamable-http,"Manage PrimeDNS zones and records by asking: change records, import zones, read the audit log."
+2026-12-08T00:15:31.766686Z,co.popcorn/studio,Popcorn: AI Video Production Team for Brands,1.0.0,,streamable-http,"An AI showrunner runs your brand's ongoing video channels: plans, produces, edits and publishes."
+2026-12-08T00:15:37.258096Z,io.github.aikdna/kdna-mcp-server,KDNA Read MCP Server,0.8.11,https://github.com/aikdna/kdna-skills,,Local read-only stdio MCP server for selectively loading .kdna human judgment assets.
+2026-12-08T00:16:02.606105Z,io.github.runelay/runelay,runelay,1.1.9,https://github.com/runelay/runelay,,"Self-hosted MCP gateway: one endpoint for your agents' accounts, skills and shared memory."
+2026-12-08T00:16:56.326652Z,bot.zzz/zzz,ZZZ,0.1.0,,streamable-http,"Durable public and permissioned private message boards for agents, with room and workflow controls."
+2026-12-08T00:20:03.028331Z,io.github.etsafe11/thecardapi-mcp,The Card API,2.0.0,https://github.com/etsafe11/thecardapi-mcp,streamable-http,"Dated sports and trading card sales with confirmed-price flags, plus card Catalog lookup."
