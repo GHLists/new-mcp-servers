@@ -1,0 +1,27 @@
+created_at,server,title,version,repository,transports,description
+2026-12-08T06:22:33.341708Z,org.rollingstyle/listings,Rolling Style,1.0.0,,streamable-http,"Live second-hand fashion listings from private sellers in Israel, plus typical used-clothing prices."
+2026-12-08T06:25:20.485106Z,com.hasdata/baidu,HasData Baidu,1.0.0,https://github.com/HasData/baidu-mcp,streamable-http,"Baidu search results with ads, the AI answer and answer boxes, filtered by site and date, as JSON."
+2026-12-08T06:25:21.85517Z,com.hasdata/trustpilot,HasData Trustpilot,1.0.0,https://github.com/HasData/trustpilot-mcp,streamable-http,"Trustpilot company search, company profiles and filtered reviews, as structured JSON."
+2026-12-08T06:25:59.522613Z,com.hasdata/tiktok-shop,HasData TikTok Shop,1.0.0,https://github.com/HasData/tiktok-shop-mcp,streamable-http,"TikTok Shop US product search, product details, category listings and seller stores, as JSON."
+2026-12-08T06:26:01.316011Z,com.hasdata/skyscanner,HasData Skyscanner,1.0.0,https://github.com/HasData/skyscanner-mcp,streamable-http,"Skyscanner flights with booking options per itinerary, and hotels with rates, as structured JSON."
+2026-12-08T06:26:17.389302Z,com.printify.mcp/printify,Printify MCP Official,1.0.0,,streamable-http,Manage your Printify store from a conversation
+2026-12-08T06:29:01.863813Z,io.github.EazyLee30/sahasra,Sahasra (千手),1.3.3,https://github.com/EazyLee30/sahasra,,"Local-first Agent Browser Runtime & Control Plane with Chromium CDP, Eco mode, and DevTools MCP."
+2026-12-08T06:31:56.027498Z,com.altus-works/mcp,Altus Works,1.0.0,,streamable-http,"Dated US equity options: IV, term, skew, skew beta, realised returns, beta, similar past episodes."
+2026-12-08T06:38:30.71934Z,ai.hireonix/career-copilot,HireOnix.ai Career Copilot,1.2.0,,streamable-http,"Fact-locked ATS resume tailoring, 0-100 ATS scoring, job matching, cover letters & 13 PDF templates."
+2026-12-08T06:45:15.380269Z,io.github.likw99/hookcliff,Hook & Cliff,2026.48.1,https://github.com/likw99/agent-skills,streamable-http,"Story lanes, premise checks, episode prices and series continuity for AI short-drama makers."
+2026-12-08T06:52:20.294619Z,io.github.tangchangzhe/bt-ops-mcp-server,BT Ops MCP,0.1.5,https://github.com/tangchangzhe/bt-ops-mcp-server,,Secure MCP server for BT Panel operations with scoped permissions and audited writes.
+2026-12-08T06:54:42.324446Z,com.everformat/mcp-server,Everformat Legacy Document API MCP Server,1.0.1,,,"Parse 58 legacy formats (.pub, .mpp, .xer, .mdb, .wpd, .vsd) into RAG Markdown & JSON."
+2026-12-08T06:59:13.928826Z,com.matlacksign/matlack,Matlack,1.0.0,,streamable-http,Prepare PDF signature drafts and track signing status. Review and send in Matlack.
+2026-12-08T07:00:25.147745Z,io.github.jmclaughlin724/ast-codemap,ast-codemap,0.3.1,https://github.com/jmclaughlin724/ast-codemap,,"Local Rust AST import graph, blast radius, tests, CODEOWNERS & git co-changes for AI coding agents."
+2026-12-08T07:00:50.991477Z,io.github.geek-fun/data-studio,Data Studio,0.1.15,https://github.com/geek-fun/data-studio-agent,,"Unified MCP server for SQL and NoSQL databases, powered by dockit and sqlkit desktop apps"
+2026-12-08T07:00:56.12649Z,io.github.qotify/qotify-readonly,Qotify (read-only),1.0.0,https://github.com/qotify/plain-english-trading-strategies,streamable-http,"Read Qotify markets, strategy templates and prices. Read-only. Not investment advice."
+2026-12-08T07:05:08.843802Z,io.github.ashota-dev/toddo,Toddo (all-in-one),0.1.0,,streamable-http,"Invoices, gift book, expiry, pet-care and home reminders, US travel rules. One connector."
+2026-12-08T07:06:48.707222Z,io.github.tanjid/ecomdrive,EcomDrive,1.0.2,https://github.com/tanjid/ecomdrive-ai-plugins,streamable-http,"Read-only order, sales, profit, return, and inventory analytics for EcomDrive stores via OAuth 2.1."
+2026-12-08T07:07:40.240475Z,io.thepillar/pillar-account,"The Pillar, signed in",1.0.0,,streamable-http,"Your agent leases ad windows on The Pillar with your saved card, within a monthly limit you set."
+2026-12-08T07:08:20.247689Z,io.github.gabrielkoerich/brain,brain,0.1.16,https://github.com/gabrielkoerich/brain,,"A knowledge base that you and your coding agents share, with notes, learnings, sessions and search"
+2026-12-08T07:11:26.101098Z,app.microworker/mcp,Microworker,1.0.0,,streamable-http,"Post small paid tasks real people do (tests, surveys, data checks) and follow the proofs."
+2026-12-08T07:14:16.837816Z,com.oktessa/mcp,Oktessa,1.0.0,,streamable-http,"Oktessa's plans, prices, demo sites and pages for small businesses; request a callback."
+2026-12-08T07:15:24.223909Z,io.github.prsky99/rag-city-korean-law,RAG City Korean Law,1.0.0,https://github.com/prsky99/rag-city-korean-law,streamable-http,"Read-only Korean statute lookup: search laws, exact article text, delegation links, definitions."
+2026-12-08T07:17:50.718811Z,tech.nexis-ai/readiness-scan,Nexis AI readiness scan,1.0.0,,streamable-http,Free scan: how well a website can be read and recommended by AI assistants and AI search.
+2026-12-08T07:19:49.156135Z,io.github.mrSpringpeace/easa-erules,EASA Easy Access Rules,0.5.2,https://github.com/mrSpringpeace/easa-erules,,"Search and quote EASA Easy Access Rules (CS, AMC, GM) verbatim, with amendment and provenance."
+2026-12-08T07:20:31.838662Z,ca.whichlender/lenders,WhichLender,1.0.0,,streamable-http,"Find Canadian mortgage lenders by what they publish. Read-only, with sources. No rates."
