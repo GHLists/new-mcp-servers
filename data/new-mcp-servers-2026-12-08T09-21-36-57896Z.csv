@@ -1,0 +1,48 @@
+created_at,server,title,version,repository,transports,description
+2026-12-08T08:20:58.739771Z,io.github.iowarp/slicer-mcp,CLIO Slicer,1.0.0,https://github.com/iowarp/clio-kit,,"Slice 3D models (STL, 3MF, STEP) with the PrusaSlicer or OrcaSlicer installed here, and see the..."
+2026-12-08T08:21:00.672353Z,io.github.iowarp/spice-mcp,CLIO Spice,1.0.0,https://github.com/iowarp/clio-kit,,Simulate circuits with ngspice or LTspice and plot their waveforms.
+2026-12-08T08:21:01.683024Z,io.github.iowarp/weather-mcp,CLIO Weather,1.0.0,https://github.com/iowarp/clio-kit,,"MCP server for weather and climate analysis: ensemble exceedance, threshold events, sections and..."
+2026-12-08T08:21:37.850064Z,com.gridironreads/gridiron-reads,Gridiron Reads,1.1.0,,streamable-http; streamable-http,"NFL and NBA picks, projections, schedules and track record from Gridiron Reads."
+2026-12-08T08:23:39.550577Z,io.github.Graphyti/graphyti-characters,Graphyti Characters,1.0.0,,,"Rig, animate, lip-sync and webcam-mocap 3D characters locally in Blender; export GLB/FBX/.blend."
+2026-12-08T08:28:43.164541Z,io.github.OneLight1688/pay-gate-mcp,,0.1.1,https://github.com/PayCensusLabs/pay-gate-mcp,,"Governed agent payments as a local MCP server: budgets, approvals, audit. Never touches funds."
+2026-12-08T08:28:45.082734Z,io.github.tanbopiao/xiyuan-answerable,Xiyuan Answerable,0.1.0,https://github.com/tanbopiao/xiyuan-answerable,,洗冤·法证可答性MCP：六问勘验（溯源/权限/裁决/完整/重放/反馈），证据内容寻址，缺证报gap不推断
+2026-12-08T08:30:27.427055Z,directory.dog/dog-directory,Dog Directory,1.0.0,,streamable-http,"Compare dog food prices across Australian retailers. Free, no sign-in."
+2026-12-08T08:30:49.189953Z,com.inkdue/invoicing,Inkdue,1.0.0,,streamable-http,"Inkdue invoicing for US freelancers: see who owes you, check reminders, draft and send invoices."
+2026-12-08T08:36:35.671586Z,co.shikayat/shikayat,Shikayat: complaints in India,1.0.0,,streamable-http,"Complaints in India: where to complain, time limits, sample formats and your own cases."
+2026-12-08T08:38:07.889599Z,io.github.heykelm/repotwin,RepoTwin,0.3.2,https://github.com/heykelm/repotwin,,Verifies AI coding changes in isolated Git worktrees and compacts test logs.
+2026-12-08T08:39:30.415003Z,io.github.heykelm/gardeclic,GardeClic,0.2.0,https://github.com/heykelm/gardeclic,,Self-hosted Google Ads click-fraud guard. Scores paid clicks and excludes abusive IPs.
+2026-12-08T08:47:04.298685Z,io.github.aihlp/allahub-ac-maintenance,,1.0.0,,streamable-http,"ac-maintenance on allahub.com: AC Cleaning Services LLC, AC maintenance and repair, AJG Will Fix…"
+2026-12-08T08:47:04.471374Z,io.github.aihlp/allahub-agent-marketing,,1.0.0,,streamable-http,"agent-marketing on allahub.com: Code & Co, Digital Gravity, Digital Qube Marketing, Donut Media…"
+2026-12-08T08:47:04.619574Z,io.github.aihlp/allahub-car-detailing,,1.0.0,,streamable-http,"car-detailing on allahub.com: Antika Car Wash and Detailing, Apex Detail Studio, Armor Car Care…"
+2026-12-08T08:47:04.754068Z,io.github.aihlp/allahub-pest-control,,1.0.0,,streamable-http,pest-control on allahub.com: Pest control
+2026-12-08T08:47:04.957987Z,io.github.aihlp/allahub-short-term-rental-apartment-management,,1.0.0,,streamable-http,"short-term-rental-apartment-management on allahub.com: Frank Porter, Keyrock, Keys Please Holiday…"
+2026-12-08T08:47:05.088031Z,io.github.aihlp/allahub,,1.0.0,,streamable-http,Find a provider or a product across every vertical of this hub and order it. Ask in your own words.
+2026-12-08T08:47:05.261444Z,io.github.aihlp/ha2ah-hongkong-business,,1.0.0,,streamable-http,"hongkong-business on ha2ah.com: Bessie Chui, China Huirong Financial Holdings Ltd., Easy…"
+2026-12-08T08:47:05.446595Z,io.github.aihlp/ha2ah-hongkong-ventures,,1.0.0,,streamable-http,"hongkong-ventures on ha2ah.com: Flowerdale Group, FountainVest Partners, Hailstone Labs, Hashkey…"
+2026-12-08T08:47:05.586717Z,io.github.aihlp/ha2ah-singapore-accounting,,1.0.0,,streamable-http,singapore-accounting on ha2ah.com: Singapore Accounting
+2026-12-08T08:47:05.719696Z,io.github.aihlp/ha2ah-singapore-business,,1.0.0,,streamable-http,singapore-business on ha2ah.com: DHL Express Service Point - Priority Mail Raffles Place (DHL…
+2026-12-08T08:47:05.854989Z,io.github.aihlp/ha2ah-singapore-ventures,,1.0.0,,streamable-http,"singapore-ventures on ha2ah.com: Portal Asset Management, Qualgro, Quest Ventures, ReadyVentures…"
+2026-12-08T08:47:06.157641Z,io.github.aihlp/ha2ah,,1.0.0,,streamable-http,@ on ha2ah.com: ha2ah — Agent economy experts
+2026-12-08T08:47:32.356606Z,io.github.droideck/ldap-assistant-mcp,LDAP Assistant MCP,0.6.0,https://github.com/droideck/ldap-assistant-mcp,,"MCP server for 389 Directory Server health diagnostics, log analysis, and SOS-report investigation"
+2026-12-08T08:48:41.354432Z,io.github.thehesiod/psquare,,0.4.0.post1,https://github.com/thehesiod/psquare-mcp,,"MCP server for ParentSquare — feeds, calendars, messages, directories, and admin roster tools"
+2026-12-08T08:52:26.144143Z,com.formada3d/print-api,Formada3D Print API,1.0.0,,streamable-http,"Print-on-demand in Australia: quote a 3D file, order it to an address, track it (own API key)"
+2026-12-08T08:58:10.489989Z,io.github.c-kiplimo/prodcheck-mcp,prodcheck,1.0.1,https://github.com/c-kiplimo/prodcheck-mcp,,"Explore GitHub by topic, find issues to contribute to, and score repos for production readiness."
+2026-12-08T09:00:15.781283Z,fi.syynilabs/finnish-companies,"Syyni – Finnish company data (Finland, YTJ/PRH)",1.0.0,,streamable-http,"Finnish companies (YTJ/PRH, Finland): count and price B2B lead lists, industry stats. No sign-up."
+2026-12-08T09:00:36.281988Z,dev.cz-agents/bench,DocAI Bench,0.1.0,,streamable-http,"Test how accurately your AI extracts data from documents, scored against reference answers."
+2026-12-08T09:01:15.117148Z,com.lidsradar/radar,Lidsradar,1.0.0,,streamable-http,"Local business leads from Google Maps with verified email, phone and owner name. $0.25/lead."
+2026-12-08T09:01:26.572744Z,io.github.HauserGroup/curvebook,CurveBook,0.1.0-beta.2,https://github.com/HauserGroup/curvebook,,"Offline biostatistics, curve fitting, ANOVA, survival, .pzfx/.prism import, and publication graphs."
+2026-12-08T09:03:54.039077Z,io.github.jslee1986/media-preflight-mcp,Media Preflight Beta,0.3.0,https://github.com/jslee1986/media-preflight-mcp,streamable-http,"Plan video production, validate delivery metadata, and diagnose upload errors before costly retries."
+2026-12-08T09:06:44.89535Z,io.github.flo7up/peakobello,Peakobello,1.1.0,,streamable-http,"Clear view or cloud? Go/Wait/Skip for 80+ Swiss and Alpine summits, sea-of-fog top, lift closures"
+2026-12-08T09:08:53.932884Z,store.motionmart/ui-kits,Motionmart,1.0.0,,streamable-http,"Search animated UI kits and pull component, page and app screen code into your project."
+2026-12-08T09:08:58.728059Z,app.musictutor/music-tutor,Music Tutor,0.5.0,,streamable-http,"Music theory with notation you can see and hear: chords, harmony, sight-reading, ear training."
+2026-12-08T09:09:39.130327Z,io.github.MosheHM/aliexpress-security-mcp,AliExpress Security Scorer,0.3.0,https://github.com/MosheHM/aliexpress-security-mcp,streamable-http,"Security risk score for AliExpress/marketplace electronics, with live CVE (NVD, CIRCL, KEV) lookups."
+2026-12-08T09:09:54.036377Z,tech.oneslate/oneslate,OneSlate,1.0.0,,streamable-http,"Check availability across Google and Microsoft calendars, propose slots, and schedule meetings."
+2026-12-08T09:11:05.356006Z,app.seriestracker/seriestracker,SeriesTracker,1.1.0,,streamable-http,"Your TV shows and movies from SeriesTracker: watchlist, episode progress, upcoming episodes, stats."
+2026-12-08T09:12:23.338041Z,com.evolc/jobs,Evolc Jobs,1.0.0,,streamable-http,"Open jobs in Europe and the Americas from employers' own sites, with pay compared and CV matching."
+2026-12-08T09:12:29.109831Z,com.altpackage/packages,알뜰패키지 (altpackage) — Korea package tour prices,1.0.0,,streamable-http,"Compare Korean overseas package tour prices by destination, month and travel agency (알뜰패키지)."
+2026-12-08T09:13:28.745043Z,com.verxcad/verxcad,VerxCAD,0.1.0,,streamable-http,"Draw, check and export 2D CAD drawings (DWG, DXF, PDF, SVG) on the VerxCAD engine."
+2026-12-08T09:14:21.960095Z,com.onscanner/onscanner,OnScanner,0.1.0,,streamable-http,OnScanner gives you security and privacy findings you can prove.
+2026-12-08T09:16:34.838375Z,app.ware2ware/gs1-edi-tools,ware2ware GS1-128 and EDI tools,1.0.0,,streamable-http,"Check and generate GS1-128 barcodes, explain GS1 AIs, validate EDIFACT and X12. Free, no AI."
+2026-12-08T09:18:52.246238Z,com.adminefield/adminefield,AdMinefield,1.0.0,,streamable-http,"Audit ad copy against Meta, Google and TikTok ad policy: scores, policy refs, risky issues."
+2026-12-08T09:20:19.706817Z,fr.horzia/horses,Horzia,1.0.0,,streamable-http,"Horses and ponies: pedigrees, official indexes, stallions and asking prices in France."
+2026-12-08T09:21:00.590826Z,com.legion-api/agent-commerce,LEGION Procurement & Agent Commerce,0.4.0,,streamable-http,Compare supplier quotes and delivery promotions. Discover optional offline procurement kits.
