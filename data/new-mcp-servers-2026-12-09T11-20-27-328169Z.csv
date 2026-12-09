@@ -1,0 +1,47 @@
+created_at,server,title,version,repository,transports,description
+2026-12-09T10:20:41.563904Z,io.github.BeatAPI/beatapi-mcp,"BeatAPI MCP — AI Models, Social Data, SEO & Web Search",3.0.0,https://github.com/BeatAPI/beatapi-mcp,streamable-http,"Hosted MCP at beatapi.io/mcp: 70+ AI models, social & SEO data (XHS/Douyin/X/YT) & web search."
+2026-12-09T10:22:27.570009Z,com.anywaifu/voice,AnyWaifu,2.0.0,,streamable-http,Your waifu's voice in your AI tools: she says a short line out loud when the agent finishes.
+2026-12-09T10:24:46.39972Z,ai.supaboard/supaboard,Supaboard,1.0.0,https://github.com/Supaboard-AI/supaboard-mcp,streamable-http,"Ask your live database questions and build dashboards, queries and automations in Supaboard."
+2026-12-09T10:26:41.465561Z,io.github.Qusto-io/qusto-mcp,Qusto Analytics,1.4.0,,,"Privacy-first e-commerce analytics: traffic, revenue, funnels, carts, LTV bands. Aggregates only."
+2026-12-09T10:27:40.101933Z,io.github.Tthanh2k6/turbo-browser-mcp,,0.7.7,https://github.com/Tthanh2k6/turbo-browser-mcp,,"Playwright MCP server with compact DOM deltas, 1-call form filling, and default Submit guards."
+2026-12-09T10:27:47.892404Z,dev.lookhere/lookhere,LookHere,0.1.0,,streamable-http,"Record and read agent-made bug repros: video, steps, console, network, notes."
+2026-12-09T10:28:36.82015Z,net.hashly/security-mcp,Hashly PoW Security Data,0.1.0,,streamable-http,"Read-only PoW chain facts: pool concentration, confirmation depth, hard forks, Sentinel alerts."
+2026-12-09T10:31:09.745018Z,io.github.fos-icons/fos-icons,Fos Icons,0.1.0,https://github.com/fos-icons/fos-icons,streamable-http,"Search Fos Icons, get SVGs and framework imports, and verify icon names. No API key required."
+2026-12-09T10:31:44.388832Z,com.scoopdeals/deals,Scoopdeals,1.74.0,,streamable-http,"Current US deals and price drops, with Amazon price history. Read-only, no sign-in."
+2026-12-09T10:33:10.173947Z,com.cinode/mcp,Cinode,1.0.0,,streamable-http,"Search and manage Cinode consultants, projects, customers, CVs and staffing from AI agents."
+2026-12-09T10:34:27.552625Z,io.github.halowerk/halowerk-mcp,,0.2.0,https://github.com/halowerk/halowerk-mcp,,"Thousands of paid HALOWERK APIs as MCP tools, billed per call in USDC on Base. No account, no login."
+2026-12-09T10:35:10.085674Z,io.github.gewenbo01-debug/clauseradar-x402,,1.0.0,https://github.com/gewenbo01-debug/clauseradar-x402,streamable-http,"15-rule MSA, NDA & AI-terms red-flag analyzer with copy-paste redlines + x402."
+2026-12-09T10:36:21.740795Z,io.github.Voices247-org/voices247-mcp,Voices247,0.1.1,,,Professionelle danske speaks med rigtige stemmer – lav speaks direkte fra din AI-assistent.
+2026-12-09T10:36:55.771462Z,com.textumi/textumi,Textumi,1.0.0,,streamable-http,Check text for AI writing with Textumi's AI Detector and humanize English drafts with fact checks.
+2026-12-09T10:37:29.436995Z,io.procur3/procur3,Procur3,1.0.0,,streamable-http,Find Web3 security firms by their public audit reports and draft your audit request.
+2026-12-09T10:37:29.924541Z,io.procur3/procur3-signed-in,Procur3 (signed in),1.0.0,,streamable-http,Post Web3 security audit requests from your AI assistant and track the quotes. Procur3 sign-in.
+2026-12-09T10:38:23.339665Z,cc.feeltheblock/ton,Feel the Block,1.0.0,,streamable-http; streamable-http,"TON on-chain analytics: large transfers, wallet biographies, transfer patterns and USDT flows."
+2026-12-09T10:38:37.766165Z,io.github.torrentclaw/torrentclaw-mcp,TorrentClaw,0.2.4,https://github.com/torrentclaw/torrentclaw-mcp,,Search movies and TV shows across 30+ torrent sources with TrueSpec-verified quality and streaming.
+2026-12-09T10:39:42.931026Z,com.doesitmcp/doesitmcp,Does It MCP,1.0.0,,streamable-http,"Connects to an MCP server and says what answered. Check one, list yours, search tested servers."
+2026-12-09T10:40:46.935481Z,app.frontalio/eu-tax-rules,Frontalio EU & Swiss Cross-Border Tax Rules,1.1.0,,streamable-http,"Deterministic CH/LU telework, 26 cantonal holidays, UK SRT, US states, EU WFA & Schengen 90/180."
+2026-12-09T10:41:23.771675Z,fr.programmetvsimple/programme-tv,Programme TV Simple,1.0.0,,streamable-http,"Programme TV de la TNT française : ce soir, en ce moment, par chaîne, prochaines diffusions."
+2026-12-09T10:41:32.987852Z,world.kabi/eventos,Kabi eventos — events in Spain,1.0.0,,streamable-http,"Festivals, markets, fairs and concerts in Spain's towns and villages, updated nightly. Needs a key."
+2026-12-09T10:46:31.52185Z,com.epicstars/influencer-campaigns,EPICSTARS — Influencer Campaigns,0.1.0,,streamable-http,"Draft influencer campaign briefs, submit them for moderation and read creator applications."
+2026-12-09T10:50:16.889124Z,ai.nuet/nuet,Nuet,3.3.0,https://github.com/Overvue-Group/nuet-claude-plugin,streamable-http,"Family calendar, daily tasks, and life admin assistant synced from school emails and WhatsApp."
+2026-12-09T10:52:18.141553Z,io.github.acstener/podsearch,Podsearch,1.0.0,,streamable-http,"Ask Huberman Lab and Cal Newport podcasts. Answers cite the exact moment, with a play link."
+2026-12-09T10:53:49.796799Z,com.letagentflow/agent-flow,Agent Flow,1.0.0,,streamable-http,"Pay-per-call gateway: search, scraping, social, SEO and media APIs from one prepaid wallet."
+2026-12-09T10:54:34.121271Z,com.thecleansite/directory,The Clean Site · Software directory,1.0.0,,streamable-http,"Search and compare SaaS, AI tools and MCP servers: pricing, security, tax and support, with sources."
+2026-12-09T10:55:08.967769Z,au.com.farmthru/shop,FarmThru,1.0.0,,streamable-http,"Farm-direct food in Sydney: search products, farms and delivery by postcode. Read-only, no key."
+2026-12-09T10:58:38.205007Z,app.druckling/druckling,Druckling,1.0.0,,streamable-http,"Render PDFs, images and EN 16931 e-invoices from your Druckling templates and JSON data."
+2026-12-09T10:58:53.403357Z,io.github.mindstone/mcp-server-zendesk,Zendesk,0.4.2,https://github.com/mindstone/mcp-servers,,Zendesk MCP server for Model Context Protocol hosts
+2026-12-09T10:59:13.486439Z,com.metricdexguide/guides,Metric DEX Guide (unofficial),1.0.0,,streamable-http,"Unofficial Metric DEX guides as markdown: swaps, pool tiers, fees, points and weekly launches."
+2026-12-09T10:59:17.598756Z,com.tregguides/guides,Treg News & Guide (unofficial),1.0.0,,streamable-http,"Unofficial treg guides and news as markdown: pricing, setup, tool catalog and security."
+2026-12-09T10:59:21.030025Z,com.fomoappnews/guides,Fomo App News & Guide (unofficial),1.0.0,,streamable-http,"Unofficial Fomo app guides and news as markdown: social trading, fees, perps and safety."
+2026-12-09T10:59:56.541826Z,fr.deposio/deposio,Deposio,1.1.0,,streamable-http,"Online security deposits by card for rentals: create, send, follow and release deposits."
+2026-12-09T11:02:31.55533Z,com.ai2me/mcp,AI2me,1.0.0,,streamable-http,"Create docs, sheets, slides, websites, tasks, images and video in your AI2me workspace."
+2026-12-09T11:02:46.372606Z,nl.penningz/penningz,PenningZ,1.0.0,https://github.com/PenningZ/penningz-ai-plugin,streamable-http,"Shared finances for Dutch student groups: member balances, cost splits, savings and expense claims."
+2026-12-09T11:03:24.881768Z,ru.andish/andish-mcp,Andish,0.2.2,,,"Knowledge-graph memory for your team's documents. Answers cite the source, not a summary."
+2026-12-09T11:04:25.297211Z,io.github.Hathoriel/czech-open-data,Czech Open Data,0.2.0,https://github.com/Hathoriel/czech-data-agent,streamable-http,Search ~30 000 Czech open datasets (data.gov.cz) and query their data with SQL.
+2026-12-09T11:07:29.871794Z,io.github.matestani/liquidations-dev,,0.1.2,https://github.com/matestani/liquidations-tools,,"Crypto liquidation events and USD minute totals from 10 exchanges, history since 2023"
+2026-12-09T11:08:55.289897Z,com.solarprochile/solarpro,SolarPro Chile — Cotizador Solar,1.0.0,,streamable-http,"Solar quotes in Chile (energía solar): prices, batteries, travel cost and site-visit booking."
+2026-12-09T11:10:14.833581Z,io.fundspecdata/fundspec-data,FundSpec Data,1.0.0,,streamable-http,"Financial statements from SEC filings, ratios, screens and valuation models for US-listed stocks."
+2026-12-09T11:11:07.616541Z,io.github.hojicha39/html-markdown-pdf-invoice-mcp,"HTML & Markdown to Print-Ready PDF, Invoice & Report MCP",1.0.0,https://github.com/hojicha39/html-markdown-pdf-invoice-mcp,streamable-http,Deterministic HTML/Markdown/Invoice/Report to print-ready PDF & Page-1 preview JPEG generator.
+2026-12-09T11:11:33.163443Z,io.github.aidosvsuniverse/dala-mcp,,0.1.1,,,"Kazakhstan company registry by BIN and official KZT rates, paid per call in USDC via x402"
+2026-12-09T11:15:46.458329Z,com.sandcovery/mcp,Sandcovery,1.0.0,,streamable-http,"One API for every sandbox provider. Better prices, better uptime."
+2026-12-09T11:17:07.591052Z,io.github.KevinValmo/dbmcp,dbmcp,4.1.1,https://github.com/KevinValmo/dbmcp,,"SQL Server, PostgreSQL, SQLite and Oracle: schema, read-only queries, changes only on confirmation"
+2026-12-09T11:20:11.403496Z,io.github.mutuali26/comparateur-mutuelle-sante,Comparateur Mutuelle Santé,1.0.0,,streamable-http,"Comparer les mutuelles santé en France, sans question de santé. Courtier ORIAS."
