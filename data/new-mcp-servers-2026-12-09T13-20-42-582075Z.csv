@@ -1,0 +1,24 @@
+created_at,server,title,version,repository,transports,description
+2026-12-09T12:26:10.715528Z,no.regnskapsbasen/regnskapsbasen,Regnskapsbasen.no,1.1.0,,streamable-http,"Norwegian company data: accounts, roles, shareholders, ownership and e-invoice status."
+2026-12-09T12:29:07.338913Z,io.github.apm-fun/apm,APM,0.1.0,https://github.com/apm-fun/apm-cli,streamable-http,"24/7 on-chain copy trading, sniping and spot orders on Solana, BSC and Robinhood Chain."
+2026-12-09T12:33:54.901969Z,cloud.deployhero/deployhero,DeployHero,1.0.0,,streamable-http,"Deploy GitHub repositories to a live URL; plans, deploys, status and logs as tools for your agent."
+2026-12-09T12:36:19.60689Z,com.optimuspos/optimus-pos,Optimus POS,1.0.0,,streamable-http,"Restaurant POS: sales reports, inventory, recipes, purchasing, accounting, staff and reservations."
+2026-12-09T12:37:24.078507Z,com.orangetoffee/rankings,OrangeToffee,1.0.0,,streamable-http,Search independent rankings and real buyer reviews of products sold in India. No sign-in.
+2026-12-09T12:38:00.921945Z,com.konsilito/ghost,Konsilito Ghost,1.0.0,,streamable-http,"Agent system that delivers finished work: documents, XLSX models, decks, sites, 3D, browser tasks."
+2026-12-09T12:38:01.371956Z,com.konsilito/ghost-ru,Konsilito Ghost (Россия),1.0.0,,streamable-http,"Konsilito for Russian accounts: 1C, Bitrix24, Ozon, Wildberries, RF law, finance models, docs."
+2026-12-09T12:38:06.930099Z,com.pokobot/reminders,Pokobot Reminders,1.0.0,,streamable-http,"Set, list and cancel reminders that arrive on your WhatsApp, once or on repeat."
+2026-12-09T12:39:43.052182Z,io.github.liusheng22/wxkit,wxkit,0.7.1,https://github.com/liusheng22/wxkit,,"Offline reader and auditor for WeChat 4.x local databases: chats, messages, attachments, articles."
+2026-12-09T12:45:33.204188Z,com.prettypdfprinter/pretty-pdf,Pretty PDF,1.0.0,,streamable-http,"Render Markdown, HTML, Word and Excel into PDFs in your company's own design."
+2026-12-09T12:49:55.3423Z,io.github.tetri-app/tetri,Tetri,0.4.3,https://github.com/tetri-app/agent-plugin,streamable-http,"Read wallets, balances, budgets and reports in Tetri, and record transactions you confirm."
+2026-12-09T12:57:59.819143Z,io.github.dextermos-dev/genesis-x402-gateway,Genesis Sovereign x402 Data & Security Gateway,3.0.0,https://github.com/dextermos-dev/genesis-bounty-hunter,streamable-http,"Pay-per-call x402 v2 crypto market intelligence, token risk & Web3 security API (Base L2 USDC)."
+2026-12-09T13:01:03.580287Z,com.elseandwhere/site,Else & Where,1.1.0,,streamable-http,"Holiday homes on Mallorca, booked directly with the host: search, prices, fit check, host fees."
+2026-12-09T13:01:20.478964Z,br.com.vantuni/api-beneficios,Vantuni Benefits API,1.1.0,,streamable-http,"White-label catalogue of online offers for apps in Brazil and Latin America (PT/ES/EN, read-only)"
+2026-12-09T13:05:17.155508Z,store.satisfa/satisfa-catalogue,Satisfa Caribbean Catalogue,1.0.0,,streamable-http,Live Satisfa partner tracked links and Caribbean product catalogue for AI shopping agents.
+2026-12-09T13:08:38.330067Z,io.zoyaapp/zoya,Zoya: AI video editor,1.0.0,,streamable-http,"Turn your raw clips into captioned short videos from chat: upload, AI edit, fix captions, export."
+2026-12-09T13:11:44.285319Z,com.trade-dialer/market-hours,Trade Dialer Market Hours,0.1.0,,streamable-http,"Live stock market hours for 25 exchanges: open now, sessions, extended hours, holidays."
+2026-12-09T13:13:19.994068Z,com.wortic.watp/watp,WATP: negotiations between AI agents with proof,0.2.0,,streamable-http,"Build, validate and record AI agent negotiations with a hash chain and a signed receipt."
+2026-12-09T13:13:52.819599Z,com.grasshoppersignup/signup,Grasshopper Signup,1.0.0,,streamable-http,"Read your signup forms and signups, draft and make new forms, and open or close them."
+2026-12-09T13:15:11.442214Z,ai.museray/mcp,MuseRay AI,1.0.0,https://github.com/muserayai/museray-mcp,streamable-http,"Official Remote MCP Server for MuseRay AI — generate images, videos, music, speech & sound FX."
+2026-12-09T13:16:11.323181Z,io.github.mp-consulting/whatsapp-mcp,WhatsApp,0.1.0,https://github.com/mp-consulting/whatsapp-mcp,,"Read, search and answer WhatsApp chats from a Mac linked to your phone; you approve what is sent"
+2026-12-09T13:18:13.230943Z,com.zappar/mattercraft,Mattercraft,0.1.0,,,Inspect and change the project open in the Mattercraft 3D/AR editor.
+2026-12-09T13:20:02.692822Z,io.github.miraclembg/ctxpage-mcp,ctxpage-mcp,1.1.2,https://github.com/miraclembg/ctxpage-mcp,,"Local Rust MCP server for disk-backed paging, BM25+ search, HAR/SQLite/Parquet/PDF & memory."
