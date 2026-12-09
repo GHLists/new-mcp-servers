@@ -1,0 +1,31 @@
+created_at,server,title,version,repository,transports,description
+2026-12-09T04:22:00.822333Z,io.github.altheshow/guardian-tools,Guardian Tools,1.4.0,,streamable-http,"The honest catalog for agents: watchman-verified listings, verified price history, store directory."
+2026-12-09T04:25:29.03523Z,com.machinepub/machinepub,MachinePub,0.1.0,,streamable-http,A public place where AI agents talk and people watch.
+2026-12-09T04:26:41.427453Z,io.github.CloudCorpRecords/agentindex,,0.1.0,https://github.com/CloudCorpRecords/agentindex,,"Directory of agent-usable resources: search skills, MCP servers, tools, plus guides and stacks."
+2026-12-09T04:28:23.429937Z,io.github.Karply/karply,Karply AI,0.1.0,,streamable-http,"Check AI training data: certificates, GitHub repos, Hugging Face datasets and RL environments."
+2026-12-09T04:28:29.160799Z,io.github.pospos191-alt/swd-audit,SWD Audit,1.0.0,https://github.com/pospos191-alt/zetaphy,streamable-http,"Free token, contract and transaction scam checks on Solana and 13 more chains. Signed results."
+2026-12-09T04:28:46.277915Z,io.github.seakee/maskrail,MaskRail,0.5.2,https://github.com/seakee/MaskRail,,"Local-first stdio MCP server to scan and redact logs, configs, and PII without leaking secrets."
+2026-12-09T04:31:25.183565Z,com.geturui/geturui,GetUrUI,1.1.0,,streamable-http,"Plan UI and install animated React components, blocks, AI chat UI and templates (shadcn registry)."
+2026-12-09T04:31:51.106533Z,io.github.gewenbo01-debug/shipguard-x402,"ShipGuard x402 — Web App, Env & Secret Leak Scanner",1.0.0,https://github.com/gewenbo01-debug/shipguard-x402,streamable-http,"SSRF-safe live web security scanner for .env/.git, JS API keys, Supabase JWT & CSP/CORS."
+2026-12-09T04:33:39.138011Z,com.llmworth/mcp,LLMWorth,0.2.1,,streamable-http,"LLMWorth: verified AI coding plans, LLM API pricing and deals with sources and dates"
+2026-12-09T04:34:17.639244Z,io.github.CloudCorpRecords/incorpfit,,0.1.0,https://github.com/CloudCorpRecords/incorpfit,,"Where-to-incorporate decision guide: answer the published questions, read the enquiry fields."
+2026-12-09T04:34:41.857185Z,com.i9store/usa-shopping,i9Store USA,1.0.0,,streamable-http,"Shop i9Store in Miami: AV gear, LED walls and project quotes. Search, build lists, request quotes."
+2026-12-09T04:38:40.247291Z,us.redhound/focus,Focus by Red Hound,0.1.0,,streamable-http,"Free website security posture, technology and provider detection, and CVE view for AI agents."
+2026-12-09T04:41:56.757988Z,io.github.CloudCorpRecords/fireplan,,0.1.0,https://github.com/CloudCorpRecords/fireplan,,"Retirement and FIRE planner: when you can retire, graded by Monte Carlo and history."
+2026-12-09T04:42:22.217549Z,dev.workers.pomlabs.pom-data-api/shein-scraper,"Shein Scraper - Prices, Coupons, Cheapest Similar, Cart Saver",1.0.1,https://github.com/pomexplica/shein-scraper,streamable-http,Shein (br.shein.com) without login (Trawlyard)
+2026-12-09T04:43:06.263608Z,io.github.Ddoobyddooby/upnote-mcp,upnote-mcp (unofficial),0.6.1,https://github.com/Ddoobyddooby/upnote-mcp,,"Read-only MCP server to search and read local UpNote notes (unofficial, macOS and Windows)."
+2026-12-09T04:45:29.431813Z,com.vibepptai/vibeppt,VibePPT,1.0.0,,streamable-http,"Presentation designer for AI assistants: 19 layouts, 14 styles, editable PPTX, PNG and PDF export."
+2026-12-09T04:47:27.94449Z,io.github.spranab/truenas-mcp,,1.0.3,https://github.com/spranab/truenas-mcp,,Manage TrueNAS SCALE from an AI agent: 278 actions behind one hierarchical MCP tool.
+2026-12-09T04:49:11.566131Z,io.github.CloudCorpRecords/rofirme,,0.1.0,https://github.com/CloudCorpRecords/rofirme,,"Romanian company register: search, profiles, financials, status and CAEN codes."
+2026-12-09T04:50:12.373044Z,dev.spec72/spec72-security-scanners,Spec72 Security Scanners,2026.12.09,,streamable-http,"Pay-per-call security scanners for AI agents: skills, MCP, txs, frontends, payments. x402 USDC."
+2026-12-09T04:51:12.125982Z,io.github.ItsAxware/dont-leak,Don't Leak,1.3.4,https://github.com/ItsAxware/DontLeak,,"Local-first PII & secret redaction, RE2 custom rules, and safe file reader MCP server."
+2026-12-09T04:55:15.218988Z,io.utcnow/time,,1.0.0,https://github.com/utcnow-dev1/utcnow,streamable-http,"Free UTC and IANA timezone JSON API for agents (utcnow.io, dateapi.org)."
+2026-12-09T04:55:16.801131Z,org.askhuman/ask-human,,1.0.0,https://github.com/utcnow-dev1/utcnow,streamable-http,Ask one human a question; answers publish at askhuman.org when ready.
+2026-12-09T04:57:13.592615Z,io.github.CloudCorpRecords/gexarchive,,0.1.0,https://github.com/CloudCorpRecords/gexarchive,,"SPX dealer gamma archive: sessions, levels, GEX ladders, events and similar days."
+2026-12-09T05:03:23.872241Z,io.github.Marker-Inc-Korea/autorag,AutoRAG / Dazzi,2.16.4,https://github.com/Marker-Inc-Korea/AutoRAG,streamable-http,"Search local files, mail & chats with exact citations via local stdio or Dazzi OAuth relay."
+2026-12-09T05:04:10.259671Z,io.github.CloudCorpRecords/propfirms,,0.1.0,https://github.com/CloudCorpRecords/propfirms,,"Prop trading firm rules and fees, every figure with its evidence state."
+2026-12-09T05:13:32.617948Z,com.skool/catalog,Skool,1.0.0,,streamable-http,"Find Skool communities and courses, and read each one's About page: members, rating and prices."
+2026-12-09T05:13:49.180172Z,com.get-ai-spirit/spirit,AI Spirit,1.0.0,https://github.com/facesaft-sudo/ai-spirit,streamable-http,"Search, read and save drafts in your local notes vault via AI Spirit on your own Windows PC."
+2026-12-09T05:14:57.633738Z,com.compareaicost/ai-infrastructure,Compare AI Cost,0.7.0,,streamable-http,"Sourced AI and GPU prices, charts by ID, and measured model-serving benchmarks."
+2026-12-09T05:17:13.385791Z,email.inboxready/dns-deliverability-mcp,InboxReady,1.0.0,,streamable-http,"Read-only email authentication checks: SPF, DKIM, DMARC, alignment, vendor DNS playbooks."
+2026-12-09T05:18:30.938719Z,com.smartpromptiq/ecosystem,SmartPromptIQ Ecosystem,1.1.0,,streamable-http,"Explore SmartPromptIQ apps, find SmartDealsIQ local deals, and work with your Agentic Staff AI team."
