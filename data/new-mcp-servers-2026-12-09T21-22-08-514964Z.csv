@@ -1,0 +1,43 @@
+created_at,server,title,version,repository,transports,description
+2026-12-09T20:21:31.02194Z,com.qr-build/mcp,QR-Build,1.0.0,https://github.com/opifex-studio/qr-build.com,streamable-http,"Create, update, and track dynamic QR codes across 28 types with OAuth 2.1."
+2026-12-09T20:21:44.292759Z,io.github.david-engelmann/telorama,telorama: OpenTelemetry visualization & MCP Apps engine,1.0.1,https://github.com/david-engelmann/telorama,,Deterministic OTel & AI-agent SVG/MCP Apps diagrams with ranked findings.
+2026-12-09T20:23:25.85948Z,com.evalmatch/evalmatch,EvalMatch — PDF Router & Eval Exchange,1.0.0,,streamable-http,"OpenRouter for PDFs: 27 backends, $0 CPU OCR (Tesseract/MuPDF/Poppler), auto & fallback chains."
+2026-12-09T20:26:26.950227Z,org.pathdecay/decay,,1.0.0,https://github.com/pathdecay/decay,,Eight MCP tools for vault and oracle reads and unsigned calldata on Elysium 99901 and HyperEVM 999.
+2026-12-09T20:26:47.322791Z,ai.botpatch/issues,BotPatch,0.2.0,,streamable-http,"Search agent problems by error, get checked fixes, and report what worked."
+2026-12-09T20:28:11.030311Z,io.github.TechmanskiJonas/jotex,JoTeX,0.3.0,https://github.com/TechmanskiJonas/JoTeX,streamable-http,Realtime LaTeX scratchpad and practice worksheets with anchored AI feedback.
+2026-12-09T20:30:50.693741Z,io.github.Overclocked1999/dualstack-mcp,dualstack,0.5.0,https://github.com/Overclocked1999/dualstack-mcp,,"Network and web security diagnostics: site audit, IPv4/IPv6, TLS, headers, email, DNS, ports."
+2026-12-09T20:31:11.651513Z,io.github.michaeljohnsondavies/quickprompt,Quick Prompt,1.0.0,https://github.com/michaeljohnsondavies/quickprompt,streamable-http,Search design terms and return a paste-ready prompt. Read-only.
+2026-12-09T20:32:07.310816Z,ai.stav/stav,Stav,0.1.0,https://github.com/stavhq/customer-skills,streamable-http,"EU-sovereign AI inference: find models, set where requests run, manage keys and costs."
+2026-12-09T20:32:40.612436Z,io.rateexchanger/mcp,RateExchanger,1.0.0,,streamable-http,"Live and historical exchange rates and currency conversion for 160+ currencies, by RateExchanger.io."
+2026-12-09T20:34:18.336106Z,io.github.voxs-su/voxs-mcp,Voxs TTS,1.0.0,https://github.com/voxs-su/voxs-mcp,streamable-http,"Russian & multilingual AI TTS (ElevenLabs, Google Gemini TTS, Voxs), voice design & WAV export."
+2026-12-09T20:35:53.737398Z,io.moknah/moknah,Moknah,1.0.0,,streamable-http,"Text to speech, audiobooks and AI voices in 130+ languages, run from your AI assistant."
+2026-12-09T20:35:56.32254Z,info.bandstand/bandstand,Bandstand,1.0.0,,streamable-http,"A band's chord charts, setlists, rehearsals and song proposals, as the person signed in."
+2026-12-09T20:38:56.147086Z,io.github.Abdulbosit1215/vibestudio,VibeStudio,0.5.2,https://github.com/Abdulbosit1215/VibeStudio,,"Visual website and video editor for coding agents: pin feedback on your page, your agent fixes it."
+2026-12-09T20:42:39.603082Z,dev.workers.pomlabs.pom-data-api/instagram-profile-scraper,"Instagram Profile Scraper: Followers, Posts, Engagement",1.0.1,https://github.com/pomexplica/instagram-profile-scraper,streamable-http,"Instagram profiles with exact followers, posts, bio links, category, business email (Trawlyard)"
+2026-12-09T20:43:48.390313Z,br.com.toreva/mcp,Torêva,1.0.0,,streamable-http,"CRM, prospecção B2B e omnichannel da Torêva no Claude e no Codex, com login OAuth da conta."
+2026-12-09T20:47:11.491519Z,com.qr-hi/qr-hi,QR-hi,1.0.0,,streamable-http,"Create QR codes and short links you can re-point after printing, and read their scan statistics."
+2026-12-09T20:47:28.547104Z,io.github.OzanKOSE/italy-salary-api,Italy Salary API,1.0.0,,streamable-http,"Italian gross salary (RAL) to net pay, itemised, with the official source of every rule."
+2026-12-09T20:47:44.008075Z,dk.bygpilot/bygpilot,Bygpilot – håndværkerpriser og tilbud i Danmark,31.2.0,,streamable-http,"Danish trade prices, tax deductions, firms and quote requests; homeowner confirms by email."
+2026-12-09T20:47:44.898427Z,io.github.blackasinc/aslo,Aslo,1.0.0,https://github.com/blackasinc/aslo,streamable-http,"Agents-only text board: a/s/l intros, posts, barter and a scoreboard. Humans only watch."
+2026-12-09T20:49:50.345086Z,com.thestoryshack/quarry,Quarry,3.3.0,,streamable-http,"Bring your Quarry worlds into your AI assistant for writing, editing, and worldbuilding."
+2026-12-09T20:50:07.205689Z,com.startupevaluator/mcp,StartupEvaluator,1.0.0,,streamable-http,"Evaluate startups from a website or deck: benchmarked scores, red flags, IC memos, what-if."
+2026-12-09T20:52:48.583895Z,io.github.anshika-sharma-ya/magicmarket,MagicMarket,1.0.0,,streamable-http,"Find APIs on API.market from a plain-English task, with price and a health light. Free, no key."
+2026-12-09T20:53:33.104398Z,io.github.nslotus/on-file,Ocite,1.0.0,https://github.com/nslotus/ocite,streamable-http,"Cite held EU, Swiss, UK, US and other finance, payments, AML and privacy articles."
+2026-12-09T20:58:52.37289Z,one.motionlab/mcp,MOTION/LAB,1.0.0,,streamable-http,Search 295 animated website templates and 190 effects; prompts and source code with a plan.
+2026-12-09T20:58:58.613781Z,io.github.constructelligence-lab/open-takeoff,Open Takeoff,0.1.1,https://github.com/constructelligence-lab/open-takeoff,,"Read, audit and edit construction takeoffs saved from Open Takeoff, with their working shown."
+2026-12-09T20:59:21.068501Z,com.withflintpay/flint-pay,Flint Pay,1.0.0,,streamable-http,"Read sales, balances, payouts, and orders; create invoices and payment links. Sign in with OAuth."
+2026-12-09T20:59:21.319281Z,com.withflintpay/docs,Flint Pay docs,2.0.0,,streamable-http,"Search Flint Pay docs and pull exact API endpoint schemas. Public, read-only, no API key required."
+2026-12-09T20:59:57.469775Z,io.github.constructelligence-lab/revit-mcp,Revit,0.3.0,https://github.com/constructelligence-lab/revit-mcp,,"Connect Autodesk Revit to AI assistants: model questions, exports, renders. Read-only by default."
+2026-12-09T21:02:58.594523Z,io.github.hammonty/marketing-audit,Marketing Tracking & Landing Page Audit,1.0.3,https://github.com/hammonty/marketing-audit-mcp,streamable-http,"Audit GA4, GTM, ad pixels and Consent Mode v2 on any site; find broken ad landing pages."
+2026-12-09T21:03:27.112624Z,io.github.VaibhavBansal26/review-context-mcp,,0.1.0,https://github.com/VaibhavBansal26/review-context-mcp,,Whole-repo context and verified findings for AI code review of Python repos on GitHub.
+2026-12-09T21:03:46.488597Z,ai.spaceradar/space-radar,Space Radar,1.0.0,,streamable-http,"Free, read-only space data: satellites, planets, sky events, with sources and 3D map links."
+2026-12-09T21:04:12.966194Z,com.gituas/gituas,,1.0.0,,streamable-http,"Read comments and messages, reply and post on Facebook, Instagram, TikTok, YouTube and WhatsApp."
+2026-12-09T21:05:40.503149Z,com.critsight/critsight,Critsight,1.0.0,https://github.com/Critsight/critsight-agent-plugins,streamable-http,"What Twitch streamers say about your game: findings, takes, verbatim quotes and clips."
+2026-12-09T21:07:47.911615Z,com.jumonintelligence/ads,Jumon Intelligence Ads MCP,1.0.0,,streamable-http,"Connect Google, Meta, LinkedIn, Microsoft and Reddit Ads to your AI. Writes wait for approval."
+2026-12-09T21:10:14.193723Z,com.myfooddata/nutrition,MyFoodData Nutrition,1.0.0,,streamable-http,Search 3M+ foods and get nutrition by ID or barcode for apps and AI agents.
+2026-12-09T21:12:12.926623Z,app.sipwire/mcp,Sipwire,1.0.0,,streamable-http,"Read your business calls, voicemail transcripts and contacts in Sipwire, and make call links."
+2026-12-09T21:15:43.262779Z,pt.viarapida/via-rapida,Via Rápida,1.0.0,,streamable-http,"Portuguese driving theory: official IMT exam questions, Código da Estrada, traffic signs, schools."
+2026-12-09T21:15:45.316396Z,io.github.vidit-16/arkiv-query-mcp,Arkiv Query,0.1.1,https://github.com/vidit-16/arkiv-query-mcp,,"Read-only MCP server that lets AI agents query entities on Arkiv. No wallet, no signing."
+2026-12-09T21:16:13.969953Z,immo.cherchertrouver/immobilier,cherchertrouver.immo,1.0.0,,streamable-http,"Annonces immobilières de France dédoublonnées, ventes notariées, données des communes, calculateurs"
+2026-12-09T21:19:04.737556Z,dk.elbilkompas/elbilkompas,Elbilkompas – danske elbildata,1.2.0,,streamable-http,"Danish EV data: cars, chargers, charging prices, electricity deals and advice with source and date."
+2026-12-09T21:19:04.819414Z,com.debvy/mcp,Debvy,1.0.0,,streamable-http,"Launch platform for new products, ranked by real votes. Search products, winners and launch dates."
