@@ -1,0 +1,46 @@
+created_at,server,title,version,repository,transports,description
+2026-12-09T21:22:12.663908Z,com.chemicalcentury/cc-index,,1.0.0,,streamable-http,CC INDEX: free 1–100 hazard scores for 660 chemicals with evidence sources.
+2026-12-09T21:22:43.157402Z,be.garagepoortofferte/garagepoorten,Garagepoortofferte.be,1.0.0,,streamable-http,Bereken de prijs van een sectionale garagepoort op maat in België en ontvang een PDF-offerte.
+2026-12-09T21:24:15.178735Z,com.contentrewards/mcp,Content Rewards,1.0.0,,streamable-http,Brands review clips and campaign spend; creators track submissions and earnings.
+2026-12-09T21:25:14.501265Z,io.github.oya-browser/oya-browser,Oya Browser,1.0.339,https://github.com/oya-browser/oya-browser,streamable-http,"Real Chrome for coding agents over MCP: browse, replay playbooks, human takeover, HIPAA & BAA."
+2026-12-09T21:25:36.505019Z,com.analyticstrend/analytics-trend,AnalyticsTrend,1.0.0,https://github.com/deasil-org/analytics-trend,streamable-http,"Ask your AI about your product analytics: websites, extensions and apps. Totals only, no raw events."
+2026-12-09T21:26:33.176727Z,si.shapers/shapers,Shapers,0.2.5,,streamable-http,"Find engineers and scientists from papers, open source and patents. Each result links its sources."
+2026-12-09T21:28:09.111986Z,com.acquirelytics/deals,Acquirelytics,1.0.0,,streamable-http,Search US and UK business-for-sale listings from 15+ marketplaces and broker sites by AI agent.
+2026-12-09T21:28:26.016667Z,fr.scrutia/connecteur,"ScrutIA, données publiques françaises",0.2.0,,streamable-http,"French public data for your AI: tenders, companies, permits, aid, law, weather. Free, read-only."
+2026-12-09T21:30:54.685053Z,app.runplan.www/runplan,RunPlan,1.0.0,,streamable-http,"Running training plans, 5K to marathon, dated back from race day. Training paces, race predictions."
+2026-12-09T21:31:36.141288Z,io.github.gewenbo01-debug/taxnexus-x402,,1.0.0,https://github.com/gewenbo01-debug/taxnexus-x402,streamable-http,"51-state US Economic Nexus, Global VAT/GST & Stripe Tax vs MoR breakeven + PDF memo."
+2026-12-09T21:32:51.840678Z,io.github.warrickcampbell7/steadyshares,SteadyShares,1.0.0,,streamable-http,"Hedge funds' 13F holdings, US Congress trades and SEC financials, from their own filings."
+2026-12-09T21:32:52.10257Z,io.github.reactmotionkit/react-motionkit,React MotionKit,0.1.0,,streamable-http,"Find, plan and install animated React components and page sections for shadcn/ui."
+2026-12-09T21:33:17.796941Z,app.candlr/market-data,Candlr,1.0.0,,streamable-http,"Candles, indicators, key levels, open interest, funding, liquidity and the macro calendar."
+2026-12-09T21:34:30.806248Z,be.devisportedegarage/portes-de-garage,devisportedegarage.be,1.0.0,,streamable-http,Calculez le prix d'une porte de garage sectionnelle sur mesure en Belgique et obtenez un devis PDF.
+2026-12-09T21:35:31.432944Z,io.github.hybridindie/comfyui-mcp-secure,ComfyUI MCP Secure,2.4.1,https://github.com/hybridindie/comfyui_mcp,,"Security-first MCP server for ComfyUI: policy, audit, images, workflows, and media."
+2026-12-09T21:42:55.456234Z,dk.perfektegaveideer/gaveideer,Perfektegaveideer.dk,1.1.0,,streamable-http,"Danske gaveideer med ægte priser: søg på modtager, anledning, alder, interesser og budget."
+2026-12-09T21:47:57.198823Z,io.github.issuerd/issuerd,Issuerd MCP Admin Demo,0.3.0,https://github.com/issuerd/issuerd,streamable-http,"Synthetic Issuerd realm demo with scoped tools, OAuth, PKCE, and DPoP; no admin write scope."
+2026-12-09T21:48:08.19899Z,io.marketrecon/marketrecon,MarketRecon,1.0.0,,streamable-http,"Sourced facts on software companies: competitors, capabilities, customer complaints."
+2026-12-09T21:48:34.832406Z,dev.fundraisefirehose/fundraise-firehose,Fundraise Firehose,1.0.0,,streamable-http,"Live VC and PE deals worldwide: funding rounds, buyouts, investors. Updated every 10 minutes."
+2026-12-09T21:50:46.044721Z,com.plainscribe/plainscribe,PlainScribe,0.1.0,,,"Transcribe audio, video and YouTube links to text, subtitles, translations and summaries."
+2026-12-09T21:51:43.527119Z,io.usefulapi/hq-rental,HQ Rental Software MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read bookings, fleet, rates and invoices; comment on or assign reservations in HQ Rental Software."
+2026-12-09T21:51:43.548532Z,io.usefulapi/nicereply,Nicereply MCP by usefulapi,1.1.1,https://github.com/m190/usefulapi-mcp,streamable-http,"Read survey scores, responses and agents; tag responses and resolve issues in Nicereply."
+2026-12-09T21:51:43.575258Z,io.usefulapi/apptivo,Apptivo MCP by usefulapi,1.0.1,https://github.com/m190/usefulapi-mcp,streamable-http,"Search customers, leads and records; create or update records and delete customers in Apptivo."
+2026-12-09T21:51:43.647651Z,io.usefulapi/pingdom,Pingdom MCP by usefulapi,1.0.1,https://github.com/m190/usefulapi-mcp,streamable-http,"Check uptime, outages and response times; pause checks and schedule maintenance windows in Pingdom."
+2026-12-09T21:51:44.307431Z,io.usefulapi/actitime,actiTIME MCP by usefulapi,1.0.1,https://github.com/m190/usefulapi-mcp,streamable-http,"Read time entries, leave and projects; log time, record leave and create projects in actiTIME."
+2026-12-09T21:51:44.310091Z,io.usefulapi/kickbox,Kickbox MCP by usefulapi,1.0.1,https://github.com/m190/usefulapi-mcp,streamable-http,"Verify e-mail addresses and disposable domains, and run batch checks in Kickbox."
+2026-12-09T21:51:44.335743Z,io.usefulapi/whosonlocation,WhosOnLocation MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read staff, visitor and contractor sign-ins; pre-register or cancel visits in WhosOnLocation."
+2026-12-09T21:54:04.485289Z,com.moatigator/moatigator,Moatigator,1.0.0,,streamable-http,"Free SEC financials for U.S. stocks: 10-year figures, comparisons, 13F portfolios, value screens"
+2026-12-09T21:55:23.529987Z,cloud.jabuti/jabuticaba-free,Jabuticaba Free,1.0.0,,streamable-http,Small specialist AI models: what you accept in a privacy policy and court citation checks. No key.
+2026-12-09T21:55:24.999998Z,cloud.sheetflow/calculators,Sheetflow Calculators,1.0.0,,streamable-http,"Free finance, accounting, tax and payroll calculators, each a tested Excel model."
+2026-12-09T21:55:34.492782Z,cloud.sheetflow/sheetflow,Sheetflow,1.0.0,,streamable-http,Let AI assistants run your own Excel models on Sheetflow and quote their exact results.
+2026-12-09T21:58:25.643608Z,com.ijavacafe/order,iJAVA California Cafe,1.0.0,,streamable-http,"Order coffee and brunch for pickup at iJAVA California Cafe in San Jose, CA. Pay by Stripe link."
+2026-12-09T22:00:26.319005Z,mx.com.fiscalito/fiscalito,Fiscalito,1.0.0,,streamable-http,Sentencias del TFJA y jurisprudencia fiscal (SCJN) para juicio de nulidad; búsqueda semántica y PDF.
+2026-12-09T22:00:45.194875Z,com.gbautomotoreslobos/pixel-perfect-replay-6260,Pixel Perfect Replay 6260,1.0.0,,streamable-http,MCP server for pixel-perfect replay functionality
+2026-12-09T22:00:56.621923Z,com.tellclip/tellclip,Tellclip,1.1.0,,streamable-http,"Find, watch and organize your team's Tellclip clips, read transcripts, and publish an MP4 as a clip."
+2026-12-09T22:03:12.744895Z,com.runpropel/propel,Propel,1.0.0,https://github.com/abhichat85/propel-mcp,streamable-http; streamable-http,"AI growth team for software: launch drafts, code-backed facts, AI-visibility checks. You approve."
+2026-12-09T22:03:24.028688Z,se.spelolek/butik,Spel och Lek – svensk leksaksbutik,1.0.0,,streamable-http,"Swedish toy shop: search games, puzzles, LEGO, Squishies; live price & stock. Read-only, no auth."
+2026-12-09T22:04:31.927754Z,io.github.gewenbo01-debug/leadpulse-x402,,1.0.0,https://github.com/gewenbo01-debug/leadpulse-x402,streamable-http,"Zero-API-key B2B domain enrichment, 28 tech/ATS signals, DoH MX/DMARC & RDAP age."
+2026-12-09T22:05:36.947315Z,app.franchisetracker/franchisetracker,FranchiseTracker,1.0.0,,streamable-http,"US franchise brand growth, signed and projected openings, and expansion states, from public FDDs."
+2026-12-09T22:09:46.905723Z,io.smartladder/smartladder,SmartLadder,1.0.0,,streamable-http,"Cloud PLC: Ladder programs, SCADA screens, live tags, maintenance and classrooms."
+2026-12-09T22:10:26.024578Z,com.longscribe/longscribe,LongScribe,1.0.0,,streamable-http,"Transcribe audio and video links, read transcripts and ask questions across your recordings."
+2026-12-09T22:12:39.376216Z,com.nomesnobrasil.www/nomes-no-brasil,Nomes no Brasil,1.0.0,,streamable-http,"Consulte nomes, raridade e rankings do Brasil com dados do IBGE e do Registro Civil."
+2026-12-09T22:12:42.2477Z,com.pressonefor/phone-menus,PressOneFor phone menus,1.0.0,,streamable-http,Business phone menus (IVR trees): what to press to reach a department or a person.
+2026-12-09T22:14:16.533726Z,com.spotsfortwo/date-spots,spots for two,1.0.0,,streamable-http,"Date night spots for two in California, New York City and Miami: hours, prices, booking links."
+2026-12-09T22:17:27.603305Z,ai.qutee/qutee,qutee.ai,1.0.0,,streamable-http,"AI phone agents for businesses: calls, transcripts, phone agents and outbound campaigns."
