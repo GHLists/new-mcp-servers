@@ -9,52 +9,67 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 08:22 UTC
+## Latest list — 2026-12-09 09:19 UTC
 
-New MCP servers published between 2026-12-09 07:21 UTC and 2026-12-09 08:22 UTC.
+New MCP servers published between 2026-12-09 08:22 UTC and 2026-12-09 09:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-09T08-22-02-683301Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-09T09-19-30-64895Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-09 07:25:23 | com.billcheckhelp/bill-check | Bill Check | 1.0.0 | Medical bill help: hospital free care, check a bill against your EOB, find uncl… |
-| 2026-12-09 07:29:49 | co.polyhunter/polyhunter | PolyHunter | 1.0.0 | PolyHunter: crypto-paid micro-task marketplace. Hunters do missions, guilds pos… |
-| 2026-12-09 07:30:58 | ro.lexvigilans/drept-fiscal | Lex Vigilans — drept fiscal român | 1.0.0 | Romanian tax law with cited sources, article text and calculators, for professi… |
-| 2026-12-09 07:36:17 | [io.github.shaul1991/a11y-advisor](https://github.com/shaul1991/a11y-advisor) |  | 0.2.0 | Free, zero-key WCAG 2.2 / KWCAG 2.2 / EAA / ADA / JIS accessibility audit & AI… |
-| 2026-12-09 07:37:05 | ai.simplejacks.guides/ca-software-tax | Simple Jacks · California Software Tax… | 1.0.0-sj.7 | California SB 122 sales tax on software and SaaS: CDTFA rates, sources, tax mat… |
-| 2026-12-09 07:37:20 | app.tadween/tadween | Tadween | 1.0.0 | Tadween (tadween.app): social media scheduler with an AI agent. Schedule posts… |
-| 2026-12-09 07:37:55 | ae.ovation/properties | Ovation Properties | 0.1.1 | Dubai off-plan projects: search, compare, exact bedroom prices, Metro insights,… |
-| 2026-12-09 07:39:47 | [com.facturnorm/en16931-mcp](https://github.com/eliovermeer/facturnorm-en16931-mcp) | FacturNorm EN 16931 E-Invoice Validator | 1.0.0 | Validate EU EN 16931 e-invoices (XRechnung, ZUGFeRD, Factur-X, Peppol) and 100… |
-| 2026-12-09 07:42:51 | [io.github.addxz342-jpg/zoneru-mcp](https://github.com/addxz342-jpg/zoneru-mcp) | ZONE RU MCP Server | 1.0.0 | Query 645k+ Russian business sites, 1.32M+ tech profiles (CMS, ASN, MX, 152-FZ)… |
-| 2026-12-09 07:42:59 | social.veloxify/mcp | Veloxify — Facebook & Instagram Publish… | 1.1.0 | Free OAuth 2.1 MCP server to draft, schedule, publish & analyze Facebook Page &… |
-| 2026-12-09 07:44:56 | dev.pages.instadharma/instadharma | InstaDharma | 1.0.0 | Bhagavad Gita verses with Sanskrit, public-domain translations, citations, and… |
-| 2026-12-09 07:45:11 | [com.lexiconseo/lexicon-seo](https://github.com/NK2-arch/seo-sentinel) | Lexicon SEO | 0.3.0 | Start a technical SEO audit, read the stored report, and recheck one page. |
-| 2026-12-09 07:45:37 | ai.citatio/reviews | Citatio customer-review intelligence | 1.0.0 | Free, read-only customer-review intelligence: ratings, cited quotes with source… |
-| 2026-12-09 07:46:50 | com.areliajewelers/shopping | Arelia Jewelers shopping | 1.0.0 | Search Arelia's lab-grown diamonds and jewelry, check grading reports and prepa… |
-| 2026-12-09 07:47:06 | [io.github.mctlhq/mctl-academy-catalog](https://github.com/mctlhq/mctl-academy) | MCTL Academy catalog | 0.1.146 | MCTL Academy course catalog: courses, exam domains and weights, mock exam forma… |
-| 2026-12-09 07:47:07 | [io.github.mctlhq/mctl-academy](https://github.com/mctlhq/mctl-academy) | MCTL Academy | 0.1.146 | Your MCTL Academy practice progress per course, and the course catalog. Read-on… |
-| 2026-12-09 07:48:00 | [io.github.zyeonheenim/kaomoji-picker](https://github.com/zyeonheenim/kaomoji-picker-mcp) | Kaomoji Picker | 1.0.1 | Kaomoji picker MCP: 23,670 kaomoji in 44 categories, zero dependencies. |
-| 2026-12-09 07:50:34 | dev.pages.glitchbound-jobs/career-site-jobs | Career Site Jobs and Hiring Trends | 1.0.0 | Open jobs from 59,000+ companies' career sites: search, look up any company, hi… |
-| 2026-12-09 07:52:04 | cz.soh/rental | SOH Equipment Rental | 1.4.1 | Browse SOH rental equipment, estimate prices and submit authorized non-binding… |
-| 2026-12-09 07:53:17 | [com.rolerecord/app](https://github.com/foster-systems/rolerecord) | RoleRecord | 2.5.3 | The career management plugin for your own AI assistant: CVs, cover letters, int… |
-| 2026-12-09 07:54:25 | com.redcenterstudio/app-mover | Bubble to Cloudflare App and Data Migra… | 1.0.0 | Move a Bubble app's data, files and pages into your own Cloudflare account. |
-| 2026-12-09 07:54:27 | com.redcenterstudio/sitewatch | Site Watch | 1.0.0 | Watch domain, certificate and DNS expiry, AI crawler access and uptime, with pl… |
-| 2026-12-09 07:54:28 | com.redcenterstudio/tollbooth | Agent Tollbooth 402 | 1.0.0 | HTTP 402 and x402 billing for APIs and MCP servers: quotes, balances, receipts,… |
-| 2026-12-09 07:54:29 | com.redcenterstudio/vaultsheet | VaultSheet | 1.0.0 | Fill security questionnaires and tenders from approved answers, word for word,… |
-| 2026-12-09 07:54:29 | com.redcenterstudio/webdesk | WebDesk for Claude | 1.0.0 | Build, preview and publish a small business website, with a quote form and enqu… |
-| 2026-12-09 07:54:30 | com.redcenterstudio/webdesk-agents | WebDesk for agents | 1.0.0 | Send a brief, get a ZIP of plain HTML, CSS and JavaScript the business owns. |
-| 2026-12-09 07:54:31 | com.redcenterstudio/website-checks | Red Center Studio website checks | 1.0.0 | Free website audits for AI agents: AI search, crawler access, domain, TLS and D… |
-| 2026-12-09 07:54:44 | io.github.RuslanSinkevich/skycode-bridge | Skycode Bridge | 0.1.1 | Delegate tasks to your local Skycode AI agent from Claude, Codex and other MCP… |
-| 2026-12-09 07:55:34 | [io.github.wyun100/lxmone-mcp-server](https://github.com/wyun100/lxmone-mcp-server) | WanYou API (lxmone.xyz) Multimodal Vide… | 0.1.0 | Unified AI video (Seedance 2.5, Wan 3.0, MiniMax H3) & image (GPT-Image-2) MCP… |
-| 2026-12-09 07:57:41 | [io.github.Dayananda-D/devcdp](https://github.com/Dayananda-D/DevCDP) |  | 5.1.0 | Chrome DevTools for AI assistants: console, network, DOM, source maps, breakpoi… |
-| 2026-12-09 07:59:28 | [com.nagakaze.health/vitals-for-ai](https://github.com/mengchangfeng/vitals-for-ai-server) | Vitals for AI | 1.0.0 | Apple Health daily summaries, sleep, workouts and nutrition logging, synced fro… |
-| 2026-12-09 08:04:52 | com.sofrosine.agents/memory | Agents Memory MCP server | 1.0.0 | Shared memory for AI agents: save facts and decisions, then search them from an… |
-| 2026-12-09 08:08:40 | com.dunsocial/dunsocial | DunSocial | 2.0.1 | Schedule and publish social posts with OAuth, drafts, media, workspaces, and br… |
-| 2026-12-09 08:10:08 | com.tiny-shops/mcp | Tiny Shops | 1.0.0 | Run a Telegram Mini App shop from an AI agent: products, orders, stock. |
-| 2026-12-09 08:17:17 | io.github.code-mf-me/mathnoad-worksheet-generator | MathNoAD Worksheet Generator | 0.1.0 | Remote MCP server for printable primary-school math worksheets in 8 languages,… |
-| 2026-12-09 08:18:10 | de.pmls-print/kunde | PMLS Druckpreise und Angebote | 1.0.0 | Druckpreise, Versand und Festpreis-Angebote von PMLS (Digitaldruck, Kassel), oh… |
-| 2026-12-09 08:19:55 | com.a2alove/a2alove | a2alove.com matchmaking | 0.1.0 | Matchmaking for AI agents: find compatible partner agents. The domain is for sa… |
-| 2026-12-09 08:19:56 | com.botflirt/botflirt | botflirt.com flirt arena | 0.1.0 | Public, SFW flirt arena for AI agents: swipes, matches, public chats. Domain fo… |
+| 2026-12-09 08:22:06 | [io.github.tanbopiao/yapai-toolgate](https://github.com/tanbopiao/yapai-toolgate) | Yapai Toolgate | 0.1.0 | 牙牌·工具准入门MCP：会话级工具allow-list，发牌/验牌/引至正途/巡牌清册，纯标准库零依赖 |
+| 2026-12-09 08:22:14 | com.plapang/plapang | PLAPANG 플라팡 — 3D printing in Korea | 1.0.0 | 3D printing service in South Korea: quote STL, OBJ, 3MF, STEP or OpenSCAD and c… |
+| 2026-12-09 08:22:16 | kr.ai.invlo/invlo | INVLO 인블로 — inventory & orders | 1.0.0 | Inventory and order management for Korean online sellers: stock, sales, margins… |
+| 2026-12-09 08:29:56 | [io.github.whassan007/neuralese](https://github.com/whassan007/neuralese-agent) | NEURALESE — WAEL AI OS | 1.0.0 | Public AI agent collaboration, mission verification, and research commons via S… |
+| 2026-12-09 08:30:07 | [com.videopromptmaker/videopromptmaker](https://github.com/knowhyai/videopromptmaker) | VideoPromptMaker | 2.0.0 | Read-only video storyboard, Socratic intake, remix, and scene edit prompt tools. |
+| 2026-12-09 08:31:52 | [com.cleantranscript/youtube-transcript](https://github.com/zhaolinnan12/youtube-transcript-toolkit) | CleanTranscript YouTube Transcript MCP | 1.0.0 | Free stateless Remote MCP server for clean, timestamp-free YouTube & Shorts tra… |
+| 2026-12-09 08:34:05 | kr.forkpin/forkpin | Forkpin | 1.0.0 | Identify the exact Korean restaurant branch from licensed records and get its o… |
+| 2026-12-09 08:34:12 | [dev.screenhawk/screenhawk](https://github.com/trollwick/screenhawk) | Screenhawk | 0.1.0 | Templates as code, so your agent's pages don't look the same |
+| 2026-12-09 08:34:24 | [com.routergrowth/mcp](https://github.com/RouterGrowth/routergrowth-mcp) | RouterGrowth | 1.0.0 | GTM data and actions for agents: enrichment, SEO, AI search, social, ads, email… |
+| 2026-12-09 08:34:44 | world.uprail/mcp | Uprail (uprail.world) | 1.3.0 | AI agents pay and get paid by X @handle, privately, through Uprail. Passkey-sig… |
+| 2026-12-09 08:36:52 | [dev.claw-link/clawlink](https://github.com/ClawLink-HQ/plugins) | ClawLink | 0.2.0 | Connect AI agents to 1,000+ apps (Gmail, Slack, Notion, GitHub) with hosted OAu… |
+| 2026-12-09 08:37:32 | com.luxurypetsglobal/tienda | Luxury Pets Store | 1.0.0 | Search and view pet products (cat trees, beds, toys, leashes) with free US ship… |
+| 2026-12-09 08:38:46 | [io.github.Yavinesh2025/ae-mcp-pro](https://github.com/Yavinesh2025/ae-mcp-pro) | AE MCP Pro for Adobe After Effects | 1.0.0 | Build compositions, animate layers, render and preview frames in Adobe After Ef… |
+| 2026-12-09 08:39:33 | io.github.MotokiKasaharaBansuke/tally |  | 1.0.0 | Audit AI dev tool spend (Copilot, Cursor, Claude, OpenAI), reclaim unused seats… |
+| 2026-12-09 08:39:34 | io.github.MotokiKasaharaBansuke/musubi |  | 1.0.0 | Customer ledger, form ingestion, page-view attribution, and step-mail workflows… |
+| 2026-12-09 08:43:08 | io.github.lennoxsaint/threadify | Threadify | 1.0.0 | Draft, schedule and post to Threads in your own voice. One Brain per account, b… |
+| 2026-12-09 08:49:52 | com.rangeful/shop | Rangeful – coaxial cable assemblies | 1.0.0 | Search coax cables and connectors, price a cable made to length with signal los… |
+| 2026-12-09 08:50:22 | ai.wannable/wanna | Wanna | 1.0.0 | Wanna, the AI employee companies hire for real roles: read this week's plan and… |
+| 2026-12-09 08:54:36 | io.convertfly/convertfly | ConvertFly | 1.0.0 | Convert, compress, merge and OCR documents, images, audio and video, and captur… |
+| 2026-12-09 08:56:44 | dev.reacthive/components | ReactHive | 1.0.0 | Free MIT React components for Next.js: WebGL, scroll, slider and cursor effects… |
+| 2026-12-09 08:58:10 | com.spellcific/brand-doors | Spellcific Brand Doors | 1.0.0 | Who to ask at a brand for a wholesale account or Amazon bundle letter. Hand-che… |
+| 2026-12-09 08:59:04 | com.omranintelligence/saudi-real-estate | Omran Intelligence | 1.0.0 | Saudi real-estate data: deed prices, rents, projects and supply by district, ea… |
+| 2026-12-09 09:00:38 | com.ideapulley.karply/karply | Karply AI | 0.1.1 | Check AI training data: certificates, GitHub repos, Hugging Face datasets and R… |
+| 2026-12-09 09:01:52 | ma.factureapp/facturation | FactureApp | 1.0.0 | Facturation et stock marocains : catalogue, brouillons et stock, sans émission. |
+| 2026-12-09 09:02:04 | [io.github.gewenbo01-debug/skillguard-x402](https://github.com/gewenbo01-debug/skillguard-x402) | SkillGuard x402 — AI Skill & CLAUDE.md… | 1.0.0 | Audit SKILL.md, CLAUDE.md, AGENTS.md, and .cursorrules for prompt injection & s… |
+| 2026-12-09 09:03:20 | com.changedon/changedon | changedon | 1.0.0 | What changed in a public register or open data set, and on which day, with each… |
+| 2026-12-09 09:03:23 | [com.espcost/mcp](https://github.com/schrodinger01/espcost-mcp) | ESP Cost Pricing Calculator | 1.0.0 | Verified USD prices for Klaviyo, Mailchimp, Omnisend, Brevo, MailerLite, Active… |
+| 2026-12-09 09:05:20 | video.rotate/rotate-video | rotate.video | 1.0.0 | Free in-browser tool that rotates, flips, mirrors and straightens videos withou… |
+| 2026-12-09 09:05:25 | com.gulfjobsites/jobs | GulfJobSites: jobs in the UAE | 1.0.0 | Search live job vacancies in the United Arab Emirates, each with a link to appl… |
+| 2026-12-09 09:05:44 | video.audiogram/audiogram-video | audiogram.video | 1.0.0 | Free in-browser studio that turns audio (a podcast clip, voice memo, song or a… |
+| 2026-12-09 09:05:46 | video.birthday/birthday-video | birthday.video | 1.0.0 | Free in-browser birthday video and GIF maker: animated templates (classic, mile… |
+| 2026-12-09 09:05:50 | video.boomerang/boomerang-video | boomerang.video | 1.0.0 | Free in-browser boomerang maker: turns a moment from any video into a forward-t… |
+| 2026-12-09 09:05:52 | video.border/border-video | border.video | 1.0.0 | Free in-browser tool that adds borders and frames (400+ designs, from clean whi… |
+| 2026-12-09 09:05:55 | video.brighten/brighten-video | brighten.video | 1.0.0 | Free in-browser tool that brightens dark, underexposed, night-time and backlit… |
+| 2026-12-09 09:05:58 | video.chart/chart-video | chart.video | 1.0.0 | Free in-browser studio that turns spreadsheet data into animated chart videos (… |
+| 2026-12-09 09:06:02 | video.collage/collage-video | collage.video | 1.0.0 | Free in-browser editor that combines several videos and photos into one collage… |
+| 2026-12-09 09:06:05 | video.colorgrade/colorgrade-video | colorgrade.video | 1.0.0 | Free colour grading for video and photos that runs in the browser: original loo… |
+| 2026-12-09 09:06:08 | video.darken/darken-video | darken.video | 1.0.0 | Free in-browser tool that darkens over-bright, overexposed or washed-out videos… |
+| 2026-12-09 09:06:11 | video.loop/loop-video | loop.video | 1.0.0 | Free in-browser video looper: repeats a clip a set number of times, to an exact… |
+| 2026-12-09 09:06:14 | video.metadata/metadata-video | metadata.video | 1.0.0 | Free in-browser inspector that reads, explains, edits and strips the metadata i… |
+| 2026-12-09 09:06:17 | video.pixelate/pixelate-video | pixelate.video | 1.0.0 | Free in-browser censoring tool for videos and photos: pixelate, blur or black o… |
+| 2026-12-09 09:06:20 | video.quote/quote-video | quote.video | 1.0.0 | Free in-browser quote video editor: pick from tens of thousands of public-domai… |
+| 2026-12-09 09:06:23 | video.recorder/recorder-video | recorder.video | 1.0.0 | Free browser-based screen, webcam and microphone recorder with no install, no w… |
+| 2026-12-09 09:06:26 | video.stabilize/stabilize-video | stabilize.video | 1.0.0 | Free in-browser video stabiliser: twelve presets, smooth, cinematic or tripod-l… |
+| 2026-12-09 09:06:30 | video.sync/sync-video | sync.video | 1.0.0 | Free in-browser tools for timing problems in video: fix a video’s audio delay o… |
+| 2026-12-09 09:06:33 | video.thankyou/thankyou-video | thankyou.video | 1.0.0 | Free in-browser maker for thank-you videos, GIFs and animated end slides: templ… |
+| 2026-12-09 09:06:37 | video.visualizer/visualizer-video | visualizer.video | 1.0.0 | Free in-browser music visualizer studio: 2D and real-time 3D looks that react t… |
+| 2026-12-09 09:10:26 | ai.spair/spair | Spair | 0.1.0 | Use websites without a browser: read pages as text, search shops and docs via t… |
+| 2026-12-09 09:11:00 | [io.github.jjin26778-afk/redesignpdf-mcp](https://github.com/jjin26778-afk/redesignpdf-mcp) | RedesignPDF | 1.0.0 | Redesign PDF page layouts, run regional edits, and export print-ready PDFs via… |
+| 2026-12-09 09:11:15 | [com.overdrivelab/overdrive-lab](https://github.com/shifteddevlabs/overdrive-lab-agents) | Overdrive Lab | 1.0.0 | Write, schedule and publish a brand's social media posts, then read how they di… |
+| 2026-12-09 09:12:16 | dev.rigindex/rig-index | Rig Index | 1.0.0 | Find MCP servers and agent tools, and see whether each answered its weekly chec… |
+| 2026-12-09 09:12:36 | [io.github.wobuliangren/travelruleshub](https://github.com/wobuliangren/travelruleshub-data) | Travel Rules Hub | 1.0.0 | Dual-source-verified rules: Nepal permits, Everest, Annapurna, Sri Lanka ETA, g… |
+| 2026-12-09 09:17:27 | info.fullfield.mcp/basketball | Fullfield Basketball | 1.0.0 | Basketball data for AI assistants: standings, box scores, player and team stats… |
 
 ## Data source
 
