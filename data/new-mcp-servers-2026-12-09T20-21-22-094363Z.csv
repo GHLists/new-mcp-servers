@@ -1,0 +1,34 @@
+created_at,server,title,version,repository,transports,description
+2026-12-09T19:21:44.656423Z,io.github.fizland-com/fizland-mcp,Fizland US Stock Market & SEC Disclosures,1.2.0,https://github.com/fizland-com/fizland-mcp,streamable-http,"Free read-only US market MCP: 9,500+ SEC 13F funds, Form 4 insiders, Congress trades & 25 digests"
+2026-12-09T19:22:06.444308Z,xyz.driftwest/canada-data,Canada Agent Data,1.0.0,,,"Canada federal tenders and contract awards, federal company lookup and recall check for AI agents."
+2026-12-09T19:28:34.551807Z,com.pagepeeker/screenshots,PagePeeker,1.0.0,,streamable-http,"Website screenshots for AI agents: any URL, window or full page, the image returned to the model."
+2026-12-09T19:29:39.843182Z,io.github.thoughtpunch/postscanmail-mcp,Unofficial MCP Server for PostScan Mail,0.3.1,https://github.com/thoughtpunch/postscanmail-mcp,,"Unofficial CLI, local OCR archive, and MCP server to search, audit, and manage PostScan Mail."
+2026-12-09T19:32:54.088Z,com.hirealvin/alvin,Alvin,1.0.0,,streamable-http,"Alvin for home services firms: approvals, inbox, briefing, skills and pipeline, from your assistant."
+2026-12-09T19:33:22.256034Z,com.specialtytokens/agents,Specialty Tokens,1.1.0,,streamable-http,"Book an intro call or request bespoke AI engineering, MCP platforms, or AI training in DACH/EU/UK."
+2026-12-09T19:34:51.154177Z,com.pythonanywhere.marksaltfish27/saltedfish-research,SaltedFish Research Summarizer,1.0.0,,streamable-http,Extractive research summaries from text or web pages: abstract plus key sentences.
+2026-12-09T19:35:53.498517Z,net.imzala/musavir,imzala: Mali Müşavir & Vergi,1.0.0,https://github.com/asimokat/imzala-musavir-eklenti,streamable-http,"Turkish CPA, tax & audit MCP: 18.4K GIB rulings, tax laws, VAT reconciliation & anomaly checks."
+2026-12-09T19:37:25.165785Z,io.openqr/mcp,OpenQR,1.0.0,,streamable-http,"Create, edit and track dynamic QR codes and read their scan statistics in your OpenQR account."
+2026-12-09T19:42:02.059979Z,io.github.gouthamaenugu/pg-mcp-governance-guard,PG MCP Governance Guard,0.1.0,https://github.com/gouthamaenugu/pg-mcp-governance-guard,,Lean 4 verified PostgreSQL 18 SQL capability and governance guard MCP server
+2026-12-09T19:42:19.918096Z,io.github.MojiGit/vanna,,1.0.0,,streamable-http,"Black-Scholes pricing, Greeks, implied volatility, and multi-leg options strategy analysis via MCP."
+2026-12-09T19:44:09.066271Z,net.aicapitalist/vernier,Vernier,0.0.1,,streamable-http,"Checks before an agent acts: what a run will cost, and allow, block or ask before a tool call."
+2026-12-09T19:44:55.004954Z,com.courtlines/courtlines,Courtlines,1.0.0,,streamable-http,"Ask about your racket-sport club: bookings, revenue, members and programs, scoped to one club."
+2026-12-09T19:45:34.843753Z,com.ninjatransfers/ninja-transfers,Ninja Transfers,1.2.0,,streamable-http,"Order DTF transfers and UV DTF stickers: upload art or pick a ready-made design, then check out."
+2026-12-09T19:45:53.598521Z,org.nachi/mcp,InterNACHI,1.0.0,,streamable-http,"Official InterNACHI server for home inspection articles, courses, licensing guides, and more."
+2026-12-09T19:46:35.630882Z,com.trydialvo/dialvo,Dialvo,1.0.0,,streamable-http,"Find leads, write cold emails and run cold email on autopilot from Claude or ChatGPT."
+2026-12-09T19:47:26.151176Z,app.getquack/quack,Quack,1.0.0,,streamable-http,"Make live quizzes, polls and presentations in Quack, then read how each session went."
+2026-12-09T19:48:51.901989Z,io.github.gouthamaenugu/geode-diagnostics-mcp,Geode Diagnostics MCP,0.1.0,https://github.com/gouthamaenugu/geode-diagnostics-mcp,,Lean 4 verified read-only Apache Geode diagnostics MCP server with coverage honesty
+2026-12-09T19:51:03.697097Z,io.github.johndfowler/blast-radius-scorer,Blast-radius scorer,1.2.0,https://github.com/johndfowler/burgee,streamable-http,"Scores an AI agent action into three tiers: runs freely, needs a human, never runs."
+2026-12-09T19:54:58.024835Z,xyz.subskills/sports-tutorials,Subskills Sports Tutorials,1.0.0,,streamable-http,"Reviewed free sports technique tutorials for 22 sports, learning paths and playlist links."
+2026-12-09T19:58:18.669103Z,org.opensecurityarchitecture/security-patterns-nist-controls,Open Security Architecture,1.0.0,,streamable-http,"Security patterns and NIST SP 800-53 controls, mapped clause by clause to compliance frameworks."
+2026-12-09T19:58:33.10012Z,com.byoaik/directory,BYOAIK directory,1.0.0,,streamable-http,Search AI tools that run on your own API key and see how each one stores and sends the key.
+2026-12-09T20:04:34.596646Z,ch.tech-exam/tech-exam,tech-exam,1.0.0,,streamable-http,Write exam questions into your tech-exam question pool and assemble exams from them.
+2026-12-09T20:06:19.330215Z,ir.farsirouter/mcp,FarsiRouter,1.0.0,https://github.com/farsirouter-ai/farsirouter-mcp,streamable-http,"Live AI model prices, model search, cost estimates and docs for the FarsiRouter API gateway."
+2026-12-09T20:08:51.347167Z,co.typeshare/typeshare,Typeshare,1.0.0,,streamable-http,"Have your Typeshare agents write X, LinkedIn, Threads, Bluesky and Substack posts from your words."
+2026-12-09T20:09:55.479936Z,help.cstar/cstar,cStar Help Desk,0.12.1,https://github.com/msjoshlopez/cstar-ai,streamable-http,"Headless customer support: triage, search, reply to, and update tickets from your AI agent."
+2026-12-09T20:10:02.198724Z,br.com.hotlearn/hotlearn,HotLearn,1.0.0,,streamable-http,"Create course content, quizzes and SCORM courses in HotLearn from Claude, ChatGPT or Cursor."
+2026-12-09T20:13:28.883513Z,com.securitythreatpulse/security-threat-pulse,Security Threat Pulse,1.0.0,https://github.com/jessepike/sec-threat-pulse,streamable-http,"Security flaws under attack this week, on a five-rung evidence ladder, with sourced verdicts."
+2026-12-09T20:15:49.402207Z,run.lumen/lumen,Lumen,0.1.0,,streamable-http,"Keep recurring work moving across your team with clear steps, clear owners, and fewer follow-ups."
+2026-12-09T20:16:21.917868Z,io.github.ownlabs-dev/ownbridge,OwnBridge,0.1.0,https://github.com/ownlabs-dev/OwnBridge,streamable-http,"Your existing mail, calendar and contacts for AI programs: read, sort and send mail, plan events."
+2026-12-09T20:19:38.292269Z,ai.onesesh/onesesh,"onesesh (1sesh mcp) — Signed, Non-Rug-Pullable .crux Memory & Skill Verification",0.1.4,https://github.com/Cruxia-Labs/onesesh,,"Signed, socket-verified .crux v2 skill provenance & 0.5 ms causal memory for MCP (Ed25519 + Rekor)."
+2026-12-09T20:20:06.623459Z,com.magentlab/magent,Magent,1.0.2,,streamable-http,"844 tools (842 calculators + 2 code tools): cited clinical calculators, ICD-10-CM, RxNorm and LOINC"
+2026-12-09T20:20:20.362831Z,com.tofubofu/ai-visibility,TofuBofu AI Visibility,1.4.0,,streamable-http,"Free AI visibility scan, site audit and live ask-every-engine: does AI recommend your company?"
