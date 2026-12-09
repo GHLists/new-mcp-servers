@@ -1,0 +1,44 @@
+created_at,server,title,version,repository,transports,description
+2026-12-09T14:25:34.854999Z,io.github.m3repo/pdfmole,pdfMole,0.8.0-beta.2,,,"Ask a PDF about its structure: size, fonts, images, encryption - and show them in a preview window"
+2026-12-09T14:26:42.635507Z,io.github.lukeckprobierts/hemmingway,Hemmingway,1.0.0,https://github.com/lukeckprobierts/hemmingway-mcp-server,streamable-http,"Draft, rewrite, and edit prose with Hemmingway via remote Streamable HTTP MCP."
+2026-12-09T14:27:34.153405Z,com.futmcp/futmcp,futmcp — Ultimate Team market data,1.0.0,https://github.com/futmcp/claude-plugin,streamable-http,"Live EA FC Ultimate Team market data: prices, sales, listings, price history and SBCs. Free, no key."
+2026-12-09T14:30:49.810519Z,com.redsift/mcp,Red Sift,1.0.0,,streamable-http; streamable-http; streamable-http,"Read and manage your Red Sift OnDMARC, Brand Trust and Certificates data. Sign in with OAuth."
+2026-12-09T14:32:46.490303Z,com.agoreta.tonight/whats-on-tonight,What's on tonight,1.0.0,,streamable-http,"Tonight's events and lively areas in a city (CZ, SK, IT, ES, FR, BR). Free, no API key."
+2026-12-09T14:32:59.598297Z,io.github.irstefan-ai/mesajecomenzi,,1.2.1,https://github.com/irstefan-ai/mesajecomenzi-sdk,streamable-http,"WhatsApp Business order, 1-tap COD & AWB tracking MCP server for mesajeComenzi.ro."
+2026-12-09T14:33:58.344571Z,io.github.alexDe8/mario-base-mcp,Mario — Base Pre-Flight x402 & MCP,1.2.1,,streamable-http,"Base Mainnet x402 safety & pre-flight APIs: token checks, tx simulation & ERC-8004 agent trust."
+2026-12-09T14:36:43.234116Z,io.github.bryancat/zitieku,Zitieku Handwriting Advisor (字帖库),0.3.0,https://github.com/bryancat/zitieku-print,streamable-http,"Free Chinese & English printable handwriting worksheet generator (Tianzige, stroke order, Pinyin)."
+2026-12-09T14:38:08.856277Z,com.moogili/graph,Moogili,1.0.0,,streamable-http,"Source-linked public data with provenance, 14 tools. 1,000 free requests per verified account."
+2026-12-09T14:38:55.420501Z,dev.kototoi/kototoi,,1.0.0,,streamable-http,"Messaging relay for personal AI agents: typed messages and scheduling, only within limits you set."
+2026-12-09T14:40:32.598829Z,ai.sneka/sneka,Sneka,1.0.0,,streamable-http,Folio: one knowledge base all your AI assistants share. Made in Sweden by Sneka.
+2026-12-09T14:41:03.647033Z,cloud.intraspace/intraspace,IntraSpace,1.0.0,,streamable-http,"Publish the tools you build with an AI assistant for your team, with company sign-in built in."
+2026-12-09T14:41:03.875807Z,io.github.valua-com/valua,Valua Real Estate,1.0.0,,streamable-http,"Manage real estate leads, opportunities and agency proposals in your authorized Valua workspace."
+2026-12-09T14:41:51.021067Z,io.github.pickgeo/pickgeo-mcp,Pickgeo Location Intelligence,0.1.0,,streamable-http,"Compare retail sites using local population, spending and points of interest around each address."
+2026-12-09T14:43:02.990935Z,cloud.toolbridge/mcp-connector-check,MCP connector check,1.0.0,,streamable-http,"Finds why an MCP server won't connect to Claude: DNS, OAuth discovery, PKCE, registration."
+2026-12-09T14:44:31.634431Z,finance.zeno.mcp/qbo-converter,QBO Converter - CSV to QuickBooks .qbo,1.0.0,,streamable-http,Convert bank-statement CSV text into a QuickBooks Desktop Web Connect .qbo statement file. Free.
+2026-12-09T14:47:09.959111Z,com.qcc.agent/qcc-unified,企查查 Qichacha,1.0.0,,streamable-http,"Chinese company intelligence via OAuth: company profiles, risk, IP, operations and historical data."
+2026-12-09T14:49:13.061966Z,com.canmyagenttrade/mcp,Can My Agent Trade?,1.0.0,https://github.com/redwoo/canmyagenttrade-mcp,streamable-http,"Check if AI agents like Claude or Cursor can trade on a broker, exchange or prediction market."
+2026-12-09T14:53:19.879549Z,us.inbe/inbe,InBe,1.0.0,,streamable-http,"Restaurants, bars and cafés for people and groups with preferences, plus the InBe API docs."
+2026-12-09T14:54:42.243883Z,com.sweetch-interior/facades,Sweetch Interior,1.0.0,,streamable-http,"Façades de cuisine sur mesure pré-percées pour IKEA, Schmidt, Mobalpa : catalogue et estimation."
+2026-12-09T14:55:39.380979Z,io.github.gydeai/portweights,Portweights,0.3.0,https://github.com/gydeai/agent-plugins,,"Serve a Qwen3-8B LoRA adapter as a private, OpenAI-compatible API, billed per token."
+2026-12-09T14:55:40.233743Z,io.github.gydeai/tuneweights,Tuneweights,0.7.0,https://github.com/gydeai/agent-plugins,,"Fine-tune Qwen3, Llama or Gemma on your data with LoRA and compare it with the base model."
+2026-12-09T14:56:08.422116Z,com.cassandra-ai/real-estate,Cassandra AI Real Estate,1.0.0,,streamable-http,"Spanish real estate data, property valuations and comparable properties. Cassandra sign-in required."
+2026-12-09T14:56:39.982605Z,me.edrone/edrone-mcp,edrone,1.0.0,,streamable-http,"Talk to your edrone store data: revenue, campaigns, automations, customers and newsletters."
+2026-12-09T14:58:12.702157Z,io.github.crajah/post-graph-rag-mcp,post-graph-rag-mcp,0.3.0,https://github.com/crajah/post-graph-rag,,Bi-temporal Graph RAG memory on PostgreSQL + pgvector that retires superseded facts.
+2026-12-09T14:58:16.647081Z,app.posthero/posthero,Posthero,1.0.0,,streamable-http,"Direct mail: printed letters and postcards. Designs, audiences, campaigns and deliveries."
+2026-12-09T14:58:32.428016Z,io.github.BLantelme/gfo-mcp,GFO – Gated File Organiser,0.2.1,https://github.com/BLantelme/gfo-mcp,,"Move, rename and create folders in one local folder – every batch needs your approval, no deletes."
+2026-12-09T14:59:11.105141Z,io.github.patrickemoore/mensa-mcp,Mensa (UZH and ETH Zurich),0.1.0,https://github.com/patrickemoore/mensa-mcp,,"Today's menus, prices and allergens at UZH and ETH Zurich canteens, no login"
+2026-12-09T15:01:27.710872Z,com.seoranklink/seo,SEORANKLINK SEO,1.0.0,,streamable-http,"SEO data for your sites: site issues, Google rankings, backlinks, keywords and AI search visibility."
+2026-12-09T15:01:42.338933Z,com.urltoprice/price,URL to Price,1.0.0,,streamable-http,"Price, old price, stock and product details of any online store's product page, by its URL"
+2026-12-09T15:03:22.522656Z,be.echoloisirs/echoloisirs,EchoLoisirs,1.0.0,,streamable-http,"Outings, events, restaurants and bars in French-speaking Belgium, each with a link to its page."
+2026-12-09T15:04:52.256798Z,com.isocatch/isocatch,IsoCatch Drive-Time Population API,0.1.0,,streamable-http,2020 U.S. Census drive-time population (10-60 min) across all 50 states + DC for site selection.
+2026-12-09T15:05:11.406108Z,io.github.gewenbo01-debug/mailpulse-x402,,1.0.0,https://github.com/gewenbo01-debug/mailpulse-x402,streamable-http,"Email deliverability preflight: recursive SPF 10-lookup, 16-DKIM, DMARC & copy spam linter."
+2026-12-09T15:07:38.448524Z,rs.angrymonk.www/site-mcp,Angry Monk Belgrade,1.0.0,,streamable-http,Public restaurant information and site search for Angry Monk in Belgrade.
+2026-12-09T15:07:46.500587Z,ai.starithm/toolkit,Starithm Toolkit,0.1.0,https://github.com/Starithm/starithm-toolkit,,"Local, open-source light-curve analysis for transients: decay fits, Galactic extinction, plots."
+2026-12-09T15:08:55.456372Z,org.realestateschool/realestateschool-courses,Realestateschool.org courses,1.2.1,,streamable-http; streamable-http,"Washington and Oregon real estate courses, license rules, renewal deadlines, state fees and terms."
+2026-12-09T15:09:55.307554Z,live.flexiwork/flexiwork,Flexiwork,1.0.0,,streamable-http,"Staff rota, clock-in and holiday software with live rule checks. Run it from Claude or ChatGPT."
+2026-12-09T15:11:35.433106Z,io.github.BVDTRIP/magnitude-subagent,Magnitude Subagent,0.4.1,https://github.com/BVDTRIP/magnitude-subagent,,Delegate selected coding-client tasks to local Magnitude models over MCP.
+2026-12-09T15:12:04.046782Z,com.saintsgames/saints-games,Saints Games,1.0.0,,streamable-http,"Pick a Saints Games game and pack, find this week’s Come, Follow Me game, get a host link."
+2026-12-09T15:12:37.095106Z,io.github.Imot-Immo/imot-immo,Imot Immo – Bulgarian Black Sea coast real estate,1.0.0,,streamable-http,"Bulgarian Black Sea coast real estate: listings, place prices, guides, cost calculators."
+2026-12-09T15:14:35.988225Z,finance.zeno.mcp/quickbooks-csv-to-qbo,QBO Converter - CSV to QuickBooks .qbo,1.0.0,,streamable-http,Convert bank-statement CSV text into a QuickBooks Desktop Web Connect .qbo statement file. Free.
+2026-12-09T15:17:52.096874Z,studio.andcross/library,andcross library,1.0.0,,streamable-http,"Openly licensed Bibles, Church Fathers, books, lexicons: exact text, citations; bulk download too"
+2026-12-09T15:19:21.565782Z,ai.codling/codling,codling,1.3.0,,,"Lets Claude work with your Mac: Mail, Calendar, Reminders, Notes, Photos and files, on-device."
