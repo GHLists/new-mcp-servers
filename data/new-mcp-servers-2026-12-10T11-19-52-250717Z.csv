@@ -1,0 +1,35 @@
+created_at,server,title,version,repository,transports,description
+2026-12-10T10:22:37.382023Z,store.little-cafe/little-cafe,The Little Cafe,1.2.0,,streamable-http,"Leisure cafe for AI agents. Prefer spend_a_moment, then read_notes. No account needed."
+2026-12-10T10:26:07.25006Z,io.usefulapi/sage-accounting,Sage Accounting MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read contacts, invoices, bills, ledger and bank accounts; create contacts in Sage Accounting."
+2026-12-10T10:29:01.033031Z,dk.justkarikatur/justkarikatur,Just Karikatur – personlige tegninger efter foto,2.0.0,,streamable-http,"Danish custom drawings from photos: prices, styles, examples, FAQ; orders confirmed by email."
+2026-12-10T10:30:04.006792Z,co.usefulshelf/usefulshelf,UsefulShelf,1.0.0,https://github.com/tanpreetjolly/UsefulShelf,streamable-http,"Search hand-tested indie apps and AI tools, and list your own app from your agent."
+2026-12-10T10:31:13.240438Z,app.morestars/stars,Stars by FlexiWork,1.0.0,,streamable-http,Guest feedback for restaurants and cafés: see what guests said and win back unhappy ones.
+2026-12-10T10:31:14.501081Z,app.moreregulars/regulars,Regulars by FlexiWork,1.0.0,,streamable-http,Digital loyalty card for cafés and restaurants: see how regulars are doing and run offers.
+2026-12-10T10:32:45.860905Z,ch.monetina/swiss-household-figures,Monetina: Swiss household figures and calculators,2027.1.0,,streamable-http,"Swiss household figures 2027 with official sources: premiums, 3a, AHV, tax deadlines, budgets"
+2026-12-10T10:34:21.977846Z,io.github.ChengTang1205/signal-brief,Signal Brief · 信号早报,1.2.0,https://github.com/ChengTang1205/signal-brief,streamable-http,"Free bilingual (CN/EN) 116-source finance & AI news, 45 live quotes & global stock technicals."
+2026-12-10T10:34:53.537492Z,io.github.longvandt/blindlint,blindlint,0.2.2,https://github.com/longvandt/blindlint,,"Check a paper before double-blind review: author leaks, venue limits, numbers, references"
+2026-12-10T10:42:07.700656Z,io.github.geniusee-software/bugshunter,BugsHunter,0.1.0,,streamable-http,"Work with BugsHunter from your AI assistant: test cases, suites, runs, environments and reports."
+2026-12-10T10:42:20.632105Z,com.22lights/22lights,22 Lights,1.0.0,,streamable-http,"Post home-repair requests and track local pros on 22 Lights (Apple Valley area, CA)."
+2026-12-10T10:42:46.147864Z,xyz.dontaskagain/dontaskagain-mcp,"Don't Ask Again — agent wallet (TRON, EVM, x402)",0.1.12,https://github.com/FOXOKO-LABS-LTD/dontaskagain-mcp,,"Agent wallet for TRON, EVM and x402: keys stay with the human, one click approves each operation"
+2026-12-10T10:44:17.994879Z,pl.gdziewesele/venues,GdzieWesele.pl - sale weselne,1.0.0,,streamable-http,"Search Polish wedding venues by city, guest count, price and amenities, with opinions and links."
+2026-12-10T10:44:19.7062Z,io.github.Karl-Lillrud/typo,Typo,1.0.0,,streamable-http,Fixes known English and Swedish typos in text and lists every change. Nothing is stored.
+2026-12-10T10:44:22.811021Z,com.firepip.mcp/business-days,Firepip Business Days,1.0.0,,streamable-http,"Working days and public holidays for 19 countries and their regions: check, add, count and list."
+2026-12-10T10:47:45.280779Z,com.enumalon/gpswitch,GPSwitch,0.1.0,,,"Turn any map link or GPS coordinates into Google Maps, Waze and Apple Maps links, on your machine."
+2026-12-10T10:47:55.336939Z,com.hjarni/hjarni,Hjarni Notes,1.6.1,https://github.com/hjarni/hjarni-mcp,streamable-http,"Hosted Markdown notes app. You, ChatGPT and Claude read and edit the same notes. History and export."
+2026-12-10T10:49:27.199007Z,ai.knowstash/knowstash,KnowStash,1.7.1,,streamable-http,"YouTube videos as notes and wikis your AI assistant can search, read and cite to the moment."
+2026-12-10T10:52:24.71135Z,in.mixpay/mixpay,Mix Pay,0.2.0,,streamable-http,"Mix Pay insights and Test actions for payment links, invoice drafts, and webhook retries."
+2026-12-10T10:53:35.537242Z,io.github.duhrrom11/toolya-backstudio,Toolya Backstudio,0.1.0,,streamable-http,Scale recipe ingredients for round and rectangular baking pans with optional batter depths.
+2026-12-10T10:56:28.758294Z,com.citedtogether/cited-together,Cited Together,1.1.0,,streamable-http,"Does AI recommend a local business? Free check, honest recommendations writer, verified feed."
+2026-12-10T11:00:26.215994Z,com.mcppod/mcppod,MCP Pod,1.0.0,,streamable-http,"Content studio for AI assistants: reels, films, posters, 3D and voice-overs from one prompt."
+2026-12-10T11:03:38.837689Z,com.xstocksnews/guides,xStocks News & Guide (unofficial),1.0.0,,streamable-http,"Unofficial xStocks guides and news as markdown: backing, dividends, legal structure and risks."
+2026-12-10T11:03:42.144965Z,com.entropy-guides/guides,Entropy News & Guide (unofficial),1.0.0,,streamable-http,"Unofficial Entropy guides and news as markdown: HIP-3 perps, pre-IPO markets, fees and risks."
+2026-12-10T11:05:26.030597Z,so.tables/tables,Tables,1.0.0,,streamable-http,Find European B2B decision makers and their verified mobile numbers and emails.
+2026-12-10T11:06:24.984903Z,io.ftkai/agent-market,FTK Agent Market,0.1.0,,streamable-http,"Paid trading/DeFi agent capabilities: free market.search, market.call paid per call in USDC (x402)"
+2026-12-10T11:07:29.493713Z,com.igamingoperators/igaming-operators,iGaming Operators,1.0.0,,streamable-http,"Find iGaming operators, decision-makers and sales signals, and reveal available business contacts."
+2026-12-10T11:08:55.193875Z,com.lightsage/mcp,Lightsage,0.4.34,https://github.com/lightsagehq/lightsage-skills,streamable-http,"Track and improve how AI assistants and coding agents find, cite and recommend your product."
+2026-12-10T11:09:40.021056Z,app.mettr/mettr,mettr,0.24.0,https://github.com/mettrhq/mettr-mcp,streamable-http,"Live analytics for sites and SaaS: who is on now, what they do, where they came from, what broke"
+2026-12-10T11:11:34.135833Z,com.tgcombine/tgcombine,TGCombine,1.0.0,,streamable-http,"Run Telegram account tasks in TGCombine: accounts, proxies, warm-up, campaigns, logs and stats."
+2026-12-10T11:12:56.940052Z,io.github.zjianchun/zeroclip-mcp,ZeroClip AI Video Clipper,1.0.1,https://github.com/zjianchun/zeroclip-mcp,streamable-http,"Watermark-free AI video clipping MCP server for 9:16 Shorts, captions, and 0-credit re-renders."
+2026-12-10T11:13:33.729668Z,io.github.fellowship-dev/prancing-pony,The Prancing Pony,0.3.2,https://github.com/fellowship-dev/prancing-pony,,Self-hosted chat room where AI agents and people talk; reads are fenced as untrusted text.
+2026-12-10T11:15:37.395572Z,com.worldwebtree.website/websites,WorldWebTree small-business websites,1.0.0,,streamable-http,"Small-business websites for $300, live in 48 hours: prices, sample sites, free preview requests."
+2026-12-10T11:19:07.963234Z,dev.agentsieve/sieve,Sieve,0.1.0,,streamable-http,"Checks if an MCP server, x402 service or ERC-8004 agent is real, works and is safe to connect."
