@@ -1,0 +1,42 @@
+created_at,server,title,version,repository,transports,description
+2026-12-10T07:22:29.730716Z,com.invoicegeneratorusa/invoice-generator,InvoiceGeneratorUSA,1.1.0,,streamable-http,"MCP invoice generator: 2 free tools build prefilled links for 23 document types, no account"
+2026-12-10T07:24:02.868085Z,com.oylux/luxury-discovery,Oylux Luxury Discovery,2.0.0,,streamable-http,"Compare 4,300+ watches, jewelry & fountain pens with honest shipping, duties & warranty."
+2026-12-10T07:24:13.515988Z,com.luxurypetsglobal/guias,Luxury Pets Health Guides,1.0.0,,streamable-http,"Search pet health guides (e.g. dog ate chocolate) and pet services by city, in many languages."
+2026-12-10T07:24:14.850796Z,com.esencialmarketplace/anuncios,Esencial Marketplace Listings,1.0.0,,streamable-http,Search active classified listings on Esencial Marketplace in 98 countries.
+2026-12-10T07:25:06.994889Z,io.github.hresyurii/background-removal,HRES Product Photos,1.0.0,https://github.com/hresyurii/background-removal-api,,"Remove backgrounds, white-background product photos and AI scenes with the HRES API"
+2026-12-10T07:26:00.191976Z,ai.forminal/forminal,Forminal,1.0.0,https://github.com/awesomemotive/forminal-mcp,streamable-http,"Build forms by chat, publish them as a link, embed or popup on any website, and read submissions."
+2026-12-10T07:29:31.389928Z,app.weddingqr/weddingqr,WeddingQR,1.0.0,,streamable-http,"Create wedding QR photo galleries, customize signs, run photo walls, and search guest photos."
+2026-12-10T07:29:31.971653Z,com.galleryqr/galleryqr,GalleryQR,1.0.0,,streamable-http,"Create event QR photo galleries, customize signs, run photo walls, and search guest photos."
+2026-12-10T07:29:41.435675Z,io.github.pskaushik91/pramaan-mcp,Pramaan,1.0.0,https://github.com/pskaushik91/pramaan-mcp,,"Compare Excel, CSV and JSON tables on a key: verdicts, mismatches and Excel exports."
+2026-12-10T07:31:35.324888Z,io.github.plugforms/plugforms-mcp,PlugForms MCP,0.2.2,,,"Gives any site a working lead form, instant alerts, a Lead Inbox, and auto /llms.txt + /ai-info."
+2026-12-10T07:31:51.446405Z,com.trackupfitness/trackup,Trackup,1.0.0,,streamable-http,Log and look up your strength training by talking to Claude. Syncs with the Trackup iOS app.
+2026-12-10T07:34:01.513143Z,spot.piknik/piknik,Piknik Local Food,1.0.0,https://github.com/geoffwhittington/harvestconnect,streamable-http,"Find local farms, markets, shops, restaurants, and food scores across Ontario."
+2026-12-10T07:35:08.568744Z,com.instockfetch/api,InStockFetch,1.0.0,,streamable-http,"Target store stock near a ZIP, prices, product details, search, reviews and stores for AI agents."
+2026-12-10T07:36:56.20746Z,ai.mety/mety,Mety,0.1.0,,streamable-http,"Small CRM for AI agents: organizations, contacts, deals in pipelines and every email and call."
+2026-12-10T07:37:26.953329Z,ai.spheron/mcp,Spheron,1.0.0,,streamable-http,"Deploy and manage GPU VMs and the Agent GPU Sandbox on Spheron, with per-connection spend limits."
+2026-12-10T07:41:03.920386Z,io.github.Frankliu6892/nxtstage-mcp,"NXT Stage — US Trade Show Booths, Print Displays, CWT Drayage & Direct Booking",2.3.0,https://github.com/Frankliu6892/nxtstage-next,streamable-http,"Price & book US trade show booths, print displays, swag, CWT drayage & EAC setup across 83 shows."
+2026-12-10T07:42:20.40901Z,io.github.nirholas/post-quantum-ready,Post-Quantum Ready,1.1.0,https://github.com/nirholas/post-quantum-ready,streamable-http,"Grade any website's post-quantum TLS (ML-KEM) and certificates, plus PQ migration deadlines."
+2026-12-10T07:43:41.485684Z,tech.coddy/coddy,Coddy,1.0.0,,streamable-http,"Learn to code in your AI assistant: interactive Coddy lessons where you write, run and grade code."
+2026-12-10T07:44:33.772084Z,com.askdatacenter/hub,askdatacenter Hub,0.6.0,,streamable-http,"Free public CSV datasets anyone can publish, fix and check. Search them over MCP, no key needed."
+2026-12-10T07:47:22.295462Z,com.luauapi/roblox-luau-mcp,LuauAPI: Roblox Luau Toolchain & Security MCP,1.0.0,,streamable-http,"Roblox Luau MCP: strict typecheck, desync & mobile UI audit, RemoteEvent security, Lune VM (10/d)"
+2026-12-10T07:48:11.986683Z,io.github.riffster/topaz-video-mcp,Topaz Video (Astra 2),0.1.1,https://github.com/riffster/topaz-video-mcp,,Upscale and enhance video with Topaz Labs Astra 2 and other Topaz video models. Unofficial.
+2026-12-10T07:48:58.388695Z,me.stealthwriter/public-info,StealthWriter Public Info,1.0.0,,streamable-http,"Read-only MCP info for StealthWriter plans, capabilities and import limits."
+2026-12-10T07:51:00.138569Z,com.compbond/us-wc-surety,CompBond US Workers' Comp & Surety Data,1.0.0,https://github.com/compbond/compbond-open-data,streamable-http,"Read-only 50-state US workers' comp, surety bond, BLS wage/injury & settlement data (CC BY 4.0)"
+2026-12-10T07:52:36.855666Z,com.dramapilot/dramapilot,DramaPilot,1.0.0,,streamable-http,"Make short dramas from one sentence: outline, scripts, images, storyboards, and finished episodes."
+2026-12-10T07:53:11.149439Z,io.github.etredal/lumen-gaming,Lumen Gaming,0.5.1,,,Publish browser games (three.js or any static web game) to the Lumen Gaming store.
+2026-12-10T07:53:22.183738Z,com.equitybrains/equitybrains,EquityBrains,1.0.0,,streamable-http,"Research data on Indian listed companies (NSE/BSE), markets, IPOs and your own portfolios."
+2026-12-10T07:54:51.173613Z,es.gadgets/catalogo,Gadgets.es,1.0.0,,streamable-http,"Gadget catalog for Spain: checked prices, where to buy, discount codes and buying guides."
+2026-12-10T07:55:17.347056Z,au.com.projectironbark/nem-transmission,Project Ironbark NEM Transmission,1.0.0,,streamable-http,"Australian NEM grid-connection screening, live flows, N-1 contingencies and scenario comparison."
+2026-12-10T07:55:58.022599Z,io.github.agentdotcloud/amber-sandbox,Amber Sandboxes,0.1.2,https://github.com/agentdotcloud/skills,streamable-http,"Firecracker microVM sandboxes for AI agents: exec, file I/O, CoW fork, and auto-pause ($0/hr idle)."
+2026-12-10T07:56:46.808727Z,io.github.ethboi/optionly,Optionly,2.0.0,,streamable-http,"Derive options traders: PnL leaderboards, wallets, smart money, big trades, chains, trade ideas"
+2026-12-10T07:57:10.713544Z,ai.retis/terminal,Retis Terminal,0.2.0-beta,https://github.com/retis-ai-sg/retis-terminal-beta,,Entry point to the Retis Multi-Agent Network: resources on other computers and cross-org workflows.
+2026-12-10T07:58:57.10557Z,dev.specpulse/trust-oracle,"SpecPulse Trust Oracle — Live MCP SLA, Rug-Pull Lock & ES256 JWS Authority",1.0.1,https://github.com/specpulse-ai/specpulse-oracle,streamable-http,"Pre-flight MCP SLA, OWASP tool-poisoning audit, SHA-256 Rug-Pull detection & ES256 JWS receipts."
+2026-12-10T07:59:05.621054Z,com.aurionnebula/connect,Aurion Nebula Connect,0.1.0,,streamable-http,Evaluate agent consequence control and verifiable evidence with read-only reference tools.
+2026-12-10T07:59:51.655769Z,pro.genvibe/genvibe,GenVibe,1.0.0,https://github.com/genvibe-ai/genvibe-plugin,streamable-http,Turns an app idea from a chat into a short link that opens it in the GenVibe app builder.
+2026-12-10T08:05:12.551403Z,io.github.drix93/changelog-rss-mcp,"RSS, Atom, JSON Feed & Release Notes Extractor",1.0.0,https://github.com/drix93/apify-mcp-servers,streamable-http; streamable-http,"Normalize RSS, Atom, JSON Feed & GitHub Releases into token-counted entries with semver tags."
+2026-12-10T08:06:28.575425Z,io.github.captainpan007/shopify-variant-diff-mcp,Shopify Variant Diff MCP,1.2.0,,streamable-http,"Stateful Shopify price & stock delta monitor for AI agents; compact diffs, fail-closed zero billing."
+2026-12-10T08:09:19.878034Z,io.github.wwylon/tqdaemon,,0.14.1,https://github.com/wwylon/tqdaemon,,"Queue long jobs from an agent: starts them only when RAM, VRAM and GPU temperature allow."
+2026-12-10T08:11:09.058429Z,io.github.plagdoc-app/mcp,PlagDoc,1.0.0,https://github.com/plagdoc-app/mcp,streamable-http,Check text for plagiarism and AI-generated writing with your PlagDoc account.
+2026-12-10T08:12:25.183211Z,io.github.ak-chien/zelvo,Zelvo,1.0.0,,streamable-http,"Memory across AI apps, file sharing, pages, bookmarks, site checks and notifications."
+2026-12-10T08:12:42.353121Z,dev.mibuki/langdict,LangDict,1.0.0,,streamable-http,"Save words and phrases from AI chats (Claude, ChatGPT and more) as LangDict flashcards."
+2026-12-10T08:15:05.918255Z,com.oxinion/mcp,Oxinion,0.1.0,,streamable-http,Find clean restaurants near you and check any restaurant's health inspection record.
