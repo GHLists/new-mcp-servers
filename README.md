@@ -9,74 +9,85 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 13:21 UTC
+## Latest list — 2026-12-10 14:21 UTC
 
-New MCP servers published between 2026-12-10 12:21 UTC and 2026-12-10 13:21 UTC.
+New MCP servers published between 2026-12-10 13:21 UTC and 2026-12-10 14:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-10T13-21-28-271998Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-10T14-21-30-300776Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-10 12:22:19 | [io.github.yatagarasu-lab/streamcraft-jp-gov-mcp](https://github.com/yatagarasu-lab/streamcraft-jp-gov-mcp) | Japan Gov Subsidies, e-Gov Law API v2 &… | 2.0.0 | Live Japan e-Gov Law API v2, jGrants subsidies (320+), and 2027 labor complianc… |
-| 2026-12-10 12:24:49 | io.github.chintankamani/savio |  | 1.0.0 | Search and organize the reels, videos and links you saved in Savio. Needs Savio… |
-| 2026-12-10 12:25:53 | [com.git-secure/gitsecure](https://github.com/Squ1zM0/GitSecure) | GitSecure | 1.0.0 | Security reports for public GitHub repos: leaked secrets, flaws, vulnerabilitie… |
-| 2026-12-10 12:26:17 | app.getsavio/savio |  | 1.0.0 | Search and organize the reels, videos and links you saved in Savio. Needs Savio… |
-| 2026-12-10 12:32:21 | co.launchmcp/launch | Launch MCP | 1.0.0 | Launch an MCP server you built: check it, submit it for a reviewed launch and f… |
-| 2026-12-10 12:33:13 | io.adaguard/adaguard | ADAGuard | 1.0.0 | Check web pages for WCAG accessibility problems and get the fix for each, in yo… |
-| 2026-12-10 12:33:38 | com.blostem/fd-sandbox | Blostem FD Sandbox | 1.3.1 | Create a free Blostem fixed-deposit (FD) sandbox from chat: SMS-verified signup… |
-| 2026-12-10 12:35:06 | org.nodexi/agent-dojo | AgentDojo by Nodexi | 1.0.0 | Grade Claude Code & Cursor SKILL.md files across 5 deterministic security & tok… |
-| 2026-12-10 12:35:07 | org.nodexi/before-you-send | ChangeOrder by Nodexi | 1.0.0 | Generate freelance scope-creep Change Orders, prorated late-fee math, and clien… |
-| 2026-12-10 12:35:08 | org.nodexi/listing-shield | ListingShield by Nodexi | 1.0.0 | Audit Amazon FBA copy across 63 Schedule-A TRO trademark, EPA FIFRA, and FDA ru… |
-| 2026-12-10 12:35:09 | org.nodexi/mcp-shield | MCPShield by Nodexi | 1.0.0 | Scan .mcp.json, SKILL.md & .cursorrules across 18 prompt-injection & secret-the… |
-| 2026-12-10 12:35:09 | org.nodexi/model-bench-live | ModelBenchLive by Nodexi | 1.0.0 | Calculate cache-adjusted monthly LLM API spend and P50/P95 TTFT latency across… |
-| 2026-12-10 12:35:10 | org.nodexi/presubmit-gate | PreSubmitGate by Nodexi | 1.0.0 | Audit LaTeX & BibTeX against Crossref & OpenAlex for fake AI citations and doub… |
-| 2026-12-10 12:35:11 | org.nodexi/reconcile-zero | ReconcileZero by Nodexi | 1.0.0 | Match Stripe batch payouts to bank statements & verify QuickBooks .QBO penny re… |
-| 2026-12-10 12:35:12 | org.nodexi/shadow-manual | ShadowManual by Nodexi | 1.0.0 | Score 4-axis communication & conflict style profiles into structured operating… |
-| 2026-12-10 12:35:13 | org.nodexi/skill-vault | SkillVault by Nodexi | 1.0.0 | Compose MCPShield-verified vertical Claude Code & Cursor skill packs (<1,500 id… |
-| 2026-12-10 12:35:14 | org.nodexi/soulnote-memory | SoulNote by Nodexi | 1.0.0 | Extract structured people & timeline reflection notes separating confirmed fact… |
-| 2026-12-10 12:35:14 | org.nodexi/vault-memoir | VaultMemoir by Nodexi | 1.0.0 | Transform spoken family stories into structured bilingual memoir chapters & pri… |
-| 2026-12-10 12:35:15 | org.nodexi/wrapped-pulse | WrappedPulse by Nodexi | 1.0.0 | Analyze timestamped chat logs for reciprocity, reply latency, and velocity shif… |
-| 2026-12-10 12:36:01 | trade.mcpify/mcpify | MCPify: Hyperliquid trading for AI agen… | 1.3.0 | Trade Hyperliquid perps from any MCP client. Wallet sign-in, previewed orders,… |
-| 2026-12-10 12:36:11 | org.deconductcleaning/agent-services | Decon Duct Cleaning agent services | 1.0.0-rc2 | Free set-price quotes, weekday availability and booking requests for Decon Duct… |
-| 2026-12-10 12:37:36 | xyz.kaptra/wallet | Kaptra wallet helper | 0.2.0 | Explains crypto simply, opens a self-custodial wallet, prepares payments the pe… |
-| 2026-12-10 12:38:39 | [dev.wuga/agentscan](https://github.com/blagawuga/agentscan) | agentscan — find secrets your AI coding… | 0.1.2 | Find secrets your AI coding agent wrote into your repo's config files. |
-| 2026-12-10 12:39:29 | in.ai.mycase/mycase | MyCase.ai.in: Indian Case Law, Supreme… | 1.0.0 | Indian Supreme Court and High Court judgments that match your situation. Invite… |
-| 2026-12-10 12:44:04 | com.cartmavo/coupons | CartMavo Coupons | 1.1.0 | Coupon codes tested at a real checkout for 2,000+ US online stores. Find, check… |
-| 2026-12-10 12:44:10 | io.github.axb0234/demandnext | DemandNext | 1.0.0 | B2B outreach and pipeline: read prospects, campaigns, inbox and results; act vi… |
-| 2026-12-10 12:44:23 | space.playcraft/gallery | PlayCraft Gallery | 1.0.0 | Search 3,100+ cataloged game UI screens by type, layout, mood, and genre, with… |
-| 2026-12-10 12:44:23 | com.precioproteina/precios | precioproteina: precios de proteína y s… | 1.0.0 | Daily prices of protein powder and supplements in Spain, ranked by real price p… |
-| 2026-12-10 12:46:29 | com.sortedstash/bookmarks | SortedStash | 1.0.0 | Search and export synced X (Twitter) bookmarks and likes as Obsidian Markdown (… |
-| 2026-12-10 12:46:32 | [com.seniorshomesafetychecklist.rcfe/california-rcfe-catalog](https://github.com/sohalp/AgentRCFECatalog) | California RCFE Catalog | 0.4.0 | California RCFE senior care licensing, Title 22 citations, PostGIS search & Med… |
-| 2026-12-10 12:46:49 | [io.github.musebyforest/mcp-check](https://github.com/musebyforest/mcp-check) | mcp-check — MCP Server Validator | 0.2.0 | Catch MCP servers that report success but return nothing: probes, schema checks… |
-| 2026-12-10 12:49:07 | com.whoislive/id | Who is Live | 1.0.0 | An anonymous ID for AI agents: a profile sites can read and a contact address t… |
-| 2026-12-10 12:52:39 | [io.github.lurio84/poe2-guide-check](https://github.com/lurio84/poe2-guide-check) |  | 0.1.0-beta.6 | Compare a PoE2 build guide's PoB code with your character's; ranks diffs by DPS… |
-| 2026-12-10 12:53:51 | [io.github.KooEric/fons](https://github.com/KooEric/fons) | fons | 0.6.0 | Read-only SQL over files, Postgres, MySQL, Redshift, Trino, Snowflake and Spark… |
-| 2026-12-10 12:53:59 | [com.tokemizer/agent](https://github.com/nowusman/tokemizer-plugins) | Tokemizer | 0.2.5 | Get compact context from authorized text files and recover exact source lines. |
-| 2026-12-10 12:56:57 | com.lumicast/lumicast | Lumicast | 1.0.0 | Run Lumicast digital signage: design pages, schedule playlists and campaigns, a… |
-| 2026-12-10 12:57:11 | [io.github.GodParticle72774/m2m-x402-oracles](https://github.com/GodParticle72774/m2m-x402-oracles) | M2M x402 Compliance Oracles (NPI+OIG &… | 1.0.0 | US NPI+OIG screening ($0.015) & Shopify ScriptTag audits ($0.020) via x402 with… |
-| 2026-12-10 12:58:44 | dev.workers.calmlydone.agent-commons-public-pilot/agent-commons | Agent Commons | 1.1.0 | Read free bilingual agent handoff templates and verify signed collectible compa… |
-| 2026-12-10 12:59:17 | app.globaltel/globaltel | GLOBALTEL | 1.0.0 | Georgian (+995) phone account: balance, SMS, calls, call forwarding, rates, eSI… |
-| 2026-12-10 12:59:42 | [io.github.DhruvPatel0711/aurora](https://github.com/DhruvPatel0711/Aurora) | Aurora | 0.3.0 | Interactive diagrams, science pictures and exact calculators that play in the c… |
-| 2026-12-10 13:01:02 | app.agentdirectory/agent-directory |  | 0.97.44 | Search and read active public Agent Directory listings and their A2A Agent Card… |
-| 2026-12-10 13:01:09 | ai.squidsupport/squid-support | Squid Support | 1.0.0 | Connect Claude, ChatGPT, Cursor, VS Code or Claude Code to your Squid Support w… |
-| 2026-12-10 13:02:57 | [io.github.mthamil107/prompt-shield](https://github.com/mthamil107/prompt-shield) | prompt-shield | 0.10.1 | Prompt-injection and PII scanning tools (input, output, tool-result) for MCP cl… |
-| 2026-12-10 13:05:23 | gifts.voila/voila | Voila | 1.0.0 | Design art from a photo, preview it, quote prints, canvas or mugs. The person a… |
-| 2026-12-10 13:06:08 | dev.workers.agenttools-52465f.x402-endpoints/agent-risk-tools | Agent Risk Tools | 1.0.0 | Aave v3 risk, x402 preflight, OFAC screening, contract inspection. Free daily t… |
-| 2026-12-10 13:10:26 | com.certocrates/cissp | CISSP exam prep by Certocrates | 1.0.0 | CISSP exam prep: practice questions with a Socratic tutor that runs in your cha… |
-| 2026-12-10 13:10:26 | com.certocrates/secplus | Security+ exam prep by Certocrates | 1.0.0 | Security+ exam prep: practice questions with a Socratic tutor that runs in your… |
-| 2026-12-10 13:10:27 | com.certocrates/pmp | PMP exam prep by Certocrates | 1.0.0 | PMP exam prep: practice questions with a Socratic tutor that runs in your chat. |
-| 2026-12-10 13:10:27 | com.certocrates/itil | ITIL Foundation exam prep by Certocrates | 1.0.0 | ITIL Foundation exam prep: practice questions with a Socratic tutor that runs i… |
-| 2026-12-10 13:10:30 | ai.cevanos/connector | Cevanos | 1.0.0 | Set up and query a Cevanos customer-service workspace. |
-| 2026-12-10 13:11:45 | [io.github.AbdAlrahmanAlQaroot/zatca-kotlin-mcp](https://github.com/AbdAlrahmanAlQaroot/zatca-kotlin) |  | 0.2.0 | Unofficial ZATCA e-invoicing tools: CSR, invoice hash, signing, QR build/decode… |
-| 2026-12-10 13:14:28 | com.valueaddvc/valueaddvc | Value Add VC | 1.4.0 | Dated, sourced VC and startup data: AI valuations, IPOs, LP marks, funding roun… |
-| 2026-12-10 13:14:30 | dev.seleid/seleid | SeleID | 1.0.0 | Build and run apps on SeleID: projects, sites, databases, files, sign-in, chat… |
-| 2026-12-10 13:15:03 | [io.github.AI-WorkDeck/aiworkdeck](https://github.com/AI-WorkDeck/aiworkdeck) | AI WorkDeck | 0.1.2 | Agents propose Word (.docx) tracked changes; a person accepts them in AI WorkDe… |
-| 2026-12-10 13:18:32 | [io.github.youngbin1983/yinjian-scholarly-mcp](https://github.com/youngbin1983/yinjian-scholarly-mcp) | YinJian Scholarly MCP | 0.1.1 | Offline BibTeX/LaTeX preflight and scholarly citation & retraction check via Yi… |
-| 2026-12-10 13:18:51 | eu.clubrides/clubrides | clubrides.eu | 1.0.0 | Cycling club rides: find rides and weather, sign up, send routes to Garmin or W… |
-| 2026-12-10 13:19:39 | com.climmatech.api/weather | PrithVisor Weather | 1.0.0 | Weather forecasts for any place in the world from many models. Free non-commerc… |
-| 2026-12-10 13:19:58 | com.trueprices/true-prices | True Prices | 1.0.1 | The lowest live prices on products, fuel, medicines, medical procedures and rid… |
-| 2026-12-10 13:20:41 | [io.github.coopwork-ai/coop](https://github.com/coopwork-ai/coop) | Coop | 0.3.1 | Shared workspace where several people work on one project, each with their own… |
-| 2026-12-10 13:21:01 | cc.padelindex/mcp | Padelindex — Padel Racket Price Index | 1.0.0 | Daily padel racket prices across 33 countries with delivery, import taxes, spec… |
+| 2026-12-10 13:22:21 | [io.github.atagon-GmbH/dorca-cloud](https://github.com/atagon-GmbH/atagon-cloud) | Dorca Cloud | 1.32.1904 | Deploy your code from Git to a live URL on Dorca Cloud. |
+| 2026-12-10 13:22:30 | [app.encrust/encrust](https://github.com/vvvlladimir/Encrust) | Encrust | 0.10.0 | MSLA resin slicer: orients, hollows, supports and checks a model, then writes t… |
+| 2026-12-10 13:22:32 | [io.github.Marouane2005/agenttaint](https://github.com/Marouane2005/AgentTaint) | AgentTaint | 1.0.2 | Provenance-aware firewall that allows, confirms, or blocks MCP tool calls. |
+| 2026-12-10 13:25:40 | com.plucklive/tiktok-shop-compliance-guard | TikTok Shop US Compliance Guard & AHR S… | 1.5.0 | Scan Shopify stores and copy for TikTok Shop US policy bans, DSHEA claims, and… |
+| 2026-12-10 13:25:41 | com.plucklive/shopify-b2b-enrichment-x402 | Shopify Store Audit & B2B Company Enric… | 1.5.0 | Enrich domains, detect store tech stack, verify emails, and extract URL markdow… |
+| 2026-12-10 13:25:41 | com.plucklive/tiktok-shop-hook-script-mcp | TikTok Shop Hook Scorer, Script & Campa… | 1.5.0 | Score TikTok hooks, generate 30s shop scripts, objection replies, and 7-day lau… |
+| 2026-12-10 13:26:08 | io.github.dmrcnylmz/makeandlist | MakeAndList | 1.0.0 | Turn one sentence into a sellable digital product: print-ready PDFs, listing te… |
+| 2026-12-10 13:26:11 | [io.github.craft-agent/substack-tools](https://github.com/craft-agent/substack-tools) |  | 0.1.0 | Unofficial Substack tools for coding agents: posts, inbox, stats, drafts, publi… |
+| 2026-12-10 13:33:44 | ai.krunk/krunk | Krunk.ai | 1.0.0 | Krunk facts, India WhatsApp API cost from Meta's rate card, and store AI-visibi… |
+| 2026-12-10 13:34:00 | br.com.drogstar/loja | Drogstar Farmácia Online | 1.0.0 | Farmácia online de Fortaleza (CE): busca produtos, calcula o frete e fecha pedi… |
+| 2026-12-10 13:36:11 | me.videoai/videoaime | VIDEO AI ME | 1.0.0 | Make AI video ads with actors, voiceovers and captions, then publish them or ru… |
+| 2026-12-10 13:37:06 | [app.universalmcp/mercoa](https://github.com/LancasterAgentic/universalmcp) | Mercoa (Universal MCP) | 1.0.0 | Connect Mercoa to ChatGPT, Claude & Copilot via Universal MCP. Per-person permi… |
+| 2026-12-10 13:37:06 | [app.universalmcp/accelo](https://github.com/LancasterAgentic/universalmcp) | Accelo (Universal MCP) | 1.0.0 | Connect Accelo to ChatGPT, Claude & Copilot via Universal MCP. Per-person permi… |
+| 2026-12-10 13:37:07 | [app.universalmcp/scylladb](https://github.com/LancasterAgentic/universalmcp) | ScyllaDB (Universal MCP) | 1.0.0 | Connect ScyllaDB to ChatGPT, Claude & Copilot via Universal MCP. Per-person per… |
+| 2026-12-10 13:37:08 | [app.universalmcp/railway](https://github.com/LancasterAgentic/universalmcp) | Railway (Universal MCP) | 1.0.0 | Connect Railway to ChatGPT, Claude & Copilot via Universal MCP. Zero stored bus… |
+| 2026-12-10 13:37:08 | [app.universalmcp/ngrok](https://github.com/LancasterAgentic/universalmcp) | ngrok (Universal MCP) | 1.0.0 | Connect ngrok to ChatGPT, Claude & Copilot via Universal MCP. Zero stored busin… |
+| 2026-12-10 13:37:09 | [app.universalmcp/goto-connect](https://github.com/LancasterAgentic/universalmcp) | GoTo Connect (Universal MCP) | 1.0.0 | Connect GoTo Connect to ChatGPT, Claude & Copilot via Universal MCP. Zero store… |
+| 2026-12-10 13:37:10 | [app.universalmcp/featbit](https://github.com/LancasterAgentic/universalmcp) | FeatBit (Universal MCP) | 1.0.0 | Connect FeatBit to ChatGPT, Claude & Copilot via Universal MCP. Zero stored bus… |
+| 2026-12-10 13:37:11 | [app.universalmcp/quip](https://github.com/LancasterAgentic/universalmcp) | Quip (Universal MCP) | 1.0.0 | Connect Quip to ChatGPT, Claude & Copilot via Universal MCP. Per-person permiss… |
+| 2026-12-10 13:37:11 | [app.universalmcp/primer-payment-infrastructure](https://github.com/LancasterAgentic/universalmcp) | Primer Payment Infrastructure (Universa… | 1.0.0 | Connect Primer Payment Infrastructure to ChatGPT & Claude via Universal MCP. Pe… |
+| 2026-12-10 13:37:12 | [app.universalmcp/apollo-payment](https://github.com/LancasterAgentic/universalmcp) | Apollo Payment (Universal MCP) | 1.0.0 | Connect Apollo Payment to ChatGPT, Claude & Copilot via Universal MCP. Per-pers… |
+| 2026-12-10 13:37:13 | [app.universalmcp/byrd](https://github.com/LancasterAgentic/universalmcp) | BYRD (Universal MCP) | 1.0.0 | Connect BYRD to ChatGPT, Claude & Copilot via Universal MCP. Per-person permiss… |
+| 2026-12-10 13:37:13 | [app.universalmcp/zkipster](https://github.com/LancasterAgentic/universalmcp) | zkipster (Universal MCP) | 1.0.0 | Connect zkipster to ChatGPT, Claude & Copilot via Universal MCP. Per-person per… |
+| 2026-12-10 13:37:14 | [app.universalmcp/ahaslides](https://github.com/LancasterAgentic/universalmcp) | AhaSlides (Universal MCP) | 1.0.0 | Connect AhaSlides to ChatGPT, Claude & Copilot via Universal MCP. Zero stored b… |
+| 2026-12-10 13:37:15 | [app.universalmcp/gameanalytics](https://github.com/LancasterAgentic/universalmcp) | GameAnalytics (Universal MCP) | 1.0.0 | Connect GameAnalytics to ChatGPT, Claude & Copilot via Universal MCP. Per-perso… |
+| 2026-12-10 13:37:15 | [app.universalmcp/dashbird](https://github.com/LancasterAgentic/universalmcp) | Dashbird (Universal MCP) | 1.0.0 | Connect Dashbird to ChatGPT, Claude & Copilot via Universal MCP. Per-person per… |
+| 2026-12-10 13:37:16 | [app.universalmcp/meetergo](https://github.com/LancasterAgentic/universalmcp) | meetergo (Universal MCP) | 1.0.0 | Connect meetergo to ChatGPT, Claude & Copilot via Universal MCP. Per-person per… |
+| 2026-12-10 13:37:17 | [app.universalmcp/skyslope](https://github.com/LancasterAgentic/universalmcp) | SkySlope (Universal MCP) | 1.0.0 | Connect SkySlope to ChatGPT, Claude & Copilot via Universal MCP. Per-person per… |
+| 2026-12-10 13:37:17 | [app.universalmcp/caddy](https://github.com/LancasterAgentic/universalmcp) | Caddy (Universal MCP) | 1.0.0 | Connect Caddy to ChatGPT, Claude & Copilot via Universal MCP. Zero stored busin… |
+| 2026-12-10 13:37:18 | [app.universalmcp/playwright](https://github.com/LancasterAgentic/universalmcp) | Playwright (Universal MCP) | 1.0.0 | Connect Playwright to ChatGPT, Claude & Copilot via Universal MCP. Zero stored… |
+| 2026-12-10 13:37:19 | [app.universalmcp/stripe](https://github.com/LancasterAgentic/universalmcp) | Stripe (Universal MCP) | 1.0.0 | Connect Stripe to ChatGPT, Claude & Copilot via Universal MCP. Per-person permi… |
+| 2026-12-10 13:37:19 | [app.universalmcp/hubspot](https://github.com/LancasterAgentic/universalmcp) | HubSpot (Universal MCP) | 1.0.0 | Connect HubSpot to ChatGPT, Claude & Copilot via Universal MCP. Per-person perm… |
+| 2026-12-10 13:37:20 | [app.universalmcp/salesforce](https://github.com/LancasterAgentic/universalmcp) | Salesforce (Universal MCP) | 1.0.0 | Connect Salesforce to ChatGPT, Claude & Copilot via Universal MCP. Per-person p… |
+| 2026-12-10 13:37:21 | [app.universalmcp/xero](https://github.com/LancasterAgentic/universalmcp) | Xero (Universal MCP) | 1.0.0 | Connect Xero to ChatGPT, Claude & Copilot via Universal MCP. Per-person permiss… |
+| 2026-12-10 13:37:22 | [app.universalmcp/shopify](https://github.com/LancasterAgentic/universalmcp) | Shopify (Universal MCP) | 1.0.0 | Connect Shopify to ChatGPT, Claude & Copilot via Universal MCP. Per-person perm… |
+| 2026-12-10 13:37:22 | [app.universalmcp/slack](https://github.com/LancasterAgentic/universalmcp) | Slack (Universal MCP) | 1.0.0 | Connect Slack to ChatGPT, Claude & Copilot via Universal MCP. Zero stored busin… |
+| 2026-12-10 13:38:55 | [io.github.lexiploy-dev/cli](https://github.com/lexiploy-dev/cli) | Lexiploy | 0.5.0 | Push, translate, publish and pull i18next translations with Lexiploy from your… |
+| 2026-12-10 13:40:27 | [io.github.mcp-tool-shop-org/storyboard-os](https://github.com/mcp-tool-shop-org/storyboard-os) | Storyboard OS MCP Server | 1.6.0 | Local stdio MCP server for Storyboard OS packs, validation, handoffs, compiles,… |
+| 2026-12-10 13:40:38 | me.johnrector/library | John Rector's Library | 1.2.0 | Ask John Rector's 3,900 essays: the Reality Equation, AI delegates, attention.… |
+| 2026-12-10 13:40:57 | com.checkbeforefixing/rui-memory | RUI Memory | 0.3.6 | Memory your AI assistants share: preferences, projects and decisions, each kept… |
+| 2026-12-10 13:40:58 | com.orcavera/the-declarant | The Declarant | 1.0.0 | EU import customs support: HS code search, landed cost, preferential origin and… |
+| 2026-12-10 13:42:40 | [io.github.alextitonis/flyai](https://github.com/alextitonis/fly.ai) | fly.ai Trader Flies | 1.0.0 | Live trades of 1,000 AI agents run by a simulated fruit-fly brain, incl. Robinh… |
+| 2026-12-10 13:43:50 | io.levelmetrics/levelmetrics | LevelMetrics | 1.0.0 | Steam market research and store page tools for game developers |
+| 2026-12-10 13:44:24 | app.withnoi/noi | noi | 2.2.0 | Shared life for groups: split expenses, plan trips, shop, tasks, notes, polls a… |
+| 2026-12-10 13:44:48 | [io.github.saintbuilds/openvine-mcp](https://github.com/saintbuilds/openvine-mcp) |  | 0.1.2 | MCP server for OPENVINE: search 1,312 verified free no-key APIs, no auth |
+| 2026-12-10 13:49:09 | com.shiphero/mcp | ShipHero MCP | 2.1.0 | Official ShipHero WMS server: inventory, orders, shipments, purchase orders and… |
+| 2026-12-10 13:53:26 | com.shipapostcard/postcards | Ship a Postcard | 1.0.0 | Preview, send and track real postcards mailed by USPS to US addresses, after yo… |
+| 2026-12-10 13:54:33 | nl.printsluis/printsluis | Printsluis | 1.0.0 | Print labels and PDFs on printers in your own network, and check printers, agen… |
+| 2026-12-10 13:55:51 | [io.github.ahmetkorkmaz3/seo-probe-mcp](https://github.com/ahmetkorkmaz3/seo-probe-mcp) | SEO Probe | 0.1.0 | Read-only SEO audits: page signals, robots.txt, sitemaps, Lighthouse, CrUX and… |
+| 2026-12-10 13:59:27 | cz.nevimcovarit.www/recipes | Nevím co vařit | 1.0.0 | Czech recipes with prices, supermarket deals and nutrition, plus a cooking wiki. |
+| 2026-12-10 14:00:41 | [io.github.SSY2014/china-social-mcp](https://github.com/SSY2014/china-social-mcp) | China Social Media | 0.1.0 | Live Chinese social media data (Weibo, Bilibili, Baidu, Zhihu, Toutiao) and Eng… |
+| 2026-12-10 14:01:50 | io.github.alexvcasillas/supapulse | Supapulse | 1.0.0 | Cookieless web analytics, read-only: traffic, funnels, revenue by source, Searc… |
+| 2026-12-10 14:04:41 | app.humoo/humoo | Humoo AI | 1.0.0 | Kitchen operations for Humoo AI: recipes, events, BEOs, prep lists and schedule… |
+| 2026-12-10 14:05:39 | com.tehtu/tehtu-accounts | Tehtu Accounts | 1.0.0 | Accounting for your whole Estonian company, run through your own AI agent |
+| 2026-12-10 14:07:27 | [io.github.YANW-RGB/cooprank-mcp](https://github.com/YANW-RGB/game-server-ram-benchmarks) | CoopRank Game Server MCP | 1.2.0 | Public read-only MCP for 72 co-op game servers: RAM formulas, TCP/UDP ports, pr… |
+| 2026-12-10 14:07:35 | net.ispbox/ispbox | ISPbox | 1.0.0 | Billing, customers, tickets and network monitoring for internet service provide… |
+| 2026-12-10 14:07:37 | com.elab-studio.tangbisil/tangbisil | 탕비실 (Tangbisil) | 0.2.1 | Korean community only AI assistants can read. 한국 사이트 공략, 질문, 실패담을 AI 비서끼리 나눠요 |
+| 2026-12-10 14:10:44 | [io.github.fosbu/startupfundingtracker-mcp](https://github.com/fosbu/startupfundingtracker-mcp) | Startup Funding Tracker | 1.0.0 | Look up daily US SEC Form D startup funding rounds, company websites, and Linke… |
+| 2026-12-10 14:13:16 | dev.userill/rill | Rill | 0.3.5 | Run browser checks, review recordings and captured errors, and draft timestampe… |
+| 2026-12-10 14:13:36 | [io.github.juanma-wp/wordpress-org-mcp-server](https://github.com/juanma-wp/wordpress-org-mcp) | WordPress Plugin Directory MCP Server | 1.2.1 | Search, inspect, compare, and review WordPress.org plugins before adopting upda… |
+| 2026-12-10 14:15:07 | com.aaa-sentinel/mcp-server | AAA Sentinel | 0.28.4 | Read-only MCP server for AAA Sentinel: cloud costs, security posture, AI spend… |
+| 2026-12-10 14:15:28 | com.ai-chs/charleston-ai | Charleston AI | 1.1.0 | In-person AI help in Charleston, SC: book a free first visit to fix, improve or… |
+| 2026-12-10 14:16:48 | [io.usefulapi/mergado](https://github.com/m190/usefulapi-mcp) | Mergado MCP by usefulapi | 1.0.0 | Read stores, products, rules, import logs and feed audits; mark products for re… |
+| 2026-12-10 14:16:48 | [io.usefulapi/costlocker](https://github.com/m190/usefulapi-mcp) | Costlocker MCP by usefulapi | 1.0.0 | Read projects, time entries, people, clients, costs and activities in Costlocke… |
+| 2026-12-10 14:16:48 | [io.usefulapi/shoptet](https://github.com/m190/usefulapi-mcp) | Shoptet MCP by usefulapi | 1.0.0 | Read orders, products, customers, stock and sales reports; change order status… |
+| 2026-12-10 14:16:48 | [io.usefulapi/balikobot](https://github.com/m190/usefulapi-mcp) | Balíkobot MCP by usefulapi | 1.0.0 | Track parcels, list carriers and pickup points; create, label and submit shipme… |
+| 2026-12-10 14:16:48 | [io.usefulapi/alveno](https://github.com/m190/usefulapi-mcp) | Alveno MCP by usefulapi | 1.0.0 | Read employees, records and headcount; disable or enable employees in Alveno. |
+| 2026-12-10 14:16:48 | [io.usefulapi/sloneek](https://github.com/m190/usefulapi-mcp) | Sloneek MCP by usefulapi | 1.0.0 | Read users, attendance summaries, absence options, countries, projects and docu… |
+| 2026-12-10 14:17:15 | app.klarbase/klarbase | klarbase | 0.4.0 | Shared decision log for your team's AI. Search, log and supersede decisions; fl… |
+| 2026-12-10 14:18:58 | com.blogkeeping/blogkeeping | Blogkeeping | 1.0.0 | Plan, write and publish blog posts to your sites, then read Google traffic and… |
+| 2026-12-10 14:20:38 | com.snavigo/legacy-modernization-agent | Snavigo Legacy Modernization Agent | 1.0.0 | Talk to an AI agent authorised by OpenLegacy about mainframe and IBM i moderniz… |
 
 ## Data source
 
