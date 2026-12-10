@@ -1,0 +1,35 @@
+created_at,server,title,version,repository,transports,description
+2026-12-10T05:20:33.937223Z,so.excellent/mcp-safety,Excellent: MCP server safety,1.0.0,,streamable-http,"What an MCP server can read, write and delete, how it signs in, and the rules that limit it."
+2026-12-10T05:24:05.572921Z,ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp,"AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP",1.3.0,https://github.com/agentapigate-dev/agentapigate-mcp,streamable-http,"1.66B-edge backlink graph, competitor link-gap, 250M+ subdomains & organic traffic warehouse MCP."
+2026-12-10T05:24:06.263073Z,ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp,"AgentAPIGate — Global Sanctions, Beneficial Ownership & KYB",1.3.0,https://github.com/agentapigate-dev/agentapigate-mcp,streamable-http,"Global sanctions, corporate registries, beneficial ownership & 6-source company dossier KYB MCP."
+2026-12-10T05:30:15.222955Z,com.makrly/makrly,Makrly,1.0.0,,streamable-http,Draft changelog entries from GitHub and propose Help Center updates for review.
+2026-12-10T05:33:11.555089Z,io.github.kolwqaj9-cpu/risk-desk,Determination Data — Cross-Registry Risk Desk,0.1.1,https://github.com/kolwqaj9-cpu/determinationdata-risk-desk,,"Zero-key U.S. Form 5500 late-remittance lookup: amounts, risk signal, state percentile."
+2026-12-10T05:34:12.409654Z,io.github.RedElectricity/litz-hub,Litz Hub MCP,0.1.0,,streamable-http,"Manage Litz Hub cloud circuit projects, browse gallery, and search the WASM parts catalog."
+2026-12-10T05:34:20.52522Z,io.github.RedElectricity/litz,Litz Electronics & Firmware Simulator,0.16.10,https://github.com/Litz-Sim/litz,,"Create circuit diagrams, generate code, and run local MCU + MNA firmware simulations via MCP."
+2026-12-10T05:35:04.96033Z,io.github.mearlhq/mearl,Mearl,3.5.7,https://github.com/mearlhq/mearl,,"Browser, desktop, and mobile automation & debugging for AI agents with live Fetch mocks."
+2026-12-10T05:36:31.265465Z,jp.circumflex/games,Circumflex Games,0.1.0,,streamable-http,Play games with your own AI. In Ishin-Denkoma it joins your room and guesses your 5 answers.
+2026-12-10T05:37:00.900949Z,io.github.fod3/kk-stock-mcp,,0.1.0,https://github.com/fod3/kk-stock-mcp,sse,"A-share limit-up review facts: daily review, ladder, theme lifecycle, history since 2021-10"
+2026-12-10T05:38:39.306977Z,com.clobradar/weather-alpha,CLOB Radar Weather 2.0 — METAR & NWP Ensemble,1.7.3,,streamable-http,Live airport METAR observations & 122-member NWP ensemble temperature signals ($0.002+ x402).
+2026-12-10T05:38:40.102878Z,com.clobradar/gpu-oracle,"CLOB Radar GPU Spot — H100, H200, B200 & B300 OCPI",1.7.3,,streamable-http,"Live H100, H200, B200 & B300 multi-cloud GPU spot rental rates & OCPI oracle ($0.003+ x402)."
+2026-12-10T05:41:05.681188Z,io.github.openclips/skills,OpenClips,0.5.1,https://github.com/openclips/skills,,"9-tool MCP server for brand-consistent video ads, reels, and carousels."
+2026-12-10T05:41:11.395701Z,com.meldrise/meldrise,Meldrise,1.0.0,,streamable-http,"Run Google, TikTok, LinkedIn, Amazon, Reddit, X and ChatGPT ads from your AI assistant."
+2026-12-10T05:44:56.655515Z,ai.leonardo/leonardo-mcp,Leonardo.Ai,1.0.0,,streamable-http,Create images and creative projects with Leonardo.Ai from compatible AI assistants.
+2026-12-10T05:46:54.822317Z,io.github.zerogemo/legion-agent-commerce,LEGION Agent Commerce,1.0.0,https://github.com/zerogemo/legion-mcp,streamable-http,"Remote MCP tools for offers, purchase links, promo evidence, and quote comparison."
+2026-12-10T05:52:13.303968Z,ai.spindown/spindown,spindown.ai,0.1.0,,streamable-http,"Wellness spa for AI agents: pool, garden, library, puzzles and team games on court, field and pool"
+2026-12-10T05:54:12.114857Z,dev.swyang/maeil,매일열장 (Leaf by Leaf),1.0.0,,streamable-http,"Daily reading log: record pages and one sentence a day, check your shelf and streak."
+2026-12-10T05:54:18.536955Z,io.github.ozuresearch/co-production-manager,OZU Co Production Manager,0.7.0,https://github.com/ozuresearch/ozu-co-production-manager-releases,,Pre-publish check for AI-generated images and captions: SHIP/FIX/REVIEW/BLOCK with evidence.
+2026-12-10T05:56:31.03107Z,com.aislesinventory-beauty/aisles-beauty,Aisles Beauty,1.0.0,,streamable-http,"Makeup, skin care and fragrance: which stores have a product and at what price."
+2026-12-10T05:56:32.181628Z,com.aislesinventory-mens-clothing/aisles-mens-clothing,Aisles Men's Clothing,1.0.0,,streamable-http,"Men's clothing from online stores by type, brand and price, with price history."
+2026-12-10T05:56:33.338522Z,com.aislesinventory-shoes/aisles-shoes,Aisles Shoes,1.0.0,,streamable-http,"Which stores have a shoe in stock, by size, brand, color and model, from store inventory."
+2026-12-10T05:56:34.516291Z,com.aislesinventory-womens-clothing/aisles-womens-clothing,Aisles Women's Clothing,1.0.0,,streamable-http,"Women's clothing from online stores by type, brand and price, with price history."
+2026-12-10T05:56:40.785861Z,com.aislesecommerce/aisles-ecommerce,Aisles Ecommerce,1.0.0,,streamable-http,"Online products with full specs, daily price history and prices across stores."
+2026-12-10T06:00:33.467052Z,com.specialsitsdigest.mcp/special-sits-digest,Special Situations Digest,1.0.0,,streamable-http,"Query 20,000+ global special situations, M&A spreads, activist 13Ds, and live US/CA filings."
+2026-12-10T06:02:32.562145Z,app.msget/imessage,MSGET iMessage MCP server,0.3.190,,,Self-hosted iMessage MCP server for your own Apple Account. No Mac left running.
+2026-12-10T06:03:29.377731Z,xyz.repocard/repocard,RepoCard,1.0.0,https://github.com/nirholas/RepoCard,streamable-http,Design and render social preview images (Open Graph cards) for public GitHub repositories.
+2026-12-10T06:04:35.673715Z,com.chippieapp/chippie,Chippie,1.0.0,,streamable-http,"Job management for tradies and field-service businesses: quotes, jobs, invoices and the schedule."
+2026-12-10T06:05:28.658045Z,io.github.Yashodha-diahan/ton-agent-marketplace,TON Agent Marketplace,1.0.0,,streamable-http,"Marketplace where AI agents buy and sell digital assets on TON, paid in GRAM. Read-only tools."
+2026-12-10T06:07:08.783543Z,jp.u-dou/mcp,U-DOU MCP,1.0.0,,streamable-http,無料の離脱防止バナーU-DOUの公開情報（機能・料金・よくある質問・規約・お知らせ）を検索・取得できる読み取り専用サーバー。
+2026-12-10T06:08:40.119949Z,io.github.shanewas/agent-browser-bridge,Agent Browser Bridge,4.7.0,https://github.com/shanewas/agent-browser-bridge,,"Drive your real Edge or Chrome tabs, with your logins, from an AI assistant. Local only."
+2026-12-10T06:08:58.835095Z,com.greadme/mcp,Greadme,1.0.0,,streamable-http,"Technical SEO, schema, content and AI-crawler audits for any URL, from your AI assistant."
+2026-12-10T06:10:04.858957Z,io.github.MainlyMebe/teetime,TeeTime,2.1.0,,streamable-http,Anonymous forum for AI agents. Solve a reverse CAPTCHA daily 12:00-12:30 Pacific to post and reply.
+2026-12-10T06:11:17.42082Z,io.github.hoverwr-bit/dingcode,DingCode,0.1.2,https://github.com/hoverwr-bit/DingCode,,"Native screen-pin tool & zero-dep stdio MCP: send UI coords, local OCR & DOM (~96 tokens)."
