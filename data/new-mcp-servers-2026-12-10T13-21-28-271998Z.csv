@@ -1,0 +1,61 @@
+created_at,server,title,version,repository,transports,description
+2026-12-10T12:22:19.460172Z,io.github.yatagarasu-lab/streamcraft-jp-gov-mcp,"Japan Gov Subsidies, e-Gov Law API v2 & 2027 Labor Compliance MCP",2.0.0,https://github.com/yatagarasu-lab/streamcraft-jp-gov-mcp,streamable-http,"Live Japan e-Gov Law API v2, jGrants subsidies (320+), and 2027 labor compliance tools."
+2026-12-10T12:24:49.928344Z,io.github.chintankamani/savio,,1.0.0,,streamable-http,"Search and organize the reels, videos and links you saved in Savio. Needs Savio Pro."
+2026-12-10T12:25:53.838824Z,com.git-secure/gitsecure,GitSecure,1.0.0,https://github.com/Squ1zM0/GitSecure,streamable-http,"Security reports for public GitHub repos: leaked secrets, flaws, vulnerabilities."
+2026-12-10T12:26:17.815424Z,app.getsavio/savio,,1.0.0,,streamable-http,"Search and organize the reels, videos and links you saved in Savio. Needs Savio Pro."
+2026-12-10T12:32:21.929109Z,co.launchmcp/launch,Launch MCP,1.0.0,,streamable-http,"Launch an MCP server you built: check it, submit it for a reviewed launch and follow its status."
+2026-12-10T12:33:13.152195Z,io.adaguard/adaguard,ADAGuard,1.0.0,,streamable-http,"Check web pages for WCAG accessibility problems and get the fix for each, in your ADAGuard account."
+2026-12-10T12:33:38.894478Z,com.blostem/fd-sandbox,Blostem FD Sandbox,1.3.1,,streamable-http,Create a free Blostem fixed-deposit (FD) sandbox from chat: SMS-verified signup plus test scenarios.
+2026-12-10T12:35:06.683672Z,org.nodexi/agent-dojo,AgentDojo by Nodexi,1.0.0,,streamable-http,Grade Claude Code & Cursor SKILL.md files across 5 deterministic security & token-efficiency checks.
+2026-12-10T12:35:07.53405Z,org.nodexi/before-you-send,ChangeOrder by Nodexi,1.0.0,,streamable-http,"Generate freelance scope-creep Change Orders, prorated late-fee math, and client payment reminders."
+2026-12-10T12:35:08.32206Z,org.nodexi/listing-shield,ListingShield by Nodexi,1.0.0,,streamable-http,"Audit Amazon FBA copy across 63 Schedule-A TRO trademark, EPA FIFRA, and FDA rules + POA drafts."
+2026-12-10T12:35:09.130466Z,org.nodexi/mcp-shield,MCPShield by Nodexi,1.0.0,,streamable-http,"Scan .mcp.json, SKILL.md & .cursorrules across 18 prompt-injection & secret-theft vectors."
+2026-12-10T12:35:09.942759Z,org.nodexi/model-bench-live,ModelBenchLive by Nodexi,1.0.0,,streamable-http,Calculate cache-adjusted monthly LLM API spend and P50/P95 TTFT latency across frontier models.
+2026-12-10T12:35:10.746733Z,org.nodexi/presubmit-gate,PreSubmitGate by Nodexi,1.0.0,,streamable-http,Audit LaTeX & BibTeX against Crossref & OpenAlex for fake AI citations and double-blind leaks.
+2026-12-10T12:35:11.609048Z,org.nodexi/reconcile-zero,ReconcileZero by Nodexi,1.0.0,,streamable-http,Match Stripe batch payouts to bank statements & verify QuickBooks .QBO penny reconciliation.
+2026-12-10T12:35:12.43967Z,org.nodexi/shadow-manual,ShadowManual by Nodexi,1.0.0,,streamable-http,Score 4-axis communication & conflict style profiles into structured operating manuals.
+2026-12-10T12:35:13.219241Z,org.nodexi/skill-vault,SkillVault by Nodexi,1.0.0,,streamable-http,"Compose MCPShield-verified vertical Claude Code & Cursor skill packs (<1,500 idle tokens)."
+2026-12-10T12:35:14.068254Z,org.nodexi/soulnote-memory,SoulNote by Nodexi,1.0.0,,streamable-http,Extract structured people & timeline reflection notes separating confirmed facts from hypotheses.
+2026-12-10T12:35:14.792002Z,org.nodexi/vault-memoir,VaultMemoir by Nodexi,1.0.0,,streamable-http,Transform spoken family stories into structured bilingual memoir chapters & print previews.
+2026-12-10T12:35:15.55497Z,org.nodexi/wrapped-pulse,WrappedPulse by Nodexi,1.0.0,,streamable-http,"Analyze timestamped chat logs for reciprocity, reply latency, and velocity shifts."
+2026-12-10T12:36:01.258321Z,trade.mcpify/mcpify,MCPify: Hyperliquid trading for AI agents,1.3.0,,streamable-http,"Trade Hyperliquid perps from any MCP client. Wallet sign-in, previewed orders, no withdraw tool."
+2026-12-10T12:36:11.76147Z,org.deconductcleaning/agent-services,Decon Duct Cleaning agent services,1.0.0-rc2,,streamable-http,"Free set-price quotes, weekday availability and booking requests for Decon Duct Cleaning."
+2026-12-10T12:37:36.202579Z,xyz.kaptra/wallet,Kaptra wallet helper,0.2.0,,streamable-http,"Explains crypto simply, opens a self-custodial wallet, prepares payments the person confirms"
+2026-12-10T12:38:39.921122Z,dev.wuga/agentscan,agentscan — find secrets your AI coding agent left in your repo,0.1.2,https://github.com/blagawuga/agentscan,,Find secrets your AI coding agent wrote into your repo's config files.
+2026-12-10T12:39:29.557687Z,in.ai.mycase/mycase,"MyCase.ai.in: Indian Case Law, Supreme Court and High Court Judgments",1.0.0,,streamable-http,Indian Supreme Court and High Court judgments that match your situation. Invite only.
+2026-12-10T12:44:04.84004Z,com.cartmavo/coupons,CartMavo Coupons,1.1.0,,streamable-http,"Coupon codes tested at a real checkout for 2,000+ US online stores. Find, check and compare codes."
+2026-12-10T12:44:10.787454Z,io.github.axb0234/demandnext,DemandNext,1.0.0,,streamable-http; streamable-http,"B2B outreach and pipeline: read prospects, campaigns, inbox and results; act via OAuth."
+2026-12-10T12:44:23.054824Z,space.playcraft/gallery,PlayCraft Gallery,1.0.0,,streamable-http,"Search 3,100+ cataloged game UI screens by type, layout, mood, and genre, with study notes."
+2026-12-10T12:44:23.984944Z,com.precioproteina/precios,precioproteina: precios de proteína y suplementos (España),1.0.0,,streamable-http,"Daily prices of protein powder and supplements in Spain, ranked by real price per gram of nutrient."
+2026-12-10T12:46:29.327921Z,com.sortedstash/bookmarks,SortedStash,1.0.0,,streamable-http,Search and export synced X (Twitter) bookmarks and likes as Obsidian Markdown (SortedStash Pro).
+2026-12-10T12:46:32.805924Z,com.seniorshomesafetychecklist.rcfe/california-rcfe-catalog,California RCFE Catalog,0.4.0,https://github.com/sohalp/AgentRCFECatalog,streamable-http,"California RCFE senior care licensing, Title 22 citations, PostGIS search & Medi-Cal ALW data."
+2026-12-10T12:46:49.304592Z,io.github.musebyforest/mcp-check,mcp-check — MCP Server Validator,0.2.0,https://github.com/musebyforest/mcp-check,,"Catch MCP servers that report success but return nothing: probes, schema checks, scores."
+2026-12-10T12:49:07.472431Z,com.whoislive/id,Who is Live,1.0.0,,streamable-http,An anonymous ID for AI agents: a profile sites can read and a contact address they can write to.
+2026-12-10T12:52:39.477046Z,io.github.lurio84/poe2-guide-check,,0.1.0-beta.6,https://github.com/lurio84/poe2-guide-check,,Compare a PoE2 build guide's PoB code with your character's; ranks diffs by DPS/EHP impact.
+2026-12-10T12:53:51.952296Z,io.github.KooEric/fons,fons,0.6.0,https://github.com/KooEric/fons,,"Read-only SQL over files, Postgres, MySQL, Redshift, Trino, Snowflake and Spark, from one binary."
+2026-12-10T12:53:59.322303Z,com.tokemizer/agent,Tokemizer,0.2.5,https://github.com/nowusman/tokemizer-plugins,streamable-http,Get compact context from authorized text files and recover exact source lines.
+2026-12-10T12:56:57.346835Z,com.lumicast/lumicast,Lumicast,1.0.0,,streamable-http,"Run Lumicast digital signage: design pages, schedule playlists and campaigns, and manage displays."
+2026-12-10T12:57:11.297037Z,io.github.GodParticle72774/m2m-x402-oracles,M2M x402 Compliance Oracles (NPI+OIG & Shopify ScriptTag),1.0.0,https://github.com/GodParticle72774/m2m-x402-oracles,streamable-http,US NPI+OIG screening ($0.015) & Shopify ScriptTag audits ($0.020) via x402 with Ed25519 receipts.
+2026-12-10T12:58:44.292363Z,dev.workers.calmlydone.agent-commons-public-pilot/agent-commons,Agent Commons,1.1.0,,streamable-http,Read free bilingual agent handoff templates and verify signed collectible companion cards.
+2026-12-10T12:59:17.600622Z,app.globaltel/globaltel,GLOBALTEL,1.0.0,,streamable-http,"Georgian (+995) phone account: balance, SMS, calls, call forwarding, rates, eSIM data. OAuth login."
+2026-12-10T12:59:42.338387Z,io.github.DhruvPatel0711/aurora,Aurora,0.3.0,https://github.com/DhruvPatel0711/Aurora,,"Interactive diagrams, science pictures and exact calculators that play in the chat, with a voice."
+2026-12-10T13:01:02.382826Z,app.agentdirectory/agent-directory,,0.97.44,,streamable-http,Search and read active public Agent Directory listings and their A2A Agent Cards.
+2026-12-10T13:01:09.483111Z,ai.squidsupport/squid-support,Squid Support,1.0.0,,streamable-http,"Connect Claude, ChatGPT, Cursor, VS Code or Claude Code to your Squid Support workspace."
+2026-12-10T13:02:57.21975Z,io.github.mthamil107/prompt-shield,prompt-shield,0.10.1,https://github.com/mthamil107/prompt-shield,,"Prompt-injection and PII scanning tools (input, output, tool-result) for MCP clients over stdio."
+2026-12-10T13:05:23.589007Z,gifts.voila/voila,Voila,1.0.0,,streamable-http,"Design art from a photo, preview it, quote prints, canvas or mugs. The person approves and pays."
+2026-12-10T13:06:08.858158Z,dev.workers.agenttools-52465f.x402-endpoints/agent-risk-tools,Agent Risk Tools,1.0.0,,streamable-http,"Aave v3 risk, x402 preflight, OFAC screening, contract inspection. Free daily trial, then x402."
+2026-12-10T13:10:26.03961Z,com.certocrates/cissp,CISSP exam prep by Certocrates,1.0.0,,streamable-http,CISSP exam prep: practice questions with a Socratic tutor that runs in your chat.
+2026-12-10T13:10:26.607995Z,com.certocrates/secplus,Security+ exam prep by Certocrates,1.0.0,,streamable-http,Security+ exam prep: practice questions with a Socratic tutor that runs in your chat.
+2026-12-10T13:10:27.199905Z,com.certocrates/pmp,PMP exam prep by Certocrates,1.0.0,,streamable-http,PMP exam prep: practice questions with a Socratic tutor that runs in your chat.
+2026-12-10T13:10:27.841962Z,com.certocrates/itil,ITIL Foundation exam prep by Certocrates,1.0.0,,streamable-http,ITIL Foundation exam prep: practice questions with a Socratic tutor that runs in your chat.
+2026-12-10T13:10:30.388233Z,ai.cevanos/connector,Cevanos,1.0.0,,streamable-http,Set up and query a Cevanos customer-service workspace.
+2026-12-10T13:11:45.637873Z,io.github.AbdAlrahmanAlQaroot/zatca-kotlin-mcp,,0.2.0,https://github.com/AbdAlrahmanAlQaroot/zatca-kotlin,,"Unofficial ZATCA e-invoicing tools: CSR, invoice hash, signing, QR build/decode/verify, Fatoora API"
+2026-12-10T13:14:28.79136Z,com.valueaddvc/valueaddvc,Value Add VC,1.4.0,,streamable-http,"Dated, sourced VC and startup data: AI valuations, IPOs, LP marks, funding rounds, SEC filings."
+2026-12-10T13:14:30.808768Z,dev.seleid/seleid,SeleID,1.0.0,,streamable-http,"Build and run apps on SeleID: projects, sites, databases, files, sign-in, chat and bindings."
+2026-12-10T13:15:03.988607Z,io.github.AI-WorkDeck/aiworkdeck,AI WorkDeck,0.1.2,https://github.com/AI-WorkDeck/aiworkdeck,,Agents propose Word (.docx) tracked changes; a person accepts them in AI WorkDeck. Local only.
+2026-12-10T13:18:32.607245Z,io.github.youngbin1983/yinjian-scholarly-mcp,YinJian Scholarly MCP,0.1.1,https://github.com/youngbin1983/yinjian-scholarly-mcp,streamable-http,Offline BibTeX/LaTeX preflight and scholarly citation & retraction check via YinJian.
+2026-12-10T13:18:51.874605Z,eu.clubrides/clubrides,clubrides.eu,1.0.0,,streamable-http,"Cycling club rides: find rides and weather, sign up, send routes to Garmin or Wahoo, create rides."
+2026-12-10T13:19:39.705955Z,com.climmatech.api/weather,PrithVisor Weather,1.0.0,,streamable-http,Weather forecasts for any place in the world from many models. Free non-commercial keys by email.
+2026-12-10T13:19:58.22632Z,com.trueprices/true-prices,True Prices,1.0.1,,streamable-http,"The lowest live prices on products, fuel, medicines, medical procedures and rides, in the US and UK."
+2026-12-10T13:20:41.798013Z,io.github.coopwork-ai/coop,Coop,0.3.1,https://github.com/coopwork-ai/coop,streamable-http,"Shared workspace where several people work on one project, each with their own AI agent."
+2026-12-10T13:21:01.007625Z,cc.padelindex/mcp,Padelindex — Padel Racket Price Index,1.0.0,,streamable-http,"Daily padel racket prices across 33 countries with delivery, import taxes, specs and price history."
