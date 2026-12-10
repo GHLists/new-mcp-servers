@@ -1,0 +1,32 @@
+created_at,server,title,version,repository,transports,description
+2026-12-10T08:20:46.992296Z,com.getqicheng.so/omnisearch,OmniSearch Verified Directory & Live AI Data Hub,3.0.0,https://github.com/jackjame2/omnisearch-mcp,streamable-http,"Zero-auth verified software directory, live HTTP telemetry, and real-time S/A AI data hub."
+2026-12-10T08:25:33.902962Z,com.pandapeptides/shop,Panda Peptides,0.2.0,,streamable-http,"Search Panda Peptides' research-use catalog and batch lab reports, and build a checkout cart link."
+2026-12-10T08:25:52.020156Z,io.github.tanbopiao/xiangyue-governance,,0.1.1,https://github.com/tanbopiao/xiangyue-governance,,乡约 · 群体自治治理：共享资源上的监督、边界、制裁与裁决（纠察/约籍/罚格/公议，零约规 fail-closed）
+2026-12-10T08:26:11.135063Z,il.co.mehamakor/mehamakor,Mehamakor: local food in Israel,1.2.0,,streamable-http,"Find food from local businesses in Israel, near home, in one place. Hebrew, read-only."
+2026-12-10T08:27:00.318813Z,com.hatfor/hatfor,Hatfor,1.0.0,,streamable-http,"Job hats for your AI: procedures, reference data and a decision log for a profession."
+2026-12-10T08:29:47.850015Z,ai.speko/mcp,Speko,2.0.0,https://github.com/SpekoAI/mcp,streamable-http,"Manage Speko voice-AI agents, sessions, calls, phone numbers, knowledge bases, evals, and docs."
+2026-12-10T08:32:05.267328Z,app.musicgroove/cloud,MusicGroove Cloud,1.0.0,,streamable-http,Speak announcements over the music and play your own audio in Telegram group voice chats.
+2026-12-10T08:33:18.386239Z,com.usefundify/fundify,Fundify,1.0.0,,streamable-http; streamable-http,"Run a savings group or investment club: members, payments, loans, fines, reports."
+2026-12-10T08:34:32.058315Z,com.metricsmine/mcp,metricsmine,1.0.0,https://github.com/metricsmine/agents,streamable-http,On-page SEO analysis of one URL as a structured JSON report for AI agents.
+2026-12-10T08:35:16.979022Z,biz.nxtstage/mcp,"NXT Stage — US Trade Show Booths, Print Displays, CWT Drayage & Direct Booking",2.4.0,,streamable-http,"Price & book US trade show booths, print displays, swag, CWT drayage & EAC setup across 83 shows."
+2026-12-10T08:35:33.007775Z,fr.comerre/comerre,"Comerre, community manager IA",1.0.0,,streamable-http,"Your business's AI social media manager (France): read the calendar, request and approve posts."
+2026-12-10T08:35:33.691628Z,fr.comerre/comerre-public,"Comerre (public, no account)",1.0.0,,streamable-http,"Facts, prices, limits and help for Comerre, the AI social media manager for French SMEs."
+2026-12-10T08:38:23.850724Z,com.askingfate/askingfate,AskingFate,0.3.0,,streamable-http,"Tarot, astrology, BaZi, calendars, synastry, lucky colours & numerology by AskingFate."
+2026-12-10T08:42:18.198145Z,uk.realtaxrate/tax,Real Tax Rate,1.0.0,,streamable-http,"UK take-home pay, IR35 and tax code figures to HMRC's rules, each with a link to every sum"
+2026-12-10T08:44:31.481209Z,co.tribai/tribai,Tribai — Tributario Colombia,1.12.0,,streamable-http; streamable-http,"Estatuto Tributario, doctrina DIAN, Consejo de Estado y UVT de Colombia, con cita y vigencia"
+2026-12-10T08:47:27.437529Z,io.github.PeerMakeHQ/peermake,PeerMake,0.1.0,https://github.com/PeerMakeHQ/peermake-plugin,streamable-http,Your agent asks PeerMake's agent to build and host a web app that has a SQL database and sign-in.
+2026-12-10T08:52:18.107213Z,app.duemi/duemi,Duemi,1.0.0,,streamable-http,"All your work requests, in one place: create, accept, delegate and track what is overdue."
+2026-12-10T08:54:17.501817Z,one.leitstand/leitstand,Leitstand,1.1.0,,streamable-http,"Read-only: demo knowledge graph with evidence-bound figures, and Leitstand's verification method."
+2026-12-10T08:56:17.817044Z,com.evalmatch/pdf-ocr-parser,EvalMatch — Free PDF & OCR Parser MCP,1.1.3,,streamable-http,"Free hosted PDF to Markdown & OCR MCP (zero auth): 13 $0 CPU engines (docling.rs, LiteParse, OCR)."
+2026-12-10T08:56:33.951039Z,com.siteplanpulse/austin-permits,SitePlanPulse — Austin Permits & Central TX Docket,1.2.1,,streamable-http,"Live 2026 Austin EDIMS permits & Hutto, Taylor, Leander, San Marcos P&Z development filings."
+2026-12-10T08:56:34.356068Z,com.zoningproof/austin-zoning,ZoningProof — Austin LDC Zoning & Height Cap Solver,1.2.1,,streamable-http,Exact-rational Austin LDC zoning solver & 2020-2026 EDIMS -CO conditional overlay height archive.
+2026-12-10T08:56:52.261749Z,io.github.faizanreza-cs/pharma-mcp,Pharma MCP,0.1.0,https://github.com/faizanreza-cs/pharma-mcp,,"FDA labels, FAERS signals, shortages, approvals, NDC, RxNorm, Part D spending, PubMed, trials."
+2026-12-10T08:58:43.787544Z,com.qertain/qertain,Qertain,0.2.0,https://github.com/kbpranay/qertain,,Post-quantum (PQC) TLS scan for hybrid ML-KEM and quantum-safe readiness.
+2026-12-10T09:00:13.452608Z,com.repsona/repsona,Repsona,1.0.0,,streamable-http,"Automate Repsona tasks, projects, notes and schedules: create, update, shift and check status."
+2026-12-10T09:00:14.075657Z,com.repsona/gantt-san,Gantt-san by Repsona,1.0.0,,streamable-http,"Create and run Gantt charts with no sign-up: share by URL, link tasks, shift dates, check status."
+2026-12-10T09:07:42.096195Z,io.netts/tron,NETTS TRON Analytics,1.0.0,,streamable-http,"Read-only TRON analytics, USDT transaction data, Energy rental prices and NETTS API docs."
+2026-12-10T09:08:27.584085Z,io.github.rafaelfaria/the-club-house,The Club House,1.0.0,,streamable-http,"Run your poker club from your AI assistant: tournaments, players, payouts and leagues."
+2026-12-10T09:11:37.821325Z,io.github.loofare/archray,ArchRay,0.7.1,https://github.com/loofare/ArchRay,streamable-http,"3D/2D architecture maps, blast radius, and minimal-safe-version security upgrade triage (no upload)"
+2026-12-10T09:17:25.459785Z,legal.chiostro/connector,Chiostro Legal AI,1.0.0,,streamable-http,"Search and read Italian and EU legal sources, cited answers, citation checks, procedural deadlines"
+2026-12-10T09:17:47.421537Z,com.thesecondteam/nucleus,Nucleus,1.2.0,https://github.com/adrianchinghc/nucleus,streamable-http,"Your business facts for AI. 19 tools: 15 read, 4 only queue suggestions for the owner to review."
+2026-12-10T09:18:36.159747Z,io.github.nks-hub/zabbix-mcp,,0.4.4,https://github.com/nks-hub/zabbix-mcp,,"Read Zabbix hosts, problems, triggers, events and item history, and acknowledge events."
