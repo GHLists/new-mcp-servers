@@ -9,37 +9,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 04:19 UTC
+## Latest list — 2026-12-10 05:19 UTC
 
-New MCP servers published between 2026-12-10 03:22 UTC and 2026-12-10 04:19 UTC.
+New MCP servers published between 2026-12-10 04:19 UTC and 2026-12-10 05:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-10T04-19-13-69199Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-10T05-19-02-493742Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-10 03:26:17 | [io.github.gewenbo01-debug/offerpulse-x402](https://github.com/gewenbo01-debug/offerpulse-x402) |  | 1.0.0 | Unit Economics, Break-Even ROAS, Value-Stack Bundle & Copy Bias Gate with x402… |
-| 2026-12-10 03:26:56 | app.malla/malla | malla: datos societarios de Chile | 1.0.0 | Socios, SII, Diario Oficial y conflictos de interés de empresas chilenas, por n… |
-| 2026-12-10 03:28:55 | app.thepushback/pushback | Pushback | 1.0.0 | Your flights in your assistant: live status, seats, lounges, connections and ai… |
-| 2026-12-10 03:30:31 | [io.github.juanpiarnay/rra](https://github.com/juanpiarnay/rra) | rust-rewrite-anything | 0.1.1 | Rewrite code in Rust and prove it: record the original, verify, fuzz, mutate, g… |
-| 2026-12-10 03:31:29 | [io.github.vergedocs/vergedocs](https://github.com/vergedocs/vergedocs) | VergeDocs | 0.1.0 | Deterministic offline document extraction for legacy enterprise files (.xer, .v… |
-| 2026-12-10 03:33:01 | com.bookkado/concierge | KADO — Japan Phone-Only Restaurant Conc… | 1.0.0 | Check if a Japan restaurant is phone-only and get a human concierge booking lin… |
-| 2026-12-10 03:34:15 | com.dulypost/mail | Dulypost | 1.0.0 | Send real US mail (First-Class and Certified) from a PDF or typed letter, with… |
-| 2026-12-10 03:38:44 | ai.appteck/agent-firewall | Agent Firewall | 0.1.2 | Pre-flight policy, EVM simulation and prompt-injection checks for AI agent paym… |
-| 2026-12-10 03:39:18 | com.applypick/applypick | ApplyPick | 1.0.0 | Remote jobs, companies, salaries and market data; with a token also your resume… |
-| 2026-12-10 03:40:51 | [build.hyperdrive/offlinetabtools](https://github.com/hyperdrive-build/offlinetabtools-mcp) | OfflineTabTools — Zero-Upload Utilities… | 1.0.0 | 42 privacy-first browser utilities and deterministic calculators (PDF, CSV, tax… |
-| 2026-12-10 03:48:54 | [io.github.ajhcs/verint-icd](https://github.com/ajhcs/verint-icd-skill) | Verint ICD Category Tools | 0.1.0 | Validate term lists and build, inspect, or convert sanitized Verint Speech Anal… |
-| 2026-12-10 03:49:54 | [io.github.clearstream-api/clearstream-mcp](https://github.com/clearstream-api/clearstream-mcp) | ClearStream Real-Time Web Data MCP | 1.1.0 | 20 pure-HTTP 256MB web data & MCP APIs ($0.09-$4.90/1k, 100x faster): YouTube,… |
-| 2026-12-10 03:51:59 | com.21cloudbox/china-optimizer | 21YunBox China Optimizer | 0.2.0 | Make a website work in mainland China: setup steps, 21YunBox China Optimizer re… |
-| 2026-12-10 03:55:08 | [io.github.AwakeWeb3/pruvana](https://github.com/AwakeWeb3/pruvana) | pruvana concierge | 1.0.0 | Facts about pruvana, the Shopify app that checks damage claim photos: pricing,… |
-| 2026-12-10 04:02:29 | com.billionhabit/billion-habit | Billion Habit | 1.0.0 | Read your own Billion Habit daily deck: non-negotiables, timed run sheet, focus… |
-| 2026-12-10 04:03:19 | io.orbitkit/mcp | OrbitKit | 1.2.1 | Manage the privacy policy, support pages, AASA and assetlinks.json your iOS or… |
-| 2026-12-10 04:03:22 | [io.github.gewenbo01-debug/cloudpulse-x402](https://github.com/gewenbo01-debug/cloudpulse-x402) | CloudPulse x402 | 1.0.0 | Cloud egress shock, AWS NAT tax, and H100/A100 GPU cost arbitrage engine via MC… |
-| 2026-12-10 04:03:24 | com.wyroapi/wyro |  | 1.0.0 | Publish & schedule posts to Instagram, TikTok, LinkedIn, X & more from Claude,… |
-| 2026-12-10 04:03:44 | app.swipemy/swipemy | SwipeMy | 1.0.0 | Make a swipe stack of options and share one link; friends swipe yes or nope. Gr… |
-| 2026-12-10 04:06:17 | com.srtpad/srtpad | SrtPad Subtitle Toolkit | 1.0.0 | Convert, clean, merge, and fix encoding of SRT/VTT/ASS/TTML/SMI subtitles via S… |
-| 2026-12-10 04:09:52 | com.caelaralabs/open-edge-network | Open Edge Network | 1.0.0 | Open Edge Network over MCP: pre-execution guard, sub-keys, sandbox and the ten… |
-| 2026-12-10 04:11:45 | [io.github.bumanee/ai-budget-mcp](https://github.com/bumanee/public-ai-budget-rfp-mcp) | AI 예산 산정 (공공 AI 사업 대가산정) | 0.3.4 | Budget estimator for Korean public AI projects: function points, AI work, cloud… |
-| 2026-12-10 04:11:45 | [io.github.bumanee/rfp-detail-mcp](https://github.com/bumanee/public-ai-budget-rfp-mcp) | 상세 RFP 작성 (공공 SW·AI 요구사항) | 0.7.1 | Drafts and reviews detailed RFP requirement tables for Korean public SW/AI proj… |
+| 2026-12-10 04:20:48 | [com.truvace/truvace](https://github.com/mxsisa/truvace-mcp) | Truvace | 1.0.0 | Search a sourced public record of AI's documented gains and harms, with permane… |
+| 2026-12-10 04:21:23 | ai.clearvoyance/clearvoyance | Clearvoyance agent API | 1.2.0 | Customer feedback surveys for AI agents: every answer plus an AI report. API ke… |
+| 2026-12-10 04:21:29 | ai.clearvoyance/connect | Clearvoyance | 1.0.0 | Customer feedback surveys from your AI assistant: plan in chat, then read answe… |
+| 2026-12-10 04:23:25 | com.4kcine/catalog | 4Kcine Catalog | 1.0.0 | Verify 4K, Dolby Vision, Atmos, and audio/subtitle specs per release row. 20 fr… |
+| 2026-12-10 04:25:03 | [com.transcribeaudioai/transcribe](https://github.com/aq1058632-blip/transcribeaudioai) | TranscribeAudio AI: A100 Speech-to-Text… | 1.0.0 | NVIDIA A100 audio transcription, 10ms SRT/VTT timing validator, and Claude Mark… |
+| 2026-12-10 04:25:10 | io.senja/senja | Senja | 2.16.0 | Search, add, approve, tag and share customer testimonials, and get widget embed… |
+| 2026-12-10 04:27:47 | com.myjoyu/myjoyu | myjoyu | 1.0.0 | Japanese adult video database: performers, works, price history |
+| 2026-12-10 04:27:49 | ru.agentyk/mail | agentyk mail | 1.0.0 | Email for AI agents: own address, send and read mail, end-to-end encrypted, pai… |
+| 2026-12-10 04:29:18 | ai.hidemy/hidemyai | HideMyAI | 1.0.0 | Detect AI-generated text, humanize writing, and check your HideMyAI account bal… |
+| 2026-12-10 04:31:50 | [io.github.gewenbo01-debug/schemapulse-x402](https://github.com/gewenbo01-debug/schemapulse-x402) | SchemaPulse x402 | 1.0.0 | Zero-API-key Web-to-JSON schema extractor, HTML table/JSON-LD parser & scraper… |
+| 2026-12-10 04:42:09 | io.github.lifisfree-alt/makerindex | MakerIndex | 1.0.0 | Find apps, web services, MCP servers and scripts made by independent makers and… |
+| 2026-12-10 04:42:58 | [io.github.0xDrummer/removedog-mcp](https://github.com/0xDrummer/removedog-mcp) | RemoveDog Image Metadata | 0.1.0 | Zero-auth remote MCP server to strip embedded image metadata and inspect detect… |
+| 2026-12-10 04:46:34 | com.contextdog/search | contextdog | 1.0.0 | Search engine for MCP tools that work: every hosted MCP server checked hourly,… |
+| 2026-12-10 04:47:07 | trade.sayarat/mcp | Sayarat Egypt — car finder | 1.0.0 | New cars in Egypt: official 2026 EGP prices, specs, comparisons, loans, sales a… |
+| 2026-12-10 04:49:04 | ai.ytrade/trade-data | yTrade trade data | 0.1.0 | Customs-based company trade data: importers, exporters, trade profiles, country… |
+| 2026-12-10 04:51:59 | net.obols/plainsight | Plainsight | 1.0.0 | Pay-per-call MCP server: crypto prices, x402 ecosystem stats, ticker, image gen… |
+| 2026-12-10 04:53:44 | [io.github.seanpark1222/edgeradar-b2b-battlecard-pricing-monitor](https://github.com/seanpark1222/edge-radar) | EdgeRadar B2B Competitor & Pricing Moni… | 1.0.0 | SaaS pricing tiers, price-change diffs, tech stack signals and B2B battlecards… |
+| 2026-12-10 05:01:11 | [io.github.srikrishnaL/bomscout](https://github.com/srikrishnaL/kitforge) | bomscout (Dependency-Track) | 0.1.2 | Ask which projects a CVE affects, what to fix first and license risk in OWASP D… |
+| 2026-12-10 05:02:12 | [io.github.srikrishnaL/osmkit-mcp](https://github.com/srikrishnaL/kitforge) | OpenStreetMap (unofficial, osmkit) | 0.1.2 | Unofficial OpenStreetMap: geocode, nearby search, routing, travel times, GPS ma… |
+| 2026-12-10 05:06:17 | [io.github.plumblinesecurity/plumbline-trust-connector](https://github.com/plumblinesecurity/plumbline-trust) |  | 0.1.1 | Independently verified, signed trust verdicts for MCP servers; offline tool-poi… |
+| 2026-12-10 05:09:00 | [io.github.lkj1998/cardmove-bazi-mcp](https://github.com/lkj1998/cardmove-bazi-mcp) | CardMove BaZi, Qi Men Dun Jia, I Ching… | 1.1.0 | True Solar Time BaZi, Hourly Qi Men Dun Jia, 64 I Ching & Chinese Lunar Almanac… |
+| 2026-12-10 05:11:32 | [io.github.juansoto81/81pass-mcp-server](https://github.com/juansoto81/81passdid) | 81 Pass MCP Server | 1.5.0 | Sovereign W3C identity, 1-tap biometric approvals, 81 Pay, and verified service… |
+| 2026-12-10 05:13:51 | com.iteramesh/mcp | IteraMesh | 1.0.0 | Find 3D-printable designs and make them to someone's measurements, as an editor… |
+| 2026-12-10 05:17:23 | [io.github.im-xiangda-li/proxmox-mcp-plus](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) | ProxmoxMCP-Plus | 0.7.8 | Proxmox VE MCP server for VMs, LXCs, snapshots, backups, storage, and cluster o… |
+| 2026-12-10 05:18:44 | ai.practicepedia/practicepedia | PracticePedia | 0.7.4 | Free remote MCP server for US tax, audit and accounting: cited primary-source t… |
 
 ## Data source
 
