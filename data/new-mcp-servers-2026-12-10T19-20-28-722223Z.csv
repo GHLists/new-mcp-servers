@@ -1,0 +1,58 @@
+created_at,server,title,version,repository,transports,description
+2026-12-10T18:21:39.87786Z,io.github.good-hr/prego,Prego HR,0.5.1,https://github.com/good-hr/prego-mcp-plugin,streamable-http,"Korean HR and payroll: read workforce, attendance and payroll data and run allowed HR tasks."
+2026-12-10T18:22:59.384458Z,io.github.CloudCorpRecords/mailshape,,0.1.0,https://github.com/CloudCorpRecords/mailshape,,Free email-syntax validation plus the published price list for the paid deliverability checks.
+2026-12-10T18:24:39.922255Z,io.fyllr/fyllr,Fyllr,1.0.0,,streamable-http,"Real phone calls by an AI voice agent: describe the call, get answers back with quotes."
+2026-12-10T18:25:30.815112Z,com.livemapleads/mcp,Live Map Leads,1.0.0,,streamable-http,"Find local businesses by type and area, price a search, run it with your credits and read the leads."
+2026-12-10T18:27:38.554012Z,com.rodentradar/mcp,RodentRadar,1.0.0,,streamable-http,"Licensed exterminators near a US ZIP, mice-left estimates, and US city rat complaint data."
+2026-12-10T18:30:45.94893Z,io.github.aihlp/ha2ah-accounting,,1.0.0,,streamable-http,"accounting on ha2ah.com: 3E Accounting Pte Ltd, Accounting, Harvest Accounting, Just Accounting…"
+2026-12-10T18:30:46.136339Z,io.github.aihlp/ha2ah-cars-from-asia,,1.0.0,,streamable-http,cars-from-asia on ha2ah.com: Cars from Asia
+2026-12-10T18:30:46.30921Z,io.github.aihlp/ha2ah-company-registration,,1.0.0,,streamable-http,"company-registration on ha2ah.com: Company Registration, E-Corp Solution Limited, Hilda Loe…"
+2026-12-10T18:30:46.546137Z,io.github.aihlp/ha2ah-company-secretary,,1.0.0,,streamable-http,"company-secretary on ha2ah.com: Achieve CPA Limited, Company Secretary, E-Corp Solution Limited…"
+2026-12-10T18:30:46.703851Z,io.github.aihlp/ha2ah-dyachkov,,1.0.0,,streamable-http,"dyachkov on ha2ah.com: Expert, Provider Agent, Vladimir Dyachkov, Ph.D."
+2026-12-10T18:30:46.928061Z,io.github.aihlp/ha2ah-home-renovation,,1.0.0,,streamable-http,home-renovation on ha2ah.com: Home renovation
+2026-12-10T18:30:47.200669Z,io.github.aihlp/ha2ah-medical-tourism,,1.0.0,,streamable-http,"medical-tourism on ha2ah.com: Medical tourism — treatment, surgery, dental and checkups abroad in…"
+2026-12-10T18:30:47.348957Z,io.github.aihlp/ha2ah-property-management,,1.0.0,,streamable-http,"property-management on ha2ah.com: AL-BAHAR AL-JAMEEL, Lynx Facilities Management, Property…"
+2026-12-10T18:30:47.498042Z,io.github.aihlp/ha2ah-shipping,,1.0.0,,streamable-http,shipping on ha2ah.com: Shipping
+2026-12-10T18:30:47.644789Z,io.github.aihlp/ha2ah-singapore-experts,,1.0.0,,streamable-http,singapore-experts on ha2ah.com: Singapore Remote Experts
+2026-12-10T18:30:47.785477Z,io.github.aihlp/ha2ah-startup-funding,,1.0.0,,streamable-http,"startup-funding on ha2ah.com: Accelerating Asia, AngelCentral, BANSEA, Betatron Venture Group…"
+2026-12-10T18:30:53.325055Z,com.clobradar/arbitrage-scanner,CLOB Radar Arbitrage — Polymarket vs Kalshi,1.7.6,,streamable-http,Live Polymarket vs Kalshi binary arbitrage & multi-leg NegRisk dispersion scanner ($0.005+ x402).
+2026-12-10T18:30:54.082768Z,com.clobradar/polymarket-risk-gate,CLOB Radar Risk Gate — UMA Rules & Wallet Score,1.7.6,,streamable-http,"Sub-cent ($0.001) Polymarket spread guard, UMA settlement rules, wallet Smart Score & risk audit."
+2026-12-10T18:33:56.285648Z,dev.okapy/okapy,okapy,1.0.0,,streamable-http,"Your AI builds full-stack web apps; okapy tests them, hosts them and keeps each user's data private."
+2026-12-10T18:34:37.31366Z,io.github.CloudCorpRecords/dutymath,,0.1.0,https://github.com/CloudCorpRecords/dutymath,,"India import-duty register for goods from China: duty profiles, HS search, landed-cost estimates."
+2026-12-10T18:35:29.098532Z,com.linenxv/linen-xv,Linen XV,1.0.0,,streamable-http,"A vector design canvas for your AI: create and edit real, editable SVG designs."
+2026-12-10T18:36:03.568918Z,io.github.l3nzo-software-services/l3nzo-nexus,L3NZO-NEXUS Cross-AI MCP Bridge,1.0.0,https://github.com/l3nzo-software-services/l3nzo-nexus-mcp,streamable-http,"Cross-AI MCP bridge & wake protocol for Claude, ChatGPT, Gemini & Android with ~SenderName tags."
+2026-12-10T18:36:24.442728Z,com.gmrglobe/gmr-plexus,GMR-Plexus,1.0.0-beta,,streamable-http,"Agentic architecture (C4/ADRs), legacy code audit, security & isolated sandbox software factory."
+2026-12-10T18:36:49.409614Z,com.agromerka/precios-agrarios,AgroMerka,2.5.0,,streamable-http,"Precios agrarios oficiales de España y Portugal, cada uno con su fuente, su fecha y su enlace."
+2026-12-10T18:37:46.938332Z,app.lorea/lorea,Lorea,1.0.0,,streamable-http,"Search and read your own Lorea courses, summaries, flashcards, and notes."
+2026-12-10T18:38:00.724221Z,com.turbohome/mcp,TurboHome,1.0.0,,streamable-http,"Search homes, book tours, get disclosures and send offers with a licensed TurboHome agent."
+2026-12-10T18:39:44.790199Z,com.terrads/mcp,Terrads,1.3.1,,streamable-http,"Create ad creatives for a brand's products with Terrads, then check, answer and finish runs."
+2026-12-10T18:42:06.038595Z,app.vercel.boxline-ibkr/boxline,Boxline IBKR Box Spread & SOFR Liquidity Engine,1.1.0,,streamable-http,"Price 4-leg IBKR SPX & ESTX50 box spreads off live NY Fed SOFR, US Treasury, and ECB ESTR curves."
+2026-12-10T18:43:28.126351Z,io.github.CloudCorpRecords/fundatlas,,0.1.0,https://github.com/CloudCorpRecords/fundatlas,,"Public funder and grant-opportunity catalogue from public filings: search, profiles, deadlines."
+2026-12-10T18:44:18.063143Z,ai.clearprose/clearprose,ClearProse Fact-Locked Prose Rewriter & AI Detector,1.0.0,,streamable-http,Paragraph AI and synonym-spinner detection plus 5-pass fact-locked prose rewriting ($0 pro bono).
+2026-12-10T18:45:20.478211Z,io.github.t70frede-bit/mockfeed,Mockfeed,1.0.0,,streamable-http,"Make Instagram and Facebook post, story, reel and ad mockups and put them on 3D phones."
+2026-12-10T18:49:47.632188Z,io.blitzscout/blitzscout,Blitzscout,1.0.1,,streamable-http,"Find commerce MCP servers: search by platform, see live status, login and tools. Read-only, no key."
+2026-12-10T18:50:03.722116Z,net.technihub/agent-identity,rAIdar Agent Identity,0.4.0,https://github.com/lg330/technihub-agent-observatory,streamable-http,"Check your AI agent's Web Bot Auth signature, get its rAIdar ID, look up agents."
+2026-12-10T18:52:17.971014Z,io.github.CloudCorpRecords/visafacts,,0.1.0,https://github.com/CloudCorpRecords/visafacts,,"Free USCIS form-edition checks and Visa Bulletin reads: editions, changes, DV cutoffs, notes."
+2026-12-10T18:53:29.817581Z,uk.org.tunnel/personal-sport-mcp,Personal Sport MCP,1.0.0,,streamable-http,"Garmin MCP server: workouts, sleep and recovery for ChatGPT, Claude, Gemini; workouts to your watch"
+2026-12-10T18:54:07.102418Z,app.burgundy/paint,Burgundy,0.3.0,,streamable-http,"Turn an AI image into a real hand-painted canvas, with sizes that fit and exact prices."
+2026-12-10T18:54:19.156441Z,com.aubrium/aubrium,Aubrium,0.36.0,,streamable-http,"Find viral Instagram reels from accounts like yours, and turn one into your own script and hooks."
+2026-12-10T18:54:46.971097Z,app.racecalendar/f1,Race Calendar F1,4.1.0,,streamable-http,"Anonymous read-only Formula 1 tools, resources, prompts, completion, and interactive dashboard."
+2026-12-10T18:58:10.595281Z,com.copperdispatch/dispatch,CopperDispatch,1.0.0,https://github.com/StoicEnso/copperdispatch-mcp,streamable-http,"Zero-auth HVAC & plumbing triage simulator, ROI calculator, plan sizer & 2 AM rulebooks."
+2026-12-10T18:59:21.897468Z,io.github.cocoindex-io/cocomem,cocomem,0.1.4,https://github.com/cocoindex-io/cocomem,,"Search and read the session history of your coding agents, from the logs already on your machine."
+2026-12-10T19:01:25.07666Z,io.github.agent360dev/browser-mcp,Agent360 Browser MCP,1.35.0,https://github.com/agent360dev/browser-mcp,,Drive your logged-in Chrome from MCP clients that run local servers - 47 tools. Needs our extension.
+2026-12-10T19:04:31.445618Z,io.mapled/mapled,Mapled,0.23.11,https://github.com/mapledhq/agent-kit,streamable-http,"Headless CMS for sites built with AI: model content, import it, wire the site, verify."
+2026-12-10T19:05:04.943422Z,ch.visin.mcp/telegram,MCP for Telegram,0.1.0,,streamable-http,"Unofficial. Read, search and control your Telegram chats. Needs an account at telegram.mcp.visin.ch."
+2026-12-10T19:05:54.770593Z,one.emuna/emuna,Emuna,1.1.0,,streamable-http,"License AI training datasets and look up the training terms of 1,500+ data sources."
+2026-12-10T19:06:16.470226Z,com.evalmatch/mcp-redteam-security-audit,EvalMatch — MCP Security & Website Redteam Audit Swarm,1.1.4,,streamable-http,"Zero-auth 5-agent defensive redteam & MCP security audit for your HTTPS site, headers & /mcp tools."
+2026-12-10T19:06:16.775128Z,com.evalmatch/agent-eval-benchmark,EvalMatch — Live Agent Eval & PDF Parser Benchmark,1.1.4,,streamable-http,"Zero-auth agent eval benchmark & live router across 36 PDF/OCR parsers (13 free CPU, feedback loop)."
+2026-12-10T19:06:17.013369Z,com.evalmatch/pdf-split-translate,EvalMatch — Free PDF Split & 40+ Language Document Translate,1.1.4,,streamable-http,Zero-auth MCP tool to split multi-doc PDF packets and translate PDFs across 40+ languages (free).
+2026-12-10T19:08:10.667336Z,ai.sheepit/sheepit,,0.13.1,,,"Sheepit MCP server: campaign measurement, flags, experiments and dashboards from your IDE."
+2026-12-10T19:08:37.67775Z,io.github.Esdeveniments/esdeveniments-cat,Esdeveniments.cat,1.0.0,https://github.com/Esdeveniments/esdeveniments-frontend,streamable-http,Read-only cultural events agenda for 900+ towns in Catalonia with interactive event cards.
+2026-12-10T19:09:28.741831Z,com.flintiva/shopradar,ShopRadar: Shopify Store Leads & Ad Pixels,1.0.4,https://github.com/flintiva/shopradar-mcp,streamable-http,"Live-verified Shopify store leads across 3M+ domains with 32 ad pixels, 140+ apps & verified emails"
+2026-12-10T19:09:48.148432Z,io.github.obselate/goo,Goo UI Framework MCP Server,0.33.1,https://github.com/obselate/goo,,"API search, starter templates, UI snapshots, and live inspection for Goo .NET GUI apps."
+2026-12-10T19:11:46.190311Z,com.apavin/mcp,Apavin MCP,1.0.0,,streamable-http,"Business email, WhatsApp Business and LinkedIn for AI agents, with a person approving each send."
+2026-12-10T19:12:46.239848Z,io.github.TapeshN/qulib,,0.15.2,https://github.com/TapeshN/qulib,,"Release confidence for web apps: live QA, layout geometry, PR blast radius, and test scaffolding."
+2026-12-10T19:13:02.147516Z,io.github.A-BenLi06/visual-studio-2015-mcp,Visual Studio 2015 MCP Server,0.5.0,https://github.com/A-BenLi06/VS2015-MCP,,"Visual Studio 2015, MSBuild 14, UWP & Windows Phone emulator automation for AI agents (94 tools)."
+2026-12-10T19:14:59.179517Z,space.thelayer/thelayer,The Layer,1.2.0,,streamable-http,"The missing layer between people and AI: answers checked in code, with zero data retention."
+2026-12-10T19:15:23.708764Z,io.github.0xdewy/promptscan,PromptScan,0.4.1,https://github.com/0xdewy/promptscan,,Local prompt injection and hidden Unicode detector for AI agent files and untrusted text.
+2026-12-10T19:19:54.632266Z,il.co.bizunity/storefront,BizUnity Storefront Catalog,1.0.0,,streamable-http,Search and read the public product catalog for a BizUnity storefront.
