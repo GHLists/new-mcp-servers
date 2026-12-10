@@ -1,0 +1,44 @@
+created_at,server,title,version,repository,transports,description
+2026-12-10T19:22:28.138123Z,io.usefulapi/hobex,hobex MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,Read PayByLink records and payment orders in hobex.
+2026-12-10T19:22:28.162103Z,io.usefulapi/tixly,Tixly MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read events, customer records, tickets and sales in Tixly."
+2026-12-10T19:22:28.167838Z,io.usefulapi/actito,Actito MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read entities, profiles and email campaign click results in Actito."
+2026-12-10T19:22:28.254064Z,io.usefulapi/cm-com,CM.com MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,Read messaging transactions and send one SMS in CM.com.
+2026-12-10T19:23:51.321527Z,com.synthidx/mcp,SynthIDX MCP,1.0.0,,streamable-http,"Detect AI-generated or watermarked images via C2PA metadata, camera credentials, pixel analysis."
+2026-12-10T19:27:12.000138Z,io.github.ticmtack/topbudget,,1.0.0,,streamable-http,Atomic spend-control API and MCP server to cap AI agent budgets via PostgreSQL reservations.
+2026-12-10T19:27:12.304477Z,io.github.ticmtack/topapprove,,1.0.0,,streamable-http,Human-in-the-loop approval gateway and MCP server for gating sensitive AI agent actions.
+2026-12-10T19:27:12.695708Z,io.github.ticmtack/loopstop,,1.0.0,,streamable-http,AI agent loop circuit-breaker API and MCP server to detect and halt runaway tool calls.
+2026-12-10T19:27:13.018419Z,io.github.ticmtack/wakelater,,1.0.0,,streamable-http,Scheduled wake-up and deferred callback MCP server for asynchronous AI agent workflows.
+2026-12-10T19:27:13.321918Z,io.github.ticmtack/cleanprompt,,1.0.0,,streamable-http,AES-256-GCM PII vault and prompt-scrubbing MCP server for redacting sensitive data before LLM calls.
+2026-12-10T19:27:13.631893Z,io.github.ticmtack/shipcheck,,1.0.0,,streamable-http,SSRF-hardened preflight scanning and secret-redaction MCP server for deployment checks.
+2026-12-10T19:27:53.707478Z,com.heymetra/heymetra,HeyMetra,0.1.2,https://github.com/zeisoft/heymetra-mcp,streamable-http,"Ask across your ads, analytics, store, CRM and subscription accounts; your AI app confirms writes."
+2026-12-10T19:33:23.721339Z,com.dejanmarkovic/website,Dejan Markovic website,1.0.0,,streamable-http,"Read-only facts from dejanmarkovic.com: WordPress services, prices, articles and business details."
+2026-12-10T19:36:02.943238Z,io.github.madchops1/realtime,Realtime Fetch,0.1.0,https://github.com/madchops1/realtime,streamable-http,"Reads web pages live as clean markdown. With its browser extension, also pages you are signed in to."
+2026-12-10T19:36:06.400236Z,il.co.schoolyland/mcp,Schoolyland Israel,1.0.0,,streamable-http,"Edit pages, courses, CRM and store on Hebrew WordPress sites built by Schoolyland."
+2026-12-10T19:36:10.561525Z,com.schoolyland/mcp,Schoolyland,1.0.0,,streamable-http,"Edit pages, courses, CRM and store on WordPress sites built by Schoolyland."
+2026-12-10T19:38:41.6125Z,io.github.dfrausto9/document-apis,"Document APIs: Books, PDFs and Summaries",1.1.0,https://github.com/dfrausto9/document-apis,streamable-http,"Find and read free public-domain books, read PDFs as clean text, and summarize documents."
+2026-12-10T19:47:15.18526Z,com.realdatahq/tech-stack,Real Data Tech Stack,1.6.0,,streamable-http,"Tech stack of any domain: technologies with dates, DNS verified SaaS, email setup. Paid API key."
+2026-12-10T19:48:41.802264Z,com.streamaligned/stream-aligned,Stream Aligned,1.0.0,,streamable-http,"Draw Team Topologies and User Needs maps and estimate dependency costs, with a picture and a link."
+2026-12-10T19:48:50.035811Z,com.cifrova/business,Cifrova Business,1.0.0,,streamable-http,"Books, bank, VAT, month-end close and cash for companies in Portugal. OAuth sign-in, role-based."
+2026-12-10T19:48:59.757316Z,org.supervisingphysician.mcp/supervising-physician,Supervising Physician,1.0.0,,streamable-http,"Find a supervising or collaborating physician or a medical director, and each U.S. state's rules."
+2026-12-10T19:49:22.882191Z,de.album42/album42,Album 42,1.5.5,,,"Find photos and design files in your Album 42 picture catalog by content, place and date; copy them"
+2026-12-10T19:51:52.152669Z,org.nsgoods/nsgoods-mcp,,1.1.2,,,"MCP server for the nsgoods x402 oracle suite: signed pay per call verdicts, with free previews."
+2026-12-10T19:52:37.433505Z,com.invitesaathi/invitesaathi,Invitesaathi,1.0.0,,streamable-http,"Make an Indian wedding invitation website from a chat: names, date, venue, functions."
+2026-12-10T19:53:24.285178Z,sk.dialo/dialo,Dialo.sk,1.0.0,,streamable-http,"Who called me? Look up Slovak (+421) phone numbers: owner, user reviews, spam verdicts."
+2026-12-10T19:53:25.754228Z,cz.dialo/dialo,Dialo.cz,1.0.0,,streamable-http,"Who called me? Look up Czech (+420) phone numbers: owner, user reviews, spam verdicts."
+2026-12-10T19:54:17.951166Z,com.dpfcommerce/commerce,DPF Commerce,1.1.0,,streamable-http,"Discover synthetic ETL datasets, regression fixtures, samples and licensing information."
+2026-12-10T19:58:14.289975Z,ar.wup/governance,WakeUp Governance,0.1.0,,streamable-http,"Hosted MCP server from WakeUp Labs: log requests, open PRs and queue changes for human sign-off."
+2026-12-10T19:59:36.669081Z,com.evalmatch/llm-security-prompt-firewall,EvalMatch — LLM Security Scanner & Prompt Firewall Swarm,1.1.4,,streamable-http,"Zero-auth LLM security audit & <1ms prompt-injection firewall for sites, MCP schemas & agent inputs."
+2026-12-10T20:00:03.209116Z,com.siteplanpulse/pre-construction-site-plan,SitePlanPulse — Central TX Pre-Construction & Site-Plan Filings,1.2.2,,streamable-http,"Zero-auth Austin and Central TX pre-construction site-plan filings, EDIMS, and commercial permits."
+2026-12-10T20:00:03.553938Z,com.strictparse/hipaa-medical-invoice-ocr,"StrictParse — Verified HIPAA Medical EOB, CMS-1500 & Invoice OCR",1.2.2,,streamable-http,"Zero-auth verified invoice OCR, CMS-1500, and medical EOB JSON extraction with HIPAA redaction."
+2026-12-10T20:00:45.201251Z,com.zoningproof/austin-zoning-code,ZoningProof — Formal Austin Zoning Code & LDC Envelope Solver,1.2.2,,streamable-http,"Zero-auth Austin zoning code LDC 25-2-492 envelope math, DB90 upside, and EDIMS -CO cap MCP."
+2026-12-10T20:00:47.906742Z,com.tidalmap/tidalmap,TidalMap,1.0.0,,streamable-http,"Live US tides, weather, river flow, TVA dam releases and marine hazards for any spot you name."
+2026-12-10T20:00:53.061133Z,com.haishokusokan/haishoku-sokan,Haishoku Sōkan,2.2.0,https://github.com/cmdux-sh/haishoku-sokan,streamable-http,"Sanzō Wada's 581 colour palettes, with light and dark interface colours for apps and websites."
+2026-12-10T20:02:12.850485Z,io.github.JuanCF/scrcpy-mcp,,0.6.0,https://github.com/JuanCF/scrcpy-mcp,,MCP server for Android device control via ADB and scrcpy
+2026-12-10T20:06:32.313147Z,com.adligner/adligner,AdLigner,1.0.0,,streamable-http,"Run ChatGPT, Google, Meta, LinkedIn, TikTok, Microsoft and Reddit Ads from your AI assistant."
+2026-12-10T20:08:00.34265Z,capital.singularity.www/public-information,Singularity Capital public information,1.1.0,,streamable-http,Read company details and browse or search Singularity Capital AS's published investment portfolio.
+2026-12-10T20:08:01.614256Z,io.github.Seddik-Turki/minions,Minions,0.3.0,https://github.com/Seddik-Turki/minions,,Delegate focused reading tasks to configured free hosted or local workers.
+2026-12-10T20:10:53.144562Z,io.github.easydiagram/easydiagram,EasyDiagram,0.1.0,,streamable-http,"Write, render and review architecture diagrams as code from your AI agent, with team comments."
+2026-12-10T20:11:50.42586Z,com.despezzas/despezzas,Despezzas,1.4.0,,streamable-http,"Personal finance: transactions, accounts, categories, tags, budgets, goals, reports and investments."
+2026-12-10T20:13:31.721425Z,io.usefulapi/back-market,Back Market MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read seller orders, listings and product categories; summarize monthly order sales in Back Market."
+2026-12-10T20:13:31.7589Z,io.usefulapi/rivile-gama,Rivile GAMA MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,List product records and sales or purchase document headers; summarize activity in Rivile GAMA.
+2026-12-10T20:16:28.301775Z,space.skytropic/sky,Skytropic (Sky),2.0.0,,streamable-http,Task state and project memory that follow your coding task across AI agents and devices.
