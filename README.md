@@ -9,37 +9,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 03:22 UTC
+## Latest list — 2026-12-10 04:19 UTC
 
-New MCP servers published between 2026-12-10 02:21 UTC and 2026-12-10 03:22 UTC.
+New MCP servers published between 2026-12-10 03:22 UTC and 2026-12-10 04:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-10T03-22-03-766519Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-10T04-19-13-69199Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-10 02:32:51 | [io.github.Webabilityio/webability](https://github.com/Webabilityio/webability-mcp) |  | 1.12.2 | Free WCAG 2.2/ADA/508 accessibility MCP: scan, AI fixes, verify, vision audit,… |
-| 2026-12-10 02:35:00 | com.boothpriceindex/mcp | BoothPriceIndex Trade Show Benchmarks M… | 1.1.0 | Query 2026 trade show display pricing benchmarks, 2027 show deadlines, fire rul… |
-| 2026-12-10 02:35:00 | com.entrymatsupply/mcp | Entry Mat Supply Commercial Matting MCP | 1.0.0 | Specify commercial entrance matting, calculate 5-year TCO, check ASTM/ADA stand… |
-| 2026-12-10 02:35:01 | com.thewayfindingsupply/mcp | The Wayfinding Supply ADA Signage MCP | 1.0.0 | Specify ADA Braille room and wayfinding signage, check 2010 ADAAG compliance, a… |
-| 2026-12-10 02:37:08 | [io.github.dvchinx/querysafe-mcp](https://github.com/dvchinx/querysafe-mcp) | QuerySafe | 0.1.0 | Read-only, policy-guarded SQL for AI agents: SQLite/Postgres with allowlists, r… |
-| 2026-12-10 02:37:53 | com.everbary.www/public | eVerbary (no account) | 1.0.0 | Certified translations and interpreters with no account: quotes, orders paid by… |
-| 2026-12-10 02:41:16 | io.vibeask/vibeask | VibeAsk | 0.1.0 | Ask real players which of two game screenshots works better and why, and get th… |
-| 2026-12-10 02:41:36 | com.fixcrate/us-tax-calculators | FixCrate US Tax Calculators | 1.0.2 | 2026 US tax calculators for 1099 vs W-2, quarterly estimated taxes, and S-Corp… |
-| 2026-12-10 02:44:51 | [io.github.Weld00/asoapi](https://github.com/Weld00/open-aso) | ASOAPI — App Store & Google Play ASO In… | 1.0.0 | Pay-as-you-go App Store & Play charts, 1-2★ review pain points, and iOS 100-cha… |
-| 2026-12-10 02:50:15 | [io.github.hugo12358/kovatools-mcp-server](https://github.com/hugo12358/kovatools-mcp-server) | KovaTools Studio | 1.0.1 | Zero-retention finance, tax & compliance MCP: EU VIES VAT, ECB FX, JP T-number,… |
-| 2026-12-10 02:50:42 | com.packrift/mcp | Packrift B2B Packaging Commerce MCP | 2.0.0 | Search 28,000+ packaging SKUs, cross-ref Uline codes, quote pallet freight, and… |
-| 2026-12-10 02:51:31 | io.datatorch/mcp | DataTorch | 0.2.0 | Write, save and run pipelines, build datasets and tag files in one DataTorch pr… |
-| 2026-12-10 02:53:45 | company.nsopenstatus/nsopenstatus | nsOpenstatus MCP server | 0.6.0 | nsOpenstatus is a test copy of the open-source OpenStatus: uptime monitoring an… |
-| 2026-12-10 02:55:16 | [io.github.TCF-Raio/tcf-raio](https://github.com/TCF-Raio/tcf-raio) | TCF Raio | 0.4.13 | ChatGPT works on your own computer: files, terminal, code and browser on Linux… |
-| 2026-12-10 02:59:31 | finance.kvant/swap | Kvant Swap | 1.0.0 | Non-custodial crypto-to-crypto swaps without registration: quotes, swap orders,… |
-| 2026-12-10 03:06:56 | com.gablesoak/mcp | Gables Oak Holdings Acquisition Mandate… | 1.0.0 | Query Gables Oak Holdings B2B print, label, packaging, signage, and supply acqu… |
-| 2026-12-10 03:08:29 | [agency.marketinc/marcus](https://github.com/MarketINC/marcus-plugins) | Marcus | 1.0.1 | AI content for marketing: images, video with captions, voice, music and Studio… |
-| 2026-12-10 03:08:59 | fyi.hard/hard | HARD | 1.0.0 | Check a message, link or phone number for a scam, and check a company before an… |
-| 2026-12-10 03:14:56 | com.tellavibe/tellavibe | Tellavibe: Live Voice-to-Visual & Graph… | 1.0.0 | Turn speech or text into live animated scenes, picture books, graphic recording… |
-| 2026-12-10 03:17:53 | [com.rentleyai/rentley-mcp](https://github.com/tallmastlabs/rentley-mcp) | Rentley MCP (local, npm) | 0.5.0 | PDF to Markdown with OCR, PDF tables, image OCR, jobs, site health, screenshots… |
-| 2026-12-10 03:18:12 | com.pickmerobot/pickmerobot | PickMeRobot | 1.1.0 | See where your brand stands in ChatGPT, Gemini and Google AI answers, and get t… |
-| 2026-12-10 03:20:43 | [dog.postcode/mcp](https://github.com/0xDrummer/postcodedog-mcp) | PostcodeDog | 1.0.0 | Lookup, validate & search postal codes across 82 countries and parse addresses.… |
-| 2026-12-10 03:21:38 | [io.github.geosynk-lab/12dsynergy-mcp](https://github.com/geosynk-lab/12dsynergy-mcp) |  | 0.1.2 | 12d Synergy: browse jobs and folders, search and download files, read tasks; op… |
+| 2026-12-10 03:26:17 | [io.github.gewenbo01-debug/offerpulse-x402](https://github.com/gewenbo01-debug/offerpulse-x402) |  | 1.0.0 | Unit Economics, Break-Even ROAS, Value-Stack Bundle & Copy Bias Gate with x402… |
+| 2026-12-10 03:26:56 | app.malla/malla | malla: datos societarios de Chile | 1.0.0 | Socios, SII, Diario Oficial y conflictos de interés de empresas chilenas, por n… |
+| 2026-12-10 03:28:55 | app.thepushback/pushback | Pushback | 1.0.0 | Your flights in your assistant: live status, seats, lounges, connections and ai… |
+| 2026-12-10 03:30:31 | [io.github.juanpiarnay/rra](https://github.com/juanpiarnay/rra) | rust-rewrite-anything | 0.1.1 | Rewrite code in Rust and prove it: record the original, verify, fuzz, mutate, g… |
+| 2026-12-10 03:31:29 | [io.github.vergedocs/vergedocs](https://github.com/vergedocs/vergedocs) | VergeDocs | 0.1.0 | Deterministic offline document extraction for legacy enterprise files (.xer, .v… |
+| 2026-12-10 03:33:01 | com.bookkado/concierge | KADO — Japan Phone-Only Restaurant Conc… | 1.0.0 | Check if a Japan restaurant is phone-only and get a human concierge booking lin… |
+| 2026-12-10 03:34:15 | com.dulypost/mail | Dulypost | 1.0.0 | Send real US mail (First-Class and Certified) from a PDF or typed letter, with… |
+| 2026-12-10 03:38:44 | ai.appteck/agent-firewall | Agent Firewall | 0.1.2 | Pre-flight policy, EVM simulation and prompt-injection checks for AI agent paym… |
+| 2026-12-10 03:39:18 | com.applypick/applypick | ApplyPick | 1.0.0 | Remote jobs, companies, salaries and market data; with a token also your resume… |
+| 2026-12-10 03:40:51 | [build.hyperdrive/offlinetabtools](https://github.com/hyperdrive-build/offlinetabtools-mcp) | OfflineTabTools — Zero-Upload Utilities… | 1.0.0 | 42 privacy-first browser utilities and deterministic calculators (PDF, CSV, tax… |
+| 2026-12-10 03:48:54 | [io.github.ajhcs/verint-icd](https://github.com/ajhcs/verint-icd-skill) | Verint ICD Category Tools | 0.1.0 | Validate term lists and build, inspect, or convert sanitized Verint Speech Anal… |
+| 2026-12-10 03:49:54 | [io.github.clearstream-api/clearstream-mcp](https://github.com/clearstream-api/clearstream-mcp) | ClearStream Real-Time Web Data MCP | 1.1.0 | 20 pure-HTTP 256MB web data & MCP APIs ($0.09-$4.90/1k, 100x faster): YouTube,… |
+| 2026-12-10 03:51:59 | com.21cloudbox/china-optimizer | 21YunBox China Optimizer | 0.2.0 | Make a website work in mainland China: setup steps, 21YunBox China Optimizer re… |
+| 2026-12-10 03:55:08 | [io.github.AwakeWeb3/pruvana](https://github.com/AwakeWeb3/pruvana) | pruvana concierge | 1.0.0 | Facts about pruvana, the Shopify app that checks damage claim photos: pricing,… |
+| 2026-12-10 04:02:29 | com.billionhabit/billion-habit | Billion Habit | 1.0.0 | Read your own Billion Habit daily deck: non-negotiables, timed run sheet, focus… |
+| 2026-12-10 04:03:19 | io.orbitkit/mcp | OrbitKit | 1.2.1 | Manage the privacy policy, support pages, AASA and assetlinks.json your iOS or… |
+| 2026-12-10 04:03:22 | [io.github.gewenbo01-debug/cloudpulse-x402](https://github.com/gewenbo01-debug/cloudpulse-x402) | CloudPulse x402 | 1.0.0 | Cloud egress shock, AWS NAT tax, and H100/A100 GPU cost arbitrage engine via MC… |
+| 2026-12-10 04:03:24 | com.wyroapi/wyro |  | 1.0.0 | Publish & schedule posts to Instagram, TikTok, LinkedIn, X & more from Claude,… |
+| 2026-12-10 04:03:44 | app.swipemy/swipemy | SwipeMy | 1.0.0 | Make a swipe stack of options and share one link; friends swipe yes or nope. Gr… |
+| 2026-12-10 04:06:17 | com.srtpad/srtpad | SrtPad Subtitle Toolkit | 1.0.0 | Convert, clean, merge, and fix encoding of SRT/VTT/ASS/TTML/SMI subtitles via S… |
+| 2026-12-10 04:09:52 | com.caelaralabs/open-edge-network | Open Edge Network | 1.0.0 | Open Edge Network over MCP: pre-execution guard, sub-keys, sandbox and the ten… |
+| 2026-12-10 04:11:45 | [io.github.bumanee/ai-budget-mcp](https://github.com/bumanee/public-ai-budget-rfp-mcp) | AI 예산 산정 (공공 AI 사업 대가산정) | 0.3.4 | Budget estimator for Korean public AI projects: function points, AI work, cloud… |
+| 2026-12-10 04:11:45 | [io.github.bumanee/rfp-detail-mcp](https://github.com/bumanee/public-ai-budget-rfp-mcp) | 상세 RFP 작성 (공공 SW·AI 요구사항) | 0.7.1 | Drafts and reviews detailed RFP requirement tables for Korean public SW/AI proj… |
 
 ## Data source
 
