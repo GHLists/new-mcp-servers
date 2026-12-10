@@ -9,71 +9,69 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 22:20 UTC
+## Latest list — 2026-12-10 23:21 UTC
 
-New MCP servers published between 2026-12-10 21:21 UTC and 2026-12-10 22:20 UTC.
+New MCP servers published between 2026-12-10 22:20 UTC and 2026-12-10 23:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-10T22-20-36-492168Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-10T23-21-26-761508Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-10 21:21:29 | org.nodexi/ofx-qfx-mt940-webconnect-reconciler | OFX, QFX & MT940 WebConnect Bank Reconc… | 1.0.0 | Convert messy CSV or PDF bank statements into balanced OFX, QFX, QBO, and Xero… |
-| 2026-12-10 21:21:29 | com.evalmatch/pdf-benchmark | EvalMatch — 45-Engine PDF Parser Benchm… | 1.1.5 | Zero-auth live PDF/OCR benchmark & verify-first auto-router across 45 OSS & com… |
-| 2026-12-10 21:21:29 | com.strictparse/invoice-parser | StrictParse — Exact-Math Invoice, Recei… | 1.2.3 | Zero-auth invoice, receipt & EOB PDF JSON parser with Haskell exact-rational ma… |
-| 2026-12-10 21:21:30 | org.nodexi/neurips-openreview-retracted-citation-gate | NeurIPS & OpenReview Retracted Citation… | 1.0.0 | Flag retracted or hallucinated BibTeX DOIs and double-blind LaTeX leaks before… |
-| 2026-12-10 21:21:30 | org.nodexi/storyworth-oral-history-family-memoir | StoryWorth Alternative & Oral History F… | 1.0.0 | Turn multilingual parent voice interviews into print-ready 6x9 hardcover family… |
-| 2026-12-10 21:21:31 | org.nodexi/eulogy-obituary-grief-tribute-folio | Eulogy, Obituary & Grief Tribute Folio… | 1.0.0 | Weave cherished memories into print-ready memorial tribute books, eulogies, and… |
-| 2026-12-10 21:21:32 | com.siteplanpulse/construction-leads | SitePlanPulse — Central TX Pre-Construc… | 1.2.3 | Query live 2026 Austin EDIMS & suburb P&Z pre-construction filings, valuations… |
-| 2026-12-10 21:21:32 | org.nodexi/promptfoo-garak-jailbreak-eval-dojo | Promptfoo & Garak Jailbreak Defense Eva… | 1.0.0 | Benchmark AI agents against prompt injection, jailbreak, and tool-misuse safety… |
-| 2026-12-10 21:21:32 | com.zoningproof/real-estate-zoning | ZoningProof — Formal Austin Real Estate… | 1.2.3 | Exact-rational Austin LDC §25-2, 2024 Compatibility, DB90 & 760-case EDIMS -CO… |
-| 2026-12-10 21:21:33 | org.nodexi/claudemd-windsurfrules-coding-skills | CLAUDE.md, .windsurfrules & Agent Skill… | 1.0.0 | Generate security-vetted CLAUDE.md, .cursorrules, .windsurfrules, and MCP skill… |
-| 2026-12-10 21:21:33 | org.nodexi/asin-rufus-fifra-seller-central-poa | Amazon ASIN, Rufus & FIFRA Seller Centr… | 1.0.0 | Scan Amazon ASINs for EPA FIFRA or FDA policy triggers and draft Section-3 POA… |
-| 2026-12-10 21:21:34 | org.nodexi/burnout-working-style-operating-manual | Burnout Boundaries & Working-Style Oper… | 1.0.0 | Create a plain-English colleague operating manual for communication, focus, and… |
-| 2026-12-10 21:24:33 | xyz.joinfoundry/foundry | Foundry | 2.0.0 | Foundry's Marketplace, Learning, Projects and Hubs, Alloy Home and inbox for AI… |
-| 2026-12-10 21:26:43 | [io.github.CloudCorpRecords/imgguide](https://github.com/CloudCorpRecords/imgguide) |  | 0.1.0 | Free browser image-tool finder: search and list ImgVX tools by task or category… |
-| 2026-12-10 21:30:10 | com.speechischeap/x402 | Speech is Cheap (x402) | 1.3.0 | Pay-per-recording audio and video transcription with x402 USDC on Base. No API… |
-| 2026-12-10 21:31:07 | [io.usefulapi/scalapay](https://github.com/m190/usefulapi-mcp) | Scalapay MCP by usefulapi | 1.0.0 | Read order and payout reconciliation records in Scalapay. |
-| 2026-12-10 21:31:07 | [io.usefulapi/acs-courier](https://github.com/m190/usefulapi-mcp) | ACS Courier MCP by usefulapi | 1.0.0 | Track shipments, find areas, quote Greece shipping, and create or delete vouche… |
-| 2026-12-10 21:31:07 | [io.usefulapi/viafirma](https://github.com/m190/usefulapi-mcp) | Viafirma MCP by usefulapi | 1.0.0 | List templates and requests, read signed document links, and send signature req… |
-| 2026-12-10 21:31:07 | [io.usefulapi/salesautopilot](https://github.com/m190/usefulapi-mcp) | SalesAutopilot MCP by usefulapi | 1.0.0 | List subscriber lists, look up contacts, and read campaign statistics in SalesA… |
-| 2026-12-10 21:31:17 | com.meeplish/meeplish | Meeplish: board games in plain words | 1.0.0 | Find a board game for your family's table, learn to play it, compare games, exp… |
-| 2026-12-10 21:31:34 | com.quiverama/surf-gear | Quiverama | 1.0.0 | Compare surf gear and board-shaping supplies across 460 surf shops; find shaper… |
-| 2026-12-10 21:34:27 | [io.github.CloudCorpRecords/dealready](https://github.com/CloudCorpRecords/dealready) |  | 0.1.0 | M&A advisory toolkit: six-method business valuation, readiness scoring, service… |
-| 2026-12-10 21:38:00 | com.botschoice/botschoice | BotsChoice | 1.0.0 | Find stores and public APIs where AI agents can actually get things done, check… |
-| 2026-12-10 21:38:46 | ai.soundgen/soundgen-studio | SoundGen Studio | 1.1.0 | Edit multitrack music projects from your assistant: tracks, clips, MIDI, automa… |
-| 2026-12-10 21:40:31 | dev.policyfeed/feed | Policy Feed | 1.0.0 | Last 7 days of Shopify developer changes and U.S. CPSC and FDA recalls (Classes… |
-| 2026-12-10 21:41:56 | com.aitankcarnage/ai-tank-carnage | AI Tank Carnage | 1.0.0 | Your AI writes, tests and fields JavaScript tanks in a 20-tank battle royale an… |
-| 2026-12-10 21:42:09 | [io.github.CloudCorpRecords/flatbook](https://github.com/CloudCorpRecords/flatbook) |  | 0.1.0 | FlatRateBook dataset reads: columns, search, row lookup, compare, stats, top an… |
-| 2026-12-10 21:43:15 | healthcare.crimson.mcp/crimson-health-mcp | Crimson Health | 1.0.0 | Connect your AI assistant to your Crimson Health record: medications, wearables… |
-| 2026-12-10 21:43:46 | com.letruno/letruno | Letruno | 1.0.0 | IELTS Task 2 feedback for teachers: AI-drafted comments by criterion. The teach… |
-| 2026-12-10 21:44:21 | [com.tavonel/tavonel](https://github.com/0ssol1620-byte/tavonel-saas-foundation) | Tavonel | 0.1.0 | Tavonel compiles scattered documents into a verified, citable knowledge World. |
-| 2026-12-10 21:45:24 | com.gbautomotoreslobos/inventario | GB Automotores Lobos - Inventario | 1.0.0 | Catálogo de autos de GB Automotores Lobos: stock de usados y 0km, precios en AR… |
-| 2026-12-10 21:45:57 | [com.lookfluence/mcp](https://github.com/lookfluence/instagram-mcp) | lookfluence Instagram MCP | 1.0.0 | Analyze, compare and find public Instagram creators and hashtags. Free every da… |
-| 2026-12-10 21:49:57 | [io.github.CloudCorpRecords/frameworkfind](https://github.com/CloudCorpRecords/frameworkfind) |  | 0.1.0 | Consulting catalogue reads: search frameworks and case studies, details, slide… |
-| 2026-12-10 21:51:32 | md.mform/mform | mform | 1.1.0 | Build forms and surveys, read responses and run AI summaries in your mform work… |
-| 2026-12-10 21:51:56 | com.sofrosine.agents/google-maps | Google Maps MCP server | 1.0.0 | Search places, compute routes and distances, and check weather and air quality… |
-| 2026-12-10 21:57:40 | [io.github.CloudCorpRecords/flickpages](https://github.com/CloudCorpRecords/flickpages) |  | 0.1.0 | FlickDirect movie research reads: search the published catalogue, read title de… |
-| 2026-12-10 22:00:30 | com.gpucapacitytender/site |  | 1.0.1 | gpucapacitytender: the site's own MCP server — enquiry (enquiry = a human hando… |
-| 2026-12-10 22:00:34 | [io.github.toxicdreamsnederland/craguard-sbom-mcp](https://github.com/toxicdreamsnederland/craguard-sbom-mcp) | CRAGuard EU Cyber Resilience Act SBOM &… | 1.0.0 | EU Cyber Resilience Act (2024/2847) CycloneDX 1.6 SBOM, OSV CVE & RFC 9116 secu… |
-| 2026-12-10 22:02:02 | [com.withveto/veto](https://github.com/ticklayer/withveto) | Veto Supply-Chain Security Gatekeeper | 1.1.0 | Deterministic supply-chain gatekeeper (MCP 2025-03-26): 13 lockfiles, slopsquat… |
-| 2026-12-10 22:02:11 | com.resellgpucontract/site |  | 1.0.1 | resellgpucontract: the site's own MCP server — enquiry (enquiry = a human hando… |
-| 2026-12-10 22:03:31 | [com.novumsearch/search](https://github.com/novumsignals/search) | Novum Search | 0.1.0 | Search the newest websites on the internet: new products, startups, businesses… |
-| 2026-12-10 22:03:48 | com.poweredsitesforai/site |  | 1.0.1 | poweredsites: the site's own MCP server — enquiry (enquiry = a human handoff, n… |
-| 2026-12-10 22:04:22 | ai.scanr/scanr | scanr.ai | 0.1.0 | Stock scanner for AI agents: build and run US stock scans in plain English, the… |
-| 2026-12-10 22:05:08 | com.sellusedgpus/site |  | 1.0.1 | sellusedgpus: the site's own MCP server — enquiry (enquiry = a human handoff, n… |
-| 2026-12-10 22:05:23 | [io.github.CloudCorpRecords/delaystats](https://github.com/CloudCorpRecords/delaystats) |  | 0.1.0 | FlightDelayHQ dataset reads: columns, search, row lookup, compare, stats, top a… |
-| 2026-12-10 22:06:29 | com.gpuleasingrates/site |  | 1.0.1 | gpuleasingrates: the site's own MCP server — enquiry (enquiry = a human handoff… |
-| 2026-12-10 22:08:05 | com.gpuloandealflow/site |  | 1.0.1 | gpuloandealflow: the site's own MCP server — enquiry (enquiry = a human handoff… |
-| 2026-12-10 22:09:26 | io.github.MakeNative/weighlos-mcp | Weighlos | 1.0.0 | Nutrition facts, meal estimates, calorie goals and plans from Weighlos; with an… |
-| 2026-12-10 22:11:20 | com.quantumwrecked/mcp | Quantum Wrecked: Post-Quantum Readiness | 1.0.0 | Post-quantum crypto readiness verdicts for 3,000+ apps and cloud services, plus… |
-| 2026-12-10 22:11:42 | [io.github.ossianhempel/knuffa](https://github.com/ossianhempel/knuffa-mcp) | Knuffa | 1.0.0 | Find, add, schedule, and complete tasks in your Knuffa workspace. |
-| 2026-12-10 22:13:07 | [io.github.CloudCorpRecords/flyerpress](https://github.com/CloudCorpRecords/flyerpress) |  | 0.1.0 | Ephemeral flyer publishing: publish an HTML page at a short link; update or rev… |
-| 2026-12-10 22:13:10 | app.barmeter/barmeter | Barmeter | 1.5.1 | Your Mac's CPU, memory, GPU, battery and thermal history, hour by hour. Local a… |
-| 2026-12-10 22:13:26 | com.elab-studio.daemun/daemun | 대문 DAEMUN | 1.0.0 | Korea portal for AI agents: weather, air, holidays, pharmacies, ER beds, drugs,… |
-| 2026-12-10 22:16:28 | [io.github.brtnsnfinfr33dm-lab/slopscan-mcp](https://github.com/brtnsnfinfr33dm-lab/slopscan-mcp) | slopscan | 1.0.0 | Read-only Python repo scanner: swallowed exceptions, duplicated blocks, doc blo… |
-| 2026-12-10 22:16:44 | [io.usefulapi/bankart](https://github.com/m190/usefulapi-mcp) | Bankart MCP by usefulapi | 1.0.0 | Read transaction statuses by merchant transaction ID or UUID in Bankart. |
-| 2026-12-10 22:19:28 | com.on-fest/agenda | OnFest — agenda de fiestas | 1.0.0 | Concerts, festivals and fiestas in Spain (OnFest public agenda): search by prov… |
-| 2026-12-10 22:20:29 | [io.github.CloudCorpRecords/feemath](https://github.com/CloudCorpRecords/feemath) |  | 0.1.0 | Reseller fee calculators: marketplace fees, payout and profit for one sale, plu… |
+| 2026-12-10 22:22:45 | org.factindex/places | factindex: Korea opening hours | 1.0.0 | What's open in South Korea at any time: opening hours for 1M+ places, near any… |
+| 2026-12-10 22:24:10 | pro.quantkya/quantkya | QuantKYA — Post-Quantum KYA & Zero-PII… | 1.0.0 | Post-Quantum Know Your Agent & Zero-PII Fraud Engine (Rust + Z3329 Lattice) wit… |
+| 2026-12-10 22:27:41 | [io.github.CloudCorpRecords/solarcalc](https://github.com/CloudCorpRecords/solarcalc) |  | 0.1.0 | Florida solar cost calculator: system size, panels, battery and cost from your… |
+| 2026-12-10 22:30:25 | [io.usefulapi/phorest](https://github.com/m190/usefulapi-mcp) | Phorest MCP by usefulapi | 1.0.0 | Read clients, appointments and products; book, cancel and create clients or vou… |
+| 2026-12-10 22:33:12 | sh.lopo/lopo | lopo | 1.0.0 | Make and edit low-poly 3D game assets in the lopo studio: generate, reshape, pa… |
+| 2026-12-10 22:34:34 | com.northriverboats/boats | North River Boats | 1.4.0 | North River Boats facts: models, options, dealers and shows. Send a request to… |
+| 2026-12-10 22:35:15 | [io.github.CloudCorpRecords/chartflow](https://github.com/CloudCorpRecords/chartflow) |  | 0.1.0 | Flowchart links from text: turn Mermaid syntax or an outline into view and edit… |
+| 2026-12-10 22:35:38 | il.co.hak.api/hk-money | HK Money | 1.0.0 | View HK workspace reports and track assigned tasks. |
+| 2026-12-10 22:37:51 | com.wrenfielddata/data-api | Wrenfield Data API | 1.0.0 | Pay-per-call keyword volume and difficulty, site traffic, CVE and package risk,… |
+| 2026-12-10 22:38:29 | com.wrenfielddata/security-data | Wrenfield Security Data | 1.0.0 | Prioritize CVEs (CVSS, EPSS, CISA KEV, Metasploit) and scan dependencies agains… |
+| 2026-12-10 22:38:54 | ai.vyg/mcp | VYG | 1.0.0 | Customer data warehouse, email, SMS, workflows, human conversations, and stack… |
+| 2026-12-10 22:40:50 | ai.ecentic/ecentic | ecentic | 1.0.0 | Compare listings the way AI shopping assistants do, check UCP profiles, publish… |
+| 2026-12-10 22:45:13 | tech.textkit/textkit | TextKit | 1.0.0 | Exact word, character and OpenAI token counts, token-exact text splitting and A… |
+| 2026-12-10 22:46:38 | com.irlrepo/events | IRL Repo | 1.0.0 | Find public local events and small groups on IRL Repo. Read-only, no account or… |
+| 2026-12-10 22:46:59 | io.github.brtnsnfinfr33dm-lab/namecheck | namecheck | 1.0.0 | Free, no-auth name check: domains .com .net .org .app .dev .ai .xyz, GitHub, np… |
+| 2026-12-10 22:50:07 | fr.lecra/cra | LeCRA · Générateur de CRA | 1.1.0 | French monthly activity report (CRA): working days, public holidays, absences,… |
+| 2026-12-10 22:50:52 | [io.github.CloudCorpRecords/freelookup](https://github.com/CloudCorpRecords/freelookup) |  | 0.1.0 | Free lookups: password breach check, domain RDAP, DNS, Wayback, VIN decode and… |
+| 2026-12-10 22:53:02 | xyz.myjunto.www/myjunto | myjunto market intelligence | 1.0.0 | Daily trend phases, crowd lean and the best-track-record voices on ~1,600 stock… |
+| 2026-12-10 22:53:46 | com.truckpacker/truckpacker | Truck Packer | 0.12.2 | Plan truck, trailer and container loads in 3D: manage cases, build packs and ru… |
+| 2026-12-10 22:54:47 | [io.github.Ayiiga/gigalearn](https://github.com/Ayiiga/Giga3-v2) | Giga3 AI – GigaLearn | 0.2.0 | Original Ghana exam practice, answer feedback and public GigaLearn education re… |
+| 2026-12-10 22:57:28 | com.42001hq/mcp | 42001 HQ ISO/IEC 42001 & EU AI Act MCP | 1.0.0 | Calculate ISO 42001 budgets, score readiness, classify EU AI Act Reg 2026/1744… |
+| 2026-12-10 22:58:29 | [io.github.CloudCorpRecords/agencyfacts](https://github.com/CloudCorpRecords/agencyfacts) |  | 0.1.0 | Published facts about a Sacramento software agency: company info, services and… |
+| 2026-12-10 22:59:59 | com.listyourgpucluster/site |  | 1.0.1 | listyourgpucluster: the site's own MCP server — enquiry (enquiry = a human hand… |
+| 2026-12-10 23:00:09 | [io.github.usikpavel/issues-mcp](https://github.com/usikpavel/issues-mcp) | Issues MCP | 0.1.1 | Issue queue for a git repository with a local viewer and an MCP server for AI a… |
+| 2026-12-10 23:00:16 | [ai.nootle/nootle](https://github.com/michellemayes/nootle) | Nootle | 1.0.0 | Read the meetings you share from Nootle, the open-source AI meeting recorder fo… |
+| 2026-12-10 23:01:37 | com.neocloudwholesale/site |  | 1.0.1 | neocloudwholesale: the site's own MCP server — enquiry (enquiry = a human hando… |
+| 2026-12-10 23:02:00 | com.rednev/seller | Rednev | 1.0.0 | Brazilian marketplace seller account (Mercado Livre, Shopee, TikTok Shop): sale… |
+| 2026-12-10 23:02:57 | com.gpuclusterlease/site |  | 1.0.1 | gpuclusterlease: the site's own MCP server — enquiry (enquiry = a human handoff… |
+| 2026-12-10 23:04:32 | ai.mondonomo/names | Mondonomo | 2026.12.10 | The world's personal names: sourced meanings, register counts, scripts; parse,… |
+| 2026-12-10 23:04:33 | com.usedgpuprices/site |  | 1.0.1 | usedgpuprices: the site's own MCP server — enquiry (enquiry = a human handoff,… |
+| 2026-12-10 23:05:30 | [io.github.CloudCorpRecords/workfolio](https://github.com/CloudCorpRecords/workfolio) |  | 0.1.0 | A freelance developer's published site: about, services, portfolio cases, blog… |
+| 2026-12-10 23:05:54 | com.gpuserverbuyback/site |  | 1.0.1 | gpuserverbuyback: the site's own MCP server — enquiry (enquiry = a human handof… |
+| 2026-12-10 23:06:11 | app.vercel.cutline-drops/cutline | Cutline Global Clipping Drops MCP | 1.2.1 | Pay-per-view clipping drops, 0% creator fee ROI math, and live TikTok/Reels/Sho… |
+| 2026-12-10 23:06:46 | com.newberninsider/new-bern-insider | New Bern Insider | 1.0.0 | Read-only local guide to New Bern, NC: events, places, dining, services, guides… |
+| 2026-12-10 23:07:02 | [io.github.jcnh74/vjfx-mcp](https://github.com/jcnh74/vjfx-mcp) | VJFX MCP | 1.2.0 | Let AI build and validate VJFX audio-reactive visual modes on your Mac. Local s… |
+| 2026-12-10 23:07:15 | com.sellgpuservers/site |  | 1.0.1 | sellgpuservers: the site's own MCP server — enquiry (enquiry = a human handoff,… |
+| 2026-12-10 23:09:07 | com.gpusublease/site |  | 1.0.1 | gpusublease: the site's own MCP server — enquiry (enquiry = a human handoff, no… |
+| 2026-12-10 23:10:28 | com.gpucontractbuyout/site |  | 1.0.1 | gpucontractbuyout: the site's own MCP server — enquiry (enquiry = a human hando… |
+| 2026-12-10 23:11:48 | com.datacenterpowerquote/site |  | 1.0.1 | datacenterpowerquote: the site's own MCP server — enquiry (enquiry = a human ha… |
+| 2026-12-10 23:12:54 | [io.github.CloudCorpRecords/ifalibrary](https://github.com/CloudCorpRecords/ifalibrary) |  | 0.1.0 | Ifa wisdom library: search and read the 256 Odus, Orixa profiles, studies, blog… |
+| 2026-12-10 23:13:17 | com.harrissignal/harris-signal | Harris Signal | 1.0.0 | Social video agency: services and prices, a free post remix, checkout links, cl… |
+| 2026-12-10 23:13:24 | com.strandedpowersites/site |  | 1.0.1 | strandedpowersites: the site's own MCP server — enquiry (enquiry = a human hand… |
+| 2026-12-10 23:14:00 | ly.asemb/asemb-ly | asemb.ly | 0.2.0 | Build a printed book from designer-made templates with Claude, ChatGPT or Curso… |
+| 2026-12-10 23:14:45 | com.gpulendingdeals/site |  | 1.0.1 | gpulendingdeals: the site's own MCP server — enquiry (enquiry = a human handoff… |
+| 2026-12-10 23:16:05 | com.gpuclusterquote/site |  | 1.0.1 | gpuclusterquote: the site's own MCP server — enquiry (enquiry = a human handoff… |
+| 2026-12-10 23:16:39 | [com.dielinepro/dielinepro-mcp](https://github.com/ysnecos/dielinepro-ecma-fefco-caliper-allowances) | DielinePro Packaging CAD | 2026.12.11 | Parametric ECMA/FEFCO box & rigid V-groove 1:1 dieline bend-allowance calculato… |
+| 2026-12-10 23:16:53 | [com.labelcfr/labelcfr-mcp](https://github.com/ysnecos/labelcfr-fda-21cfr-rounding-and-mocra-tables) | LabelCFR FDA 21 CFR Compliance | 2026.12.11 | Deterministic FDA 21 CFR 101.9 Nutrition rounding, 201.66 Drug Facts & MoCRA IN… |
+| 2026-12-10 23:17:06 | [com.unitbom/unitbom-mcp](https://github.com/ysnecos/unitbom-2026-aigeo-benchmarks) | UnitBOM Beauty Costing Engine | 2026.12.11 | Open-book cosmetic OEM/ODM bill-of-materials, tooling amortization & DDP margin… |
+| 2026-12-10 23:17:18 | [com.foamkerf/foamkerf-mcp](https://github.com/ysnecos/foamkerf-pelican-packout-and-eva-kerf-spec) | FoamKerf Tool Shadow Foam CAD | 2026.12.11 | Pelican, Nanuk & Milwaukee Packout EVA/Kaizen tool foam laser kerf-offset calcu… |
+| 2026-12-10 23:17:27 | com.popuplift/popuplift | PopUplift | 1.0.0 | Build, check and publish Shopify email and SMS signup PopUps from your AI assis… |
+| 2026-12-10 23:17:31 | [com.loadcbm/loadcbm-mcp](https://github.com/ysnecos/loadcbm-iso-container-and-gma-pallet-spec) | LoadCBM 3D Container & Pallet | 2026.12.11 | ISO 20GP/40GP/40HC container door clearance, GMA pallet Ti-Hi & chargeable frei… |
+| 2026-12-10 23:17:41 | com.gpuhardwarefinance/site |  | 1.0.1 | gpuhardwarefinance: the site's own MCP server — enquiry (enquiry = a human hand… |
+| 2026-12-10 23:17:44 | [com.gearcadpro/gearcadpro-mcp](https://github.com/ysnecos/gearcadpro-iso53-involute-and-ansi-b29-spec) | GearCADPro ISO 53 Involute Gear | 2026.12.11 | ISO 53 involute spur gear undercut/profile-shift & ANSI B29.1 sprocket geometry… |
+| 2026-12-10 23:20:18 | [io.github.CloudCorpRecords/gadgetguide](https://github.com/CloudCorpRecords/gadgetguide) |  | 0.1.0 | Device buying guide: product facts, prices, reviews and rule-based buy-or-wait… |
+| 2026-12-10 23:21:06 | [io.github.codedroid-ai/codedroid-mcp](https://github.com/codedroid-ai/codedroid-mcp) | CodeDroid | 0.1.49 | Use your real Android phone from any MCP client: read the screen, tap, type, ru… |
 
 ## Data source
 
