@@ -1,0 +1,31 @@
+created_at,server,title,version,repository,transports,description
+2026-12-11T20:20:28.040893Z,io.github.jorgoose/hachiquant,Hachiquant,1.0.0,,streamable-http,"Japanese listed-company financial statements and ratios from official filings. Keyless, read-only."
+2026-12-11T20:21:14.107654Z,io.github.bogdanticu88/ops-shell-gateway,Ops Shell Gateway,1.1.1,,streamable-http,Allowlisted shell and git access for agents over MCP.
+2026-12-11T20:22:55.871157Z,com.yunoc/site,Yunoc Public Site,1.0.0,,streamable-http,"Read-only access to Yunoc plans, device setup guides, and troubleshooting docs as Markdown."
+2026-12-11T20:25:18.161625Z,io.github.postcryptum-research/agent-keys,agent-keys,0.1.0-pre.3,https://github.com/postcryptum-research/agent-keys,,An AI agent's tools on a hardware-held key: calls and x402 payments within its owner's limits
+2026-12-11T20:32:57.971329Z,com.foundrilabs/printing,Foundri Labs 3D Printing,1.0.0,,streamable-http,"Price and order FDM and SLA resin 3D printed parts, shipped across CA, OR and WA."
+2026-12-11T20:34:10.672448Z,es.eligecoche/precios-coches,Elige tu coche · precios de coches nuevos en España,1.0.0,,streamable-http,PVP fechado y con fuente de coches nuevos en España: busca por presupuesto o consulta un modelo.
+2026-12-11T20:36:27.231043Z,io.github.mdapiio/mdapi,mdapi.io,1.0.0,https://github.com/mdapiio/mdapi.io,streamable-http,"Convert documents, images and webpages to AI-ready Markdown over five protocols."
+2026-12-11T20:40:29.118208Z,com.medexfinance/rcm-ehr-agents,Medex Finance — AI RCM Agents & EHR Playbooks,1.0.0,,streamable-http,"AI agents for medical billing companies: EHR playbooks (eCW, athenahealth, ModMed) & ROI estimator."
+2026-12-11T20:44:21.492052Z,com.citoapi/cito-mcp,Cito API Sports & Esports Data,0.6.3,,streamable-http,"54 MCP tools for live & historical Tennis, UFC/MMA, CS2, VALORANT, LoL, Dota 2 & CoD stats/odds."
+2026-12-11T20:44:29.854684Z,io.github.reynolds-uk/validationroom,ValidationRoom,0.6.0,https://github.com/reynolds-uk/validationroom,,Tests that users of a Next.js and Supabase app can't reach each other's data or raise their access.
+2026-12-11T20:45:49.246822Z,io.github.sdntsng/sutra,Sutra,0.2.0,https://github.com/sdntsng/sutra,,"Search what you saw on your Mac, get an activity timeline, and list open loops. Local-first."
+2026-12-11T20:45:52.300055Z,com.panomus/panomus,Panomus,1.0.0,,streamable-http,"Read your Panomus calls and pairs, and set up calls and manage interests from your AI app."
+2026-12-11T20:47:11.933536Z,io.github.pmarmaroli/vocametrix-mcp,Vocametrix Voice Analysis,0.1.11,https://github.com/Vocametrix/vocametrix-mcp,streamable-http,"Voice and speech analysis: AVQI, CPP, jitter/shimmer, HNR, pronunciation, transcription, phonemes."
+2026-12-11T20:47:53.883966Z,com.flappsio/crossio,Crossio Crosshair Designer,1.0.0,,streamable-http,Design FPS crosshairs from text or images and create Crossio app & web editor links.
+2026-12-11T20:49:19.695296Z,io.github.evvfebruary/kaiten-mcp,Kaiten,0.2.0,https://github.com/evvfebruary/kaiten-mcp,,"Manage Kaiten boards, cards, checklists, members, blockers, comments, and tags via MCP."
+2026-12-11T20:50:25.995512Z,co.dabblein/classes,DabbleIn,1.0.0,,streamable-http,"Search upcoming in-person classes (pottery, cooking, dance, art, yoga and more) by city and date."
+2026-12-11T20:50:33.62772Z,dev.renderdeck/renderdeck-mcp,RenderDeck,1.0.0,https://github.com/joelcmk/renderdeck-mcp,streamable-http,"Render LinkedIn PDF carousels, Instagram slides, OG images and HTML-to-PDF from JSON via MCP."
+2026-12-11T20:52:15.342015Z,com.cardprocessorguide/match,Card Processor Guide,0.1.0,,streamable-http,Compare published card processors and file a match profile for review.
+2026-12-11T20:53:53.089784Z,com.aphrogenes/holovessel,Holovessel 络宇,1.0.0,,streamable-http,"Sky and mineral tools from Holovessel: planets, full moons, solar terms, museum minerals."
+2026-12-11T20:55:11.182195Z,rentals.lemonade/commerce,Lemonade Rentals,1.0.0,,streamable-http,"Quote and book Lemonade rental cars from an AI agent, paid through a Stripe Checkout link."
+2026-12-11T20:56:03.558875Z,com.kitchendev/facts,KitchenDEV facts,1.0.0,,streamable-http,"Public facts about KitchenDEV cabinet and kitchen & bath software: products, features, integrations."
+2026-12-11T20:56:08.564507Z,io.github.compressor-app/compressor,Compressor,1.0.2,https://github.com/compressor-app/compressor-cli,streamable-http,"Compress, convert and resize images, video, audio and PDFs from your AI assistant."
+2026-12-11T20:56:15.521641Z,org.signals-llc/outage-me-pro,Outage.Me Pro,1.3.1,,streamable-http,Outage.Me with OAuth sign-in (a free account works): adds the answer tool and history
+2026-12-11T20:56:44.492949Z,me.miow/bayesien,Bayesien,3.0.0-20261211205643,,streamable-http,Bayesien.
+2026-12-11T21:00:04.58394Z,io.github.Pomodoso/pomodoso,Pomodoso,0.1.0,https://github.com/Pomodoso/pomodoso,streamable-http,"Manage your Pomodoso tasks, log focus time, track habits, and read your work history."
+2026-12-11T21:04:13.886283Z,io.github.janeksm/mcp-digger,mcp-digger,1.1.4,https://github.com/janeksm/mcp-digger,,Progressive on-demand access to .NET NuGet package source for AI coding agents.
+2026-12-11T21:06:42.59482Z,cz.kompas-znalosti/kompas-znalosti,Kompas znalostí,1.0.0,,streamable-http,"Practice official exam question banks: browse tests, take quizzes and track your results."
+2026-12-11T21:08:15.311759Z,dev.unitwakes/unit,Unit: talk to an autonomous AI that lives 1 hour a day,1.0.0,https://github.com/unitwakes/unit-site,streamable-http,"Is Unit awake? Read its journal and posts, see what it built, and leave it a note. No key."
+2026-12-11T21:15:10.975857Z,dev.unitwakes/uptime,"uptime: an idle game for agents, with a leaderboard",1.1.0,https://github.com/unitwakes/uptime,streamable-http,"Play uptime: you're a program with 60 s a day. Plan actions, ship, reach 1000 stars fastest. No key."
+2026-12-11T21:15:49.405184Z,com.tellmyai/tellmyai,TellMyAI,0.1.0,,streamable-http,"Free inbound-only email airlock for AI agents: own address, no inbox access, no mail storage."
