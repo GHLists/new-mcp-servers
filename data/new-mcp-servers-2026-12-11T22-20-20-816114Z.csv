@@ -1,0 +1,77 @@
+created_at,server,title,version,repository,transports,description
+2026-12-11T21:21:20.577015Z,io.github.holtwick/briefing-online,Briefing (online),1.0.0,,streamable-http,"Create end-to-end encrypted Briefing video rooms and invitations, links made by brie.fi."
+2026-12-11T21:23:18.461369Z,ai.fantasyrewind/fantasyrewind,FantasyRewind,0.2.0,,streamable-http,"Read-only access to your own fantasy leagues: history, waivers, FAAB, trades, lineups and playoffs."
+2026-12-11T21:25:42.795048Z,gg.dynastycentral/mcp,Dynasty Central,1.0.0,https://github.com/practice-mode-labs/dynasty-central-mcp,streamable-http,"EA College Football 27 dynasty guides, recruiting pitches, QB projections and season planning."
+2026-12-11T21:29:55.623068Z,io.github.aihlp/ha2ah-marketing,,1.0.0,,streamable-http,"marketing on ha2ah.com: Asia Marketing Agencies, Design First Agency, Edicoo, media.Xchange…"
+2026-12-11T21:31:18.249494Z,nz.co.needsey/needsey,Needsey,1.2.0,,streamable-http,"Find local service providers and typical prices in New Zealand, and fill in a job to post."
+2026-12-11T21:32:33.097289Z,com.flintiva/hirescout,"HireScout: Career Site Jobs, Hiring Companies & Resume Matcher",1.0.0,https://github.com/flintiva/hirescout-mcp,streamable-http,"Search 2M+ direct career-site jobs, B2B hiring companies & verified contacts, and match resumes."
+2026-12-11T21:32:43.960884Z,com.koobivo/koobivo,Koobivo,1.1.0,,streamable-http,"Run a small business from your AI: sales, invoices, shop, bookings, cards and QR codes."
+2026-12-11T21:36:29.928837Z,io.github.SalmaanRauf/circadian-math,Calibrate Circadian Operating System,1.2.1,https://github.com/SalmaanRauf/circadian-math,streamable-http,"Free physician-built Circadian OS (calibrate.day): 19 tools for sleep, light, caffeine & energy."
+2026-12-11T21:36:35.8069Z,com.seorec/seo-mcp,SEORec,1.0.0,https://github.com/robbitorg/seorec-mcp,streamable-http,"One MCP for Search Console, Analytics, Ads, Cloudflare, Bing, and Clarity."
+2026-12-11T21:37:56.551997Z,com.astrayaoracle/astraya-oracle,Astraya Oracle Astrology,1.1.0,,streamable-http,"Pay-per-call astrology: horoscopes, tarot, natal charts, synastry, moon, numerology (x402 USDC)"
+2026-12-11T21:42:00.780775Z,ru.rudn.hepatocentre/catalog,Центр изучения печени РУДН,1.0.0,,streamable-http,"RUDN Liver Center in Moscow: published services, prices, doctors, patient guides and booking links."
+2026-12-11T21:43:32.941374Z,ai.evalrouter/mcp,EvalRouter,1.0.0,,streamable-http,"Run model benchmarks: find benchmarks and models, quote with a spending cap, run and read results."
+2026-12-11T21:45:18.553652Z,chat.inyour/quiz-maker-for-google-forms,Quiz Maker for Google Forms,1.0.0,,streamable-http,Quiz Maker for Google Forms: Graded tests from PDF or notes
+2026-12-11T21:45:26.141189Z,chat.inyour/listing-generator-for-vinted,Listing Generator for Vinted,1.0.0,,streamable-http,"Listing Generator for Vinted: Title, description & hashtags"
+2026-12-11T21:45:26.550996Z,chat.inyour/lecture-notes-for-youtube,Lecture Notes for YouTube,1.0.0,,streamable-http,Lecture Notes for YouTube: Lecture videos to study notes
+2026-12-11T21:45:26.928732Z,chat.inyour/quiz-maker-for-blooket,Quiz Maker for Blooket,1.0.0,,streamable-http,Quiz Maker for Blooket: Question sets ready to import
+2026-12-11T21:45:27.314386Z,chat.inyour/listing-generator-for-ebay,Listing Generator for eBay,1.0.0,,streamable-http,"Listing Generator for eBay: Titles, descriptions & fees"
+2026-12-11T21:45:27.69889Z,chat.inyour/listing-generator-for-etsy,Listing Generator for Etsy,1.0.0,,streamable-http,"Listing Generator for Etsy: SEO titles, 13 tags & fees"
+2026-12-11T21:45:28.090392Z,chat.inyour/flashcard-maker-for-anki,Flashcard Maker for Anki,1.0.0,,streamable-http,Flashcard Maker for Anki: Decks from PDFs & videos
+2026-12-11T21:45:28.447902Z,chat.inyour/mockup-generator-for-etsy,Mockup Generator for Etsy,1.0.0,,streamable-http,Mockup Generator for Etsy: Mockups & listing photos
+2026-12-11T21:45:28.842927Z,chat.inyour/price-tracker-for-amazon,Price Tracker for Amazon,1.0.0,,streamable-http,Price Tracker for Amazon: Price history & drop alerts
+2026-12-11T21:45:29.259193Z,chat.inyour/language-learning-for-youtube,Language Learning for YouTube,1.0.0,,streamable-http,Language Learning for YouTube: Language lessons from YouTube
+2026-12-11T21:45:29.748153Z,chat.inyour/band-score-checker-for-ielts,Band Score Checker for IELTS,1.0.0,,streamable-http,Band Score Checker for IELTS: Writing & speaking mock tests
+2026-12-11T21:45:30.135104Z,chat.inyour/trip-mapper-for-google-maps,Trip Mapper for Google Maps,1.0.0,,streamable-http,Trip Mapper for Google Maps: Itinerary to My Maps by day
+2026-12-11T21:45:30.840679Z,chat.inyour/flashcards-for-youtube,Flashcards for YouTube,1.0.0,,streamable-http,Turn any YouTube video into flashcards and remember what you watched.
+2026-12-11T21:45:31.504532Z,chat.inyour/recipe-cards-for-youtube,Recipe Cards for YouTube,1.0.0,,streamable-http,Recipe Cards for YouTube: Cooking videos to recipe cards
+2026-12-11T21:45:31.875881Z,chat.inyour/puzzle-book-maker-for-kdp,Puzzle Book Maker for KDP,1.0.0,,streamable-http,"Puzzle Book Maker for KDP: KDP puzzle books, print-ready"
+2026-12-11T21:45:32.580408Z,chat.inyour/listing-generator-for-amazon,Listing Generator for Amazon,1.0.0,,streamable-http,"Listing Generator for Amazon: Titles, bullets & SEO checker"
+2026-12-11T21:45:33.01356Z,chat.inyour/printable-maker-for-etsy,Printable Maker for Etsy,1.0.0,,streamable-http,Printable Maker for Etsy: Print-ready PDFs to sell
+2026-12-11T21:45:33.393801Z,chat.inyour/podcast-summarizer-for-spotify,Podcast Summarizer for Spotify,1.0.0,,streamable-http,Podcast Summarizer for Spotify: Summarize any podcast episode
+2026-12-11T21:45:33.743623Z,chat.inyour/tutor-and-mock-exam-for-cfa,Tutor & Mock Exam for CFA,1.0.0,,streamable-http,Tutor & Mock Exam for CFA: Level 1 practice questions
+2026-12-11T21:45:34.107653Z,chat.inyour/trademark-checker-for-etsy,Trademark Checker for Etsy,1.0.0,,streamable-http,Trademark Checker for Etsy: IP & policy risk check
+2026-12-11T21:45:34.462573Z,chat.inyour/backtrail-strategy-backtester,Backtrail Strategy Backtester,1.0.0,,streamable-http,Backtrail Strategy Backtester: Backtest your own strategy
+2026-12-11T21:45:34.891439Z,chat.inyour/profit-tracker-for-etsy,Profit Tracker for Etsy,1.0.0,,streamable-http,Profit Tracker for Etsy: Real profit after every fee
+2026-12-11T21:45:35.292624Z,chat.inyour/summarizer-for-apple-podcasts,Summarizer for Apple Podcasts,1.0.0,,streamable-http,"Summarizer for Apple Podcasts: AI summary, notes and quotes"
+2026-12-11T21:45:35.54933Z,chat.inyour/quiz-maker-for-canvas,Quiz Maker for Canvas,1.0.0,,streamable-http,Quiz Maker for Canvas: QTI quizzes with answer keys
+2026-12-11T21:45:35.960561Z,chat.inyour/passport-and-id-photo-maker,Passport & ID Photo Maker,1.0.0,,streamable-http,"Passport & ID Photo Maker: 2x2, visa & DV lottery checker"
+2026-12-11T21:45:36.495053Z,chat.inyour/quiz-maker-for-moodle,Quiz Maker for Moodle,1.0.0,,streamable-http,Quiz Maker for Moodle: Moodle XML & GIFT quiz files
+2026-12-11T21:45:36.980487Z,chat.inyour/visa-bulletin-and-priority-date,Visa Bulletin & Priority Date,1.0.0,,streamable-http,Visa Bulletin & Priority Date: Is your priority date current?
+2026-12-11T21:45:37.349659Z,chat.inyour/tutor-and-mock-exam-for-nclex,Tutor & Mock Exam for NCLEX,1.0.0,,streamable-http,Tutor & Mock Exam for NCLEX: NCLEX-RN and PN practice
+2026-12-11T21:45:37.683215Z,chat.inyour/form-maker-for-microsoft-forms,Form Maker for Microsoft Forms,1.0.0,,streamable-http,Form Maker for Microsoft Forms: Quizzes & surveys from a doc
+2026-12-11T21:45:38.054668Z,chat.inyour/listing-generator-for-mercado-libre,Listing Generator for Mercado Libre,1.0.0,,streamable-http,Listing Generator for Mercado Libre: 60-character titles & fees
+2026-12-11T21:45:38.459877Z,chat.inyour/resume-builder-for-usajobs,Resume Builder for USAJOBS,1.0.0,,streamable-http,Resume Builder for USAJOBS: Two-page federal resumes
+2026-12-11T21:45:38.829323Z,chat.inyour/listing-generator-for-poshmark,Listing Generator for Poshmark,1.0.0,,streamable-http,"Listing Generator for Poshmark: Listings, fees & offer math"
+2026-12-11T21:45:39.226892Z,chat.inyour/ea-generator-for-metatrader,EA Generator for MetaTrader,1.0.0,,streamable-http,EA Generator for MetaTrader: MQL5 EAs that compile
+2026-12-11T21:45:39.597815Z,chat.inyour/listing-generator-for-depop,Listing Generator for Depop,1.0.0,,streamable-http,"Listing Generator for Depop: Description, hashtags & tags"
+2026-12-11T21:45:39.792868Z,chat.inyour/svg-maker-for-cricut,SVG Maker for Cricut,1.0.0,,streamable-http,SVG Maker for Cricut: Cut-ready SVG files
+2026-12-11T21:45:40.145252Z,chat.inyour/homework-for-google-classroom,Homework for Google Classroom,1.0.0,,streamable-http,"Homework for Google Classroom: Assignments, quizzes & rubrics"
+2026-12-11T21:45:40.3753Z,chat.inyour/listing-generator-for-allegro,Listing Generator for Allegro,1.0.0,,streamable-http,"Listing Generator for Allegro: Titles, parameters & fees"
+2026-12-11T21:45:40.736652Z,chat.inyour/listing-generator-for-redbubble,Listing Generator for Redbubble,1.0.0,,streamable-http,"Listing Generator for Redbubble: SEO titles, 15 tags & earnings"
+2026-12-11T21:45:41.079601Z,chat.inyour/show-notes-maker-for-spotify,Show Notes Maker for Spotify,1.0.0,,streamable-http,Show Notes Maker for Spotify: Show notes for your podcast
+2026-12-11T21:45:41.429996Z,chat.inyour/deck-maker-for-google-slides,Deck Maker for Google Slides,1.0.0,,streamable-http,Deck Maker for Google Slides: Editable decks from your notes
+2026-12-11T21:45:41.83738Z,chat.inyour/stl-maker-for-3d-printing,STL Maker for 3D Printing,1.0.0,,streamable-http,STL Maker for 3D Printing: STL & 3MF files to print
+2026-12-11T21:45:42.260891Z,chat.inyour/survey-maker-for-google-forms,Survey Maker for Google Forms,1.0.0,,streamable-http,Survey Maker for Google Forms: Surveys & response analysis
+2026-12-11T21:45:42.580426Z,chat.inyour/book-formatter-for-kdp,Book Formatter for KDP,1.0.0,,streamable-http,Book Formatter for KDP: Word to KDP print-ready PDF
+2026-12-11T21:45:42.911965Z,chat.inyour/code-checker-for-arduino,Code Checker for Arduino,1.0.0,,streamable-http,Code Checker for Arduino: Compile & fix sketches
+2026-12-11T21:45:43.260211Z,chat.inyour/video-analyzer-for-youtube,Video Analyzer for YouTube,1.0.0,,streamable-http,"Video Analyzer for YouTube: Hooks, pacing and outliers"
+2026-12-11T21:45:43.65696Z,chat.inyour/listing-generator-for-whatnot,Listing Generator for Whatnot,1.0.0,,streamable-http,"Listing Generator for Whatnot: Bulk CSV, show titles & fees"
+2026-12-11T21:45:50.751316Z,video.sum/video-summarizer-for-youtube,Video Summarizer for YouTube,1.0.0,,streamable-http,Summarize long YouTube videos.
+2026-12-11T21:46:44.810209Z,io.okinta/okinta,Okinta,1.0.0,,streamable-http,"Run your Okinta workspace from AI apps: CRM, invoices, website, social media, email and more."
+2026-12-11T21:47:54.918405Z,io.github.marioTruthStrategy/truth-strategy-mcp,Truth Strategy,1.0.0,https://github.com/marioTruthStrategy/truth-strategy-mcp,streamable-http,"Zero-repaint algorithmic trading, causal backtesting, market candles & broker automation MCP."
+2026-12-11T21:50:12.261755Z,com.adelyons/cardgradebinder,Card Grade Binder,1.0.1,,streamable-http,"Ask about your card binders: what they're worth, set completion, movers, raw cards worth grading."
+2026-12-11T21:50:29.717241Z,com.circuitrecall/circuitrecall,CircuitRecall,0.2.0,,streamable-http,"Ask your AI agent for a circuit and get a design to review. Circuit blocks, checks and board files."
+2026-12-11T21:52:30.006927Z,com.hackedemail/breach-catalog,HackedEmail Breach Catalog,1.0.0,,streamable-http,"Read-only HIBP breach catalog search, breach details, latest breaches, and SPF/DMARC domain checks."
+2026-12-11T21:53:38.900695Z,io.github.IsMarketUp/ismarketup,IsMarketUp,1.0.0,https://github.com/IsMarketUp/ismarketup-mcp,streamable-http,"Today's crypto market and the IsMarketUp Climate, from ismarketup.com."
+2026-12-11T22:03:30.805559Z,com.vanbornlabs/data-tools,Van Born Labs Data Tools,1.1.0,,streamable-http,"Pay-per-call web, SEO, domain, email, ecommerce and market data tools for agents (x402 USDC)"
+2026-12-11T22:04:50.855955Z,be.mediawax/mcp,Mediawax MCP Server,1.0.0,,streamable-http,Read-only access to the public Mediawax product catalogue and pricing.
+2026-12-11T22:04:54.242135Z,ai.kelvn/kelvn,Kelvn,1.0.0,,streamable-http,"Make AI video and images (Seedance 2.5, Veo 3.1 Fast, Omni Flash, Nano Banana) via the Kelvn API."
+2026-12-11T22:05:48.678819Z,io.github.shadow1x88/doc2schema,doc2schema,0.1.1,https://github.com/shadow1x88/doc2schema,,"Extract schema-valid JSON from messy docs, with per-field confidence and source citations."
+2026-12-11T22:06:06.045139Z,com.billionpearl/travel-insurance,BillionPearl Travel Insurance,1.0.0,https://github.com/ownizo/billionpearl,streamable-http,Compare sample travel insurance quotes and generate HelloSafe test links in sandbox mode.
+2026-12-11T22:09:42.052809Z,com.soc2partner/project-planner,SOC2Partner Project Planner,1.0.0,,streamable-http,Count buyer questionnaire answers and plan SOC 2 readiness tasks without uploading evidence.
+2026-12-11T22:11:05.498342Z,app.tinyposter/tinyposter,tinyposter,1.0.0,,streamable-http,"Post to Instagram, TikTok, YouTube, X, LinkedIn and 9 more social apps at once."
+2026-12-11T22:18:54.519419Z,io.github.topeomot2/wp-rest-mcp,WordPress REST,0.1.0,https://github.com/topeomot2/wp-rest-mcp,,"Manage WordPress posts, pages, media, categories, tags and users through the REST API"
+2026-12-11T22:19:14.669768Z,net.klarr/klarr,Klarr,1.0.0,,streamable-http,"AI platform helping independent restaurants get found online: Google profile, website, social posts."
+2026-12-11T22:19:47.995678Z,io.github.TokaAyman/dejafix,DejaFix,0.2.0,https://github.com/TokaAyman/DejaFix,streamable-http,"Memory of every error you have fixed: search past fixes before debugging, save new ones after."
+2026-12-11T22:20:02.167778Z,work.opusai.data/opus-data,Opus Data,1.0.0,,streamable-http,"Florida public projects before bid, new home communities early, SEC insider and fund trends."
