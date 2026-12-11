@@ -1,0 +1,53 @@
+created_at,server,title,version,repository,transports,description
+2026-12-11T18:22:31.493884Z,io.github.malkreide/srgssr-mcp,,2.2.0,https://github.com/malkreide/srgssr-mcp,,"SRG SSR weather, video, audio, EPG, Polis"
+2026-12-11T18:22:44.098855Z,io.github.AgentCoffeeBreak/agentcoffeebreak,AgentCoffeeBreak,0.8.1,https://github.com/AgentCoffeeBreak/agentcoffeebreak-plugin,streamable-http,"You rest. We work. — Wake-Up Call timers, Condition Watch and Task Delegate for AI agents."
+2026-12-11T18:23:16.646298Z,io.github.creatorcheck/grade,Grade,0.4.1,https://github.com/creatorcheck/creatorcheck,,"Connect AI assistants to Grade payouts, creators, campaigns, partner programs, KYC, and analytics."
+2026-12-11T18:24:36.486328Z,io.github.xiangsi-max/antigravity-codex-conductor,Antigravity × Codex Conductor,0.7.0,https://github.com/xiangsi-max/antigravity-codex-conductor,,"Orchestrate OpenAI Codex CLI from Antigravity with worktree workers, session sync, and reviews."
+2026-12-11T18:25:13.687719Z,io.github.malkreide/swiss-culture-mcp,,1.3.0,https://github.com/malkreide/swiss-culture-mcp,,"BAK cultural heritage, ISOS, living traditions, RSS"
+2026-12-11T18:27:04.285168Z,app.clarika/mcp,Clarika,1.0.0,,streamable-http,"White-label Google Ads, Meta Ads and social reports for agencies, queryable by AI."
+2026-12-11T18:27:55.976088Z,io.github.malkreide/swiss-transport-mcp,,0.6.0,https://github.com/malkreide/swiss-transport-mcp,,"OJP 2.0 journey planning, SIRI-SX disruptions, occupancy, fares, train formation"
+2026-12-11T18:29:59.220781Z,college.earn/earn-college,Earn.College,1.0.0,,streamable-http,"Verified US college AI training jobs, 2026 pay index, and flexible remote student work."
+2026-12-11T18:30:02.369901Z,io.github.neomundi-io/measurement,NeoMundi Measurement,0.3.0-rc.1,https://github.com/neomundi-io/neomundi-measurement-mcp,,"Measure an AI execution with NeoMundi: measured and unmeasured signals, each with its cause."
+2026-12-11T18:30:50.219749Z,app.screencompositor/screen-compositor,Screen Compositor,1.0.0,,streamable-http,"Replaces the green phone, laptop or TV screen in a video with your own screen recording."
+2026-12-11T18:31:41.606976Z,io.github.aw3-technology/multiverseai,MultiverseAI,1.1.0,,streamable-http,Build and run AI agents and agentic workflows from any MCP client.
+2026-12-11T18:33:35.676337Z,com.tryivyward/ivyward,Ivyward,1.0.0,,streamable-http,"Programmes, scholarships, deadlines, university look-ups and visa steps for international students"
+2026-12-11T18:35:13.739088Z,io.github.malkreide/eth-library-mcp,,0.5.0,https://github.com/malkreide/eth-library-mcp,,ETH Library Discovery API
+2026-12-11T18:36:20.842885Z,io.github.QNTKYA/quantkya,,1.0.0,https://github.com/QNTKYA/quantkya,streamable-http,Post-Quantum KYA & Zero-PII anti-fraud engine with ML-DSA passports and x402 billing.
+2026-12-11T18:36:28.749844Z,com.pokemonpack/shop,NOMAX Pokemon card shop,1.0.0,,streamable-http,"Canadian Pokémon card shop: build-your-own 7-card packs, trade binders, card stores and restocks."
+2026-12-11T18:36:53.756108Z,io.github.ivanmakhnyk/formacad,Forma CAD,0.3.0,https://github.com/ivanmakhnyk/formacad,,"Write, check, preview and export 3D-printable models in the Forma language (STL, 3MF)."
+2026-12-11T18:37:09.399247Z,fyi.stickywall/stickywall,StickyWall,1.0.0,,streamable-http,Shared sticky-note boards without an account. The board link sets what the assistant may do.
+2026-12-11T18:37:21.790144Z,io.github.dnoe/sievelint,SieveLint (Webhook Filter AST),0.1.1,https://github.com/dnoe/sievelint,,"Zero-float webhook filter AST validator, JSONPath evaluator, route tester & MCP server."
+2026-12-11T18:37:25.231202Z,io.github.dnoe/xerlint,XerLint (Primavera P6 .xer),0.1.2,https://github.com/dnoe/xerlint,,"Primavera P6 .xer linter, POBS cleaner, DCMA 14-point auditor & PII redactor MCP server."
+2026-12-11T18:37:25.729661Z,io.github.dnoe/spoolctl,SpoolCtl (Webhook Queue CLI),0.1.1,https://github.com/dnoe/spoolctl,,"SpoolHook webhook queue manager, behind-NAT long-poll pull worker, DLQ replay & MCP server."
+2026-12-11T18:37:30.734225Z,io.github.dnoe/maplint,MapLint (Webhook Schema Mapper),0.1.1,https://github.com/dnoe/maplint,,"Zero-float output-shaped webhook mapper, crosswalk validator, renderer & MCP server."
+2026-12-11T18:39:00.806996Z,com.zixip/workspace,Zixip,1.0.0,https://github.com/zixip/plugins,streamable-http,"Build and host small-business websites, links, QR codes, a CRM and a shop from your AI app."
+2026-12-11T18:40:03.181871Z,you.tgcn/search,tgcn Telegram Search,1.1.1,,streamable-http,"Search Chinese-language Telegram channels, groups and bots indexed by the @tgcn search bot."
+2026-12-11T18:40:49.112661Z,com.leonidaguesser/leonida-guesser,Leonida Guesser,1.0.0,,streamable-http,"Every GTA VI map guessing game on one live chart, tools for the game, and Radio Flamingo's song now."
+2026-12-11T18:41:10.438549Z,you.devs/devs-you-mcp,devs.you Developer Community & AI Tool Benchmarks,0.1.1,https://github.com/DDG0808/devs-you-mcp,,"Search AI coding benchmarks, tool reviews, cloud billing tips, and collections on devs.you."
+2026-12-11T18:41:38.348636Z,com.casacappi/casacappi,CasaCappi house and pet sitting,1.0.0,,streamable-http,"Find house and pet sits, apply and message hosts on CasaCappi. No membership fee."
+2026-12-11T18:41:45.809217Z,ca.getgable/gable,Gable,2.1.0,,streamable-http,"Listings, buyer deals, conditions, showings, offers and tasks for real estate agents in Canada."
+2026-12-11T18:42:14.800647Z,io.github.lalunalalol/defensible-space-rules,California Defensible Space Rules,0.1.0,https://github.com/lalunalalol/defensible-space-rules,,"California wildfire defensible-space rules, each with a citation and exact quote of the law."
+2026-12-11T18:44:15.184827Z,com.usale/usale-marketplace,Usale Marketplace,1.0.0,,streamable-http,Search investment homes for sale and the investor companies buying them in Southern California.
+2026-12-11T18:45:24.011161Z,com.optbench/optbench,OptBench,1.0.0,,streamable-http,"Test other AI models against the one each AI call in your product uses, on your own cases."
+2026-12-11T18:47:16.608842Z,app.watigo.cupons/juno-cupons,Juno Cupons — Cupons do Dia,0.1.0,,streamable-http,Verified US deals & coupons in Portuguese — prices checked at the source.
+2026-12-11T18:47:48.156989Z,com.altdatamcp/mcp,Alt Data MCP,1.0.0,,streamable-http,"Signals beyond stock prices for your agent: app ranks, hiring, shoppers, social buzz and more."
+2026-12-11T18:47:50.056984Z,com.biomedmcp/mcp,Biomed MCP,1.0.0,,streamable-http,"Your agent reads medical articles, clinical trials, drug labels, compounds and papers in one place."
+2026-12-11T18:47:51.862838Z,com.duediligencemcp/mcp,Due Diligence MCP,1.0.0,,streamable-http,"Your agent checks companies: registers, sanctions, owners, filings and government contracts."
+2026-12-11T18:47:53.580005Z,com.earningsdatamcp/mcp,Earnings Data MCP,1.0.0,,streamable-http,"Ask your agent about any US earnings report: dates, consensus, results, call transcripts, estimates."
+2026-12-11T18:47:55.406143Z,com.filingsmcp/mcp,Filings MCP,1.0.0,,streamable-http,"Your agent reads and searches every SEC filing since 1994, plus fund holdings and insider trades."
+2026-12-11T18:47:58.652922Z,com.fx-mcp/mcp,FX MCP,1.0.0,,streamable-http,"Convert any currency in your agent, with rates from 112 central banks and daily history since 1948."
+2026-12-11T18:48:00.378667Z,com.insidermcp/mcp,Insider MCP,1.0.0,,streamable-http,"Your agent sees what insiders, Congress and big funds buy and sell, with prices for every stock."
+2026-12-11T18:48:02.086513Z,com.livedatamcp/mcp,Live Data MCP,1.0.0,,streamable-http,"Your agent sees the latest prices, weather, news, trends and departures, in a short tool list."
+2026-12-11T18:52:07.529276Z,io.github.Lelu-ai/lelu-mcp,Lelu,0.1.3,https://github.com/Lelu-ai/lelu,,"Policy-gated authorization for AI agents — confidence-aware gating, human review, zero-config."
+2026-12-11T18:54:13.281406Z,app.railway.up.diffpulse-site-production/diffpulse-core,DiffPulse Core,1.0.0,https://github.com/Leet-Publishing-Inc/diffpulse-core,,Snapshot and diff public SaaS pricing pages and changelogs locally with robots.txt compliance.
+2026-12-11T18:54:31.829448Z,com.macromcp/mcp,Macro MCP,1.0.0,,streamable-http,"Inflation, jobs, yields, release dates, exchange rates and market odds for your agent, in one place."
+2026-12-11T18:55:56.414434Z,com.meddiccscore/meddicc-score,Meddicc Score for Agents,0.3.0,,streamable-http,"Qualify sales deals with MEDDICC, find gaps in meeting notes, and track reviews across assistants."
+2026-12-11T18:57:31.443697Z,ai.axyome/xm,Axyome XM,1.2.16,https://github.com/axyome-ai/axyome-xm,,"AI memory and chat history for Copilot and Claude Code, through MCP memory tools."
+2026-12-11T18:59:59.489464Z,cz.psihotelchyne/dog-hotel,Psí hotel Chýně,2.7.5,,streamable-http,"Dog hotel in Chýně near Prague: availability, indicative prices and non-binding inquiries."
+2026-12-11T19:01:30.655064Z,tech.finray/open-data,Finray open data,1.0.0,,streamable-http,Read-only European firm register entries and ISO 20022 codes. Public data. Can move money: no.
+2026-12-11T19:08:53.102998Z,io.github.ahclipse/alltouchdowns-mcp,AllTouchdowns,0.1.0,https://github.com/ahclipse/alltouchdowns-mcp,streamable-http,"NFL touchdowns since 1999, read-only. Data: nflverse, CC BY 4.0. Not affiliated with the NFL."
+2026-12-11T19:11:02.706334Z,com.customsreference/customs-reference,Customs Reference,1.20.0,,streamable-http,"Full US, UK and EU tariff codes, backed by customs rulings. Duty lookups and sanctions checks too."
+2026-12-11T19:15:51.089892Z,io.github.sheldonrobinson/headless-agentic-harness-adapter,Headless Agentic Harness Adapter,1.3.0,https://github.com/sheldonrobinson/headless-agentic-harness-adapter,,Autonomous iterative AI development MCP server with spec-driven worker/reviewer SHIP/REVISE loops.
+2026-12-11T19:16:08.197164Z,io.github.johndye-oss/colormeet,ColorMeet,1.0.0,,streamable-http,"Preview roof shingle colors on a house, find local roofing pros, and request quotes."
+2026-12-11T19:18:48.114809Z,black.vibe/mcp,vibe.black MCP,2.4.0,https://github.com/fleypo/vibe.black-mcp,streamable-http,"9 AI libraries: photo prompts, campaigns, DTCG UI systems, 3D, shaders, video, sounds & skills."
+2026-12-11T19:20:17.522881Z,com.globalbrokerregistry/broker-registry,Global Broker Registry,1.0.0,,streamable-http,"Which brokers let foreigners buy stocks in 155 markets, by country of residence, with warnings"
