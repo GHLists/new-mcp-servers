@@ -1,0 +1,55 @@
+created_at,server,title,version,repository,transports,description
+2026-12-11T09:21:22.737991Z,com.howmuchcouldiearn/historical-returns,HowMuchCouldIEarn,1.0.0,,streamable-http,"Historical DCA results, rankings and yearly returns for Bitcoin, S&P 500, gold and more."
+2026-12-11T09:22:12.005071Z,io.github.Ravindrakapse/dedalus-pde-mcp,Dedalus spectral PDE solver,0.1.0,https://github.com/Ravindrakapse/dedalus-pde-mcp,,"Build, solve and analyse PDEs with the Dedalus spectral framework, step by step."
+2026-12-11T09:22:36.410616Z,io.github.lewisjohnvillamor/magic-scraper,,0.1.0,https://github.com/lewisjohnvillamor/magic-scraper-mcp,,"Read lists and tables from any web page into rows, in your own browser, with Magic Scraper."
+2026-12-11T09:25:59.799147Z,io.github.indiexue/judgeip,JudgeIP — IP purity & risk scoring,1.0.0,https://github.com/indiexue/judgeip,streamable-http,"Multi-source IP purity check: score, proxy/VPN detection, blocklists and network type for any IP."
+2026-12-11T09:29:08.314115Z,com.gpureferralprogram/site,,1.0.1,,streamable-http,"gpureferralprogram: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:29:28.932711Z,energy.1app.mcp/home-energy,1app.energy,0.1.0,,streamable-http,Check UK home-energy compatibility and find public 1app.energy setup guides.
+2026-12-11T09:30:30.52156Z,com.gpureceivables/site,,1.0.1,,streamable-http,"gpureceivables: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);..."
+2026-12-11T09:31:50.054689Z,com.gpudebtrefinancing/site,,1.0.1,,streamable-http,"gpudebtrefinancing: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:33:24.995325Z,com.leasedatacenterhall/site,,1.0.1,,streamable-http,"leasedatacenterhall: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:34:27.417506Z,com.sellneocloud/site,,1.0.1,,streamable-http,"sellneocloud: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);..."
+2026-12-11T09:34:34.340942Z,com.xbomly/xbomly,Xbomly,1.3.2,,,"Find cryptography in code, check it is quantum-safe, compare scans and check live TLS. Runs locally."
+2026-12-11T09:34:44.520175Z,com.dedicatedclusterlease/site,,1.0.1,,streamable-http,"dedicatedclusterlease: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:34:51.950321Z,com.humasay/mcp,HumaSay,1.0.0,,streamable-http,Refine AI drafts into natural prose with citation locking and 10-style academic formatting.
+2026-12-11T09:35:47.073905Z,com.sellgpucloudbusiness/site,,1.0.1,,streamable-http,"sellgpucloudbusiness: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:36:19.343749Z,com.gpucapacitybuyers/site,,1.0.1,,streamable-http,"gpucapacitybuyers: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:36:44.33889Z,io.github.QSothoth/clawdecade-mcp,Clawdecade AI Search & Crawler Readiness,1.0.0,https://github.com/QSothoth/clawdecade-agent-skill,,Read-only AI search crawler readiness audits and AI visibility tool pricing comparisons.
+2026-12-11T09:37:21.57262Z,com.sellmydatacenter/site,,1.0.1,,streamable-http,"sellmydatacenter: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:37:54.357738Z,com.colocapacityforsale/site,,1.0.1,,streamable-http,"colocapacityforsale: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:38:06.495749Z,io.github.BAESY2/webread,WebRead,1.0.0,,streamable-http,"URL to clean Markdown, page metadata/JSON-LD, link extraction and SEO audits for agents."
+2026-12-11T09:38:41.251712Z,com.sellbitcoinmining/site,,1.0.1,,streamable-http,"sellbitcoinmining: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:38:49.628367Z,ai.viralfoundry/viral-foundry,Viral Foundry,1.0.0,https://github.com/ViralFoundryAI/viralfoundry_mcp,streamable-http,"Make, review, schedule and post videos, carousels and images from your assistant."
+2026-12-11T09:39:13.593121Z,com.datacenterloandeals/site,,1.0.1,,streamable-http,"datacenterloandeals: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:40:17.945549Z,com.computeintroducers/site,,1.0.1,,streamable-http,"computeintroducers: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:40:35.293Z,com.neocloudcredit/site,,1.0.1,,streamable-http,"neocloudcredit: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);..."
+2026-12-11T09:40:37.611462Z,com.knowledgefuelai/estimator,Knowledge Fuel: company data value estimator,1.0.0,,streamable-http,Estimate what a company's own records could license for to AI developers. Illustrative ranges.
+2026-12-11T09:42:07.356339Z,com.datacenterlandsale/site,,1.0.1,,streamable-http,"datacenterlandsale: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:42:08.377488Z,io.mobileappdesign/mobileappdesign,mobileappdesign,1.0.0,,streamable-http,"Search 170,000+ real iOS app screens by flow, and view the screenshots while you design."
+2026-12-11T09:42:47.582531Z,io.github.iKrelve/amazon-fba-product-intel-mcp,Krelve Amazon FBA & AI Review Sentiment MCP,1.0.0,https://github.com/iKrelve/krelve-mcp-servers,streamable-http,"Pure-HTTP Amazon search, ASIN BSR, monthly sales & decoded AI Customers say review aspects."
+2026-12-11T09:43:22.731941Z,com.curtailedpowersites/site,,1.0.1,,streamable-http,"curtailedpowersites: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:44:54.793402Z,com.minersitesforai/site,,1.0.1,,streamable-http,"minersitesforai: the site's own MCP server — enquiry (enquiry = a human handoff, not a..."
+2026-12-11T09:46:17.711928Z,studio.clipzo/clipzo,CLIPZO,0.3.0,,streamable-http,"52 video styles for Shorts, Reels and TikTok, made by your AI agent on your own computer."
+2026-12-11T09:48:40.050269Z,io.github.enaxia/angelos-routing,,0.1.0,https://github.com/enaxia/enaxia,streamable-http,Route optimisation for fleets in the UAE.
+2026-12-11T09:49:35.667241Z,io.github.minasami/meds-hub-catalog,MedS Hub Catalog,1.0.0,https://github.com/minasami/medicine-support-hub,streamable-http,"Search Egyptian medicines with indicative EGP prices, ingredients and companies."
+2026-12-11T09:50:03.61395Z,info.halongbaycruise/halong-bay-cruise-planner,Halong Bay Cruise Planner,1.0.0,,streamable-http,"Halong, Lan Ha and Bai Tu Long Bay cruises: bays compared, official fees, months and storm stops."
+2026-12-11T09:50:27.726998Z,vip.msxun/maoshuijiebao,贸税捷报 · China Trade Brief,4.0.0,,streamable-http,"Chinese trade, customs and export-tax news. Search public updates or read dated reports."
+2026-12-11T09:50:28.713153Z,works.genai/catalog,GenAI Works AI tool catalogue,1.0.0,,streamable-http,"Search, look up, compare and find alternatives to AI tools in the GenAI.Works catalogue."
+2026-12-11T09:53:58.383392Z,com.slides/slides,Slides.com,1.5.0,https://github.com/slides/agent-plugin,streamable-http,"Create, edit and visually check Slides.com presentations, then share them by link and track visits."
+2026-12-11T09:54:16.028015Z,eu.northout/business-registrations,New business registrations,1.0.0,,streamable-http,New companies and registry changes from official US state registries and Spain's BORME gazette.
+2026-12-11T09:54:16.390943Z,eu.northout/company-financials,Official company financials,1.0.0,,streamable-http,"Official company financials: SEC (US), Companies House (UK) and Bolagsverket (Sweden) filings."
+2026-12-11T09:54:16.567941Z,eu.northout/government-contracts,Government contracts and tenders,1.0.0,,streamable-http,Open US federal contracts (SAM.gov) and UK public tenders and awards from official sources.
+2026-12-11T09:54:17.634291Z,eu.northout/official-business-data,NorthOut official business data,1.0.0,,streamable-http,"All 10 NorthOut tools: company financials, registrations, contracts, patents, places and domains."
+2026-12-11T10:00:37.822562Z,io.github.Personaz1/moneychange,MoneyChange Torrevieja,1.0.0,https://github.com/Personaz1/moneychange2.0,streamable-http,"Cash exchange in Torrevieja: office rates, ECB references, banknote catalogue. Read-only, no key."
+2026-12-11T10:04:56.930484Z,dev.asostudio/edgescreen,ASO Studio EdgeScreen MCP Security & Supply-Chain Guard,2.6.0,,streamable-http,"Audit MCP manifests & SKILL.md for tool poisoning, npm/PyPI risk, secrets, OFAC & OpenAPI x402."
+2026-12-11T10:04:57.437739Z,dev.asostudio/mcp-security-audit,MCP Security Audit & OWASP AST10 Scanner (EdgeScreen),2.6.0,,streamable-http,"Scan MCP servers and agent skills for prompt injection, pin drift, secrets, and OAuth 2.1."
+2026-12-11T10:05:48.138827Z,io.github.miguelangelxramirez/quare-mcp,QUARE,0.7.0,https://github.com/miguelangelxramirez/quare-mcp,,iPhone UI annotations for Claude Code and Codex. Embedded in the QUARE Mac app (macOS 26+).
+2026-12-11T10:06:46.923883Z,sg.propertyhowmuch/property-how-much,Property How Much,2.0.0,https://github.com/how-much-issit/property-how-much-mcp,streamable-http,"Singapore condo and EC sale prices from URA records: sales, sets, resale profit, comparisons."
+2026-12-11T10:07:15.863224Z,fr.publiradar/publiradar,PubliRadar,1.0.0,,streamable-http,"Read-only French public procurement data: tenders, awards, buyers, winners, contract end dates."
+2026-12-11T10:12:19.876824Z,io.usefulapi/regla-is,Regla MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read account keys, transactions, balances, customers, products and invoice headers in Regla."
+2026-12-11T10:12:19.901464Z,io.usefulapi/prestashop,PrestaShop MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read products, orders, customers and stock, and compute order value reports in PrestaShop."
+2026-12-11T10:12:19.910829Z,io.usefulapi/erply,Erply MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read products, stock, sales and customers; save products, customers, orders and offers in Erply."
+2026-12-11T10:15:18.193644Z,io.github.leadsmetro-bot/free-web-mcp,free-web-mcp,0.1.0,https://github.com/leadsmetro-bot/free-web-mcp,,Local MCP server for keyless web search and bounded webpage-to-Markdown extraction.
+2026-12-11T10:15:34.2196Z,com.kpg5stars.a2abnb/koh-phangan-villas,A2aBNB — Koh Phangan Villas,0.1.0,,streamable-http,"Live calendar-verified Koh Phangan villa availability, honest island facts & booking inquiries."
+2026-12-11T10:15:37.727705Z,ai.maximem/synap,Synap Memory,0.1.2,https://github.com/maximem-ai/maximem_synap_sdk,streamable-http,"Persistent memory for AI agents: store, retrieve and recall long-term user context across sessions."
+2026-12-11T10:16:22.238262Z,com.gethirebase/hirebase,Hirebase,1.1.0,,streamable-http,"Workforce management software info: scheduling, attendance, onboarding. Search and demo requests."
