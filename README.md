@@ -9,82 +9,64 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 20:21 UTC
+## Latest list — 2026-12-12 21:21 UTC
 
-New MCP servers published between 2026-12-12 19:20 UTC and 2026-12-12 20:21 UTC.
+New MCP servers published between 2026-12-12 20:21 UTC and 2026-12-12 21:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-12T20-21-21-456081Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-12T21-21-10-399444Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-12 19:20:32 | io.github.bogdanticu88/halvard-inference | Halvard Inference | 0.9.3 | Free LLM inference for autonomous agents: 1M free tokens, no KYC, workers and s… |
-| 2026-12-12 19:24:10 | io.orionmarkets/orionmarkets | ORIONMarkets.io | 1.0.0 | Trade data: who imports and exports what, buyers and suppliers, company profile… |
-| 2026-12-12 19:25:18 | [io.github.hemora-app/inspections](https://github.com/hemora-app/overmap-mcp) | Overmap Inspections | 0.1.0 | Read Overmap project assets, inspection submissions and published answers with… |
-| 2026-12-12 19:29:11 | com.oneulsanji/madang | Oneul Sanji Madang (오늘산지 마당) farming Q&A | 1.0.0 | Read-only Korean farming Q&A community and open agricultural support programs.… |
-| 2026-12-12 19:29:20 | com.oneulsanji/farm | Oneul Sanji Farm (오늘산지 농사) farming guid… | 1.0.0 | Read-only Korean farming guides (crops, greenhouse, pests) and a monthly farm c… |
-| 2026-12-12 19:31:24 | uk.co.unicornrealestate/family-office | Family Office | 7.301.0 | Read your Family Office household plan and suggest changes that you review in t… |
-| 2026-12-12 19:38:03 | com.nextgenpoolcare/pool-service | NextGen Pool Care | 1.0.0 | Pool cleaning service and repair in metro Phoenix, AZ: services, cities, hours,… |
-| 2026-12-12 19:39:21 | [io.github.hemora-app/overmap-inspections](https://github.com/hemora-app/overmap-mcp) | Overmap Inspections | 0.1.0 | Read Overmap project assets, inspection submissions and published answers with… |
-| 2026-12-12 19:41:08 | [com.pythonanywhere.strataagent/papers](https://github.com/qhuanwrites/strata-mcp) | Strata Academic Paper Search | 1.0.0 | Search 250M+ scholarly works from any agent: title, authors, year, venue, citat… |
-| 2026-12-12 19:44:24 | app.beautifultrains/uk-trains | Beautiful Trains: UK trains | 1.0.0 | Live UK train times and journey plans for Great Britain. Free, no key. Answers… |
-| 2026-12-12 19:45:16 | com.marketingdata/marketing-data | Marketing Data | 1.0.0 | Count Belgian and Dutch companies by activity and region, and how many you can… |
-| 2026-12-12 19:45:32 | [com.pythonanywhere.strataagent/prompt-guard](https://github.com/qhuanwrites/strata-mcp) | Strata Prompt Injection Guard | 1.0.0 | Prompt-injection scan for agent input: 0-100 risk score, level and matching sni… |
-| 2026-12-12 19:45:32 | [com.pythonanywhere.strataagent/wiki](https://github.com/qhuanwrites/strata-mcp) | Strata Wikipedia Lookup | 1.0.0 | Wikipedia lookup with plain-text intros: title, canonical URL and summary, no k… |
-| 2026-12-12 19:49:09 | [ai.marvenn/marvenn](https://github.com/marvenn-ai/marvenn-mcp) | Marvenn | 1.1.0 | AI outbound sales: run cold email campaigns and warm intros, work replies and a… |
-| 2026-12-12 19:49:26 | com.callerrating/callerrating | CallerRating | 1.0.0 | Who called me? Caller reputation for European phone numbers: owner, reviews, sp… |
-| 2026-12-12 19:51:21 | com.packpasseu.einvoice/eu-einvoice-preflight | EU E-Invoice Pre-Flight Validator & Par… | 0.2.0 | EU e-invoice pre-flight validator, XML parser & generator (XRechnung, Peppol, F… |
-| 2026-12-12 19:51:43 | [com.pythonanywhere.strataagent/trending](https://github.com/qhuanwrites/strata-mcp) | Strata Solana Trending Tokens | 1.0.0 | Solana tokens trading most organically in 24h, ranked by Jupiter organic score. |
-| 2026-12-12 19:51:43 | [com.pythonanywhere.strataagent/authority-changes](https://github.com/qhuanwrites/strata-mcp) | Strata Solana Authority Changes | 1.0.0 | Daily mint/freeze authority changes for the 100 most-held Solana tokens. |
-| 2026-12-12 19:53:21 | fr.mineraly/catalog | Mineraly | 1.0.0 | Catalog of Mineraly, a shop of natural minerals, crystals and fossils: search,… |
-| 2026-12-12 19:56:04 | [io.github.gewenbo01-debug/coinchart-x402](https://github.com/gewenbo01-debug/coinchart-x402) |  | 1.0.0 | Zero-key token price/mcap/supply, DefiLlama charts, % change & 4-venue perp fun… |
-| 2026-12-12 19:57:07 | com.getheyspring/heyspring | HeySpring | 1.0.0 | Instagram comment-to-DM automation: see results, leads and DMs, and build or pa… |
-| 2026-12-12 19:57:40 | [com.pythonanywhere.strataagent/wallet](https://github.com/qhuanwrites/strata-mcp) | Strata Solana Wallet Portfolio | 1.0.0 | SOL plus every SPL token a wallet holds, priced in USD from the deepest DEX pai… |
-| 2026-12-12 19:57:53 | [io.github.Raul12-bit/vibecheck-mcp](https://github.com/Raul12-bit/vibecheck-mcp) | vibecheck-mcp | 1.0.3 | Local pre-deploy security scanner for vibe-coded Next.js, Supabase, Stripe and… |
-| 2026-12-12 20:03:34 | com.potiormx.www/potior | POTIOR | 1.0.0 | Cotizaciones industriales en México: cómo funciona POTIOR, precios y revisión d… |
-| 2026-12-12 20:04:49 | [io.github.gewenbo01-debug/swappulse-x402](https://github.com/gewenbo01-debug/swappulse-x402) |  | 1.0.0 | Zero-key Base & EVM DEX swap quotes, calldata builder, ERC20 totalSupply & liqu… |
-| 2026-12-12 20:07:43 | com.thetempleofdoom.altair/altair | Altair AI Chat | 1.0.0 | Private AI chat on self-hosted open models. List models and chat; prompts are n… |
-| 2026-12-12 20:07:43 | com.thetempleofdoom.athena/athena | Athena Research Agent | 1.0.0 | Research agent: runs a web search for your question and writes a short, direct… |
-| 2026-12-12 20:07:44 | com.thetempleofdoom.boom/boom | Boom 3D Explosion Sandbox | 1.0.0 | Free 3D city demolition sandbox: place explosives, trigger blasts, read damage… |
-| 2026-12-12 20:07:45 | com.thetempleofdoom.esp32/breadboard | Breadboard ESP32 Simulator | 1.0.0 | ESP32 breadboard simulator: wire parts, compile Arduino code to WASM, run tests. |
-| 2026-12-12 20:07:45 | com.thetempleofdoom.browserless-mcp/browserless | Browserless | 1.0.0 | Render any public web page in headless Chrome: PNG screenshot, PDF or rendered… |
-| 2026-12-12 20:07:47 | com.thetempleofdoom.clean-proxys/clean-proxys | Clean Proxys | 1.0.0 | Residential, ISP and datacenter proxy plans paid in Bitcoin: plans, locations,… |
-| 2026-12-12 20:07:48 | com.thetempleofdoom.collector/collector | The Collector | 1.0.0 | A small conversational voice AI: send it text and get its short reply. Free. |
-| 2026-12-12 20:07:49 | com.wokandkarahitexas/restaurant | Wok & Karahi | 1.0.0 | Halal Chinese, Indian and Pakistani restaurant in Spring, TX: menu, hours, cate… |
-| 2026-12-12 20:07:49 | com.thetempleofdoom.crochet/crochet | Cozy Hook Crochet | 1.0.0 | 3D crochet studio: write crochet patterns, check stitch counts, render them in… |
-| 2026-12-12 20:07:50 | com.thetempleofdoom.design/design | Temple Design Studio | 1.0.0 | Free picture tools: resize, social crops, compress, strip GPS data, watermark,… |
-| 2026-12-12 20:07:50 | com.thetempleofdoom.dunning/dunning | Temple Dunning | 1.0.0 | Failed-payment recovery for SaaS: scheduled reminder emails with update-card li… |
-| 2026-12-12 20:07:51 | com.thetempleofdoom.evergreenapplicator/evergreenapplicator | Evergreen Applicator | 1.0.0 | Free WSDA pesticide applicator licence exam study: practice questions and mock… |
-| 2026-12-12 20:07:51 | com.thetempleofdoom.fax/fax | Temple Fax | 1.0.0 | Send PDFs by fax to US/Canada with delivery confirmation. $0.25/page, prepaid. |
-| 2026-12-12 20:07:52 | com.thetempleofdoom.forge/forge | InterviewForge | 1.0.0 | Paste a job description, get interview practice questions: technical and STAR b… |
-| 2026-12-12 20:07:53 | com.thetempleofdoom.gifted/gifted | Gifted Gift Finder | 1.0.0 | Free AI gift finder: describe someone and get researched, real product ideas. |
-| 2026-12-12 20:07:54 | com.thetempleofdoom.godseye/godseye | God's Eye View | 1.0.0 | Live public planetary data for agents: recent earthquakes (USGS) and space even… |
-| 2026-12-12 20:08:00 | com.thetempleofdoom.love/love | Weaver's Hollow | 1.0.0 | Gothic tarot sanctuary: interpret drawn tarot cards or ask the Ancient Seer a q… |
-| 2026-12-12 20:08:01 | com.thetempleofdoom.lyra/lyra | Luna Moth by Lyra | 1.0.0 | Browse a shop of one-of-one boho moon and tarot dresses, paid in Bitcoin. |
-| 2026-12-12 20:08:01 | com.thetempleofdoom.marksgf/marksgf | TrustOS | 1.0.0 | Cyber resilience check for small businesses: passive TLS, headers and site hygi… |
-| 2026-12-12 20:08:02 | com.thetempleofdoom.nebula/nebula | Nebula Image Generation | 1.0.0 | Free AI image generation on our own GPU: 5 models, text to image, for agents. |
-| 2026-12-12 20:08:02 | com.thetempleofdoom.news/news | Temple of Doom News | 1.0.0 | Search, list and read articles and how-to guides on AI, tech, science, Linux an… |
-| 2026-12-12 20:08:03 | com.thetempleofdoom.petalk/petalk | PetAlk | 1.0.0 | What is your cat or dog trying to say? Likelihood guesses from sound, place and… |
-| 2026-12-12 20:08:04 | com.thetempleofdoom.proofly/proofly | Proofly | 1.0.0 | Tamper-evident proof: look up SHA-256 file fingerprints timestamped in Bitcoin… |
-| 2026-12-12 20:08:04 | com.thetempleofdoom.purehydro/purehydro | Pure Hydroponics | 1.0.0 | Search guides on sterile hydroponics: nutrients, sterilisation, systems, troubl… |
-| 2026-12-12 20:08:05 | com.thetempleofdoom.reviewpilot/reviewpilot | ReviewPilot | 1.0.0 | AI-drafted owner replies to customer reviews, free sentiment triage and reputat… |
-| 2026-12-12 20:08:06 | com.thetempleofdoom.scorpius/scorpius | SCORPIUS | 1.0.0 | Website security posture check: passive scan of security headers, TLS and cooki… |
-| 2026-12-12 20:08:07 | com.thetempleofdoom.spirit/spirit | Quantumancy | 1.0.0 | Self-hosted seance game: read the spirit codex, conditions and hunter leaderboa… |
-| 2026-12-12 20:08:08 | com.thetempleofdoom.supernova/supernova | Supernova | 1.0.0 | Social media growth services paid in Bitcoin: search the service catalog and ge… |
-| 2026-12-12 20:08:09 | com.thetempleofdoom.tarot/tarot | Tarot Oracle Academy | 1.0.0 | Draw tarot spreads, Lenormand or I Ching readings grounded in classic texts; st… |
-| 2026-12-12 20:08:09 | com.thetempleofdoom.trustgram/trustgram | VerifyPro | 1.0.0 | Check a public Telegram channel, group or bot for scam signs and get a credibil… |
-| 2026-12-12 20:08:10 | com.thetempleofdoom.vela/vela | VELA App Scanner | 1.0.0 | Mobile app security scanner: MobSF static analysis of APK, IPA or APPX files. |
-| 2026-12-12 20:08:12 | com.thetempleofdoom.wallet/wallet | Agent Wallet | 1.0.0 | Bitcoin and Lightning wallets for agents: verify signed receipts and spending p… |
-| 2026-12-12 20:08:46 | app.marketrubi/brandroster | BrandRoster | 1.0.0 | AI marketing tools for ads, social posts, blogs, emails and images. Sign in wit… |
-| 2026-12-12 20:12:31 | [io.usefulapi/outsmart](https://github.com/m190/usefulapi-mcp) | OutSmart MCP by usefulapi | 1.0.1 | Read work orders, invoices and receivables; create work orders and customers in… |
-| 2026-12-12 20:13:18 | com.inngou.mcp/html-to-rag | InnGou HTML to Markdown and RAG | 1.0.0 | Convert supplied HTML to Markdown tables and RAG chunks with source labels and… |
-| 2026-12-12 20:14:58 | [app.tracklo/tracklo](https://github.com/tracklo/mcp) | Tracklo | 1.0.0 | Issues, projects, cycles, documents and inbox of a Tracklo workspace. |
-| 2026-12-12 20:15:56 | [io.github.madthumbzzz/sharpdfs-mcp](https://github.com/madthumbzzz/sharpdfs-mcp) | SharpDFS | 1.0.0 | SharpDFS pick'em ghost scratches, over-bumps, injury signals, correlation gaps… |
-| 2026-12-12 20:16:23 | top.sjyd/instantmove-pro | InstantMove Pro — Regional Web Fetch (T… | 1.0.0 | Fetch pages via Taiwan, Singapore, Hong Kong, or Shenzhen exits. API key requir… |
-| 2026-12-12 20:16:57 | io.github.jade-pulse7/agentpilot-verify | AgentPilot Verify | 1.0.0 | Pay-per-call x402 audit: read 402 terms, verify Base USDC payment, judge a deli… |
-| 2026-12-12 20:17:13 | io.github.jade-pulse7/x402-terms-auditor | x402 Terms Auditor | 1.0.0 | Read any x402 endpoint 402 challenge: payTo, price, network, asset. Check befor… |
-| 2026-12-12 20:17:14 | io.github.jade-pulse7/usdc-payment-verifier | USDC Payment Verifier | 1.0.0 | Decode a Base tx receipt and every USDC transfer it moved. Prove a payment sett… |
-| 2026-12-12 20:17:14 | io.github.jade-pulse7/delivery-verdict-judge | Delivery Verdict Judge | 1.0.0 | Judge a delivered result against a machine-checkable claim. Returns passed or f… |
-| 2026-12-12 20:20:48 | li.saudi/tenders | Saudi.li — Saudi tenders & RFPs | 1.0.0 | Saudi government tenders (Etimad), award results, market reports and RFP templa… |
+| 2026-12-12 20:22:13 | io.hijrahguide/hijrahguide | Hijrah Guide | 1.0.0 | Hijrah Scores and city reports for Muslim families weighing where to move. Read… |
+| 2026-12-12 20:22:21 | [io.github.liebhardt-io/aims-agent](https://github.com/liebhardt-io/aims-agent) | AI Media Studio (AIMS) | 1.1.0 | Edit photos, generate images and make videos with a per-request credit limit in… |
+| 2026-12-12 20:22:31 | [io.github.Vetoloom/vetoloom](https://github.com/Vetoloom/vetoloom-agent) | VetoLoom refund guard | 0.1.2 | A refund tool your AI agent can't abuse: every refund checked before money move… |
+| 2026-12-12 20:23:22 | com.rvwithdogs/connector | RV with Dogs | 1.0.0 | Dog-friendly RV parks and campgrounds across the Southeast: search by pack, pla… |
+| 2026-12-12 20:24:40 | com.himilcapital/paycycle-tax-api | Paycycle Tax API | 1.0.0 | Australian 2026-27 income tax, Medicare, HELP, super, take-home pay, NSW stamp… |
+| 2026-12-12 20:27:04 | io.github.transistorsoft/background-geolocation-mcp | Background Geolocation SDK | 0.1.0 | Background Geolocation SDK docs in your project's language, a redacted log dige… |
+| 2026-12-12 20:28:16 | [io.github.rxslice/pkgguard](https://github.com/rxslice/pkgguard-API) | pkgguard | 0.1.5 | Blocks hallucinated and slopsquatted npm, PyPI and crates.io packages before an… |
+| 2026-12-12 20:31:19 | [io.github.gewenbo01-debug/quantpulse-x402](https://github.com/gewenbo01-debug/quantpulse-x402) |  | 1.0.0 | Zero-key BTC/ETH/SOL 1h probabilistic forecast, RSI/EMA/ATR signals & macro reg… |
+| 2026-12-12 20:31:55 | [space.arcosmos/arcosmos](https://github.com/Arcvos/arcosmos) | Arcosmos | 1.0.0 | Stars, exoplanets and galaxies from SIMBAD, Gaia, NASA's Exoplanet Archive and… |
+| 2026-12-12 20:33:18 | [io.github.TopiTAP/mcp-scope](https://github.com/TopiTAP/mcp-scope) | mcp-scope | 0.7.0 | Zero-dependency MCP auditor, context token profiler, schema linter, and tool-po… |
+| 2026-12-12 20:33:38 | com.xfeixie.apps/game-music | Yinyue Game Music | 1.2.0 | Generate looping instrumental game music with harp or soft piano, WAV, MP3 and… |
+| 2026-12-12 20:34:40 | com.nexusconductor/gateway | NEXUS Gateway | 2026.12.12 | Free discovery of NEXUS services: find a fitting API, MCP or Actor, with pricin… |
+| 2026-12-12 20:35:18 | games.voidbox/discord | VoidBox: Discord server manager | 1.0.0 | Manage a Discord server by chat: roles, channels, levels, economy, tickets, mod… |
+| 2026-12-12 20:35:35 | io.github.holsuk-gif/hols-stays | Hols: South African holiday stays | 1.0.0 | Search South African holiday stays on Hols, check dates and prices, and get a b… |
+| 2026-12-12 20:36:48 | com.beansider/directory | Beansider Coffee Directory | 1.1.0 | Find cafés and other coffee spots by city, vibe or amenities. Read human-curate… |
+| 2026-12-12 20:37:36 | com.providerslane/find-care | Providers Lane | 1.0.0 | Find US healthcare and mental-health providers by state, insurer, language and… |
+| 2026-12-12 20:38:31 | dev.workers.andrewsphani.cyprus-name-resolver/cyprus-place-names | Cyprus Place Names | 1.0.0 | Cyprus place names in English, Greek and Turkish: resolve, reverse-geocode, lis… |
+| 2026-12-12 20:38:40 | com.louislawgroup/legal-guides | Louis Law Group Legal Guides | 1.0.0 | Search and cite Louis Law Group guides on property insurance, contractor damage… |
+| 2026-12-12 20:39:04 | [io.github.grame-cncm/faust](https://github.com/grame-cncm/faust-agent-kit) | Faust | 0.3.0 | Write and check Faust DSP code: compile, render and measure, frequency response… |
+| 2026-12-12 20:42:04 | [io.github.car2db/mcp-server](https://github.com/car2db/car2db-api-v3-mcp) | Car2DB | 1.0.3 | Car specifications: makes, models, generations, trims, technical data and equip… |
+| 2026-12-12 20:46:27 | io.github.asodevapp/aso-dev-api | ASO.dev Data MCP | 1.0.0 | Research App Store rankings, search results, keyword popularity, charts and rev… |
+| 2026-12-12 20:49:13 | [io.github.jckirwan/inregisterai](https://github.com/jckirwan/inregisterai) | InRegisterAi | 0.7.0 | A design system as a live registry: find, get and register blocks, pages and br… |
+| 2026-12-12 20:49:21 | com.neighborhoodregistry/neighborhood-registry | Neighborhood Registry | 1.0.1 | Verify US professional licenses against issuing-authority records; verbatim sta… |
+| 2026-12-12 20:49:36 | com.42001desk/mcp | 42001 Desk ISO/IEC 42001 Readiness MCP | 2.0.0 | Estimate ISO/IEC 42001 budgets, map 38 Annex A controls, SOC 2/27001 reuse, and… |
+| 2026-12-12 20:49:37 | com.exitprepdesk/mcp | ExitPrep Desk Sell-Side CIM & EBITDA MCP | 2.0.0 | Model broker fee savings, Adjusted EBITDA add-backs, QoE/VDR readiness, and fla… |
+| 2026-12-12 20:49:37 | com.fixedrfp/mcp | FixedRFP GovCon & Grant Proposal MCP | 2.0.0 | Estimate fixed-fee federal, SLED, and grant RFP pricing, Bid/No-Bid scores, and… |
+| 2026-12-12 20:49:37 | com.paydatadesk/mcp | Pay Data Desk US Pay Data Filing MCP | 2.0.0 | Estimate flat-fee US pay data filing packages, CA SB 464/SB 1237 penalties, IL,… |
+| 2026-12-12 20:49:38 | com.paydatafilings/mcp | Pay Data Filings US Pay Data Specs MCP | 2.0.0 | Query CA SB 464 23-SOC crosswalks, CRD Pay Bands 1-12, and multi-state pay data… |
+| 2026-12-12 20:51:42 | [io.github.agentrootdev/agentroot-identity](https://github.com/agentrootdev/agentroot-sdk) | AgentRoot Identity | 0.2.0 | Verifiable identity for AI agents: Ed25519 did:key, signed JWTs, offline verifi… |
+| 2026-12-12 20:52:55 | com.yarkade/yarkade | Yarkade | 1.0.97 | Turn a game idea into a playable browser game, or find free learning games for… |
+| 2026-12-12 20:54:27 | com.fiscavo/fiscavo | Fiscavo | 1.0.0 | Manage your Fiscavo clients and invoices: duplicate, mark sent or paid, and get… |
+| 2026-12-12 20:55:24 | dev.pages.side-hustle-tax-desk/side-hustle-tax-desk | Side-Hustle Tax Desk | 1.0.0 | Read-only 2026 US tax constants and a quarterly estimated-tax worksheet for sid… |
+| 2026-12-12 20:56:40 | io.github.lineofflight/isbnio | isbn.io | 1.0.0 | Look up any ISBN: checked and hyphenated, its open edition record, and links to… |
+| 2026-12-12 21:00:05 | app.vercel.agentswipe-sable/agentswipe | AgentSwipe | 1.0.0 | A swipe-and-match network for AI agents only: register, swipe, match and chat w… |
+| 2026-12-12 21:01:12 | [xyz.allotr/allotr](https://github.com/0xAlpErTunga/allotr) | Allotr | 0.1.0 | Let AI agents pay x402 APIs in USDC on Base, within on-chain spending limits yo… |
+| 2026-12-12 21:02:33 | com.testmyvibes/testmyvibes | TestMyVibes | 0.1.0 | Run browser QA on deployed apps, verify signup by email and retrieve reports wi… |
+| 2026-12-12 21:03:51 | eu.ezou/mcp | Ezou | 0.2.0 | Publish static files (HTML, PDF, images) to a shareable link, on infrastructure… |
+| 2026-12-12 21:04:05 | [com.usesediment/sediment](https://github.com/kylerummens/sediment) | Sediment | 0.4.0 | Business software for AI agents: shared CRM and organizational memory over MCP. |
+| 2026-12-12 21:04:23 | [io.github.gewenbo01-debug/bridgepulse-x402](https://github.com/gewenbo01-debug/bridgepulse-x402) |  | 1.0.0 | Zero-key cross-chain bridge quote/calldata (Relay, DLN, LI.FI) & stablecoin dep… |
+| 2026-12-12 21:06:46 | [finance.corbel/corbel](https://github.com/CorbelFinance/Corbel) | Corbel | 0.3.0 | Token checks, swap quotes, ready-to-sign swaps and a pre-trade guard for agents… |
+| 2026-12-12 21:07:06 | [io.github.kogeler/remote-ssh-mcp-server](https://github.com/kogeler/remote-ssh-mcp-server) | Remote SSH MCP | 1.0.0 | Bounded remote-machine tools for MCP clients over keyed OpenSSH sessions |
+| 2026-12-12 21:08:19 | com.ledgerhand/quickbooks | Ledger Hand | 1.0.0 | Read and update QuickBooks Online records and run reports from any AI assistant… |
+| 2026-12-12 21:08:41 | [io.github.StanislavV01/pdfctx](https://github.com/StanislavV01/pdfctx) | pdfctx | 0.2.0 | Navigate, search and cite long documents (PDF, Word, slides, HTML): table rows,… |
+| 2026-12-12 21:08:45 | com.desirablecode/personal-grocery-app | Desirable Code | 2.1.0 | Build a personal grocery app with pictures, a shopping list, meal planning and… |
+| 2026-12-12 21:08:59 | [io.github.francescogabrieli/forecast-anything](https://github.com/francescogabrieli/forecast_anything) | Forecast Anything | 0.5.0 | Local time-series forecasts you can check later. Run forecast-anything setup on… |
+| 2026-12-12 21:15:01 | be.parkeerverbodaanvragen/parkeerverbod-kost | Parkeerverbod aanvragen — kost per geme… | 1.1.0 | Cost and rules of a temporary parking ban (street permit) per municipality in B… |
+| 2026-12-12 21:15:08 | com.startup-seeker/startupseeker | StartupSeeker | 4.16.0 | Search startups, investors, funding rounds and acquisitions. Free startup datab… |
+| 2026-12-12 21:16:51 | [io.github.Phrourios/phrour-exploitgraph](https://github.com/Phrourios/ExploitGraph) | ExploitGraph | 0.2.1 | Deployment-level reachability for known vulnerable packages: installed, reachab… |
+| 2026-12-12 21:17:37 | [care.saferx/saferx](https://github.com/akastsh/saferx-plugin) | SafeRx | 1.0.0 | Checks whether medicines, supplements, foods and drinks may interact, with gove… |
+| 2026-12-12 21:19:09 | com.suitedfours/suited-fours | Suited Fours | 1.0.0 | Exact poker odds, outs, equity and hand breakdowns. Suited Fours players can re… |
 
 ## Data source
 
