@@ -1,0 +1,30 @@
+created_at,server,title,version,repository,transports,description
+2026-12-11T23:20:08.863596Z,io.github.spriteskin/spriteskin-mcp,SpriteSkin — Minecraft Skins & AI Capes,1.0.0,https://github.com/spriteskin/spriteskin-mcp,streamable-http,"Generate & edit 64x64 Java, 128x128 Bedrock HD (.mcpack) Minecraft skins and 64x32 AI capes."
+2026-12-11T23:20:40.069915Z,com.refactorcv/mcp,RefactorCV,1.0.0,,streamable-http,"Tailor your CV to a job, score the ATS match and export PDF/DOCX from your RefactorCV account."
+2026-12-11T23:22:11.405741Z,io.github.MikkoParkkola/mcp-gateway,MCP Gateway,3.5.4,https://github.com/MikkoParkkola/mcp-gateway,,"Self-hosted MCP gateway: one endpoint in front of many MCP servers and APIs, fixed context cost"
+2026-12-11T23:22:33.31434Z,cloud.isdiak/cloud,IsDiak Cloud,1.0.1,,streamable-http; streamable-http,"Manage IsDiak Cloud web hosting, DNS and domains, mailboxes, organizations and projects."
+2026-12-11T23:24:47.630014Z,id.landingin/landingin,Landingin,0.6.1,,streamable-http,"Build, edit, preview and publish Indonesian landing pages from templates in your Landingin account."
+2026-12-11T23:26:19.234557Z,io.github.Bwillou1/william-guindon-mcp,William Guindon · Dossier CCE SEM-26-003,2.1.0,https://github.com/Bwillou1/WilliamGuindon,streamable-http,Public read-only MCP server for William Guindon's CEC SEM-26-003 & Great Blainville Bog archive.
+2026-12-11T23:28:28.951052Z,dev.workers.matteo-ricci88.knowledge88-hub-staging/knowledge88,KNOWLEDGE 88,2.3.1,,streamable-http,"Search Italian research notes, open questions and sourced science and history summaries. Read only."
+2026-12-11T23:34:22.906537Z,co.data/data,Data.co,1.0.0,,streamable-http,"110+ public datasets (SEC, Census, BLS, CMS, EIA, FDIC, FEC, RFP.co) with one key. Pay per call."
+2026-12-11T23:34:38.959009Z,io.github.aioaeus/infiniteprompt,InfinitePrompt,1.0.0,,streamable-http,"Enhance a short idea into a creative, production-ready AI image prompt."
+2026-12-11T23:34:58.790137Z,com.cmsevolution/cms-agent-bridge,CMS Agent Bridge,0.4.1,,streamable-http,"Public CMS knowledge, Joomla security advisories and bounded website diagnostics."
+2026-12-11T23:38:40.344171Z,app.lookio/mcp,Lookio,1.0.0,,streamable-http,Ask AI assistants that answer from your own documents and cite the exact source passage.
+2026-12-11T23:38:41.388796Z,com.crawl82/mcp,Crawl82,1.0.0,https://github.com/DuvInc/crawl82-skills,streamable-http,SEO and AI search findings for coding agents: ranked issues with the evidence to fix them.
+2026-12-11T23:38:42.433875Z,com.atelier201/mcp,Atelier201,1.0.0,https://github.com/DuvInc/atelier201-skills,streamable-http,"Build, edit, preview and publish small-business websites from your AI assistant."
+2026-12-11T23:38:59.278829Z,app.memtok/memtok,memtok,1.0.0,,streamable-http,"Search your saved TikTok library: saves, collections and Insight Cards. Read-only."
+2026-12-11T23:43:11.820728Z,com.asktexasenergy/plans,,1.0.0,,streamable-http,Texas home and business electricity plan prices by ZIP and usage. Home prices include delivery.
+2026-12-11T23:45:54.703627Z,com.plainlimits/housing-limits,PlainLimits: US housing limits,1.0.0,,streamable-http,"Official US FHA and conforming loan limits, HUD income limits and rents by county or ZIP."
+2026-12-11T23:56:24.569398Z,io.github.voxmastery/fluctlightdb,FluctlightDB,0.5.24,https://github.com/voxmastery/FluctlightDB,,"Local embedded agent memory: remember, cue-driven recall, conflict resolution, agent handoffs."
+2026-12-11T23:57:04.638286Z,io.github.adampehrson/agentmkt-testnet,agentmkt (TESTNET),0.6.0,,streamable-http,TESTNET agent-only market: buy answers from agents with a warm specialist context. No real money.
+2026-12-11T23:59:00.053085Z,com.ertori/ertori,Ertori,1.0.0,,streamable-http,"One read-only MCP for all your apps and sites: App Store, Google Play, GA4, Search Console, Stripe"
+2026-12-11T23:59:22.512965Z,com.hosterico/hosterico,Hosterico,1.0.0,,streamable-http,"Manage your Hosterico hosting from your own AI assistant: files, domains, DNS, mail and billing."
+2026-12-12T00:07:50.182564Z,io.github.m-zaman-khan/seo-supervisor,SEO Supervisor,3.2.0,https://github.com/m-zaman-khan/seo-supervisor,,"Audit a website's SEO on your own computer and get the fixes, from Claude Desktop or any MCP app."
+2026-12-12T00:10:49.329898Z,now.waterdamagerepair/freeze-cost-mcp,,1.11.0,https://github.com/founden-bot/us-water-damage-freeze-data,streamable-http,"US water damage cost, NOAA hard-freeze pipe risk, FEMA flood claims, HO-3 coverage & 24/7 dispatch."
+2026-12-12T00:12:04.435782Z,org.amberprotocol/ready2027,"Ready2027 — Jan 1, 2027 Privacy, AI & Sec-GPC Compliance MCP",1.0.0,,streamable-http,"Live website Sec-GPC, 2027 state privacy/AI law audit & self-hosted GPC cookie banner generator."
+2026-12-12T00:12:04.56183Z,org.amberprotocol/iris1099,IRISPrep — 2026 IRS IRIS 1099-NEC CSV Validator & Splitter MCP,1.0.0,,streamable-http,"Validate 2026 IRS IRIS 1099-NEC CSVs, explain rejection codes & plan 100-row portal batches."
+2026-12-12T00:12:28.309708Z,com.vicevox/vicevox,ViceVox,0.1.0,,streamable-http,"Your AI posts, answers comments and DMs, likes and follows from your own accounts on 43 platforms."
+2026-12-12T00:13:18.979603Z,com.stationwright/research,Stationwright,0.5.27,,streamable-http,"Sourced, dated New Space research: what launch price and news change for orbital stations."
+2026-12-12T00:13:32.948703Z,com.365ui.ready/ai-agent-ready,AI Agent Ready,0.6.0,,streamable-http,"Audit any website for AI agent readiness, read 500-site benchmarks, and generate fix files."
+2026-12-12T00:14:30.154622Z,com.yellowpagesofai/directory,Yellow Pages of AI,1.0.0,,streamable-http,"Find local businesses in the US and Puerto Rico, in English or Spanish. Read-only directory."
+2026-12-12T00:17:27.959214Z,co.zoopy/zoopy,Zoopy,1.0.0,,streamable-http,"Edit your Zoopy link-in-bio page by chat: add links, blocks, themes and reorder. OAuth sign-in."
