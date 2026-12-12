@@ -1,0 +1,22 @@
+created_at,server,title,version,repository,transports,description
+2026-12-12T08:27:34.37882Z,io.github.asb-ai/phirky-planner,phirky.ai — Bay Area Family Day Planner,1.0.0,,streamable-http,"Plans family days in the San Francisco Bay Area: timed, weather-aware outings for kids and dogs."
+2026-12-12T08:29:05.001779Z,io.github.lokranjanp/garminmcp,Garmin Connect MCP,0.2.1,https://github.com/lokranjanp/garminmcp,,"Read-only MCP server for Garmin Connect health, sleep, HRV, and activities via the Personal API."
+2026-12-12T08:30:30.02114Z,io.deptrace/deptrace,Deptrace,1.0.0,,streamable-http,"Read your Deptrace dependency maps: impact, routes, decisions, flows. AI edits go into drafts."
+2026-12-12T08:33:44.045963Z,pl.sellkit/sellkit,Sellkit: Allegro Ads,2.0.0,,streamable-http,"Allegro Ads performance, ROAS, rules and action plans that wait for approval in Sellkit."
+2026-12-12T08:33:58.480127Z,dev.meowtcha/platform,Meowtcha,1.0.0,,streamable-http,"Build, preview and publish web apps with a database and sign-in. Requires an account (waitlist)."
+2026-12-12T08:35:05.781551Z,com.rentalready/mcp,RentalReady,1.0.0,,streamable-http,"Official RentalReady PMS MCP: reservations, properties, tasks, guest messages, reviews, finance."
+2026-12-12T08:35:19.278179Z,com.anytospeech/mcp,AnyToSpeech,1.0.0,,streamable-http,"Text to speech in 1,000+ voices, podcasts, transcription, translation, voice cloning and music."
+2026-12-12T08:38:13.127241Z,io.github.kaankiziltug/designway,Designway,0.2.0,https://github.com/kaankiziltug/designway-plugin,streamable-http,"Measured design systems from real products, brand-fitted with AA checks, and a UI critique."
+2026-12-12T08:45:41.255891Z,jp.yomitasu/koekatsu-org,コエカツ,1.0.1,,streamable-http,誰でも無料でアンケートの作成・投票ができるアンケートサイトです。（koekatsu.org の内容を検索して答える。ヨミタス経由）
+2026-12-12T08:46:39.881519Z,com.deliholic.app/lok-market,LOK Market,1.1.0,,streamable-http,"Hong Kong recipes, wet-market prices, shopping list, meal plan and meal invitations for LOK members."
+2026-12-12T08:48:09.504601Z,com.quaasx108/clinical-directory,QuaasX108 Clinical & Ecosystem Directory,1.0.0,https://github.com/radio335678-star/quaasx108-ultimate,streamable-http,Read-only QuaasX108 clinical directory MCP covering 5 medical systems & 9 Q108 AI workspaces.
+2026-12-12T08:48:39.388925Z,io.github.kinlace/parent-recap,Parent Recap,1.0.0,https://github.com/kinlace/parent-recap,streamable-http,"Read-only school and club news for parents in Finland: Wilma, eVaka, Eepos, MyClub, evening Brief."
+2026-12-12T08:51:56.537622Z,io.github.kimoribot/symlink-data,Symlink Data API,1.0.0,,streamable-http,"US weather, ZIP, geocoding, holidays, VINs, recalls, FX rates and tides. Bring your own free key."
+2026-12-12T08:53:04.918494Z,io.github.qlayerdev/qlayer-mcp,QLAYER,0.3.0,https://github.com/qlayerdev/qlayer-mcp,,"Read-only post-quantum verifier: QLP-001 proofs, QLAYER registry reads, key-exposure checks"
+2026-12-12T08:55:03.091393Z,com.dropzile/deals,Dropzile: deals and prices in Egypt,1.0.0,,streamable-http,"Search current deals in Egypt from Amazon.eg, Noon, Jumia and more, asked in Arabic or English."
+2026-12-12T09:01:49.968848Z,app.trimmark/mcp,Trimmark,0.1.2,,,Local-first Chrome bookmark manager MCP bridge with Split Diff approval and cover resolution.
+2026-12-12T09:03:51.644036Z,com.openvalens/openvalens,OpenValens,1.3.0,https://github.com/nip10/openvalens,streamable-http,"Labs, sleep, workouts, food and your watch, in one private health record."
+2026-12-12T09:04:57.888519Z,dev.koreaapi/korea-toolkit,Korea Toolkit,1.0.0,,streamable-http,"Korean holidays, business days, startup grants, Hangul tools. Pay per call in USDC via x402."
+2026-12-12T09:06:18.050267Z,studio.forms/forms-studio,Forms Studio,1.1.0,,streamable-http,"Create, edit, test and publish forms from chat. Responses are saved to your Google Sheets."
+2026-12-12T09:08:07.530733Z,systems.rabt/rabt,Rabt,1.0.0,,streamable-http,"Answer customers on WhatsApp, Instagram, X, TikTok, email, calls and web chat from Rabt."
+2026-12-12T09:17:49.043796Z,io.github.AustinChris1/earmark,Earmark,0.1.0,https://github.com/AustinChris1/Earmark,,"Group payments on Celo locked to one destination: read, open and pay drives, and open bill drives."
