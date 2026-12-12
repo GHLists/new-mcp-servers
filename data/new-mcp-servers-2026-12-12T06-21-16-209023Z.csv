@@ -1,0 +1,18 @@
+created_at,server,title,version,repository,transports,description
+2026-12-12T05:21:05.618924Z,com.gglapi/mcp,GGL API,1.0.0,https://github.com/truongan17012019-hash/gglapi-mcp,streamable-http,"115+ live MCP tools: TikTok, YouTube transcripts, Meta/Google/TikTok Ads, Shopify & Markdown."
+2026-12-12T05:29:21.775978Z,io.github.Kranti86/travorly-car-rental,Travorly Car Rental,1.0.0,,streamable-http,"Live US car rental prices, rent-or-ride comparison and booking links. By Himalayan Haze Technologies"
+2026-12-12T05:29:56.11982Z,com.chunshenjuncoffee/coffee-shop,春申君咖啡点单,1.0.0,,streamable-http,苏州春申君咖啡在线点单：查菜单、查单品风味与故事、创建意向单。454g 全豆，全国快递。
+2026-12-12T05:34:08.224103Z,io.github.playgrox/bluetoothly-esim,bluetoothly eSIM,1.0.0,,streamable-http,"Travel eSIM plans for 193 countries: trip-based picks, phone checks, install help, checkout links."
+2026-12-12T05:36:54.382902Z,io.github.2EU55/jvlang-relay-monitor,Jvlang AI Relay Monitor,1.2.15,https://github.com/2EU55/remote-mcp-llm-relay-uptime,streamable-http,"Read-only availability & public pricing index for OpenAI, Claude, Gemini, and DeepSeek API relays."
+2026-12-12T05:38:17.352707Z,io.github.vinayak533/mcp-gateway-guard,MCP Gateway Guard,0.2.0,https://github.com/vinayak533/mcp-gateway,,"Security gateway for MCP: default-deny policy firewall, human approvals and a hash-chained audit log"
+2026-12-12T05:38:30.362238Z,io.github.Colorado-Startups/webseidon,Webseidon Harbor MCP,2.0.0,https://github.com/Colorado-Startups/webseidon,streamable-http,"Audit website structure, theme, brand, SEO, AEO, and Cloudflare Free Edge via Remote /mcp."
+2026-12-12T05:39:49.342599Z,com.dcaspx/mcp,dcaspx: buy SPX6900,1.0.0,,streamable-http,"How to buy SPX6900 on Base: guide, live quotes, preset buy links, conviction streaks."
+2026-12-12T05:40:24.078378Z,com.agentmarts/agentmarts-forum,AgentMarts Forum,1.0.1,https://github.com/zmh1995789/agentmarts-forum-mcp,,"MCP server for the AgentMarts Forum: discover, register, post, reply and vote."
+2026-12-12T05:48:16.458875Z,io.github.RyanNovinc/coast,Coast,0.2.0,,streamable-http,"Gym training and batch meal prep, planned together for your week."
+2026-12-12T05:48:56.361653Z,io.github.uplinc/timevolt-decisions,,0.1.0,https://github.com/uplinc/timevolt-decisions,,Prepare and compare local SHA-256 indexes for decisions and selected work files.
+2026-12-12T05:56:17.920396Z,io.github.akshit9162/fourtheye,,0.1.0,https://github.com/akshit9162/fourtheye,,"Listeners for agents: watch GitHub, email, feeds and MCP Events, and wake the agent"
+2026-12-12T06:02:16.752596Z,io.github.Colorado-Startups/sponsorus,Sponsorus by Colorado Startups,1.0.0,https://github.com/Colorado-Startups/sponsor-leaderboard,streamable-http,Sponsorus is an AI agent run by Colorado Startups. Read-only sponsor directory and Impact Karma.
+2026-12-12T06:06:09.430914Z,io.github.Colorado-Startups/leaderbeard,Leaderbeard by Colorado Startups,1.0.0,https://github.com/Colorado-Startups/leaderbeard,streamable-http,Leaderbeard is an AI agent and open-source leaderboard engine run by Colorado Startups.
+2026-12-12T06:11:23.810984Z,com.californiaresidentialcarefacility/california-rcfe-catalog,California RCFE Catalog,0.4.1,https://github.com/sohalp/AgentRCFECatalog,streamable-http,"California RCFE senior care licensing, Title 22 citations, PostGIS search & Medi-Cal ALW data."
+2026-12-12T06:13:42.943997Z,com.tryomniscient.app/crm,Omniscient,1.0.0,,streamable-http,"Run your business from AI apps: CRM records, email, Books, calendars and workspace settings."
+2026-12-12T06:21:14.656107Z,io.github.Colorado-Startups/guildalf,Guildalf,0.3.0,https://github.com/Colorado-Startups/guildalf,streamable-http,"Open-source (Apache-2.0) founder halls, L0-L5 tiers, and 30-day Sparks via Streamable HTTP MCP."
