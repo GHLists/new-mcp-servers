@@ -1,0 +1,29 @@
+created_at,server,title,version,repository,transports,description
+2026-12-12T06:21:23.932972Z,io.github.Colorado-Startups/calendriel,,1.0.0,https://github.com/Colorado-Startups/calendriel,streamable-http,Calendriel is an open-source AI agent project from Colorado Startups for read-only events MCP.
+2026-12-12T06:25:59.728979Z,now.tryhalo/halo,Halo,1.0.0,,streamable-http,Korean money transfer app. Claude prepares the send; you approve it with Face ID in the Halo app.
+2026-12-12T06:27:45.451819Z,io.github.shubhambhatt037/ideafast,IdeaFast.pro,0.3.0,,streamable-http,Check your startup idea against Reddit before you build.
+2026-12-12T06:36:59.654109Z,com.glp1costwithoutinsurance/glp1-prices,GLP-1 Cost Without Insurance (U.S. Cash Price Index),1.0.0,https://github.com/glp1-cash-price-index/us-glp1-cash-price-index,streamable-http,"Verified U.S. GLP-1 self-pay prices, telehealth fees, compounded rankings & 12-month estimator."
+2026-12-12T06:40:22.551106Z,com.lookgrain/fashion-references,Lookgrain,1.0.0,,streamable-http,"Search fashion photos and videos by garment, light, pose or motion. Save references to boards."
+2026-12-12T06:41:04.778174Z,com.useforo/commerce,Foro Agentic Commerce Gateway,1.9.0,,streamable-http,Cross-store product search and 0%-commission direct checkout across independent brands and apps.
+2026-12-12T06:45:42.352984Z,app.mymemorybank/memorybank,MemoryBank,1.0.0,,streamable-http,"MemoryBank's parent guides, college savings and kids investment calculators, UTMA ages by state."
+2026-12-12T06:46:10.032809Z,ai.oryh/oryh,Oryh,1.0.0,https://github.com/AIE-enginehub/Oryh,streamable-http,"AI-native ERP & CRM for agents: software keeps the ledger, agents run the workflow."
+2026-12-12T06:46:17.430482Z,xyz.getwetware/syd,Sydney Guide by Wetware,2.2.0,https://github.com/wetwarehq/gate,streamable-http,"Curated Sydney guide for NeurIPS: 80 places, live busyness, itineraries and approval-first chat."
+2026-12-12T06:47:06.618734Z,com.usleadlist/us-inheritance-property-data,USLeadList US Inheritance Property & Probate Records,1.0.0,https://github.com/usleadlist/us-inheritance-property-index,streamable-http,"Zero-PII US inherited-property volume, living-trust shares, probate court portals & state rules."
+2026-12-12T06:48:13.896109Z,com.quaind/mcp,Quaind,1.0.0,,streamable-http,"No-code browser automation: read pages, click, type, screenshot and execute complex web workflows."
+2026-12-12T06:48:58.43294Z,io.github.Colorado-Startups/resourzeus,Resourzeus Directory MCP,1.0.0,https://github.com/Colorado-Startups/resourzeus,streamable-http,"Read-only MCP server for searching community resources, guided paths, and Atlas coverage."
+2026-12-12T06:49:02.315312Z,app.vercel.renterclaim/renterclaim-mcp,RenterClaim,1.0.0,,streamable-http,"Free US security-deposit deadline checker and demand-letter preview, 10 states. Not legal advice."
+2026-12-12T06:49:38.377772Z,host.supercraft.claws/game-servers,Supercraft Game Servers,1.0.0,,streamable-http,"Compare Palworld and Project Zomboid hosting plans, check server status and read game logs."
+2026-12-12T06:52:55.472475Z,io.github.lalithbuilds/episodai,,2.2.2,https://github.com/lalithbuilds/episodai,,"Local-first hybrid memory MCP server: RRF fusion, ACT-R decay, read-time supersession. Zero cloud."
+2026-12-12T06:52:56.567445Z,io.github.lalithbuilds/episoda-core-mcp,,1.1.2,https://github.com/lalithbuilds/episoda-core-mcp,,"Zero-dependency memory MCP server on Python stdlib: SQLite FTS5 + BM25, offline, no API keys."
+2026-12-12T06:53:15.586602Z,io.github.srigenmedia/vashishta,,1.0.0,,streamable-http,"Deterministic Drik-Siddhanta Vedic astronomy, Panchang, and 402-metered ephemeris MCP server."
+2026-12-12T06:53:17.591416Z,io.github.srigenmedia/statute,,1.0.0,,streamable-http,"Zero-PII Indian statutory compliance MCP for DPDP Rules, CERT-In breach clocks, and FEMA LUT."
+2026-12-12T06:53:19.669956Z,io.github.srigenmedia/craft,,1.0.0,,streamable-http,"Automated 20-rule UX, LOC, billing, and 5-posture CI quality gate MCP server."
+2026-12-12T06:54:47.614678Z,io.github.jvaug/chicago-transit-mcp,Chicago Transit MCP,3.0.0,,streamable-http,"Live CTA bus and train arrivals, vehicle locations, alerts and direct trips in Chicago."
+2026-12-12T06:57:02.110441Z,com.stjobno/mail,Stjobno Mail,1.0.0,,streamable-http,"Read, search, sort and send mail from all your mailboxes: Gmail, Outlook and any IMAP account."
+2026-12-12T07:03:06.069084Z,io.github.4c-Advisory/kanta-mcp,Kanta AI ERP,1.0.0,https://github.com/4c-Advisory/kanta-mcp-plugin,streamable-http,Cloud AI ERP & accounting MCP server for Malaysian accounting firms and SMEs (OAuth 2.1).
+2026-12-12T07:07:01.500468Z,com.m0id/m0id,,0.2.1,https://github.com/Hei33enberg/mo_os,streamable-http,"m0id — one ID, mail and memory for humans and agents; MCP endpoint with API-key auth"
+2026-12-12T07:10:22.271781Z,app.kinvid/kinvid,Kinvid,1.40.0,,streamable-http,"AI video, images and audio from many models. The exact price is shown before every job."
+2026-12-12T07:16:59.812477Z,io.github.yuta-ron/garageband-mcp,,0.1.0,https://github.com/yuta-ron/garageband-mcp,,"Compose in GarageBand, mix, save and export, and search installed Apple Loops (macOS)."
+2026-12-12T07:17:03.668102Z,io.github.jiawei-hong/tw-stock-mcp,Taiwan Stock,0.6.0,https://github.com/jiawei-hong/tw-stock-mcp,,"Taiwan stock market data from TWSE and TPEx: quotes, history, fundamentals, flows and screens"
+2026-12-12T07:18:48.989096Z,io.github.genesis-computing-ai/genesis,Genesis,0.2.0,https://github.com/genesis-computing-ai/genesis-mcp,streamable-http,"Genesis AI data agents on your own data: ask agents, run SQL, find tables and trace lineage."
+2026-12-12T07:21:34.506899Z,io.github.Verticle51/trust-kyb-hub,Trust & KYB Verification Hub,2.0.0,,streamable-http,"OFAC/OIG sanctions screening, document OCR and email/domain fraud checks. Pay per call in USDC."

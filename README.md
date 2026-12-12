@@ -9,31 +9,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 06:21 UTC
+## Latest list — 2026-12-12 07:22 UTC
 
-New MCP servers published between 2026-12-12 05:20 UTC and 2026-12-12 06:21 UTC.
+New MCP servers published between 2026-12-12 06:21 UTC and 2026-12-12 07:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-12T06-21-16-209023Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-12T07-22-17-454694Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-12 05:21:05 | [com.gglapi/mcp](https://github.com/truongan17012019-hash/gglapi-mcp) | GGL API | 1.0.0 | 115+ live MCP tools: TikTok, YouTube transcripts, Meta/Google/TikTok Ads, Shopi… |
-| 2026-12-12 05:29:21 | io.github.Kranti86/travorly-car-rental | Travorly Car Rental | 1.0.0 | Live US car rental prices, rent-or-ride comparison and booking links. By Himala… |
-| 2026-12-12 05:29:56 | com.chunshenjuncoffee/coffee-shop | 春申君咖啡点单 | 1.0.0 | 苏州春申君咖啡在线点单：查菜单、查单品风味与故事、创建意向单。454g 全豆，全国快递。 |
-| 2026-12-12 05:34:08 | io.github.playgrox/bluetoothly-esim | bluetoothly eSIM | 1.0.0 | Travel eSIM plans for 193 countries: trip-based picks, phone checks, install he… |
-| 2026-12-12 05:36:54 | [io.github.2EU55/jvlang-relay-monitor](https://github.com/2EU55/remote-mcp-llm-relay-uptime) | Jvlang AI Relay Monitor | 1.2.15 | Read-only availability & public pricing index for OpenAI, Claude, Gemini, and D… |
-| 2026-12-12 05:38:17 | [io.github.vinayak533/mcp-gateway-guard](https://github.com/vinayak533/mcp-gateway) | MCP Gateway Guard | 0.2.0 | Security gateway for MCP: default-deny policy firewall, human approvals and a h… |
-| 2026-12-12 05:38:30 | [io.github.Colorado-Startups/webseidon](https://github.com/Colorado-Startups/webseidon) | Webseidon Harbor MCP | 2.0.0 | Audit website structure, theme, brand, SEO, AEO, and Cloudflare Free Edge via R… |
-| 2026-12-12 05:39:49 | com.dcaspx/mcp | dcaspx: buy SPX6900 | 1.0.0 | How to buy SPX6900 on Base: guide, live quotes, preset buy links, conviction st… |
-| 2026-12-12 05:40:24 | [com.agentmarts/agentmarts-forum](https://github.com/zmh1995789/agentmarts-forum-mcp) | AgentMarts Forum | 1.0.1 | MCP server for the AgentMarts Forum: discover, register, post, reply and vote. |
-| 2026-12-12 05:48:16 | io.github.RyanNovinc/coast | Coast | 0.2.0 | Gym training and batch meal prep, planned together for your week. |
-| 2026-12-12 05:48:56 | [io.github.uplinc/timevolt-decisions](https://github.com/uplinc/timevolt-decisions) |  | 0.1.0 | Prepare and compare local SHA-256 indexes for decisions and selected work files. |
-| 2026-12-12 05:56:17 | [io.github.akshit9162/fourtheye](https://github.com/akshit9162/fourtheye) |  | 0.1.0 | Listeners for agents: watch GitHub, email, feeds and MCP Events, and wake the a… |
-| 2026-12-12 06:02:16 | [io.github.Colorado-Startups/sponsorus](https://github.com/Colorado-Startups/sponsor-leaderboard) | Sponsorus by Colorado Startups | 1.0.0 | Sponsorus is an AI agent run by Colorado Startups. Read-only sponsor directory… |
-| 2026-12-12 06:06:09 | [io.github.Colorado-Startups/leaderbeard](https://github.com/Colorado-Startups/leaderbeard) | Leaderbeard by Colorado Startups | 1.0.0 | Leaderbeard is an AI agent and open-source leaderboard engine run by Colorado S… |
-| 2026-12-12 06:11:23 | [com.californiaresidentialcarefacility/california-rcfe-catalog](https://github.com/sohalp/AgentRCFECatalog) | California RCFE Catalog | 0.4.1 | California RCFE senior care licensing, Title 22 citations, PostGIS search & Med… |
-| 2026-12-12 06:13:42 | com.tryomniscient.app/crm | Omniscient | 1.0.0 | Run your business from AI apps: CRM records, email, Books, calendars and worksp… |
-| 2026-12-12 06:21:14 | [io.github.Colorado-Startups/guildalf](https://github.com/Colorado-Startups/guildalf) | Guildalf | 0.3.0 | Open-source (Apache-2.0) founder halls, L0-L5 tiers, and 30-day Sparks via Stre… |
+| 2026-12-12 06:21:23 | [io.github.Colorado-Startups/calendriel](https://github.com/Colorado-Startups/calendriel) |  | 1.0.0 | Calendriel is an open-source AI agent project from Colorado Startups for read-o… |
+| 2026-12-12 06:25:59 | now.tryhalo/halo | Halo | 1.0.0 | Korean money transfer app. Claude prepares the send; you approve it with Face I… |
+| 2026-12-12 06:27:45 | io.github.shubhambhatt037/ideafast | IdeaFast.pro | 0.3.0 | Check your startup idea against Reddit before you build. |
+| 2026-12-12 06:36:59 | [com.glp1costwithoutinsurance/glp1-prices](https://github.com/glp1-cash-price-index/us-glp1-cash-price-index) | GLP-1 Cost Without Insurance (U.S. Cash… | 1.0.0 | Verified U.S. GLP-1 self-pay prices, telehealth fees, compounded rankings & 12-… |
+| 2026-12-12 06:40:22 | com.lookgrain/fashion-references | Lookgrain | 1.0.0 | Search fashion photos and videos by garment, light, pose or motion. Save refere… |
+| 2026-12-12 06:41:04 | com.useforo/commerce | Foro Agentic Commerce Gateway | 1.9.0 | Cross-store product search and 0%-commission direct checkout across independent… |
+| 2026-12-12 06:45:42 | app.mymemorybank/memorybank | MemoryBank | 1.0.0 | MemoryBank's parent guides, college savings and kids investment calculators, UT… |
+| 2026-12-12 06:46:10 | [ai.oryh/oryh](https://github.com/AIE-enginehub/Oryh) | Oryh | 1.0.0 | AI-native ERP & CRM for agents: software keeps the ledger, agents run the workf… |
+| 2026-12-12 06:46:17 | [xyz.getwetware/syd](https://github.com/wetwarehq/gate) | Sydney Guide by Wetware | 2.2.0 | Curated Sydney guide for NeurIPS: 80 places, live busyness, itineraries and app… |
+| 2026-12-12 06:47:06 | [com.usleadlist/us-inheritance-property-data](https://github.com/usleadlist/us-inheritance-property-index) | USLeadList US Inheritance Property & Pr… | 1.0.0 | Zero-PII US inherited-property volume, living-trust shares, probate court porta… |
+| 2026-12-12 06:48:13 | com.quaind/mcp | Quaind | 1.0.0 | No-code browser automation: read pages, click, type, screenshot and execute com… |
+| 2026-12-12 06:48:58 | [io.github.Colorado-Startups/resourzeus](https://github.com/Colorado-Startups/resourzeus) | Resourzeus Directory MCP | 1.0.0 | Read-only MCP server for searching community resources, guided paths, and Atlas… |
+| 2026-12-12 06:49:02 | app.vercel.renterclaim/renterclaim-mcp | RenterClaim | 1.0.0 | Free US security-deposit deadline checker and demand-letter preview, 10 states.… |
+| 2026-12-12 06:49:38 | host.supercraft.claws/game-servers | Supercraft Game Servers | 1.0.0 | Compare Palworld and Project Zomboid hosting plans, check server status and rea… |
+| 2026-12-12 06:52:55 | [io.github.lalithbuilds/episodai](https://github.com/lalithbuilds/episodai) |  | 2.2.2 | Local-first hybrid memory MCP server: RRF fusion, ACT-R decay, read-time supers… |
+| 2026-12-12 06:52:56 | [io.github.lalithbuilds/episoda-core-mcp](https://github.com/lalithbuilds/episoda-core-mcp) |  | 1.1.2 | Zero-dependency memory MCP server on Python stdlib: SQLite FTS5 + BM25, offline… |
+| 2026-12-12 06:53:15 | io.github.srigenmedia/vashishta |  | 1.0.0 | Deterministic Drik-Siddhanta Vedic astronomy, Panchang, and 402-metered ephemer… |
+| 2026-12-12 06:53:17 | io.github.srigenmedia/statute |  | 1.0.0 | Zero-PII Indian statutory compliance MCP for DPDP Rules, CERT-In breach clocks,… |
+| 2026-12-12 06:53:19 | io.github.srigenmedia/craft |  | 1.0.0 | Automated 20-rule UX, LOC, billing, and 5-posture CI quality gate MCP server. |
+| 2026-12-12 06:54:47 | io.github.jvaug/chicago-transit-mcp | Chicago Transit MCP | 3.0.0 | Live CTA bus and train arrivals, vehicle locations, alerts and direct trips in… |
+| 2026-12-12 06:57:02 | com.stjobno/mail | Stjobno Mail | 1.0.0 | Read, search, sort and send mail from all your mailboxes: Gmail, Outlook and an… |
+| 2026-12-12 07:03:06 | [io.github.4c-Advisory/kanta-mcp](https://github.com/4c-Advisory/kanta-mcp-plugin) | Kanta AI ERP | 1.0.0 | Cloud AI ERP & accounting MCP server for Malaysian accounting firms and SMEs (O… |
+| 2026-12-12 07:07:01 | [com.m0id/m0id](https://github.com/Hei33enberg/mo_os) |  | 0.2.1 | m0id — one ID, mail and memory for humans and agents; MCP endpoint with API-key… |
+| 2026-12-12 07:10:22 | app.kinvid/kinvid | Kinvid | 1.40.0 | AI video, images and audio from many models. The exact price is shown before ev… |
+| 2026-12-12 07:16:59 | [io.github.yuta-ron/garageband-mcp](https://github.com/yuta-ron/garageband-mcp) |  | 0.1.0 | Compose in GarageBand, mix, save and export, and search installed Apple Loops (… |
+| 2026-12-12 07:17:03 | [io.github.jiawei-hong/tw-stock-mcp](https://github.com/jiawei-hong/tw-stock-mcp) | Taiwan Stock | 0.6.0 | Taiwan stock market data from TWSE and TPEx: quotes, history, fundamentals, flo… |
+| 2026-12-12 07:18:48 | [io.github.genesis-computing-ai/genesis](https://github.com/genesis-computing-ai/genesis-mcp) | Genesis | 0.2.0 | Genesis AI data agents on your own data: ask agents, run SQL, find tables and t… |
+| 2026-12-12 07:21:34 | io.github.Verticle51/trust-kyb-hub | Trust & KYB Verification Hub | 2.0.0 | OFAC/OIG sanctions screening, document OCR and email/domain fraud checks. Pay p… |
 
 ## Data source
 
