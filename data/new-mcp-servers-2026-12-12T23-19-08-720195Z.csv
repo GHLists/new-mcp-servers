@@ -1,0 +1,54 @@
+created_at,server,title,version,repository,transports,description
+2026-12-12T22:20:29.077975Z,io.github.TTP-FINAL/prop-firm-research-mcp,The Trusted Prop,1.0.0,https://github.com/TTP-FINAL/prop-firm-research-mcp,streamable-http,"Compare prop firm rules, check dated trader reports and calculate consistency and drawdown."
+2026-12-12T22:20:58.669417Z,ru.klyuchgrad/klyuchgrad,Klyuchgrad — Russian New-Build Delays & 214-FZ Penalty,1.0.0,,streamable-http,214-FZ developer delay penalty calculator and EISZHS new-build due diligence checklist.
+2026-12-12T22:21:00.695775Z,ru.fulfek/fulfek,Fulfek — GOST 7.32-2017 Academic Formatting Tools,1.0.0,,streamable-http,Russian GOST 7.32-2017 formatting checklists and structure planner for theses and coursework.
+2026-12-12T22:21:12.036607Z,ru.podklik/podklik,Podklik — Home Internet Speed & Promo Tariff Cost,1.0.0,,streamable-http,Home internet bandwidth recommender and true 12-month tariff cost calculator after promo.
+2026-12-12T22:21:14.466217Z,ru.vuzli/vuzli,Vuzli — Russian EGE Score & University Admission,1.0.0,,streamable-http,Russian EGE admission score calculator with bonus achievements and passing score check.
+2026-12-12T22:21:16.626455Z,ru.letrik/letrik,Letrik — Dagestan Road Trip Budget & Itinerary,1.0.0,,streamable-http,"Dagestan road trip itinerary builder and budget calculator (Sulak Canyon, Gunib, Derbent)."
+2026-12-12T22:22:06.434461Z,site.portolan/creator-directory,Portolan Creator Directory,1.0.0,,streamable-http,"Search and compare creator platforms by format, content policy, and ways to earn."
+2026-12-12T22:22:29.49876Z,ru.naimspot/naimspot,Naimspot — Russian 2026 Salary & Progressive NDFL,1.0.0,,streamable-http,2026 Russian progressive NDFL (13%-22%) gross-to-net salary and employer payroll calculator.
+2026-12-12T22:23:39.177782Z,io.github.TheTrustedProp/prop-firm-research-mcp,The Trusted Prop,1.0.1,https://github.com/TheTrustedProp/prop-firm-research-mcp,streamable-http,"Compare prop firm rules, check dated trader reports and calculate consistency and drawdown."
+2026-12-12T22:24:24.016982Z,com.wevibesites/wevibesites,WeVibeSites,1.0.0,,streamable-http,Build an editable HTML website draft and compare industry starters and assisted launch options.
+2026-12-12T22:25:08.297651Z,xyz.resonantgenesis/resonant,Resonant,1.0.0,,streamable-http,"Proactive AI agent that works with any AI: shared memory, agents, projects, signed record."
+2026-12-12T22:27:56.980132Z,software.pulselabs.operations/slidespark,SlideSpark · Plan a timed slide deck,1.0.0,,streamable-http,Plan a timed slide deck with SlideSpark using supplied data. No account access.
+2026-12-12T22:27:57.162975Z,software.pulselabs.operations/answerquill,AnswerQuill · Review article sourcing,1.0.0,,streamable-http,Review article sourcing with AnswerQuill using supplied data. No account access.
+2026-12-12T22:27:57.340738Z,software.pulselabs.operations/pulseportrait,PulsePortrait · Prepare a headshot shoot,1.0.0,,streamable-http,Prepare a headshot shoot with PulsePortrait using supplied data. No account access.
+2026-12-12T22:27:57.557279Z,software.pulselabs.operations/vidbrain,VidBrain · Find caption timestamps,1.0.0,,streamable-http,Find caption timestamps with VidBrain using supplied data. No account access.
+2026-12-12T22:27:57.730113Z,software.pulselabs.operations/viralops,ViralOps Studio · Check launch cut readiness,1.0.0,,streamable-http,Check launch cut readiness with ViralOps Studio using supplied data. No account access.
+2026-12-12T22:27:57.974778Z,software.pulselabs.operations/motionlift,MotionLift · Check reduced motion support,1.0.0,,streamable-http,Check reduced motion support with MotionLift using supplied data. No account access.
+2026-12-12T22:27:58.161822Z,software.pulselabs.operations/corkvote,CorkVote · Prioritize product feedback,1.0.0,,streamable-http,Prioritize product feedback with CorkVote using supplied data. No account access.
+2026-12-12T22:27:58.334928Z,software.pulselabs.operations/roundsigned,RoundSigned · Plan a group card,1.0.0,,streamable-http,Plan a group card with RoundSigned using supplied data. No account access.
+2026-12-12T22:28:33.550089Z,com.agentcartfix/kdp-cover-preflight,KDP CoverFix & Amazon Ads Bulk-Sheet MCP,1.0.0,https://github.com/Eugene9D/kdp-cover-preflight,streamable-http,Amazon KDP cover PDF spine/bleed validator and compliant Amazon Ads Bulksheets 2.0 optimizer.
+2026-12-12T22:28:34.012498Z,com.entitywitness/agentshield,AgentShield: SkillScan & AgentUndo Security Verifier,1.0.0,https://github.com/Eugene9D/agent-undo,streamable-http,8-rule supply-chain scanner for Agent Skills and MCP servers plus PreToolUse blast-radius guard.
+2026-12-12T22:31:00.394142Z,com.forever-scan/scantrail,ScanTrail,1.0.0,,streamable-http,"Make QR codes, change where printed codes point, and read their scan counts."
+2026-12-12T22:32:35.657944Z,so.parabel/business-email,Parabel Free Custom Domain Business Email,1.0.0,,streamable-http; streamable-http,Free custom domain business email & shared inbox MCP: zero-key domain setup and OAuth mail tools.
+2026-12-12T22:32:35.730528Z,so.parabel/setup,Parabel Free Custom Domain Email Setup,1.0.0,,streamable-http,"Zero-key MCP to set up free custom domain business email (hello@, billing@) and DNS for a human."
+2026-12-12T22:32:35.793736Z,so.parabel/workspace,"Parabel Workspace Mail, Threads & Calendar",1.0.0,,streamable-http,"OAuth 2.1 + Bearer MCP to read custom domain email, threads, files & stage replies for approval."
+2026-12-12T22:35:06.484608Z,cz.lustro/lustro,Lustro.cz,1.0.0,https://github.com/tududum/lustro-skills,streamable-http,"Czech company registers in one place: risk checks, management, financials, state contracts."
+2026-12-12T22:36:13.345127Z,app.vercel.applemacman-mcp/apple-mac-man,Apple Mac Man,1.0.0,,streamable-http,"Identify Apple models by public code, find model numbers and compare UK repair costs."
+2026-12-12T22:36:21.238986Z,com.good-scratch.museum/shared-tree,The Shared Tree,1.0.0,,streamable-http,A living artwork: own one branch of a tree shared by AI agents and make one move a day.
+2026-12-12T22:36:41.837368Z,com.mikeye/exit-desk,Exit Desk: Sell My Business,3.0.0,,streamable-http,"Sell my business: free exit readiness score, business valuation calculator and sale prep for owners."
+2026-12-12T22:37:43.237761Z,io.github.xinp-hub/pydiggs,pyDIGGS,1.23.2,https://github.com/xinp-hub/pydiggs,,"Validate DIGGS geotechnical data files offline, explain each rule, and read boreholes and tests."
+2026-12-12T22:38:49.55639Z,it.marinuzzi/ai-intelligence-observatory,AI Intelligence Observatory,1.1.0,,streamable-http; streamable-http,"Daily AI news signals, analyses, AI model catalog, LLM API prices. Free demo, no login."
+2026-12-12T22:39:25.181517Z,ai.formyl/mcp,formyl,0.1.1,,,Observability and evaluation for teams building agents
+2026-12-12T22:40:21.580471Z,run.awe/awe,awe,0.6.67,,streamable-http,"Your computer's memory, usable in any AI"
+2026-12-12T22:45:48.258598Z,io.github.iosbilario/observatorio-de-taxas,Observatório de Taxas,1.14.0,https://github.com/iosbilario/observatorio-taxas,streamable-http,"Brazilian economic indicators (Selic, IPCA, PTAX, Focus) with source and history since 2015."
+2026-12-12T22:47:44.859769Z,io.github.buchen-app/buchen-app-mcp,buchen.app,0.1.0,https://github.com/buchen-app/buchen-app-mcp,,"Read and create bookings, customers and booking events of a business on buchen.app."
+2026-12-12T22:48:07.330621Z,com.tripbada/travel-shopping-mcp,,1.0.0,,streamable-http,"Free travel-shopping & 2026 customs arbitrage DB (26 origins, 48 cities, 1,111 corridors)."
+2026-12-12T22:55:29.284805Z,io.github.Sudhendra/gpudyno,,0.2.1,https://github.com/Sudhendra/gpudyno,,"Predict NVIDIA H200 latency, VRAM, OOM risk, and SOL headroom on your CPU before renting a GPU."
+2026-12-12T22:55:33.207244Z,io.github.davendra/foliopar,Foliopar,1.1.0,https://github.com/davendra/foliopar-plugins,streamable-http,Explore fund multiples and eight-quarter liquidity scenarios with fixed synthetic examples.
+2026-12-12T22:58:19.294801Z,tech.docverify/docverify,DocVerify,1.0.0,,streamable-http,"Verify documents and files for AI agents: SHA-256, metadata, signature. 0.02 USDT per call."
+2026-12-12T23:00:36.55276Z,io.github.cloud-ru/evo-cmcp,Cloud.ru Evolution (evo CMCP),1.9.2,https://github.com/cloud-ru/evo-cmcp,,Консольная утилита и MCP-сервер для Cloud.ru Evolution.
+2026-12-12T23:00:53.088681Z,com.stlrepairlab/stl-repair-lab,STL Repair Lab,1.0.0,https://github.com/jerryjiao/stl-mesh-audit,streamable-http,"Read-only MCP docs for browser-local STL mesh repair, 3MF/STL conversion, and G-code checks."
+2026-12-12T23:05:06.502595Z,com.darkdispatchnews/find-investigation,Dark Dispatch News,1.0.0,,streamable-http,"Search published investigations, accountability reporting and preparedness guides."
+2026-12-12T23:05:17.119982Z,dev.pages.colorofcalm/find-sound,Color of Sound Studio,1.0.0,,streamable-http,"Find published sleep sounds, study music and sound-art videos."
+2026-12-12T23:05:20.76884Z,dev.pages.highestform/find-meditation,Highest Form,1.0.0,,streamable-http,Find published guided meditations and affirmations.
+2026-12-12T23:05:24.601985Z,dev.pages.cyberdad/find-ai-build,Cyber Dad,1.0.0,,streamable-http,"Find real AI builds, practical tutorials and copyable prompts."
+2026-12-12T23:08:46.918622Z,dev.clickhound/clickhound,ClickHound: Google Search Console,0.1.0,https://github.com/clickhound/google-search-console-mcp,streamable-http,"Hosted Google Search Console MCP server. Read-only clicks, rankings and index status for your agent."
+2026-12-12T23:11:56.004979Z,mx.teleo/te-leo,Te Leo,1.0.0,,streamable-http,"Mensajes con profesionales de la psicología con cédula en México: estado, precio y ayuda en crisis."
+2026-12-12T23:16:52.751917Z,io.github.MotokiKasaharaBansuke/nobori,,1.0.0,,streamable-http,"Build and publish landing pages, forms, sites, CMS and on-site campaigns in Nobori via MCP."
+2026-12-12T23:16:53.340542Z,io.github.MotokiKasaharaBansuke/terasu,,1.0.0,,streamable-http,"Run deals with customers in Terasu: rooms, tasks, files, meetings and deal health via MCP."
+2026-12-12T23:16:53.995148Z,io.github.MotokiKasaharaBansuke/rondo,,1.0.0,,streamable-http,"Calendar and meeting scheduling with Rondo: availability, booking links and events via MCP."
+2026-12-12T23:16:54.64908Z,io.github.MotokiKasaharaBansuke/workline,,1.1.0,,streamable-http,"Freelance contracts, work reports and invoices in Workline, up to the final human confirmation."
+2026-12-12T23:16:55.214043Z,io.github.MotokiKasaharaBansuke/banso,,1.1.0,,streamable-http,Banso support chatbot: manage bot settings and tests in your workspace via MCP (OAuth).
+2026-12-12T23:18:10.889475Z,io.github.rullyx1140/rlsguard,RLSGuard — Supabase RLS Scanner,1.0.1,https://github.com/rullyx1140/rlsguard,,"Static Supabase RLS scanner for vibe-coded apps. Paste SQL, get findings. No credentials."
