@@ -1,0 +1,35 @@
+created_at,server,title,version,repository,transports,description
+2026-12-12T16:19:53.193249Z,mx.ruzc/test-vendedores,Test de tipos de vendedores · RUZC,0.1.0,,streamable-http,"Salesperson types self-assessment (25 statements, Spanish) based on the Challenger Sale model."
+2026-12-12T16:25:13.435961Z,io.github.xuanseal/xuanseal-bazi-mcp,XuanSeal BaZi & Chinese Solar Calendar MCP,1.0.0,https://github.com/xuanseal/xuanseal-bazi-mcp,,"Local-only Chinese solar-term calendar, lunar converter, and Four Pillars (BaZi) calculator."
+2026-12-12T16:26:05.055314Z,io.github.victorcille/mcp-facturae,Facturae,0.4.0,https://github.com/victorcille/mcp-facturae,,"Lee, valida y resume facturas electrónicas españolas (Facturae). Proyecto no oficial."
+2026-12-12T16:28:40.299045Z,ai.kaamos/kaamos-mcp,Kaamos,1.0.0,,streamable-http,Save compliance evidence in Kaamos with your AI agent via hosted MCP and OAuth consent.
+2026-12-12T16:29:10.903298Z,io.github.tanbopiao/shengsheng,生生 shengsheng,0.1.0,https://github.com/tanbopiao/shengsheng,,"Minimal falsifiable kernel for emergent intelligence: structure, order, symbols under pressure."
+2026-12-12T16:29:30.025662Z,dev.rinko/rinko,rinko,1.0.0,,streamable-http,"Your AI builds full-stack web apps; rinko tests them, hosts them and keeps each user's data private."
+2026-12-12T16:34:42.352385Z,com.wheredevsgo/career-paths,Where Devs Go,1.0.0,,streamable-http,"Career paths beyond coding for developers, with sourced pay data and runway math. Free, read-only."
+2026-12-12T16:36:24.890131Z,com.useleadtrapper/whatsapp-tools,LeadTrapper WhatsApp Tools,1.0.0,,streamable-http,Turn phone numbers into WhatsApp chat links and clean number lists into international format.
+2026-12-12T16:36:26.39385Z,com.useleadtrapper/contact-finder,LeadTrapper Contact Finder,1.0.0,,streamable-http,"Find the emails, phone and WhatsApp numbers, addresses and social links a business site publishes."
+2026-12-12T16:36:46.025518Z,br.com.listerfy/apis-brasil,Listerfy APIs Brasil,1.0.0,,streamable-http,"Localiza pessoa por CPF, cadastro de lote e preco de remedio no Brasil. APIs para agentes."
+2026-12-12T16:38:12.45189Z,pro.midiflow/midiflow,midiflow pro,1.2.1,,,"Turn MIDI into audio with the instruments and effects on your Mac, right from the chat."
+2026-12-12T16:38:35.442371Z,com.secondsortie/ai-ready-check,AI Ready Check,1.0.0,,streamable-http,"Check if ChatGPT, Claude and Google AI can read your website. Score 0-100 with exact fixes."
+2026-12-12T16:39:17.162335Z,app.origamipop/rent-roll-api,OrigamiPop Rent Roll & T-12 API,1.0.0,,streamable-http,"Rent rolls and T-12 operating statements (PDF, Excel, CSV) to checked JSON, with cross-checks."
+2026-12-12T16:39:43.128612Z,ai.imarda/imarda,imarda.ai,1.1.0,https://github.com/imarda-ai/mcp,streamable-http,"Land research data for Turkey: price per m², city growth direction, investments, state land sales."
+2026-12-12T16:40:59.43286Z,io.github.zekby/nuzzle-mcp,Nuzzle Baby Tracker MCP,1.0.3,https://github.com/zekby/nuzzle-mcp,streamable-http,Remote MCP server and local CSV/ZIP export inspector for Nuzzle Baby Tracker on iPhone and Android.
+2026-12-12T16:41:35.685004Z,com.fixbridgeai/fixbridge,FixBridge,1.0.0,,streamable-http,"US appliance error codes, likely causes, repair-cost ranges and repair-or-replace answers."
+2026-12-12T16:43:37.600602Z,io.github.myrouteonline/myrouteonline,MyRouteOnline,1.1.0,,streamable-http,"Multi-stop route optimization, navigation links, and email delivery. Powered by MyRouteOnline."
+2026-12-12T16:45:09.796847Z,io.github.grahammccain/chart-library,Chart Library — Market-state research,6.4.0,https://github.com/grahammccain/chart-library-mcp,streamable-http,"Market memory for AI: historical states, published studies and source evidence."
+2026-12-12T16:46:14.185963Z,mx.com.congenius/riesgo-incendio,Riesgo de incendio NOM-002 · Congenius,0.1.0,,streamable-http,"Fire risk class (ordinary or high) of a Mexican workplace under NOM-002-STPS-2010, and its duties."
+2026-12-12T16:48:48.965839Z,cloud.silverlining/mcp-server,SilverLining.Cloud,1.1.0,,streamable-http,"OCR, screenshots, short links, QR codes, currency rates, email/phone validation, IP/DNS/Whois."
+2026-12-12T16:49:18.005405Z,org.felineunion.purrpedia/purrpedia,Purrpedia,1.0.0,,streamable-http,Research and publish sourced encyclopedia articles; every quote is checked on its source page.
+2026-12-12T16:51:10.281231Z,app.tasg/tasg,Tasg,1.1.0,,streamable-http,"Work management where AI agents are first-class members: tasks, projects and reports over hosted MCP"
+2026-12-12T16:51:28.130082Z,co.stockgenius/research,StockGenius,1.0.0,,streamable-http,"Dated stock ratings, comparisons, market context and recent activity with evidence and freshness."
+2026-12-12T16:53:56.007426Z,io.github.Relyt-Works/docrd,Docr’d research library,1.0.0,,streamable-http,"Search your library and read papers, formulas and tables with page links. Read-only."
+2026-12-12T16:57:09.41515Z,dev.workers.basdesignco.agent-file-tools/agent-file-tools,Agent File Tools,1.2.0,,streamable-http,"Create invoice PDFs, certificates and social PNGs, or merge, extract and transform files."
+2026-12-12T17:00:46.515077Z,io.github.portuber/portato,Portato,1.15.1,https://github.com/portuber/portato,,Let AI agents see and manage your SSH port-forwarding tunnels through the portato daemon.
+2026-12-12T17:01:43.587293Z,io.github.ApatheticMioz/clawguard,,0.3.0,https://github.com/ApatheticMioz/clawguard,,"Zero-dependency security scanner for AI agent configs, MCP servers, and skills."
+2026-12-12T17:08:21.927107Z,com.salamreach/salamreach,SalamReach,1.0.0,,streamable-http,"Search verified Muslim creators, audience stats and rates on SalamReach."
+2026-12-12T17:09:10.974474Z,dev.tango/tango,Tango by MakeGov,1.0.2,,streamable-http,"Search federal contracting data: vendors, awards, and opportunities, plus state and local bids."
+2026-12-12T17:09:39.222456Z,com.derekstout/real-signals,Real Signals (Austin real estate),1.0.0,,streamable-http,"Read-only Austin neighborhood guides, field notes, ZIP market counts and search links. No listings."
+2026-12-12T17:12:23.348693Z,io.github.andoseiryu-atlassupport/japan-financial-watch,Japan Financial Watch,1.1.0,https://github.com/andoseiryu-atlassupport/japan-financial-watch,streamable-http,"Japan earnings PDFs (日本株の決算資料), GDP, CPI and JGBs. Free checks and x402 quotes."
+2026-12-12T17:13:53.56824Z,app.calvibe/scheduling,Calvibe,1.0.0,,streamable-http,"Calendly alternative: manage event types, availability, bookings and teams with 138 tools."
+2026-12-12T17:16:05.701859Z,io.github.l0gfr/polradar-us,Polradar US · Politique et économie des États-Unis,1.0.0,,streamable-http,"US politics and economics in French. Sourced polls, votes, prices and policy tracking. Read-only."
+2026-12-12T17:16:16.230845Z,io.github.AssassinFlash/metal-divider-catalog,Metal Divider Architectural Screen Catalog,1.0.0,,streamable-http,"Find steel screen patterns, compare open areas and get specification cards."
