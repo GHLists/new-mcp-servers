@@ -1,0 +1,25 @@
+created_at,server,title,version,repository,transports,description
+2026-12-12T02:24:39.722434Z,com.annlex/citations,Annlex Citation Check,1.0.0,,streamable-http,"Checks U.S. court citations, case names, courts and quotations against the Annlex case-law corpus."
+2026-12-12T02:28:09.299617Z,ng.punti/australian-bookmakers,punti.ng – Australian Bookmaker Directory,1.0.0,,streamable-http,"Find Australian bookmakers, websites, software providers, owners, licence holders and regulators."
+2026-12-12T02:31:43.621043Z,io.github.Dukotah/leadgen,Lead Engine,1.4.1,https://github.com/Dukotah/leadgen,,"Find local-business leads from free open data: qualified, emails checked, no API keys. Runs locally."
+2026-12-12T02:33:48.907535Z,de.messeiq.app/messeiq,MesseIQ,2.0.0,https://github.com/amine-mlak/messeiq-mcp,streamable-http,"Exhibitor lists of German trade fairs: search by fair, country, hall and first-time exhibitors."
+2026-12-12T02:34:44.931019Z,io.github.mrahmadt/footbridge,Footbridge,0.1.0,https://github.com/mrahmadt/footbridge,,"Mac MCP server for SMS/Messages, iCloud Drive, Reminders, Notes, Mail, Calendar, Contacts and more"
+2026-12-12T02:42:35.616579Z,io.github.krax1337/mcp-server-tg,Telegram,0.1.0,https://github.com/krax1337/mcp-server-tg,,"Your own Telegram account for AI agents: read-only by default, each change behind its own switch"
+2026-12-12T02:46:19.370608Z,io.github.rctruta/contribeross,contribeross — OSS Preflight & Contributor Graph,0.2.5,https://github.com/rctruta/contribeross,,"Embedded Relate by Neo4j (.rl) graph preflight for PR conflicts, reviewers, blast radius & security."
+2026-12-12T02:50:14.376135Z,io.github.garagon/mcp-aguara,Aguara MCP,0.9.0,https://github.com/garagon/mcp-aguara,,"Scan skills, MCP configs, and agent content for injection and supply-chain risks. Offline, no LLM."
+2026-12-12T02:50:19.393956Z,br.com.pciconcursos/concursos,PCI Concursos,1.0.0,,streamable-http,Concursos públicos no Brasil: inscrições abertas e previstas e provas anteriores com gabarito.
+2026-12-12T02:51:44.375726Z,io.github.redwoo/modeltunnel,ModelTunnel,1.0.0,https://github.com/redwoo/modeltunnel-mcp,streamable-http,"One API key for Claude, GPT, Gemini, DeepSeek, GLM, Qwen and more. Chat and check usage via MCP."
+2026-12-12T02:58:17.153766Z,me.speakscribe/speakscribe,SpeakScribe,1.0.0,,streamable-http,"Text to speech with 360+ voices in 70+ languages: voiceovers, multi-voice dialogues, subtitles."
+2026-12-12T03:03:07.378622Z,io.github.ssurmic/ducky-stocks,Ducky Stocks,1.0.6,https://github.com/ssurmic/ducky-stocks-mcp,streamable-http,"US stock MCP: Form 4, Congress, 13F, options walls, dark pool, USD liquidity & influencer views."
+2026-12-12T03:05:47.248043Z,com.verdettoqr/mcp,Verdetto,0.1.0,https://gitlab.com/verdettoqr/verdettoqr-threat,,"Checks links, domains and crypto addresses against Verdetto's listings, from signed local lists."
+2026-12-12T03:06:37.255187Z,ru.fanfuel/studio,FanFuel Studio,1.0.0,,streamable-http,"Rehearse OBS alerts, draft digital product listings and preview creator storefronts. No login."
+2026-12-12T03:07:19.322969Z,io.github.cynapz-lab/cynapz-fleet,Cynapz Agent Tool Fleet,1.0.0,,streamable-http,"Free directory of the Cynapz 6-tool x402+MCP suite, prices, and multi-tool Skill Packs."
+2026-12-12T03:11:03.948217Z,sa.ajel/news,Ajel News,1.0.0,,streamable-http,"Search breaking Saudi and global news, archives, and service guides in 10 languages."
+2026-12-12T03:11:04.215202Z,sa.ajel/wire,Ajel Wire,1.0.0,,streamable-http,Multilingual Saudi and global news intelligence for AI assistants and developers.
+2026-12-12T03:11:04.779338Z,io.github.xgbtxy/solana-lp-backtester-mcp,,0.1.0,https://github.com/xgbtxy/solana-lp-backtester-mcp,streamable-http,Solana Raydium/Orca/Meteora LP Planner & DEX Backtester MCP (Data powered by CoinGecko API).
+2026-12-12T03:13:47.004052Z,br.com.deveserisso/deveserisso,Deveserisso,0.1.0,,streamable-http,"Críticas de filmes e séries em português, com recomendação por clima, gênero e streaming."
+2026-12-12T03:19:49.498425Z,com.agentcartfix/agentcartfix,AgentCartFix - Shopify Schema & AI Shopping Validator,1.0.0,,streamable-http,"Audit Shopify product JSON-LD, Merchant Center variant price mismatches, and AI crawler readiness."
+2026-12-12T03:19:51.243878Z,com.entitywitness/entitywitness,EntityWitness - US Contractor License & OFAC Verifier,1.0.0,,streamable-http,Verify US state contractor licenses and OFAC SDN sanctions with Ed25519 signed receipts.
+2026-12-12T03:19:52.931932Z,com.dutyoracle/dutyoracle,"DutyOracle - US HTS Tariff, Ch.99 & CBP Ruling Calculator",1.0.0,,streamable-http,"Compute US landed import duties, Chapter 99 surcharges, MPF/HMF fees, and cited CBP rulings."
+2026-12-12T03:21:08.574298Z,org.asin-hhc/verify,ASIN-HHC Verify,1.0.0,https://github.com/dbottrader/asinmcp,streamable-http,"Verify agent work: replay public ledger, check passports, sealed comms. No trust, recompute."
+2026-12-12T03:21:28.585913Z,io.github.ninecatlife/google-forms-mcp,FormGPT,0.1.0,https://github.com/ninecatlife/google-forms-mcp,streamable-http,"Create Google Forms, add questions and read responses from any AI app. Hosted, Google sign-in."
