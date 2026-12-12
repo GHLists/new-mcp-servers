@@ -1,0 +1,33 @@
+created_at,server,title,version,repository,transports,description
+2026-12-12T13:21:55.05329Z,io.fuelmaps/fuelmaps,Fuelmaps,1.1.0,,streamable-http,"Compare BTC, ETH, SOL, XRP, HYPE, AVAX order books, estimated liquidations and options gamma."
+2026-12-12T13:24:28.517256Z,co.fabrikt/studio,fabrikt studio,6.0.0,,streamable-http,Distributed 8K Blender Cycles & GPU compute API with hard max_price caps and SHA-256 receipts.
+2026-12-12T13:26:46.625114Z,ai.carsjudge/carsjudge,CarsJudge: used car checks,1.0.0,,streamable-http,"VIN decode, car from number plate, model problems and recalls, vehicle history (US, Canada, EU)"
+2026-12-12T13:28:50.44768Z,dev.finatic/developer,Finatic Developer MCP,1.0.0,https://github.com/FinaticORG/finatic-skills,streamable-http,"Finatic docs, API reference, and broker data for AI agents building on the Finatic brokerage API."
+2026-12-12T13:30:07.926309Z,com.agentpulsedata/pulse,Agent Pulse,1.0.0,,streamable-http,"Is x402 agent-payment activity normal right now? Hourly pulse for Base, Polygon and Solana."
+2026-12-12T13:30:59.773416Z,com.study4pass/exam-prep,Study4Pass Exam Prep,1.0.0,,streamable-http,"Verified practice tests for 4,100+ IT certification exams: facts, free demo questions, study plans."
+2026-12-12T13:33:24.737429Z,site.synastry/compatibility,Synastry Compatibility,1.0.0,,streamable-http,"Free zodiac compatibility score and summary for two sun signs, in English or Spanish."
+2026-12-12T13:34:26.625368Z,ai.benlo/ads,Benlo,1.0.0,,streamable-http,Benlo is the AI ads team that does the work you don't have time for.
+2026-12-12T13:36:02.83839Z,group.megalodon.aisystems/pairdock,Pairdock,1.2.0,,streamable-http,"Find duplicate companies, test entity resolution, extract Markdown and store agent memory."
+2026-12-12T13:36:04.088483Z,io.github.metatoy/validonce,,0.3.1,https://github.com/metatoy/validonce,,"Read, check, evaluate and compare validonce cross-field validation rules. Read-only, local."
+2026-12-12T13:38:28.820843Z,io.normato/normato-mcp,"Normato — Official Brazilian Data MCP (CNPJ, KYB, Tax Reform LC 214, PNCP & CEP)",0.8.0,https://github.com/montinegrocorp/normato-quickstart,streamable-http; streamable-http,"Official Brazil data via MCP: 74.37M RFB CNPJs (MEI-safe), KYB, LC 214 tax, PNCP and IBGE CEP."
+2026-12-12T13:38:34.510233Z,io.github.nanoip-org/nanoip-residential-mcp,NanoIP Residential MCP,0.1.1,https://github.com/nanoip-org/nanoip-residential-mcp,,"Residential proxy MCP: web fetch, multi-geo compare, geo search, BGP audit & 1,390 carrier ASNs."
+2026-12-12T13:39:24.127136Z,io.github.qwehkkk/calc-tools-mcp,,0.1.0,https://github.com/qwehkkk/calc-tools-mcp,,"12 industry calculators (packaging, construction, logistics) as deterministic local MCP tools."
+2026-12-12T13:39:55.049696Z,io.github.CreamyMagic/anime-in-order-mcp,Anime In Order,1.0.0,https://github.com/CreamyMagic/anime-in-order-mcp,,Structured anime watch orders and arc-level filler skip guides for 50+ multi-season franchises.
+2026-12-12T13:39:58.761892Z,io.github.CreamyMagic/toonderly-mcp,Toonderly — AI Cartoon Generator,1.0.0,https://github.com/CreamyMagic/toonderly-mcp,streamable-http,"Turn text prompts and photos into cartoon, Pixar 3D, and anime artwork via Toonderly."
+2026-12-12T13:43:47.586897Z,com.redoxdrive/redox-drive,Redox Drive,1.0.0,,streamable-http,"AI order desk for Instagram DMs and website chat: answer chats, take and track orders, sales reports"
+2026-12-12T13:47:39.409957Z,io.github.Hskim-droid/ainative-gate,ainative-gate,0.1.1,https://github.com/Hskim-droid/ainative-gate,,Zero-dependency <1ms deterministic verifier and release gate for AI agents (MCP).
+2026-12-12T13:48:39.164788Z,io.github.elmrank/nicheclock,nicheclock,0.1.0,https://github.com/elmrank/nicheclock,streamable-http,"Rising topics and dated events with a publish-by date, from Wikipedia, news and community signals."
+2026-12-12T13:50:24.803071Z,com.bruev/preflight,Preflight,0.4.0,,streamable-http,"Check x402 sellers, URLs, TLS, domains and JSON before an agent pays. Paid per call in USDC."
+2026-12-12T13:52:30.625539Z,co.zaat/zaat,Zaat,1.0.0,,streamable-http,"What a person is like, in their own Zaat: read with their yes, logged, theirs to stop."
+2026-12-12T13:53:45.84917Z,io.github.toxicdreamsnederland/specguard-openapi-mcp,SpecGuard OpenAPI Linter & Mock MCP,1.0.0,https://github.com/toxicdreamsnederland/specguard-openapi-mcp,streamable-http,"Deterministic OpenAPI 3.1 OWASP linter, SemVer breaking-change diff, instant mock & MCP compiler."
+2026-12-12T13:59:32.335978Z,com.adsandagents/adsandagents,Ads & Agents,1.0.0,,streamable-http,"UK marketing agency: Meta and Google Ads, creative, AI agents. Services, prices, fit check, audits."
+2026-12-12T14:01:27.191961Z,app.fixmysocial/first-impression,FixMySocial,1.0.0,,streamable-http,"Check how a man's own Instagram comes across to a date, with a free guide and example review."
+2026-12-12T14:02:56.867394Z,io.github.ddevetak/footballcharts-mcp,,0.7.0,https://github.com/ddevetak/footballcharts-mcp,streamable-http,"Tables, results, fixtures, goal timing, season projections: 98 football leagues incl. lower tiers"
+2026-12-12T14:03:29.007606Z,io.github.ciocan666-create/agentpay-markets-mcp,,0.1.0,https://github.com/ciocan666-create/agentpay-mcp,,"Live crypto, stock and memecoin prices via x402 micropayments (0.002 USDC/query)."
+2026-12-12T14:03:43.140018Z,net.evlease/ev-lease-offers,"EVLease.net: EV lease, salary sacrifice & charger offers",1.1.0,,streamable-http,"Live EV lease, UK salary sacrifice, EV loan and home charger offers in 14 countries"
+2026-12-12T14:07:29.617359Z,io.github.aijacob/onbrand,onbrand,1.1.0,https://github.com/aijacob/onbrand,,"Brand voice kit: check, fix and write copy in your brand's learned voice."
+2026-12-12T14:07:44.634718Z,app.bannerflex/bannerflex,BannerFlex,1.1.0,,streamable-http,"Banners, popups and announcement bars for any app: schedule, geo-target, edit copy, see results."
+2026-12-12T14:09:54.227373Z,com.teallemur/teallemur,Teal Lemur,1.0.0,,streamable-http,Design repos for AI agents.
+2026-12-12T14:11:31.059332Z,com.varnatraffic/mcp,VarnaTraffic,1.0.0,,streamable-http,"Public transit in Varna, Bulgaria: stops, live departures, timetables and journey planning."
+2026-12-12T14:12:28.713974Z,io.github.iammorganparry/clubsy,Clubsy,1.0.0,https://github.com/iammorganparry/Clubsy,streamable-http,"Run your club from any AI assistant: post events, manage invites, book places and send updates."
+2026-12-12T14:13:20.798288Z,com.flymeasia/flights,FlyMeAsia: flights to Asia,1.0.0,,streamable-http,"Confirmed round-trip flight deals to Asia from 55 cities, live search links and travel eSIM compare."
