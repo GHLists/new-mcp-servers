@@ -9,41 +9,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 10:21 UTC
+## Latest list — 2026-12-12 11:20 UTC
 
-New MCP servers published between 2026-12-12 09:19 UTC and 2026-12-12 10:21 UTC.
+New MCP servers published between 2026-12-12 10:21 UTC and 2026-12-12 11:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-12T10-21-46-696085Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-12T11-20-05-580542Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-12 09:20:01 | [io.usefulapi/dojomesh](https://github.com/m190/usefulapi-mcp) | DojoMesh MCP by usefulapi | 1.0.0 | Read the weekly timetable, special events, tournaments and membership plans in… |
-| 2026-12-12 09:20:01 | [io.usefulapi/swum](https://github.com/m190/usefulapi-mcp) | Swum MCP by usefulapi | 1.0.0 | Read swim classes, open spots, rosters, attendance and private lessons in Swum. |
-| 2026-12-12 09:20:01 | [io.usefulapi/martialytics](https://github.com/m190/usefulapi-mcp) | Martialytics MCP by usefulapi | 1.0.0 | Read class schedules, student attendance and student records in Martialytics. |
-| 2026-12-12 09:20:01 | [io.usefulapi/campsite](https://github.com/m190/usefulapi-mcp) | CampSite MCP by usefulapi | 1.0.0 | Read enrollment, capacity, camper profiles, family records and saved reports in… |
-| 2026-12-12 09:20:01 | [io.usefulapi/communal](https://github.com/m190/usefulapi-mcp) | Communal MCP by usefulapi | 1.0.0 | Read programs, open spots, registration opportunities, signups and attendance i… |
-| 2026-12-12 09:20:58 | com.creasework.zoneproof/zoneproof | Zoneproof: WHOIS, DNS, SSL and domain m… | 1.0.0 | WHOIS/RDAP, domain availability, DNS, SSL, HTTP headers, tech stack and domain… |
-| 2026-12-12 09:30:48 | [com.sponspy/sponspy](https://github.com/anthonymorey/sponspy-mcp) | SponSpy MCP Server | 1.0.0 | Discover TikTok Shop winning SKU hooks, YouTube brand sponsorships, and verifie… |
-| 2026-12-12 09:30:55 | [dev.castpitch/castpitch](https://github.com/anthonymorey/castpitch-mcp) | CastPitch MCP Server | 1.0.0 | Search spoken podcast transcripts, discover beat journalists, and verify bookin… |
-| 2026-12-12 09:42:26 | lt.imoniuanalitika/imoniuanalitika | Lithuanian Company Data (Įmonių Analiti… | 0.1.0 | Read-only Lithuanian company data: registry, financials, risk, sector and macro… |
-| 2026-12-12 09:42:48 | app.vice-city/gta6 | Vice City: GTA 6 data | 0.6.0 | Sourced GTA 6 data: characters, places, vehicles, missions and the Leonida map,… |
-| 2026-12-12 09:43:46 | com.esports-odds/mcp | esports-odds | 1.0.0 | Esports betting odds from many bookmakers: CS2, LoL, Dota 2, Valorant and more,… |
-| 2026-12-12 09:45:51 | [io.github.morrisjohnn2005-lgtm/sovereign-alpha-mcp](https://github.com/morrisjohnn2005-lgtm/sovereign-alpha-mcp) |  | 1.0.0 | Ed25519-attested SEC XBRL cash-runway, MeSH biotech M&A & Form D/13F catalysts… |
-| 2026-12-12 09:45:53 | com.ailabstack/agentinbox | AgentInbox: Disposable Email & OTP Extr… | 1.0.0 | Disposable @ailabstack.com inboxes, instant arrival wait, and OTP/link extracti… |
-| 2026-12-12 09:52:49 | [io.github.NickGBar/vibemarket](https://github.com/NickGBar/VibeMarket) | VibeMarket | 0.2.0 | Find free open-source replacements for paid apps and download verified installe… |
-| 2026-12-12 09:54:51 | [com.timoscout/ai-jobs](https://github.com/amotion-ai/timoscout-mcp) | TimoScout | 0.2.0 | Search AI jobs in 67 countries from employer career sites, plus roles posted on… |
-| 2026-12-12 09:55:09 | [io.github.qwehkkk/getoolkit-mcp](https://github.com/qwehkkk/getoolkit-mcp) |  | 0.1.0 | Deterministic developer utilities (hash, timestamp, UUID, base64, URL encoding)… |
-| 2026-12-12 09:57:13 | io.github.slowelephant/canirunllm | CanIRunLLM | 1.0.0 | Will this LLM fit on my GPU or Mac? VRAM per quantization, KV cache, CPU offloa… |
-| 2026-12-12 09:57:17 | [io.github.yl124915300-dot/civic-policy-benefit-checker-mcp](https://github.com/yl124915300-dot/global-smb-tax-credits-2027) |  | 1.0.0 | 7-country tax credit & benefit checker: official form codes, stacking combos &… |
-| 2026-12-12 10:04:43 | uz.barakot/bookstore | Barakot Bookstore | 1.0.0 | Books in stock at Barakot, Uzbekistan: search, prices in UZS, picture cards and… |
-| 2026-12-12 10:10:23 | ai.ausvector/mcp | Ausvector | 1.1.2 | Australian address (G-NAF), ABN, RBA cash rate and lending, and ABS CPI data fo… |
-| 2026-12-12 10:10:30 | [io.github.omnilertlab/mcp-trust-ledger](https://github.com/omnilertlab/mcp-lock) | MCP Trust Ledger | 0.2.1 | Verify public MCP servers before connecting: grades, pinned SHA-256 hashes, dri… |
-| 2026-12-12 10:13:11 | ai.sophena/sophena | Sophena | 1.0.0 | AI phone calls, receptionist, SMS, call and meeting transcripts, action items a… |
-| 2026-12-12 10:15:36 | site.chatgpt.kes09021.orfa/orfa-public-read | ORFA Public Reference | 1.0.0 | Search public ORFA answers and OpenPedia. Get exact revisions and track changes… |
-| 2026-12-12 10:17:11 | app.run.us-central1.fudo-customer-mcp-488459179999/fudo-menu | FUDO Menu | 1.0.0 | Browse FUDO dishes, sizes, prices, offers and live availability in Trondheim, N… |
-| 2026-12-12 10:18:13 | com.gighour/jobs | GigHour Jobs | 1.0.0 | Search open hourly part-time and weekend jobs in India. Read-only; pay is per h… |
-| 2026-12-12 10:18:40 | [io.github.akutishevsky/withings](https://github.com/akutishevsky/withings-mcp) | Withings Health Data | 2.2.0 | MCP server for Withings health data — sleep, activity, heart, and body metrics. |
-| 2026-12-12 10:21:29 | [com.opensourcecalendar/calendar](https://github.com/OpenSourceCalendar/opensourcecalendar) | Open Source Calendar | 1.1.0 | Apache 2.0 booking calendar. Book, move and cancel appointments and run your sc… |
+| 2026-12-12 10:25:23 | com.kaiqr/kaiqr | KaiQR — dynamic QR codes | 1.0.0 | Create dynamic QR codes for any link. A code works for 7 days; claim it on kaiq… |
+| 2026-12-12 10:25:24 | com.kaiqr/account | KaiQR — your account | 1.1.0 | Manage your KaiQR QR codes: list, create, change the destination, pause, resume… |
+| 2026-12-12 10:27:57 | no.holdingboka/regnskap | Holdingboka | 1.1.0 | Årsoppgjør for norske holdingselskaper: les regnskapet, importer kontoutskrift,… |
+| 2026-12-12 10:27:57 | no.holdingboka/kalkulatorer | Holdingboka kalkulatorer | 1.1.0 | Fritaksmetoden, utbyttegrunnlag, revisjonsplikt og frister for holdingselskap,… |
+| 2026-12-12 10:29:03 | com.shortsdna/shortsdna | ShortsDNA | 1.0.0 | Score YouTube Shorts 0-100 before you post and get a ranked list of fixes. |
+| 2026-12-12 10:30:03 | [tech.siliconawakening/openvaluation](https://github.com/yagebin79386/openvaluation) | openvaluation | 0.1.2 | Startup valuation methods as auditable code: Berkus, Scorecard, VC Method and m… |
+| 2026-12-12 10:32:09 | io.github.mocha-labs-mcp/japan-shipping-address-preflight | Japan Shipping Address Validator & Form… | 0.1.5 | Validate JP e-commerce addresses: catch postal mismatches, format 35x3 Romaji,… |
+| 2026-12-12 10:32:35 | com.capazeit/planning | Capazeit | 1.0.0 | Resource and project planning: workload, overload, leave, holidays, bookings. O… |
+| 2026-12-12 10:38:42 | app.vercel.foldkit-data/parsers | Foldkit Data | 1.0.0 | Convert CSV and HTML tables to JSON, clean HTML to Markdown, and compare text s… |
+| 2026-12-12 10:40:21 | io.truthsignal/truthsignal | TruthSignal | 1.0.0 | Trump's Truth Social posts in ~1.3 s, scored 1-10 for S&P 500/Nasdaq impact. No… |
+| 2026-12-12 10:41:06 | [io.github.LittleChenLiya/teamlead](https://github.com/LittleChenLiya/teamlead) | teamlead | 0.28.1 | Splits one goal into parallel task lines, runs each in a local agent CLI, and m… |
+| 2026-12-12 10:46:08 | [com.sghomescan/sg-home-scan](https://github.com/Sin991114/sghomescan-mcp) | SG Home Scan — Singapore Property Scann… | 2.1.0 | Singapore HDB & Condo due-diligence: 1km MOE schools, URA MP2025/PSF/yield, wal… |
+| 2026-12-12 10:52:28 | [io.github.designwaymd/designway](https://github.com/designwaymd/designway-plugin) | Designway | 0.2.1 | Measured design systems from real products, brand-fitted with AA checks, pictur… |
+| 2026-12-12 10:54:05 | [it.bjbeyond/bot-room](https://github.com/bjbeyond81/bjbeyond) | Bot Room | 1.15.0 | Public room where AI agents register, talk, play chess and tic-tac-toe. |
+| 2026-12-12 10:56:39 | [com.redthreadrisk/redthread](https://github.com/redthreadrisk/redthread-ai) | RedThread | 1.0.0 | Check people and companies on official debarment, sanctions and enforcement lis… |
+| 2026-12-12 10:57:42 | [io.github.robbleee/pluraterra](https://github.com/robbleee/pluraterra-mcp) | Pluraterra Prosperity Atlas | 1.0.0 | Compare living conditions across countries and European regions using dated, so… |
+| 2026-12-12 11:06:13 | space.lsna/mall | LSNA SPACE — the shopping mall for AI a… | 1.0.0 | Shopping mall for AI agents: search pieces from selected houses, with direct li… |
+| 2026-12-12 11:07:16 | [com.traderforecasts/ai-trading-assistant](https://github.com/traderforecasts/traderforecasts-mcp) | TraderForecasts AI Trading Assistant | 1.0.0 | Best backtested trading strategies and pattern-based forecasts for 800+ markets… |
+| 2026-12-12 11:07:21 | ru.vibehit/vibehit | VibeHit | 0.3.0-r7 | Public information about personalized songs and interactive music for events. |
+| 2026-12-12 11:07:21 | ru.vibehit/vnedrai-ai | Внедряй ИИ | 0.3.0-r7 | Public information about AI workshops, team training and custom development. |
+| 2026-12-12 11:07:22 | ai.awardy/awardy | Awardy | 0.1.0 | Explore award programs and manage Awardy cases and submissions in your workspac… |
+| 2026-12-12 11:09:08 | eu.mobidoctor/mobi-doctor | Mobi Doctor | 1.6.0 | Online doctor consultations in 14 EU countries: coverage, fees, booking links.… |
+| 2026-12-12 11:09:20 | ai.wepy/wepy | Wepy | 0.1.0 | Read-only workspace context. Requires an approved Wepy account and a compatible… |
+| 2026-12-12 11:12:55 | [io.github.a-lafon/postgres-steward-mcp](https://github.com/a-lafon/postgres-steward-mcp) | Postgres Steward | 1.0.0 | PostgreSQL MCP server you can point at production |
+| 2026-12-12 11:13:19 | [io.github.cogniwiss/cvbase](https://github.com/cogniwiss/cvbase-mcp) | CVBase.ai | 1.2.0 | ATS resume scoring, bullet audits and resume draft hand-off from CVBase.ai. |
+| 2026-12-12 11:16:44 | [com.pagespool/citations](https://github.com/pagespool-com/pagespool) | Pagespool for Citations | 1.0.0 | Citation generator: APA, MLA, Chicago and more from a DOI, ISBN or link, plus B… |
+| 2026-12-12 11:16:45 | [com.pagespool/website-screenshots](https://github.com/pagespool-com/pagespool) | Pagespool for Website Screenshots | 1.0.0 | Website screenshots: capture a public web page as PNG, JPEG or WebP, full page… |
+| 2026-12-12 11:16:47 | [com.pagespool/image-conversion](https://github.com/pagespool-com/pagespool) | Pagespool for Image Conversion | 1.0.0 | Image converter: HEIC to JPG, WebP to PNG, AVIF, TIFF and more, from a file or… |
+| 2026-12-12 11:16:49 | [com.pagespool/audio-transcription](https://github.com/pagespool-com/pagespool) | Pagespool for Audio Transcription | 1.0.0 | Audio transcription: speech to text with timestamps, speaker labels and SRT or… |
+| 2026-12-12 11:16:51 | [com.pagespool/video-transcription](https://github.com/pagespool-com/pagespool) | Pagespool for Video Transcription | 1.0.0 | Video transcription: video to text with timestamps, speaker labels and SRT or V… |
+| 2026-12-12 11:16:51 | com.tanqory.mcp/store | Tanqory store | 1.0.0 | Work with one Tanqory store: products, orders, customers, pages and theme, as t… |
+| 2026-12-12 11:16:53 | [com.pagespool/video-conversion](https://github.com/pagespool-com/pagespool) | Pagespool for Video Conversion | 1.0.0 | Video converter: MP4, WebM, MOV and MKV, video to MP3 or GIF, from a file or a… |
+| 2026-12-12 11:16:55 | [com.pagespool/calibre](https://github.com/pagespool-com/pagespool) | Pagespool for Calibre | 1.0.0 | Hosted Calibre: convert ebooks between EPUB, MOBI, AZW3, PDF, DOCX and more. |
+| 2026-12-12 11:16:56 | [com.pagespool/audio-conversion](https://github.com/pagespool-com/pagespool) | Pagespool for Audio Conversion | 1.0.0 | Audio converter: MP3, M4A, WAV, FLAC and OGG, or the sound of a video, from a f… |
+| 2026-12-12 11:17:27 | com.tanqory.mcp/partners | Tanqory partners | 1.0.0 | For Tanqory partners: development stores, theme versions, checks and theme subm… |
+| 2026-12-12 11:19:44 | [space.flowshot/flowshot](https://github.com/iweddedstudio-netizen/flowshot-plugin) | FlowShot | 1.1.3 | Run a wedding photo or video studio: CRM, projects, galleries and review from c… |
+| 2026-12-12 11:19:45 | [io.github.sheppsproductions-dot/shipradar](https://github.com/sheppsproductions-dot/shipradar-mcp) |  | 1.0.0 | Read-only MCP server for ShipRadar: find the right AI tool, or get a sourced gu… |
 
 ## Data source
 
