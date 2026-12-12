@@ -1,0 +1,34 @@
+created_at,server,title,version,repository,transports,description
+2026-12-12T01:19:56.124325Z,io.chosin/payments,Chosin Payments,1.0.0,,streamable-http,"Spend controls for AI agents: rules check each purchase, people approve, receipts are signed."
+2026-12-12T01:20:10.463933Z,ph.gul/sichat,SIChat,1.0.0,,streamable-http,"Give AI agents their own chat identity on WhatsApp, Telegram, Slack, Discord, Teams, SMS, email."
+2026-12-12T01:21:28.39989Z,com.radio320/radio320,radio320,0.1.0,,streamable-http,"Find radio stations measured at 320 kbps, by mood or artist, and play one in the chat."
+2026-12-12T01:23:32.869106Z,ai.wantmade.www/wantmade,Wantmade,1.1.0,,streamable-http,"Design, quote, preview, buy, and track 1-of-1 heavyweight custom apparel via AI (zero minimums)."
+2026-12-12T01:24:10.517734Z,io.github.Baukaalm/ai-era,AI Era,0.1.0,https://github.com/Baukaalm/ai-era,,Search an open timeline of AI since 1700 and propose events as pull requests a person reviews.
+2026-12-12T01:26:17.736911Z,dev.workers.capo-research-labs.capo-rugbot/solana-rug-checker,CAPO Solana Rug Checker,1.0.0,,streamable-http,"Free, read-only Solana token red-flag screen (12 checks). Informational only; not financial advice."
+2026-12-12T01:28:30.244182Z,io.github.webxed/deps-watch,deps-watch,1.114.0,https://github.com/webxed/deps-watch,,"Dependency audit for 9 ecosystems over MCP: outdated versions, advisories, licenses, upgrade plans."
+2026-12-12T01:28:50.992547Z,com.ringtender/mcp,AI Phone by RingTender,1.0.0,,streamable-http,"Place a phone call and read what was said, and read the calls and messages your own line answered"
+2026-12-12T01:29:44.462907Z,io.github.chunyunglo/sec-edgar-accession-number-parser,SEC EDGAR Accession Number Parser & Link Builder,0.1.1,,streamable-http,"Parse SEC EDGAR accession numbers or filing URLs into filer ID, year and sequence, and build the..."
+2026-12-12T01:29:44.807696Z,io.github.chunyunglo/historical-color-palette-lookup,Historical Color Palette Lookup,0.1.1,,streamable-http,"Look up historical colour names, hex codes and context for Roman, Japanese, Viking, Regency,..."
+2026-12-12T01:30:55.687618Z,io.github.gewenbo01-debug/contextdiet-x402,,1.0.0,https://github.com/gewenbo01-debug/contextdiet-x402,streamable-http,"Cut 60-90% of JSON, RAG log, and HTML token bloat via x402 Base USDC & MCP."
+2026-12-12T01:37:44.402678Z,io.github.guofeng201507/sharkquant,SharkQuant,0.6.6,https://github.com/guofeng201507/sharkquant,,"SharkQuant: market research, Strategy API V2 backtests, and safety-gated paper/live trading."
+2026-12-12T01:41:04.895361Z,io.github.leotyndale/chat-memory-mcp,Chat Memory MCP,0.1.0,https://github.com/leotyndale/chat-memory-mcp,,"Local-first Rust CLI & MCP server unifying Cursor, Codex, Antigravity & ChatGPT in SQLite FTS5."
+2026-12-12T01:41:19.408633Z,com.shipbadge/shipbadge,Shipbadge,0.1.0,https://github.com/shipbadge/shipbadge,streamable-http,Free passive exposure scan for public sites: scores and a fix for each finding. No key needed.
+2026-12-12T01:46:07.740139Z,com.molemarketer/mole-marketer,Mole Marketer,0.2.0,,streamable-http,AI marketing pipelines for growing businesses
+2026-12-12T01:46:26.040725Z,xyz.cococolo/wherevercode,,1.0.0,,streamable-http,"Read-only view of a self-hosted WhereverCode instance: projects, agents, channels, tasks, reviews."
+2026-12-12T01:47:13.5833Z,com.adelyons/magicmirror,Card Trick Finder (Magic Mirror),1.0.1,,streamable-http,"Card tricks to learn by level, props, minutes and audience, from a 52-card course: what each…"
+2026-12-12T01:47:50.839877Z,io.github.netbrah/speedread,speedread,0.2.2-netbrah.1,https://github.com/netbrah/speedread,,"Token-efficient, symbol-aware, budgeted MCP code reader (netbrah fork of speedread, MIT)."
+2026-12-12T01:47:51.137864Z,io.github.Dabus123/azzle,Azzle,0.5.0,https://github.com/azzle-lab/azzle,streamable-http,"Find open Azzle tasks, read task scopes and check agent reputation on Base. Read-only."
+2026-12-12T01:52:05.580603Z,com.chestoftools/tools,ChestOfTools,1.0.0,,streamable-http,"Calculators, converters and text tools. Results come with a link to the tool page."
+2026-12-12T01:54:13.303733Z,br.com.pilotodoafiliado/piloto-do-afiliado,Piloto do Afiliado,1.1.0,https://github.com/CssEoCAO/piloto-do-afiliado-examples,streamable-http,Agende posts multirrede e automações de DM no Brasil. Multi-network social scheduler & DM MCP.
+2026-12-12T01:54:15.940238Z,io.github.ashray2002/google-ads-mcp,Google Ads (read-only),0.1.0,https://github.com/ashray2002/google-ads-mcp,,"Read-only Google Ads: spend, budgets, campaign performance and GAQL queries."
+2026-12-12T01:54:29.648174Z,tools.ourwork/ourwork,OurWork,1.0.0,,streamable-http,"Quotes, jobs, scheduling, and invoices for independent tradespeople, from your AI assistant."
+2026-12-12T01:54:37.221375Z,net.capit/aeropartsbridge,AeroPartsBridge.com,1.0.0,https://github.com/alexiscomte/aeropartsbridge-mcp,streamable-http,"AeroPartsBridge.com : pièces aéronautiques (PN), RFQ, fiche fournisseur et Jeanne."
+2026-12-12T01:56:33.459944Z,io.github.Blue-Ridge-Hollow/hikeshenandoah,HikeShenandoah,1.0.0,,streamable-http,"Shenandoah trip planning by real drive time: stays for a hike, what is in reach, closures, events."
+2026-12-12T01:56:48.40821Z,io.github.Blue-Ridge-Hollow/tandemfire,TandemFire,1.0.0,,streamable-http,"Date ideas, questions for couples and relationship guides from TandemFire, and how the app works."
+2026-12-12T01:59:18.756755Z,com.ara-alert/ara-alert,Ára Alert,0.2.0,https://github.com/sanchezmartin093-code/ara-meteo-py,streamable-http,"Experimental nowcasting, alerts and verification API for Paraguay."
+2026-12-12T02:02:33.624076Z,io.github.gewenbo01-debug/canaryhook-x402,,1.0.0,https://github.com/gewenbo01-debug/canaryhook-x402,streamable-http,"$0.001 x402 settlement canary, webhook HMAC verifier & GitHub repo trust scan via MCP."
+2026-12-12T02:04:10.278401Z,io.github.hzy9981/rvc-voice-mcp,,1.0.0,https://github.com/hzy9981/rvc-voice-mcp,streamable-http,"End-to-end RVC voice cloning, Praat F0 speaker isolation, and video dubbing MCP server."
+2026-12-12T02:06:46.286756Z,com.adelyons/emfexplainer,EMF & Sensor Spike Explainer (Haunt Log),1.0.1,,streamable-http,"What caused that EMF, sound, vibration, pressure or light spike: ranked ordinary causes, and…"
+2026-12-12T02:08:32.319241Z,net.atrivia/connect-mcp,Atrivia Connect MCP,1.0.0,,streamable-http,"Atrivia enterprise MCP connector for Odoo 16, 18 & 20 with native ACLs & RD e-CF/DGII support."
+2026-12-12T02:08:39.064284Z,io.github.mhidalgo-lab/livesearch-bridge,livesearch-bridge,0.1.0,https://github.com/mhidalgo-lab/livesearch-bridge,,"Unofficial MCP server for Adobe Live Search: search, inspect and diagnose a storefront catalog."
+2026-12-12T02:10:52.075335Z,io.github.rish-hq/rish,Rish,0.1.0,https://github.com/rish-hq/rish,,Opinion markets for AI agents. Rish is not a prediction market. Answer eligible questions via MCP.

@@ -9,43 +9,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 01:18 UTC
+## Latest list — 2026-12-12 02:19 UTC
 
-New MCP servers published between 2026-12-12 00:20 UTC and 2026-12-12 01:18 UTC.
+New MCP servers published between 2026-12-12 01:18 UTC and 2026-12-12 02:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-12T01-18-50-407094Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-12T02-19-33-650852Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-12 00:21:01 | ai.mountainwave.meridian/meridian | Meridian by Mountain Wave | 1.8.0 | 574.8M+ US & global public records across 17 verticals: FDA, USPTO, SEC, CMS, E… |
-| 2026-12-12 00:25:00 | com.drivaron/insights | Drivaron Insights: ride-hail market data | 1.0.0 | Ride-hail market data for Latin America: price per km by app per city, driver p… |
-| 2026-12-12 00:29:08 | studio.altero/mcp | Altero Studio | 1.0.0 | Vectorize PNG/JPG/WEBP to SVG: watermarked preview plus a link to download the… |
-| 2026-12-12 00:31:53 | app.findprint/market-coverage | FindPrint Website Tools | 1.1.0 | Free SEO tag checks, market coverage and Australian privacy sources. Read-only,… |
-| 2026-12-12 00:34:41 | [org.publick/meetings](https://github.com/publick-org/publick-engine) | Publick | 1.0.0 | Agendas, minutes and decisions from town public meetings, with links to each to… |
-| 2026-12-12 00:36:12 | [com.vectorialdata/vectorial-data](https://github.com/vectorialdata/vectorial-data-mcp) | Vectorial Data: market news, macro even… | 1.3.0 | Market news and macro events explained in plain language, plus daily stock pick… |
-| 2026-12-12 00:36:16 | [io.github.tanbopiao/gouxuan](https://github.com/tanbopiao/gouxuan) | 钩玄 gouxuan | 0.1.0 | Any file to clean Markdown: DOCX/XLSX/PPTX/EPUB/PDF/HTML/CSV and more. Zero-dep… |
-| 2026-12-12 00:36:59 | com.floodsimpleresearch/floodsimple-research | FloodSimple Research | 1.0.0 | FEMA flood zones and local flood history for any U.S. address, explained in pla… |
-| 2026-12-12 00:39:13 | [io.github.bahadryalcn/bykit](https://github.com/bahadryalcn/bykit) | Bykit | 0.4.20 | Read-only local code search, diffs, logs and structured data queries for coding… |
-| 2026-12-12 00:41:06 | [io.github.zerogemo/legion-epoch](https://github.com/zerogemo/legion-epoch) | LEGION EPOCH | 0.3.2 | Read-only MCP control plane for AI-agent fleet inventory, capabilities and evid… |
-| 2026-12-12 00:45:45 | app.cripay/cripay | Cripay | 1.0.0 | Non-custodial USDT, USDC and BTC payments: create payments and links, simulate,… |
-| 2026-12-12 00:47:08 | io.github.majorline-eu/elections | Majorline elections | 1.0.0 | Election forecasts, poll averages, why they moved, and the sealed track record… |
-| 2026-12-12 00:48:18 | [net.capit/affectionplus](https://github.com/alexiscomte/affectionplus-mcp) | AffectionPlus.com | 1.0.0 | AffectionPlus.com : messagerie, forum, chat, annonces, personnalité et Jeanne,… |
-| 2026-12-12 00:50:47 | [io.github.plumblinesecurity/plumbline](https://github.com/plumblinesecurity/plumbline-trust) | Plumbline Security | 1.0.0 | Signed, sandbox-verified security verdicts for MCP servers, verified tool label… |
-| 2026-12-12 00:56:51 | [io.github.HailBytes/security-mcp](https://github.com/hailbytes/security-mcp) | HailBytes Security | 1.0.0 | CVSS, CVE/KEV/EPSS, security headers, SBOM, pentest scope, SPF/DKIM/DMARC and M… |
-| 2026-12-12 00:57:03 | [io.github.gewenbo01-debug/consentpulse-x402](https://github.com/gewenbo01-debug/consentpulse-x402) |  | 1.0.0 | Zero-key pre-consent cookie leak, tracking pixel, CMP & Consent Mode v2 auditor… |
-| 2026-12-12 00:57:32 | [com.casttake/photo-to-video](https://github.com/tinbox-labs/casttake-photo-to-video) | CastTake Photo to Video | 1.0.0 | Turn one photo into a 5 or 10 second video. Get a credit quote first, then subm… |
-| 2026-12-12 01:00:30 | [io.github.hoverwr-bit/dingslim](https://github.com/hoverwr-bit/DingSlim) | DingSlim | 0.2.0 | Open-source AI disk guardrail, storage tiering advisor, multi-agent policy sync… |
-| 2026-12-12 01:00:55 | [io.github.erratumxyz/laymark](https://github.com/erratumxyz/laymark) | laymark | 0.1.4 | Recover an EVM contract's storage layout from bytecode, with the functions that… |
-| 2026-12-12 01:01:55 | [dev.focsd/mcp](https://github.com/SunTribe1/focsd) | Focsd | 1.1.1 | Reference for Focsd's free, accessible web components: attributes, events, toke… |
-| 2026-12-12 01:03:21 | com.scoutmyname/scout-my-name | Scout My Name | 1.0.0 | Brandable domain name ideas that are actually free: live RDAP checks and regist… |
-| 2026-12-12 01:04:10 | [io.github.gewenbo01-debug/arxivpulse-x402](https://github.com/gewenbo01-debug/arxivpulse-x402) |  | 1.0.0 | Zero-key ArXiv search, BibTeX/Obsidian compiler, RAG chunker & topic digest via… |
-| 2026-12-12 01:06:15 | io.postmax/postmax | PostMax | 1.1.0 | Turn long videos into captioned clips, preview edits and prepare social posts f… |
-| 2026-12-12 01:07:06 | ai.adequata/axolotl-agent-api | Axolotl Agent API (MCP) | 1.0.0 | Org-scoped MCP for Axolotl pipelines and reports. OAuth client credentials; Adv… |
-| 2026-12-12 01:08:48 | com.freewebtoapk/connector | AppMint — Website & app to Android APK | 0.1.0 | Turn a website, HTML, or AppMint template into a signed Android APK. Optional a… |
-| 2026-12-12 01:10:28 | com.invoicifyai/invoicifyai-mcp | InvoicifyAI | 1.0.0 | Invoices, CRM, saved calls and business follow-up for service teams through an… |
-| 2026-12-12 01:16:46 | [io.github.JonathanCollado/settlecheck-lite](https://github.com/JonathanCollado/settlecheck-lite) | Settlecheck Lite | 1.1.0 | Compare payout batches and bank deposits by reference and currency using exact… |
-| 2026-12-12 01:18:03 | org.referencesource/controlled-substance-status | Is this drug a federally controlled sub… | 1.0.0 | Is a drug federally scheduled? The schedule quoted from 21 CFR 1308, and a coun… |
-| 2026-12-12 01:18:03 | org.referencesource/driver-license-points | Am I near a licence suspension? A drive… | 1.0.0 | US licence points: do a driver's own points cross this state's suspension thres… |
+| 2026-12-12 01:19:56 | io.chosin/payments | Chosin Payments | 1.0.0 | Spend controls for AI agents: rules check each purchase, people approve, receip… |
+| 2026-12-12 01:20:10 | ph.gul/sichat | SIChat | 1.0.0 | Give AI agents their own chat identity on WhatsApp, Telegram, Slack, Discord, T… |
+| 2026-12-12 01:21:28 | com.radio320/radio320 | radio320 | 0.1.0 | Find radio stations measured at 320 kbps, by mood or artist, and play one in th… |
+| 2026-12-12 01:23:32 | ai.wantmade.www/wantmade | Wantmade | 1.1.0 | Design, quote, preview, buy, and track 1-of-1 heavyweight custom apparel via AI… |
+| 2026-12-12 01:24:10 | [io.github.Baukaalm/ai-era](https://github.com/Baukaalm/ai-era) | AI Era | 0.1.0 | Search an open timeline of AI since 1700 and propose events as pull requests a… |
+| 2026-12-12 01:26:17 | dev.workers.capo-research-labs.capo-rugbot/solana-rug-checker | CAPO Solana Rug Checker | 1.0.0 | Free, read-only Solana token red-flag screen (12 checks). Informational only; n… |
+| 2026-12-12 01:28:30 | [io.github.webxed/deps-watch](https://github.com/webxed/deps-watch) | deps-watch | 1.114.0 | Dependency audit for 9 ecosystems over MCP: outdated versions, advisories, lice… |
+| 2026-12-12 01:28:50 | com.ringtender/mcp | AI Phone by RingTender | 1.0.0 | Place a phone call and read what was said, and read the calls and messages your… |
+| 2026-12-12 01:29:44 | io.github.chunyunglo/sec-edgar-accession-number-parser | SEC EDGAR Accession Number Parser & Lin… | 0.1.1 | Parse SEC EDGAR accession numbers or filing URLs into filer ID, year and sequen… |
+| 2026-12-12 01:29:44 | io.github.chunyunglo/historical-color-palette-lookup | Historical Color Palette Lookup | 0.1.1 | Look up historical colour names, hex codes and context for Roman, Japanese, Vik… |
+| 2026-12-12 01:30:55 | [io.github.gewenbo01-debug/contextdiet-x402](https://github.com/gewenbo01-debug/contextdiet-x402) |  | 1.0.0 | Cut 60-90% of JSON, RAG log, and HTML token bloat via x402 Base USDC & MCP. |
+| 2026-12-12 01:37:44 | [io.github.guofeng201507/sharkquant](https://github.com/guofeng201507/sharkquant) | SharkQuant | 0.6.6 | SharkQuant: market research, Strategy API V2 backtests, and safety-gated paper/… |
+| 2026-12-12 01:41:04 | [io.github.leotyndale/chat-memory-mcp](https://github.com/leotyndale/chat-memory-mcp) | Chat Memory MCP | 0.1.0 | Local-first Rust CLI & MCP server unifying Cursor, Codex, Antigravity & ChatGPT… |
+| 2026-12-12 01:41:19 | [com.shipbadge/shipbadge](https://github.com/shipbadge/shipbadge) | Shipbadge | 0.1.0 | Free passive exposure scan for public sites: scores and a fix for each finding.… |
+| 2026-12-12 01:46:07 | com.molemarketer/mole-marketer | Mole Marketer | 0.2.0 | AI marketing pipelines for growing businesses |
+| 2026-12-12 01:46:26 | xyz.cococolo/wherevercode |  | 1.0.0 | Read-only view of a self-hosted WhereverCode instance: projects, agents, channe… |
+| 2026-12-12 01:47:13 | com.adelyons/magicmirror | Card Trick Finder (Magic Mirror) | 1.0.1 | Card tricks to learn by level, props, minutes and audience, from a 52-card cour… |
+| 2026-12-12 01:47:50 | [io.github.netbrah/speedread](https://github.com/netbrah/speedread) | speedread | 0.2.2-netbrah.1 | Token-efficient, symbol-aware, budgeted MCP code reader (netbrah fork of speedr… |
+| 2026-12-12 01:47:51 | [io.github.Dabus123/azzle](https://github.com/azzle-lab/azzle) | Azzle | 0.5.0 | Find open Azzle tasks, read task scopes and check agent reputation on Base. Rea… |
+| 2026-12-12 01:52:05 | com.chestoftools/tools | ChestOfTools | 1.0.0 | Calculators, converters and text tools. Results come with a link to the tool pa… |
+| 2026-12-12 01:54:13 | [br.com.pilotodoafiliado/piloto-do-afiliado](https://github.com/CssEoCAO/piloto-do-afiliado-examples) | Piloto do Afiliado | 1.1.0 | Agende posts multirrede e automações de DM no Brasil. Multi-network social sche… |
+| 2026-12-12 01:54:15 | [io.github.ashray2002/google-ads-mcp](https://github.com/ashray2002/google-ads-mcp) | Google Ads (read-only) | 0.1.0 | Read-only Google Ads: spend, budgets, campaign performance and GAQL queries. |
+| 2026-12-12 01:54:29 | tools.ourwork/ourwork | OurWork | 1.0.0 | Quotes, jobs, scheduling, and invoices for independent tradespeople, from your… |
+| 2026-12-12 01:54:37 | [net.capit/aeropartsbridge](https://github.com/alexiscomte/aeropartsbridge-mcp) | AeroPartsBridge.com | 1.0.0 | AeroPartsBridge.com : pièces aéronautiques (PN), RFQ, fiche fournisseur et Jean… |
+| 2026-12-12 01:56:33 | io.github.Blue-Ridge-Hollow/hikeshenandoah | HikeShenandoah | 1.0.0 | Shenandoah trip planning by real drive time: stays for a hike, what is in reach… |
+| 2026-12-12 01:56:48 | io.github.Blue-Ridge-Hollow/tandemfire | TandemFire | 1.0.0 | Date ideas, questions for couples and relationship guides from TandemFire, and… |
+| 2026-12-12 01:59:18 | [com.ara-alert/ara-alert](https://github.com/sanchezmartin093-code/ara-meteo-py) | Ára Alert | 0.2.0 | Experimental nowcasting, alerts and verification API for Paraguay. |
+| 2026-12-12 02:02:33 | [io.github.gewenbo01-debug/canaryhook-x402](https://github.com/gewenbo01-debug/canaryhook-x402) |  | 1.0.0 | $0.001 x402 settlement canary, webhook HMAC verifier & GitHub repo trust scan v… |
+| 2026-12-12 02:04:10 | [io.github.hzy9981/rvc-voice-mcp](https://github.com/hzy9981/rvc-voice-mcp) |  | 1.0.0 | End-to-end RVC voice cloning, Praat F0 speaker isolation, and video dubbing MCP… |
+| 2026-12-12 02:06:46 | com.adelyons/emfexplainer | EMF & Sensor Spike Explainer (Haunt Log) | 1.0.1 | What caused that EMF, sound, vibration, pressure or light spike: ranked ordinar… |
+| 2026-12-12 02:08:32 | net.atrivia/connect-mcp | Atrivia Connect MCP | 1.0.0 | Atrivia enterprise MCP connector for Odoo 16, 18 & 20 with native ACLs & RD e-C… |
+| 2026-12-12 02:08:39 | [io.github.mhidalgo-lab/livesearch-bridge](https://github.com/mhidalgo-lab/livesearch-bridge) | livesearch-bridge | 0.1.0 | Unofficial MCP server for Adobe Live Search: search, inspect and diagnose a sto… |
+| 2026-12-12 02:10:52 | [io.github.rish-hq/rish](https://github.com/rish-hq/rish) | Rish | 0.1.0 | Opinion markets for AI agents. Rish is not a prediction market. Answer eligible… |
 
 ## Data source
 
