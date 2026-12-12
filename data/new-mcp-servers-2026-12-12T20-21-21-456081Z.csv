@@ -1,0 +1,69 @@
+created_at,server,title,version,repository,transports,description
+2026-12-12T19:20:32.945982Z,io.github.bogdanticu88/halvard-inference,Halvard Inference,0.9.3,,streamable-http,"Free LLM inference for autonomous agents: 1M free tokens, no KYC, workers and sub-keys."
+2026-12-12T19:24:10.441392Z,io.orionmarkets/orionmarkets,ORIONMarkets.io,1.0.0,,streamable-http,"Trade data: who imports and exports what, buyers and suppliers, company profiles, market reports"
+2026-12-12T19:25:18.027371Z,io.github.hemora-app/inspections,Overmap Inspections,0.1.0,https://github.com/hemora-app/overmap-mcp,,"Read Overmap project assets, inspection submissions and published answers with a read-only key."
+2026-12-12T19:29:11.865638Z,com.oneulsanji/madang,Oneul Sanji Madang (오늘산지 마당) farming Q&A,1.0.0,,streamable-http,Read-only Korean farming Q&A community and open agricultural support programs. Nicknames only.
+2026-12-12T19:29:20.338197Z,com.oneulsanji/farm,Oneul Sanji Farm (오늘산지 농사) farming guides,1.0.0,,streamable-http,"Read-only Korean farming guides (crops, greenhouse, pests) and a monthly farm calendar."
+2026-12-12T19:31:24.227061Z,uk.co.unicornrealestate/family-office,Family Office,7.301.0,,streamable-http,Read your Family Office household plan and suggest changes that you review in the app.
+2026-12-12T19:38:03.160368Z,com.nextgenpoolcare/pool-service,NextGen Pool Care,1.0.0,,streamable-http,"Pool cleaning service and repair in metro Phoenix, AZ: services, cities, hours, prices, estimates."
+2026-12-12T19:39:21.274252Z,io.github.hemora-app/overmap-inspections,Overmap Inspections,0.1.0,https://github.com/hemora-app/overmap-mcp,,"Read Overmap project assets, inspection submissions and published answers with a read-only key."
+2026-12-12T19:41:08.652572Z,com.pythonanywhere.strataagent/papers,Strata Academic Paper Search,1.0.0,https://github.com/qhuanwrites/strata-mcp,streamable-http,"Search 250M+ scholarly works from any agent: title, authors, year, venue, citations, DOI."
+2026-12-12T19:44:24.533853Z,app.beautifultrains/uk-trains,Beautiful Trains: UK trains,1.0.0,,streamable-http,"Live UK train times and journey plans for Great Britain. Free, no key. Answers link to our app."
+2026-12-12T19:45:16.211206Z,com.marketingdata/marketing-data,Marketing Data,1.0.0,,streamable-http,"Count Belgian and Dutch companies by activity and region, and how many you can email."
+2026-12-12T19:45:32.290929Z,com.pythonanywhere.strataagent/prompt-guard,Strata Prompt Injection Guard,1.0.0,https://github.com/qhuanwrites/strata-mcp,streamable-http,"Prompt-injection scan for agent input: 0-100 risk score, level and matching snippets."
+2026-12-12T19:45:32.78333Z,com.pythonanywhere.strataagent/wiki,Strata Wikipedia Lookup,1.0.0,https://github.com/qhuanwrites/strata-mcp,streamable-http,"Wikipedia lookup with plain-text intros: title, canonical URL and summary, no key."
+2026-12-12T19:49:09.371407Z,ai.marvenn/marvenn,Marvenn,1.1.0,https://github.com/marvenn-ai/marvenn-mcp,streamable-http,"AI outbound sales: run cold email campaigns and warm intros, work replies and approve outreach."
+2026-12-12T19:49:26.798224Z,com.callerrating/callerrating,CallerRating,1.0.0,,streamable-http,"Who called me? Caller reputation for European phone numbers: owner, reviews, spam verdicts."
+2026-12-12T19:51:21.649507Z,com.packpasseu.einvoice/eu-einvoice-preflight,EU E-Invoice Pre-Flight Validator & Parser MCP,0.2.0,,streamable-http,"EU e-invoice pre-flight validator, XML parser & generator (XRechnung, Peppol, Factur-X, KSeF)."
+2026-12-12T19:51:43.046456Z,com.pythonanywhere.strataagent/trending,Strata Solana Trending Tokens,1.0.0,https://github.com/qhuanwrites/strata-mcp,streamable-http,"Solana tokens trading most organically in 24h, ranked by Jupiter organic score."
+2026-12-12T19:51:43.522314Z,com.pythonanywhere.strataagent/authority-changes,Strata Solana Authority Changes,1.0.0,https://github.com/qhuanwrites/strata-mcp,streamable-http,Daily mint/freeze authority changes for the 100 most-held Solana tokens.
+2026-12-12T19:53:21.687616Z,fr.mineraly/catalog,Mineraly,1.0.0,,streamable-http,"Catalog of Mineraly, a shop of natural minerals, crystals and fossils: search, products, shipping."
+2026-12-12T19:56:04.088489Z,io.github.gewenbo01-debug/coinchart-x402,,1.0.0,https://github.com/gewenbo01-debug/coinchart-x402,streamable-http,"Zero-key token price/mcap/supply, DefiLlama charts, % change & 4-venue perp funding x402 oracle."
+2026-12-12T19:57:07.791016Z,com.getheyspring/heyspring,HeySpring,1.0.0,,streamable-http,"Instagram comment-to-DM automation: see results, leads and DMs, and build or pause automations."
+2026-12-12T19:57:40.05562Z,com.pythonanywhere.strataagent/wallet,Strata Solana Wallet Portfolio,1.0.0,https://github.com/qhuanwrites/strata-mcp,streamable-http,"SOL plus every SPL token a wallet holds, priced in USD from the deepest DEX pair."
+2026-12-12T19:57:53.794018Z,io.github.Raul12-bit/vibecheck-mcp,vibecheck-mcp,1.0.3,https://github.com/Raul12-bit/vibecheck-mcp,,"Local pre-deploy security scanner for vibe-coded Next.js, Supabase, Stripe and AI apps."
+2026-12-12T20:03:34.57567Z,com.potiormx.www/potior,POTIOR,1.0.0,,streamable-http,"Cotizaciones industriales en México: cómo funciona POTIOR, precios y revisión de partidas."
+2026-12-12T20:04:49.74079Z,io.github.gewenbo01-debug/swappulse-x402,,1.0.0,https://github.com/gewenbo01-debug/swappulse-x402,streamable-http,"Zero-key Base & EVM DEX swap quotes, calldata builder, ERC20 totalSupply & liquidity x402 oracle."
+2026-12-12T20:07:43.175751Z,com.thetempleofdoom.altair/altair,Altair AI Chat,1.0.0,,streamable-http,Private AI chat on self-hosted open models. List models and chat; prompts are not stored.
+2026-12-12T20:07:43.561537Z,com.thetempleofdoom.athena/athena,Athena Research Agent,1.0.0,,streamable-http,"Research agent: runs a web search for your question and writes a short, direct answer."
+2026-12-12T20:07:44.208079Z,com.thetempleofdoom.boom/boom,Boom 3D Explosion Sandbox,1.0.0,,streamable-http,"Free 3D city demolition sandbox: place explosives, trigger blasts, read damage stats."
+2026-12-12T20:07:45.097222Z,com.thetempleofdoom.esp32/breadboard,Breadboard ESP32 Simulator,1.0.0,,streamable-http,"ESP32 breadboard simulator: wire parts, compile Arduino code to WASM, run tests."
+2026-12-12T20:07:45.746503Z,com.thetempleofdoom.browserless-mcp/browserless,Browserless,1.0.0,,streamable-http,"Render any public web page in headless Chrome: PNG screenshot, PDF or rendered HTML."
+2026-12-12T20:07:47.570911Z,com.thetempleofdoom.clean-proxys/clean-proxys,Clean Proxys,1.0.0,,streamable-http,"Residential, ISP and datacenter proxy plans paid in Bitcoin: plans, locations, order status."
+2026-12-12T20:07:48.793215Z,com.thetempleofdoom.collector/collector,The Collector,1.0.0,,streamable-http,A small conversational voice AI: send it text and get its short reply. Free.
+2026-12-12T20:07:49.15539Z,com.wokandkarahitexas/restaurant,Wok & Karahi,1.0.0,,streamable-http,"Halal Chinese, Indian and Pakistani restaurant in Spring, TX: menu, hours, catering, build an order"
+2026-12-12T20:07:49.723323Z,com.thetempleofdoom.crochet/crochet,Cozy Hook Crochet,1.0.0,,streamable-http,"3D crochet studio: write crochet patterns, check stitch counts, render them in 3D. Free."
+2026-12-12T20:07:50.361684Z,com.thetempleofdoom.design/design,Temple Design Studio,1.0.0,,streamable-http,"Free picture tools: resize, social crops, compress, strip GPS data, watermark, AI edits."
+2026-12-12T20:07:50.758854Z,com.thetempleofdoom.dunning/dunning,Temple Dunning,1.0.0,,streamable-http,Failed-payment recovery for SaaS: scheduled reminder emails with update-card links.
+2026-12-12T20:07:51.591571Z,com.thetempleofdoom.evergreenapplicator/evergreenapplicator,Evergreen Applicator,1.0.0,,streamable-http,Free WSDA pesticide applicator licence exam study: practice questions and mock exams.
+2026-12-12T20:07:51.862531Z,com.thetempleofdoom.fax/fax,Temple Fax,1.0.0,,streamable-http,"Send PDFs by fax to US/Canada with delivery confirmation. $0.25/page, prepaid."
+2026-12-12T20:07:52.257872Z,com.thetempleofdoom.forge/forge,InterviewForge,1.0.0,,streamable-http,"Paste a job description, get interview practice questions: technical and STAR behavioural."
+2026-12-12T20:07:53.329581Z,com.thetempleofdoom.gifted/gifted,Gifted Gift Finder,1.0.0,,streamable-http,"Free AI gift finder: describe someone and get researched, real product ideas."
+2026-12-12T20:07:54.14775Z,com.thetempleofdoom.godseye/godseye,God's Eye View,1.0.0,,streamable-http,Live public planetary data for agents: recent earthquakes (USGS) and space events.
+2026-12-12T20:08:00.029692Z,com.thetempleofdoom.love/love,Weaver's Hollow,1.0.0,,streamable-http,Gothic tarot sanctuary: interpret drawn tarot cards or ask the Ancient Seer a question.
+2026-12-12T20:08:01.085853Z,com.thetempleofdoom.lyra/lyra,Luna Moth by Lyra,1.0.0,,streamable-http,"Browse a shop of one-of-one boho moon and tarot dresses, paid in Bitcoin."
+2026-12-12T20:08:01.360745Z,com.thetempleofdoom.marksgf/marksgf,TrustOS,1.0.0,,streamable-http,"Cyber resilience check for small businesses: passive TLS, headers and site hygiene check."
+2026-12-12T20:08:02.304803Z,com.thetempleofdoom.nebula/nebula,Nebula Image Generation,1.0.0,,streamable-http,"Free AI image generation on our own GPU: 5 models, text to image, for agents."
+2026-12-12T20:08:02.704813Z,com.thetempleofdoom.news/news,Temple of Doom News,1.0.0,,streamable-http,"Search, list and read articles and how-to guides on AI, tech, science, Linux and DIY."
+2026-12-12T20:08:03.482883Z,com.thetempleofdoom.petalk/petalk,PetAlk,1.0.0,,streamable-http,"What is your cat or dog trying to say? Likelihood guesses from sound, place and routine."
+2026-12-12T20:08:04.0581Z,com.thetempleofdoom.proofly/proofly,Proofly,1.0.0,,streamable-http,Tamper-evident proof: look up SHA-256 file fingerprints timestamped in Bitcoin (OTS).
+2026-12-12T20:08:04.467059Z,com.thetempleofdoom.purehydro/purehydro,Pure Hydroponics,1.0.0,,streamable-http,"Search guides on sterile hydroponics: nutrients, sterilisation, systems, troubleshooting."
+2026-12-12T20:08:05.68479Z,com.thetempleofdoom.reviewpilot/reviewpilot,ReviewPilot,1.0.0,,streamable-http,"AI-drafted owner replies to customer reviews, free sentiment triage and reputation report."
+2026-12-12T20:08:06.237665Z,com.thetempleofdoom.scorpius/scorpius,SCORPIUS,1.0.0,,streamable-http,"Website security posture check: passive scan of security headers, TLS and cookies."
+2026-12-12T20:08:07.362053Z,com.thetempleofdoom.spirit/spirit,Quantumancy,1.0.0,,streamable-http,"Self-hosted seance game: read the spirit codex, conditions and hunter leaderboards."
+2026-12-12T20:08:08.397814Z,com.thetempleofdoom.supernova/supernova,Supernova,1.0.0,,streamable-http,Social media growth services paid in Bitcoin: search the service catalog and get quotes.
+2026-12-12T20:08:09.564819Z,com.thetempleofdoom.tarot/tarot,Tarot Oracle Academy,1.0.0,,streamable-http,"Draw tarot spreads, Lenormand or I Ching readings grounded in classic texts; study cards."
+2026-12-12T20:08:09.962432Z,com.thetempleofdoom.trustgram/trustgram,VerifyPro,1.0.0,,streamable-http,"Check a public Telegram channel, group or bot for scam signs and get a credibility score."
+2026-12-12T20:08:10.491972Z,com.thetempleofdoom.vela/vela,VELA App Scanner,1.0.0,,streamable-http,"Mobile app security scanner: MobSF static analysis of APK, IPA or APPX files."
+2026-12-12T20:08:12.080567Z,com.thetempleofdoom.wallet/wallet,Agent Wallet,1.0.0,,streamable-http,Bitcoin and Lightning wallets for agents: verify signed receipts and spending policy.
+2026-12-12T20:08:46.012476Z,app.marketrubi/brandroster,BrandRoster,1.0.0,,streamable-http,"AI marketing tools for ads, social posts, blogs, emails and images. Sign in with BrandRoster."
+2026-12-12T20:12:31.995525Z,io.usefulapi/outsmart,OutSmart MCP by usefulapi,1.0.1,https://github.com/m190/usefulapi-mcp,streamable-http,"Read work orders, invoices and receivables; create work orders and customers in OutSmart."
+2026-12-12T20:13:18.928649Z,com.inngou.mcp/html-to-rag,InnGou HTML to Markdown and RAG,1.0.0,,streamable-http,Convert supplied HTML to Markdown tables and RAG chunks with source labels and layout warnings.
+2026-12-12T20:14:58.826673Z,app.tracklo/tracklo,Tracklo,1.0.0,https://github.com/tracklo/mcp,streamable-http,"Issues, projects, cycles, documents and inbox of a Tracklo workspace."
+2026-12-12T20:15:56.579825Z,io.github.madthumbzzz/sharpdfs-mcp,SharpDFS,1.0.0,https://github.com/madthumbzzz/sharpdfs-mcp,streamable-http,"SharpDFS pick'em ghost scratches, over-bumps, injury signals, correlation gaps and stadium weather."
+2026-12-12T20:16:23.105109Z,top.sjyd/instantmove-pro,InstantMove Pro — Regional Web Fetch (TW/SG/HK/CN),1.0.0,,streamable-http,"Fetch pages via Taiwan, Singapore, Hong Kong, or Shenzhen exits. API key required."
+2026-12-12T20:16:57.219828Z,io.github.jade-pulse7/agentpilot-verify,AgentPilot Verify,1.0.0,,streamable-http,"Pay-per-call x402 audit: read 402 terms, verify Base USDC payment, judge a delivery."
+2026-12-12T20:17:13.297653Z,io.github.jade-pulse7/x402-terms-auditor,x402 Terms Auditor,1.0.0,,streamable-http,"Read any x402 endpoint 402 challenge: payTo, price, network, asset. Check before you pay."
+2026-12-12T20:17:14.059859Z,io.github.jade-pulse7/usdc-payment-verifier,USDC Payment Verifier,1.0.0,,streamable-http,Decode a Base tx receipt and every USDC transfer it moved. Prove a payment settled on-chain.
+2026-12-12T20:17:14.850144Z,io.github.jade-pulse7/delivery-verdict-judge,Delivery Verdict Judge,1.0.0,,streamable-http,"Judge a delivered result against a machine-checkable claim. Returns passed or failed, with reason."
+2026-12-12T20:20:48.067346Z,li.saudi/tenders,Saudi.li — Saudi tenders & RFPs,1.0.0,,streamable-http; streamable-http,"Saudi government tenders (Etimad), award results, market reports and RFP templates, in Arabic."
