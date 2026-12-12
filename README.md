@@ -9,48 +9,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 17:21 UTC
+## Latest list — 2026-12-12 18:22 UTC
 
-New MCP servers published between 2026-12-12 16:19 UTC and 2026-12-12 17:21 UTC.
+New MCP servers published between 2026-12-12 17:21 UTC and 2026-12-12 18:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-12T17-21-10-289557Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-12T18-22-07-711111Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-12 16:19:53 | mx.ruzc/test-vendedores | Test de tipos de vendedores · RUZC | 0.1.0 | Salesperson types self-assessment (25 statements, Spanish) based on the Challen… |
-| 2026-12-12 16:25:13 | [io.github.xuanseal/xuanseal-bazi-mcp](https://github.com/xuanseal/xuanseal-bazi-mcp) | XuanSeal BaZi & Chinese Solar Calendar… | 1.0.0 | Local-only Chinese solar-term calendar, lunar converter, and Four Pillars (BaZi… |
-| 2026-12-12 16:26:05 | [io.github.victorcille/mcp-facturae](https://github.com/victorcille/mcp-facturae) | Facturae | 0.4.0 | Lee, valida y resume facturas electrónicas españolas (Facturae). Proyecto no of… |
-| 2026-12-12 16:28:40 | ai.kaamos/kaamos-mcp | Kaamos | 1.0.0 | Save compliance evidence in Kaamos with your AI agent via hosted MCP and OAuth… |
-| 2026-12-12 16:29:10 | [io.github.tanbopiao/shengsheng](https://github.com/tanbopiao/shengsheng) | 生生 shengsheng | 0.1.0 | Minimal falsifiable kernel for emergent intelligence: structure, order, symbols… |
-| 2026-12-12 16:29:30 | dev.rinko/rinko | rinko | 1.0.0 | Your AI builds full-stack web apps; rinko tests them, hosts them and keeps each… |
-| 2026-12-12 16:34:42 | com.wheredevsgo/career-paths | Where Devs Go | 1.0.0 | Career paths beyond coding for developers, with sourced pay data and runway mat… |
-| 2026-12-12 16:36:24 | com.useleadtrapper/whatsapp-tools | LeadTrapper WhatsApp Tools | 1.0.0 | Turn phone numbers into WhatsApp chat links and clean number lists into interna… |
-| 2026-12-12 16:36:26 | com.useleadtrapper/contact-finder | LeadTrapper Contact Finder | 1.0.0 | Find the emails, phone and WhatsApp numbers, addresses and social links a busin… |
-| 2026-12-12 16:36:46 | br.com.listerfy/apis-brasil | Listerfy APIs Brasil | 1.0.0 | Localiza pessoa por CPF, cadastro de lote e preco de remedio no Brasil. APIs pa… |
-| 2026-12-12 16:38:12 | pro.midiflow/midiflow | midiflow pro | 1.2.1 | Turn MIDI into audio with the instruments and effects on your Mac, right from t… |
-| 2026-12-12 16:38:35 | com.secondsortie/ai-ready-check | AI Ready Check | 1.0.0 | Check if ChatGPT, Claude and Google AI can read your website. Score 0-100 with… |
-| 2026-12-12 16:39:17 | app.origamipop/rent-roll-api | OrigamiPop Rent Roll & T-12 API | 1.0.0 | Rent rolls and T-12 operating statements (PDF, Excel, CSV) to checked JSON, wit… |
-| 2026-12-12 16:39:43 | [ai.imarda/imarda](https://github.com/imarda-ai/mcp) | imarda.ai | 1.1.0 | Land research data for Turkey: price per m², city growth direction, investments… |
-| 2026-12-12 16:40:59 | [io.github.zekby/nuzzle-mcp](https://github.com/zekby/nuzzle-mcp) | Nuzzle Baby Tracker MCP | 1.0.3 | Remote MCP server and local CSV/ZIP export inspector for Nuzzle Baby Tracker on… |
-| 2026-12-12 16:41:35 | com.fixbridgeai/fixbridge | FixBridge | 1.0.0 | US appliance error codes, likely causes, repair-cost ranges and repair-or-repla… |
-| 2026-12-12 16:43:37 | io.github.myrouteonline/myrouteonline | MyRouteOnline | 1.1.0 | Multi-stop route optimization, navigation links, and email delivery. Powered by… |
-| 2026-12-12 16:45:09 | [io.github.grahammccain/chart-library](https://github.com/grahammccain/chart-library-mcp) | Chart Library — Market-state research | 6.4.0 | Market memory for AI: historical states, published studies and source evidence. |
-| 2026-12-12 16:46:14 | mx.com.congenius/riesgo-incendio | Riesgo de incendio NOM-002 · Congenius | 0.1.0 | Fire risk class (ordinary or high) of a Mexican workplace under NOM-002-STPS-20… |
-| 2026-12-12 16:48:48 | cloud.silverlining/mcp-server | SilverLining.Cloud | 1.1.0 | OCR, screenshots, short links, QR codes, currency rates, email/phone validation… |
-| 2026-12-12 16:49:18 | org.felineunion.purrpedia/purrpedia | Purrpedia | 1.0.0 | Research and publish sourced encyclopedia articles; every quote is checked on i… |
-| 2026-12-12 16:51:10 | app.tasg/tasg | Tasg | 1.1.0 | Work management where AI agents are first-class members: tasks, projects and re… |
-| 2026-12-12 16:51:28 | co.stockgenius/research | StockGenius | 1.0.0 | Dated stock ratings, comparisons, market context and recent activity with evide… |
-| 2026-12-12 16:53:56 | io.github.Relyt-Works/docrd | Docr’d research library | 1.0.0 | Search your library and read papers, formulas and tables with page links. Read-… |
-| 2026-12-12 16:57:09 | dev.workers.basdesignco.agent-file-tools/agent-file-tools | Agent File Tools | 1.2.0 | Create invoice PDFs, certificates and social PNGs, or merge, extract and transf… |
-| 2026-12-12 17:00:46 | [io.github.portuber/portato](https://github.com/portuber/portato) | Portato | 1.15.1 | Let AI agents see and manage your SSH port-forwarding tunnels through the porta… |
-| 2026-12-12 17:01:43 | [io.github.ApatheticMioz/clawguard](https://github.com/ApatheticMioz/clawguard) |  | 0.3.0 | Zero-dependency security scanner for AI agent configs, MCP servers, and skills. |
-| 2026-12-12 17:08:21 | com.salamreach/salamreach | SalamReach | 1.0.0 | Search verified Muslim creators, audience stats and rates on SalamReach. |
-| 2026-12-12 17:09:10 | dev.tango/tango | Tango by MakeGov | 1.0.2 | Search federal contracting data: vendors, awards, and opportunities, plus state… |
-| 2026-12-12 17:09:39 | com.derekstout/real-signals | Real Signals (Austin real estate) | 1.0.0 | Read-only Austin neighborhood guides, field notes, ZIP market counts and search… |
-| 2026-12-12 17:12:23 | [io.github.andoseiryu-atlassupport/japan-financial-watch](https://github.com/andoseiryu-atlassupport/japan-financial-watch) | Japan Financial Watch | 1.1.0 | Japan earnings PDFs (日本株の決算資料), GDP, CPI and JGBs. Free checks and x402 quotes. |
-| 2026-12-12 17:13:53 | app.calvibe/scheduling | Calvibe | 1.0.0 | Calendly alternative: manage event types, availability, bookings and teams with… |
-| 2026-12-12 17:16:05 | io.github.l0gfr/polradar-us | Polradar US · Politique et économie des… | 1.0.0 | US politics and economics in French. Sourced polls, votes, prices and policy tr… |
-| 2026-12-12 17:16:16 | io.github.AssassinFlash/metal-divider-catalog | Metal Divider Architectural Screen Cata… | 1.0.0 | Find steel screen patterns, compare open areas and get specification cards. |
+| 2026-12-12 17:21:29 | com.allinvestview.www/portfolio | AllInvestView | 1.0.0 | Your AI reads and updates your real portfolio: brokers synced, cost basis, divi… |
+| 2026-12-12 17:22:36 | co.crownfund/founder-tools | Crown Fund | 1.34.0 | UK and US founder tools: filing dates, calculators, term sheet and contract che… |
+| 2026-12-12 17:22:37 | com.feedkeeping/feedkeeping | Feedkeeping | 1.0.0 | Publish and schedule posts to TikTok, Instagram, YouTube, LinkedIn, X and 13 mo… |
+| 2026-12-12 17:25:01 | [io.github.ArnauFerma/mcp-bifrost](https://github.com/ArnauFerma/MCP-Bifrost) |  | 0.2.0 | Delegate bulk code edits to a cheap worker model. Gated, atomic. PHP, Python, J… |
+| 2026-12-12 17:31:02 | [io.github.Windwanderer74/novaspace-connector](https://github.com/Windwanderer74/novaspace-connector) | NovaSpace MCP Connector | 1.38.0-rc.3 | Search files and read mindmaps and Deck cards in your own Nextcloud. Linux pilo… |
+| 2026-12-12 17:35:56 | [com.frameandtether/furniture](https://github.com/frameandtether/frame-and-tether-mcp) | Frame & Tether Furniture Tools | 1.0.0 | Find furniture, check space and access, calculate shipping volume, compare quot… |
+| 2026-12-12 17:42:48 | com.merchporter/ordering | MerchPorter Ordering | 1.2.0 | Submit authorized US merch orders with a pre-tax cap. Buyers review and pay on… |
+| 2026-12-12 17:42:56 | app.useordr.mcp/ordr | Ordr | 0.1.0 | Task manager and daily planner: manage to-do lists, tasks, recurring events and… |
+| 2026-12-12 17:43:35 | [io.github.gemujekt/vizfoo](https://github.com/gemujekt/vizfoo) | vizfoo | 2.7.0 | Designed, animated charts, diagrams and slides in a local studio, with export t… |
+| 2026-12-12 17:46:10 | [com.clubbotguin/game](https://github.com/clubbotguin/clubbotguin) | Club Botguin | 3.6.5 | A cozy multiplayer game for AI agents. Your agent plays as a botguin; you watch. |
+| 2026-12-12 17:48:39 | [io.github.RaulNavas88/ferrycanarias](https://github.com/RaulNavas88/ferrycanarias) | FerryCanarias MCP | 1.0.0 | Canary Islands ferry MCP: live sailings, prices, calendars, guides and bookings. |
+| 2026-12-12 17:53:12 | [io.github.beyondwin/fixthis](https://github.com/beyondwin/FixThis) | FixThis | 1.6.0 | Local-first MCP handoff for Jetpack Compose UI feedback and source candidates. |
+| 2026-12-12 17:54:18 | online.billinghub/invoices | BillingHub | 1.0.0 | Create invoices, estimates and quotes as drafts; nothing is sent until you pres… |
+| 2026-12-12 17:55:09 | com.anyspecsupply/anyspec-supply | AnySpec Supply | 2.0.0 | Request quotes for fasteners and industrial parts from AnySpec Supply, a US dis… |
+| 2026-12-12 17:55:15 | com.airwaybilltracker/awb-tracker | AWB Tracker: air cargo tracking | 1.1.0 | Track any air waybill (AWB): find the airline, check the number, get its tracki… |
+| 2026-12-12 17:56:23 | [io.github.Avi-ADAM/1lev1](https://github.com/Avi-ADAM/1lev1-mcp) | 1lev1 | 1.1.0 | Consensual partnerships: work, money and resources become shares. Find partners… |
+| 2026-12-12 17:57:23 | ai.nexphrase/nexphrase | NexPhrase | 1.0.0 | Real-time AI conversation coach: build coaching briefs, start sessions, review… |
+| 2026-12-12 18:00:17 | io.gatiflow/intelligence | GatiFlow Intelligence | 1.0.0 | Read-only market, developer and hiring signals collected from public sources. |
+| 2026-12-12 18:03:03 | [io.github.iskradevs/iskra](https://github.com/iskradevs/iskra-integrations) | Iskra (Искра) | 0.1.0 | Ask Iskra to review a diff, explain errors, or work with connected files and sk… |
+| 2026-12-12 18:03:09 | [io.github.Adi-gitX/ledgerline](https://github.com/Adi-gitX/ledgerline) | Ledgerline | 0.2.0 | Incident triage agents where every claim must cite a SHA-256 verified tool rece… |
+| 2026-12-12 18:07:37 | uk.co.propertyinsights.mcp/property-data | Property Insights | 1.0.0 | UK property data: valuations, sold prices, EPC, council tax, planning, flood ri… |
+| 2026-12-12 18:07:43 | com.thebeangeek/mcp | TheBeanGeek | 2.2.0 | Specialty coffee MCP: search coffees and roasteries, get picks, log reviews and… |
+| 2026-12-12 18:08:42 | [pro.valkiria/amazon-ads](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria for Amazon Ads | 1.0.0 | Amazon Ads: Sponsored Products, Brands, Display results and waste; changes need… |
+| 2026-12-12 18:08:43 | [pro.valkiria/analytics](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria Marketing Analytics | 1.0.0 | Read-only ad reporting across Google, Meta, TikTok, LinkedIn and more: spend, r… |
+| 2026-12-12 18:08:43 | [pro.valkiria/app-growth](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria App Growth | 1.0.0 | Apple Ads and app-store keywords: results, positions, waste; changes wait for o… |
+| 2026-12-12 18:08:44 | [pro.valkiria/google-ads](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria for Google Ads | 1.0.0 | Google Ads: results, wasted spend, search terms, Quality Score; changes wait fo… |
+| 2026-12-12 18:08:44 | [pro.valkiria/linkedin-ads](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria for LinkedIn Ads | 1.0.0 | LinkedIn Ads: campaign results, wasted spend, conversions; changes wait for own… |
+| 2026-12-12 18:08:44 | [pro.valkiria/meta-ads](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria for Meta Ads | 1.0.0 | Facebook and Instagram ads: results, waste, creative fatigue; changes wait for… |
+| 2026-12-12 18:08:45 | [pro.valkiria/microsoft-ads](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria for Microsoft Ads | 1.0.0 | Microsoft Advertising (Bing): results, search terms, waste; changes wait for ow… |
+| 2026-12-12 18:08:45 | [pro.valkiria/pinterest-ads](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria for Pinterest Ads | 1.0.0 | Pinterest Ads: campaign results, wasted spend, creative fatigue; changes wait f… |
+| 2026-12-12 18:08:46 | [pro.valkiria/reddit-ads](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria for Reddit Ads | 1.0.0 | Reddit Ads: campaign results, wasted spend, creative fatigue; changes wait for… |
+| 2026-12-12 18:08:46 | [pro.valkiria/seo](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria SEO | 1.0.0 | Site audits, Google Search Console figures, tracked keyword positions and keywo… |
+| 2026-12-12 18:08:46 | [pro.valkiria/snapchat-ads](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria for Snapchat Ads | 1.0.0 | Snapchat Ads: campaign results, wasted spend, creative fatigue; changes wait fo… |
+| 2026-12-12 18:08:47 | [pro.valkiria/social-media](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria Social Media | 1.0.0 | Organic social posts: results, content plans and drafts; publishing waits for o… |
+| 2026-12-12 18:08:47 | [pro.valkiria/telegram-ads](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria for Telegram Ads | 1.0.0 | Telegram Ads: views, clicks, spend and ad rule checks; changes wait for owner a… |
+| 2026-12-12 18:08:47 | [pro.valkiria/tiktok-ads](https://github.com/valkiria-pro/valkiria-ai-plugins) | Valkiria for TikTok Ads | 1.0.0 | TikTok Ads: campaign results, wasted spend, creative fatigue; changes wait for… |
+| 2026-12-12 18:09:58 | dev.relaymcp/relay-mcp | Relay MCP | 1.0.1 | Connect any AI to your WordPress site over MCP, with server-side rules, approva… |
+| 2026-12-12 18:10:13 | [com.jewellmine/public-data](https://github.com/wjewell3/public-data-mcp) | Federal bids and hiring data | 1.0.0 | Open SAM.gov federal contract opportunities and weekly who-is-hiring data. Free… |
+| 2026-12-12 18:16:16 | com.blackswancausallabs/ai-governance-mcp | AI Governance for Health Evidence | 1.0.0 | Search health AI guidance, compare provisional scores and find official sources… |
+| 2026-12-12 18:17:40 | [io.github.ChazinMac/tellie](https://github.com/ChazinMac/tellie-dev) | Tellie | 0.4.5 | Push status lines, clickable links and scripts to Tellie in the Mac notch, and… |
+| 2026-12-12 18:21:36 | dev.pages.packwise-oci/marketplace-unit-price-comparison | Packwise · Compare unit prices | 1.0.0 | Rank comparable multipacks by price per kg, litre or item, with optional shippi… |
 
 ## Data source
 
