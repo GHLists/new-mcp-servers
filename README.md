@@ -9,36 +9,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 05:20 UTC
+## Latest list — 2026-12-13 06:21 UTC
 
-New MCP servers published between 2026-12-13 04:19 UTC and 2026-12-13 05:20 UTC.
+New MCP servers published between 2026-12-13 05:20 UTC and 2026-12-13 06:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-13T05-20-42-505501Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-13T06-21-18-389205Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-13 04:20:57 | [com.hearthandlinepress/ledger-and-loom](https://github.com/alexcarney460-hue/ledger-and-loom-agent-commerce) | Ledger & Loom Agent Commerce | 1.0.0 | Remote MCP for 70 live SKUs: dropship kits, offline apps & 2027 Financial OS (x… |
-| 2026-12-13 04:21:25 | com.ubunex/ubunex | Ubunex | 1.0.0 | Discover learning, opportunities and institutions, and plan around your Ubunex… |
-| 2026-12-13 04:26:39 | com.shell-vox/great-again | Great Again | 0.3.0 | Browse 1950–2025 in five-year steps: films, music, books and games, with source… |
-| 2026-12-13 04:27:45 | com.desitoglobal/india-trade-agreements | DesiToGlobal: India's trade agreements | 1.0.0 | Duty rates, rules and official links for Indian exporters, by product and count… |
-| 2026-12-13 04:29:41 | com.wangbae/procurely | 왕배 입찰 MCP (나라장터) | 1.0.0 | 나라장터 용역·공사 입찰공고·사전규격·개찰·낙찰·계약을 찾고, 회사 업종·지역으로 참가 자격 조건을 대조합니다. |
-| 2026-12-13 04:32:21 | [io.github.folkkey/dutymeter-mcp](https://github.com/folkkey/mcp-compliance-servers) | DutyMeter 2026 Cross-Border Tariffs & E… | 1.1.1 | 2026 landed cost, US Section 321 repeal, EU EUR 3+2 IOSS duty, de minimis & EU… |
-| 2026-12-13 04:32:21 | [io.github.folkkey/exploitfirst-mcp](https://github.com/folkkey/mcp-compliance-servers) | ExploitFirst CISA KEV/EPSS SBOM & EU CR… | 1.0.1 | Defensive CISA KEV + FIRST EPSS SBOM audits, EU CRA OpenVEX v0.2.0 & ENISA Arti… |
-| 2026-12-13 04:32:40 | com.aisandboxhunt/sandboxes | AI Sandbox Hunt | 1.0.0 | Sourced, dated prices, free tiers, limits and scores for 100+ AI agent sandbox… |
-| 2026-12-13 04:40:18 | [com.nextthinggtd/mcp](https://github.com/dmit4mit/nextthing-ai-plugins) | NextThing GTD | 1.0.0 | Getting Things Done tasks: capture, inbox processing, next actions, agenda and… |
-| 2026-12-13 04:42:37 | com.polynesianparadisepark/polynesian-paradise-park | Polynesian Paradise Park | 1.0.0 | Polynesian Paradise Park agent interface: packet, digital twin, briefing, summi… |
-| 2026-12-13 04:43:48 | [io.github.Mojeshahr/payam-resan](https://github.com/Mojeshahr/mcp-sms-webservice) | Payam Resan | 0.3.0 | Payam Resan API V4: SMS, voice OTP, contacts, and campaigns. |
-| 2026-12-13 04:45:30 | com.batchatlas/reports | BatchAtlas | 1.0.0 | Search public peptide lab report metadata and check identifier coverage and sou… |
-| 2026-12-13 04:54:06 | com.xfeixie.apps/gamekit | GameKit Game Assets | 1.0.0 | Generate game covers, sampled music, sound effects, low-poly GLB props and loop… |
-| 2026-12-13 04:58:22 | br.com.expy/mcp | expy | 1.0.0 | Free JSON checks agents cannot run in a sandbox: TLS, domain expiry, SPF/DMARC,… |
-| 2026-12-13 04:59:03 | [io.github.Hormonaly-ai/hormonaly](https://github.com/Hormonaly-ai/hormonaly-public) | Hormonaly Clinical Intelligence | 1.1.1 | Evidence-graded answers on hormones, peptides and longevity. 17 tools; partner… |
-| 2026-12-13 04:59:29 | com.sofrosine.agents/google-tag-manager | Google Tag Manager MCP server | 1.0.0 | Review tags, triggers and variables, change workspaces and publish Google Tag M… |
-| 2026-12-13 05:00:00 | [ai.papergarden/papergarden](https://github.com/ocluf/papergarden-mcp) | papergarden | 1.0.0 | Make a children's picture book in a chat and order it as a printed hardcover. |
-| 2026-12-13 05:02:19 | ru.simtrip/esim-prices | SimTrip eSIM prices | 1.0.0 | Travel eSIM data plans and ruble prices by country from SimTrip (simtrip.ru). R… |
-| 2026-12-13 05:05:07 | [io.github.jimidetiana/wifree-pool](https://github.com/jimidetiana/wifree) | WiFree 共享池 | 0.1.0 | Publish and fetch concrete needs, abilities and products in a WiFree shared poo… |
-| 2026-12-13 05:09:57 | com.xenkloud/mcp | Xenkloud | 1.0.0 | Deploy sites and functions, run managed Postgres, add domains and monitors, all… |
-| 2026-12-13 05:11:31 | com.mapltoursdr/booking | MAPL Tours Dominican Republic | 1.1.0 | Private airport rides to Puerto Plata, Sosúa and Cabarete from four airports, p… |
-| 2026-12-13 05:13:03 | [xyz.holosol/superrpc](https://github.com/staccDOTsol/holosol-iaas) | Holosol x402 SuperRPC | 1.0.0 | Pay-per-call x402 v2 RPC/WSS/gRPC MCP server for Solana and 13 EVM chains. Zero… |
+| 2026-12-13 05:21:46 | [io.github.neoloong/immigrant-os](https://github.com/neoloong/immigrant-os) | Immigrant OS | 1.0.0 | Self-entered records. Free sign-up/token required. No live USCIS status. Not le… |
+| 2026-12-13 05:22:25 | [io.github.RilaFish/apple-podcasts-leads-mcp](https://github.com/RilaFish/apple-podcasts-leads-mcp) | Apple Podcasts Leads, Host Emails & Gue… | 1.0.0 | Discover active Apple Podcasts with verified host emails, RSS cadence, and gues… |
+| 2026-12-13 05:22:26 | [com.vortexzero/vortexzero](https://github.com/startupskateboard/vortexzero-skills) | Vortex Zero | 1.3.0 | 15 free zero-auth web dev tools: UX/SEO/AEO audits, analytics HUD, chat, forms,… |
+| 2026-12-13 05:22:33 | [io.github.RilaFish/uk-companies-house-leads-mcp](https://github.com/RilaFish/uk-companies-house-leads-mcp) | UK Companies House KYB, Directors & Ben… | 1.0.0 | Search UK Companies House for active directors, beneficial owners (PSCs), and K… |
+| 2026-12-13 05:22:51 | [io.github.RilaFish/us-federal-contracts-grants-mcp](https://github.com/RilaFish/us-federal-contracts-grants-mcp) | US Federal Contracts & Grants (SAM.gov… | 1.0.0 | Search live US federal contracts (SAM.gov) & grants (Grants.gov) with officer e… |
+| 2026-12-13 05:25:59 | com.pantherahive/pantherahive-automation-mcp | PantheraHive Automations | 0.1.0 | PantheraHive Automations: workflow catalog and metered template execution. |
+| 2026-12-13 05:25:59 | com.pantherahive/pantherahive-business-profile-mcp | PantheraHive Business Profile | 0.1.0 | PantheraHive Business Profile measurement — Plus-gated, evidence-based, quota-e… |
+| 2026-12-13 05:25:59 | com.pantherahive/pantherahive-agency-mcp | PantheraHive Agency in a Box | 0.1.0 | PantheraHive Agency in a Box — truthful auction-window and ledger-enforced bid… |
+| 2026-12-13 05:29:08 | com.risk-committee/risk-committee | Risk Committee | 0.1.0 | Find what could break an investment idea. Gives your AI assistant the hard ques… |
+| 2026-12-13 05:39:35 | com.scriptmasterlabs/sml-pay | SCRIPTMASTERLABS — SML Pay | 1.0.0 | Buyers-first x402 demand, claim preview, Money Leak, pricing and paywall starte… |
+| 2026-12-13 05:40:15 | [io.github.aoao-works/aleron](https://github.com/aoao-works/aleron) | Aleron | 0.3.0 | Checks Python and PyTorch code before it runs: tensor shapes, data leaks, ML me… |
+| 2026-12-13 05:40:35 | [io.github.ErikBahena/signalgrid-mcp](https://github.com/ErikBahena/signalgrid-mcp) | SignalGrid B2B Data & Hiring Signals | 1.0.0 | Live ATS jobs & hiring signals (590+ companies), web-to-Markdown + contacts + A… |
+| 2026-12-13 05:42:03 | [io.github.tanbopiao/tonglyu](https://github.com/tanbopiao/tonglyu) | tonglyu 同律 | 0.1.1 | Tonglyu scene-resonance-topology modeling operator suite (R0-R5). Pure stdlib,… |
+| 2026-12-13 05:44:18 | cloud.itera102.getit/download | GetIt Download | 2.0.0 | Queue authorized public media downloads, check quotas and export time-limited l… |
+| 2026-12-13 05:44:46 | io.world-pulse/worldpulse | WorldPulse | 1.14.0 | World news grouped into stories, each with how many outlets and countries repor… |
+| 2026-12-13 05:50:30 | my.unirent/rentals | unirent.my rentals | 1.0.0 | Search Malaysian rental listings from every major site and get typical rents by… |
+| 2026-12-13 05:53:15 | br.com.teudeus/biblia-com-fonte | Teu Deus | 1.0.0 | Sourced Bible answers, 3-minute daily episodes, videos and reading plans, in Br… |
+| 2026-12-13 05:54:27 | [io.github.kdurepo/seed-mcp](https://github.com/kdurepo/seed_mcp) | seed_mcp | 1.0.0 | Just say it: parallel sub-agents, hash memory, mini-apps and charts for any fie… |
+| 2026-12-13 05:56:07 | com.gaussbook/mcp | GaussBook Accounting & Contra Offset | 1.0.0 | Zero-cash vendor-customer bill offsets, multi-LLC eliminations, and GAAP ASC 40… |
+| 2026-12-13 05:56:41 | one.freeq/x402-gateway | x402 Freeq One | 0.2.0 | 373 pay-per-call tools for agents: enrichment, search, SEO, SEC, crypto, docs.… |
+| 2026-12-13 05:56:47 | [io.github.andoseiryu-atlassupport/japan-earnings-x402](https://github.com/andoseiryu-atlassupport/japan-financial-watch) | Japan Financial Watch — Earnings | 1.0.0 | Japanese stock earnings PDFs (日本株の決算資料) with cited pages. Free quotes, x402 pur… |
+| 2026-12-13 05:58:41 | [io.github.RilaFish/shopify-app-store-leads-mcp](https://github.com/RilaFish/shopify-app-store-leads-mcp) | Shopify App Store Scraper — Pricing, Em… | 1.0.0 | Extract Shopify App Store apps, USD pricing plans, developer emails, and compet… |
+| 2026-12-13 06:10:35 | [io.github.STOA-company/quantus-cloud](https://github.com/STOA-company/quantus-plugins) | Quantus Cloud | 0.4.2 | Korean & US stock backtesting, market/factor data, and human-confirmed order ca… |
+| 2026-12-13 06:13:45 | com.requestarium/mcp | Requestarium | 1.0.1 | Run, create and test your API collections (REST, GraphQL, gRPC) from AI agents,… |
+| 2026-12-13 06:17:10 | [io.github.sjw0328/pyi-doctor](https://github.com/sjw0328/pyi-doctor) | pyi-doctor | 2.3.2 | Build PyInstaller apps into a portable exe and installer, and diagnose antiviru… |
+| 2026-12-13 06:17:49 | wiki.lichen/lichen | Lichen | 1.0.0 | Read, search and edit collaborative wikis of markdown notes on the AT Protocol. |
+| 2026-12-13 06:18:00 | ai.openspeaker/mcp | OpenSpeaker | 1.0.0 | AI text-to-speech, dialogue, dubbing, STT, music, sound effects, and image gene… |
+| 2026-12-13 06:18:38 | [io.github.cookmervin/espresso-cash-mcp](https://github.com/cookmervin/espresso-cash-mcp) | Espresso Cash | 1.0.0 | Espresso Cash wallet for AI agents: USDC payments and MoneyGram on Solana, appr… |
 
 ## Data source
 
