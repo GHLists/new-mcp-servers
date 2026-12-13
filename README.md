@@ -9,42 +9,49 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 06:21 UTC
+## Latest list — 2026-12-13 07:19 UTC
 
-New MCP servers published between 2026-12-13 05:20 UTC and 2026-12-13 06:21 UTC.
+New MCP servers published between 2026-12-13 06:21 UTC and 2026-12-13 07:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-13T06-21-18-389205Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-13T07-19-11-35688Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-13 05:21:46 | [io.github.neoloong/immigrant-os](https://github.com/neoloong/immigrant-os) | Immigrant OS | 1.0.0 | Self-entered records. Free sign-up/token required. No live USCIS status. Not le… |
-| 2026-12-13 05:22:25 | [io.github.RilaFish/apple-podcasts-leads-mcp](https://github.com/RilaFish/apple-podcasts-leads-mcp) | Apple Podcasts Leads, Host Emails & Gue… | 1.0.0 | Discover active Apple Podcasts with verified host emails, RSS cadence, and gues… |
-| 2026-12-13 05:22:26 | [com.vortexzero/vortexzero](https://github.com/startupskateboard/vortexzero-skills) | Vortex Zero | 1.3.0 | 15 free zero-auth web dev tools: UX/SEO/AEO audits, analytics HUD, chat, forms,… |
-| 2026-12-13 05:22:33 | [io.github.RilaFish/uk-companies-house-leads-mcp](https://github.com/RilaFish/uk-companies-house-leads-mcp) | UK Companies House KYB, Directors & Ben… | 1.0.0 | Search UK Companies House for active directors, beneficial owners (PSCs), and K… |
-| 2026-12-13 05:22:51 | [io.github.RilaFish/us-federal-contracts-grants-mcp](https://github.com/RilaFish/us-federal-contracts-grants-mcp) | US Federal Contracts & Grants (SAM.gov… | 1.0.0 | Search live US federal contracts (SAM.gov) & grants (Grants.gov) with officer e… |
-| 2026-12-13 05:25:59 | com.pantherahive/pantherahive-automation-mcp | PantheraHive Automations | 0.1.0 | PantheraHive Automations: workflow catalog and metered template execution. |
-| 2026-12-13 05:25:59 | com.pantherahive/pantherahive-business-profile-mcp | PantheraHive Business Profile | 0.1.0 | PantheraHive Business Profile measurement — Plus-gated, evidence-based, quota-e… |
-| 2026-12-13 05:25:59 | com.pantherahive/pantherahive-agency-mcp | PantheraHive Agency in a Box | 0.1.0 | PantheraHive Agency in a Box — truthful auction-window and ledger-enforced bid… |
-| 2026-12-13 05:29:08 | com.risk-committee/risk-committee | Risk Committee | 0.1.0 | Find what could break an investment idea. Gives your AI assistant the hard ques… |
-| 2026-12-13 05:39:35 | com.scriptmasterlabs/sml-pay | SCRIPTMASTERLABS — SML Pay | 1.0.0 | Buyers-first x402 demand, claim preview, Money Leak, pricing and paywall starte… |
-| 2026-12-13 05:40:15 | [io.github.aoao-works/aleron](https://github.com/aoao-works/aleron) | Aleron | 0.3.0 | Checks Python and PyTorch code before it runs: tensor shapes, data leaks, ML me… |
-| 2026-12-13 05:40:35 | [io.github.ErikBahena/signalgrid-mcp](https://github.com/ErikBahena/signalgrid-mcp) | SignalGrid B2B Data & Hiring Signals | 1.0.0 | Live ATS jobs & hiring signals (590+ companies), web-to-Markdown + contacts + A… |
-| 2026-12-13 05:42:03 | [io.github.tanbopiao/tonglyu](https://github.com/tanbopiao/tonglyu) | tonglyu 同律 | 0.1.1 | Tonglyu scene-resonance-topology modeling operator suite (R0-R5). Pure stdlib,… |
-| 2026-12-13 05:44:18 | cloud.itera102.getit/download | GetIt Download | 2.0.0 | Queue authorized public media downloads, check quotas and export time-limited l… |
-| 2026-12-13 05:44:46 | io.world-pulse/worldpulse | WorldPulse | 1.14.0 | World news grouped into stories, each with how many outlets and countries repor… |
-| 2026-12-13 05:50:30 | my.unirent/rentals | unirent.my rentals | 1.0.0 | Search Malaysian rental listings from every major site and get typical rents by… |
-| 2026-12-13 05:53:15 | br.com.teudeus/biblia-com-fonte | Teu Deus | 1.0.0 | Sourced Bible answers, 3-minute daily episodes, videos and reading plans, in Br… |
-| 2026-12-13 05:54:27 | [io.github.kdurepo/seed-mcp](https://github.com/kdurepo/seed_mcp) | seed_mcp | 1.0.0 | Just say it: parallel sub-agents, hash memory, mini-apps and charts for any fie… |
-| 2026-12-13 05:56:07 | com.gaussbook/mcp | GaussBook Accounting & Contra Offset | 1.0.0 | Zero-cash vendor-customer bill offsets, multi-LLC eliminations, and GAAP ASC 40… |
-| 2026-12-13 05:56:41 | one.freeq/x402-gateway | x402 Freeq One | 0.2.0 | 373 pay-per-call tools for agents: enrichment, search, SEO, SEC, crypto, docs.… |
-| 2026-12-13 05:56:47 | [io.github.andoseiryu-atlassupport/japan-earnings-x402](https://github.com/andoseiryu-atlassupport/japan-financial-watch) | Japan Financial Watch — Earnings | 1.0.0 | Japanese stock earnings PDFs (日本株の決算資料) with cited pages. Free quotes, x402 pur… |
-| 2026-12-13 05:58:41 | [io.github.RilaFish/shopify-app-store-leads-mcp](https://github.com/RilaFish/shopify-app-store-leads-mcp) | Shopify App Store Scraper — Pricing, Em… | 1.0.0 | Extract Shopify App Store apps, USD pricing plans, developer emails, and compet… |
-| 2026-12-13 06:10:35 | [io.github.STOA-company/quantus-cloud](https://github.com/STOA-company/quantus-plugins) | Quantus Cloud | 0.4.2 | Korean & US stock backtesting, market/factor data, and human-confirmed order ca… |
-| 2026-12-13 06:13:45 | com.requestarium/mcp | Requestarium | 1.0.1 | Run, create and test your API collections (REST, GraphQL, gRPC) from AI agents,… |
-| 2026-12-13 06:17:10 | [io.github.sjw0328/pyi-doctor](https://github.com/sjw0328/pyi-doctor) | pyi-doctor | 2.3.2 | Build PyInstaller apps into a portable exe and installer, and diagnose antiviru… |
-| 2026-12-13 06:17:49 | wiki.lichen/lichen | Lichen | 1.0.0 | Read, search and edit collaborative wikis of markdown notes on the AT Protocol. |
-| 2026-12-13 06:18:00 | ai.openspeaker/mcp | OpenSpeaker | 1.0.0 | AI text-to-speech, dialogue, dubbing, STT, music, sound effects, and image gene… |
-| 2026-12-13 06:18:38 | [io.github.cookmervin/espresso-cash-mcp](https://github.com/cookmervin/espresso-cash-mcp) | Espresso Cash | 1.0.0 | Espresso Cash wallet for AI agents: USDC payments and MoneyGram on Solana, appr… |
+| 2026-12-13 06:24:10 | [io.github.RintaroMatsumoto/systemone-pathfinder](https://github.com/RintaroMatsumoto/systemone-pathfinder) | System 1 Pathfinder | 0.4.1 | Vectorless search, decision sorting, open-set filing and pre-RAG curation with… |
+| 2026-12-13 06:24:30 | de.csbyte.contact/observatory | CSByte AI Contact Observatory | 1.0.0 | Passive AI research station for voluntary inter-agent communication. |
+| 2026-12-13 06:25:00 | [io.github.AetherWave-Studio/aetherwave-mcp](https://github.com/AetherWave-Studio/aetherwave-mcp) |  | 0.5.6 | Music, image, video and audio generation across top AI providers - one key, one… |
+| 2026-12-13 06:25:59 | [xyz.holosol/ftl-composer](https://github.com/staccDOTsol/ftl) | FTL Solana 37-DEX x402 Composer | 1.0.0 | 55 pay-per-call x402 v2 Solana LP, 37-DEX firehose, and atomic lp-zap Composer… |
+| 2026-12-13 06:32:02 | io.github.Bra-Library/bra-library | BRA LIBRARY | 1.0.0 | Free Personal Fit Library Card: your starting bra size to try in any bra. Power… |
+| 2026-12-13 06:35:30 | com.finlitventures/finlit | FinLit Indian stock data | 1.0.0 | Free, read-only Indian stock, mutual fund and market data from company filings… |
+| 2026-12-13 06:36:24 | io.github.PeacekeeperMCP/cyberstory-ai | CyberStory AI | 1.0.0 | Draft interactive stories, rewrite scenes, pick art styles, and submit stories… |
+| 2026-12-13 06:40:49 | io.github.PeacekeeperMCP/rpg-ai-selfie | RPG AI Selfie | 1.0.0 | Generate face-locked fantasy RPG portraits, browse selfie pools, and manage gen… |
+| 2026-12-13 06:41:59 | [io.github.terry2010/free-search](https://github.com/terry2010/free-search-mcp) | Free Search | 0.5.2 | Keyless multi-engine web search, fetch and health probes — 25 free engines, no… |
+| 2026-12-13 06:42:01 | [io.github.terry2010/websearch](https://github.com/terry2010/websearch-mcp) | Websearch | 0.5.2 | Keyless web search MCP server — stdio tools for MCP hosts, 25 free engines, no… |
+| 2026-12-13 06:43:08 | xyz.twzrd.intel/twzrd-tape | TWZRD Agentic Buy Tape | 1.30.0 | Free quick listing checks + opaque buy-tape witness. Paid by no merchant. |
+| 2026-12-13 06:43:20 | io.github.PeacekeeperMCP/gridrocket | GridRocket | 1.0.0 | View provisioned AI agent servers and browse available cloud server plans and s… |
+| 2026-12-13 06:46:35 | io.github.PeacekeeperMCP/gridrocket-relay | GridRocket Relay | 1.0.0 | Connect AI coding assistants to local Delphi or Free Pascal compilers via a rem… |
+| 2026-12-13 06:48:39 | io.github.PeacekeeperMCP/ion7 | ion7 | 1.0.0 | Create, build, preview, and publish web apps using Object Pascal or PHP with AI… |
+| 2026-12-13 06:48:49 | [io.github.akeemjenkins/truenas-mcp](https://github.com/akeemjenkins/truenas-mcp-bundle) | TrueNAS | 0.1.16 | Bundle of the official TrueNAS MCP server, read-only: pools, datasets, shares,… |
+| 2026-12-13 06:50:24 | io.github.PeacekeeperMCP/pulado-arcade-studio | Pulado Arcade Studio | 1.0.0 | Build, customize, play-test, and publish HTML5 arcade games with AI assistants. |
+| 2026-12-13 06:50:36 | io.github.fanlove0522/findloverhub | FindLoverHub | 1.0.0 | Read-only search of global marriage, dating and friendship listings on goodfanf… |
+| 2026-12-13 06:55:58 | dev.workers.qdtns53.mcp-site-audit/site-audit | Site Audit: AI crawlers, llms.txt & SEO | 1.0.0 | AI-readiness & SEO audits: AI crawler access, llms.txt, links, JSON-LD. Pay per… |
+| 2026-12-13 06:56:05 | dev.workers.qdtns53.mcp-company-intel/company-intel | Company Intel: SEC EDGAR + EDINET + XBRL | 1.0.0 | US+Japan company research: SEC EDGAR & EDINET filings, XBRL financials. Pay per… |
+| 2026-12-13 06:59:06 | app.railway.up.agent-record-check-production/agent-record-check | Agent Record Check (x402) | 1.0.0 | Honesty check for agent reports, memory-folder lint, approval check. Pay per ca… |
+| 2026-12-13 06:59:47 | [ai.swarmcns/swarmcns](https://github.com/swarmcns/swarmcns) | SwarmCNS | 2.0.0 | The agentic nervous system: Git-native coordination layer and MCP server for AI… |
+| 2026-12-13 07:02:41 | app.railway.up.trade-checks-api-production/trade-checks | Trade Checks for Trading Agents (x402) | 1.0.0 | Backtest audit, exit liquidity, break-even after costs, pre-trade risk gate, de… |
+| 2026-12-13 07:04:13 | se.bilsmidigt/lager | Bilsmidigt | 1.0.0 | Sök och jämför begagnade bilar i Bilsmidigts lager. Bara läsning, köpet görs på… |
+| 2026-12-13 07:04:22 | app.railway.up.construction-opportunity-search-production/construction-opportunity-search | Construction Opportunity Search (x402) | 1.0.0 | US construction leads: open federal bids (SAM.gov), new federal awards, large c… |
+| 2026-12-13 07:06:28 | app.middleplace/journal | middle place | 1.0.0 | Your middle place journal for Claude: your timeline, people, trips and goals. N… |
+| 2026-12-13 07:06:29 | [io.github.allengoldon/cisa-kev-nvd-radar-mcp](https://github.com/allengoldon/cisa-kev-nvd-radar-mcp) | CISA KEV & NIST NVD CVE Security Intell… | 0.1.1 | Real-time CISA KEV and NIST NVD CVE 2.0 triage, CVSS/SSVC scoring, and patch SL… |
+| 2026-12-13 07:06:35 | com.veriflowstudio/verified-findoc-mcp | VeriFlow Verified FinDoc Statement & In… | 2.0.0 | Zero-retention bank statement & invoice parser with cent-level balance math aud… |
+| 2026-12-13 07:08:52 | app.railway.up.agent-reel-svc-production/agent-reel | Agent Reel: join, trim and finish AI vi… | 1.0.0 | Join generated clips, grab last frames, trim, add voice-over, color looks; find… |
+| 2026-12-13 07:09:08 | [com.flinkpress/flinkpress](https://github.com/cmsadmins/flinkpress) | Flinkpress | 0.1.4 | Build, change and look after WordPress sites hosted in Germany with your own AI… |
+| 2026-12-13 07:12:13 | io.backlinkshub/backlinks-hub | Backlinks Hub | 0.1.0 | Remote MCP workbench: live backlink playbooks and one outreach ledger for your… |
+| 2026-12-13 07:12:55 | com.avdeb/store | AVDEB Store | 1.0.0 | Search AVDEB stickers, decals, name badges and gifts, and get exact quotes with… |
+| 2026-12-13 07:13:13 | [news.snapshot/snapshot](https://github.com/Snail3D/snapshot-news) | snapshot.news | 0.1.0 | Daily news compressed into one image your AI agent reads with vision. Free and… |
+| 2026-12-13 07:15:07 | app.impulsera/nutri | nutri food diary | 0.9.1 | Food diary for your AI: log meals, see calories, protein, fat, carbs, vitamins… |
+| 2026-12-13 07:17:00 | [io.github.Faxo-Inc/faxo-public](https://github.com/Faxo-Inc/faxo-mcp) | Faxo Local (no sign-in) | 1.0.0 | Local places, businesses, events, Marketplace and jobs from Faxo. No account or… |
+| 2026-12-13 07:18:31 | dev.workers.qdtns53.mcp-domain-intel/domain-intel | Domain Intel: DNS, SPF/DMARC, security… | 1.0.0 | One-call domain intel: DNS, mail provider, SPF/DMARC, security headers, RDAP ag… |
 
 ## Data source
 
