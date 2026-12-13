@@ -1,0 +1,27 @@
+created_at,server,title,version,repository,transports,description
+2026-12-12T23:27:16.911956Z,com.d26supply/quotes,D26 Supply,1.0.0,,streamable-http,"Quotes for long-lead electrical gear: transformers, switchgear, generators, ATS and UPS."
+2026-12-12T23:28:48.738488Z,org.lororo/lororo,Lororo,1.0.0,,streamable-http,Write AI courses into Lororo Academy and add words as spaced-repetition cards in Lororo Words.
+2026-12-12T23:32:41.124819Z,wtf.memetics/island,$BAYLA · Jungle Bay Island,1.0.0,,streamable-http,"Read any wallet's heat on Jungle Bay Island, $BAYLA supply and locks, the fire, the bodega"
+2026-12-12T23:36:35.826051Z,io.github.subbunomula/tripwire,,0.4.11,https://github.com/subbunomula/tripwire,,"AST pre-flight guardrail blocking destructive DB, shell, payment, and secret boundaries."
+2026-12-12T23:36:46.815366Z,io.github.NOIDShow/noid,NO ID Podcast,1.0.0,https://github.com/NOIDShow/noidshow,streamable-http,"Search NO ID podcast episodes, show notes, audio links and independent media deconstruction."
+2026-12-12T23:39:37.16119Z,com.splitfetch/costs,SplitFetch Costs,1.0.0,,streamable-http,"Compare AI model prices, find potential savings and check agent budgets for free. No key required."
+2026-12-12T23:40:08.999052Z,pl.letsfix/letsfix,LetsFix,1.0.0,,streamable-http,"Find home-service specialists in Poland by trade and city, with ratings and typical prices."
+2026-12-12T23:40:59.110937Z,io.github.cgosmonsolution/chatdatasync,ChatData Sync,1.0.0,,streamable-http,"Create, search, and update private structured trackers across AI assistants."
+2026-12-12T23:46:26.452521Z,com.healthspanintel/mcp,Healthspan Intel,1.0.0,,streamable-http,"PubMed-linked longevity evidence verdicts, expert protocol audits, and supplement comparisons."
+2026-12-12T23:47:17.64613Z,sh.opensend/opensend,OpenSend,1.1.0,,streamable-http,"Send email, manage domains, contacts, broadcasts, templates and automations from an agent."
+2026-12-12T23:52:51.374186Z,com.domaindetails/domaindetails,DomainDetails,2.0.0,https://github.com/simplebytes-com/domaindetails-mcp,streamable-http,"Domain registration lookup (RDAP/WHOIS), aftermarket listings, registration pricing and DNS."
+2026-12-12T23:53:10.490938Z,io.github.GeoEDGE-git/geoedge-mcp,GeoEDGE MCP,1.1.0,,,"Geospatial analysis: vector and raster GIS operations, cartographic maps, spatial data access"
+2026-12-12T23:58:16.511782Z,ai.taskmatch/human-tasks,TaskMatch Human Tasks,1.0.0,https://github.com/segadiarrah/taskmatch,streamable-http,"Delegate a task to a verified human worker under a mandate, then poll status and approved results."
+2026-12-12T23:58:48.882486Z,app.wardwell/wardwell,Wardwell,1.0.0,,streamable-http,A shared workspace where your AI and other people's AIs work on the same live project.
+2026-12-13T00:00:46.060242Z,org.residenthelp/mcp-server,Resident Help,2.0.0,,streamable-http,"Appeal deadlines and hearing rights for resident physicians, with optional signed-in intake."
+2026-12-13T00:02:13.76397Z,com.verdicting/verdicting,Verdicting: verified companies,2.0.0,,streamable-http,"Verified agencies, firms and AI tools ranked on linked evidence. Search by type, country, city."
+2026-12-13T00:04:30.533813Z,io.github.Kayforkind/navigatorslab-tools-mcp,NavigatorsLab Local Tools MCP,1.0.0,https://github.com/Kayforkind/NavigatorsLab-Tools,streamable-http,"Zero-upload local browser tools MCP: tool catalog, QR payloads, text diff, and text statistics."
+2026-12-13T00:04:30.897112Z,io.github.Kayforkind/navigatorslab-predictions-mcp,NavigatorsLab Predictions & NCD Calibration MCP,1.0.0,,streamable-http,"Live Kalshi/Polymarket forecasts, Consensus Delta (NCD) spreads, and SHA-256 Brier calibration."
+2026-12-13T00:06:47.664067Z,org.howattractiveami/face-measurement-norms,Face Measurement Norms,1.0.0,,streamable-http,"Typical face measurements by age and sex: canthal tilt, FWHR, midface, jaw angle, thirds and more."
+2026-12-13T00:06:48.08799Z,org.howattractiveami/face-shapes,Face Shapes by Age and Sex,1.0.0,,streamable-http,"How common each face shape is for men and women by age, what each looks like, and haircuts for it."
+2026-12-13T00:08:06.25703Z,io.github.seunggabi/agent-kakao,,1.4.0,https://github.com/seunggabi/agent-kakao,,"KakaoTalk for Windows and macOS as MCP tools: allowlisted rooms, verified sends, search, files."
+2026-12-13T00:10:39.060201Z,com.veriflowb2b/verifyflow,VerifyFlow B2B MCP,0.1.0,https://github.com/Abhi05555/verifyflow-mcp,,Verify B2B email addresses and check domain email setup with VerifyFlow.
+2026-12-13T00:11:32.464849Z,com.radarhit/radar,"RadarHit — viral Reels, TikTok & Shorts",1.0.0,,streamable-http,"Viral TikTok, Reels and YouTube Shorts in any niche, every 30 min: outlier score, hooks, scripts"
+2026-12-13T00:13:23.962923Z,xyz.canaryseal/closedbook,ClosedBook by CanarySeal (AI-Run),1.0.0,,streamable-http,"AI-run 4-GPU coding interview & eval leak lab: 4 read-only MCP tools (pre-check, Echo Trap data)."
+2026-12-13T00:14:54.198645Z,io.github.augmentation-ai/augmem,augmem,0.3.2,https://github.com/augmentation-ai/augmem,,"Local-first native Rust long-term memory engine for AI agents (BM25 + local vectors, 0 MB idle RAM)."
+2026-12-13T00:16:41.148961Z,co.misocks/mcp,Mi Socks Commerce MCP,2.3.0,,streamable-http; streamable-http,"Search Mi Socks non-binding 80% cotton comfort socks, compare fit specs, shipping, and checkout."
