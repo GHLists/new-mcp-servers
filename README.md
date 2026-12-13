@@ -9,46 +9,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 14:19 UTC
+## Latest list — 2026-12-13 15:21 UTC
 
-New MCP servers published between 2026-12-13 13:22 UTC and 2026-12-13 14:19 UTC.
+New MCP servers published between 2026-12-13 14:19 UTC and 2026-12-13 15:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-13T14-19-33-914203Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-13T15-21-37-02508Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-13 13:22:19 | com.kiraala/mcp | Kiraala | 1.0.0 | Rent items or rent out yours in Türkiye: electronics, camping gear, baby produc… |
-| 2026-12-13 13:23:11 | [io.github.vijay-ps/office-suite-mcp](https://github.com/vijay-ps/Office-Suite-MCP) | Office Suite MCP | 0.5.0 | Local Windows MCP server for Word, Excel, PowerPoint, and LibreOffice Writer, C… |
-| 2026-12-13 13:30:48 | eu.webrobot/webrobot | WebRobot AI Lab | 2.14.7 | AI agents that build and run data pipelines, agents and apps on Spark, in your… |
-| 2026-12-13 13:30:52 | io.github.framecapteam/framecap | FrameCap | 1.3.3 | Lets an agent watch YouTube videos: timestamped frames, transcript and details,… |
-| 2026-12-13 13:33:46 | ai.canaryprotect/canary | Canary Protect \| Insurance Knowledge | 0.7.0 | Neutral Hong Kong insurance facts for AI assistants: cover checks, plan limits… |
-| 2026-12-13 13:34:58 | com.andreasgebele/unternehmenswert | Unternehmenswert-Rechner (Mittelstand D… | 1.0.0 | Company valuation for German SMEs: EBITDA x DUB industry multiples, by M&A advi… |
-| 2026-12-13 13:37:19 | app.womsy/womsy | Womsy | 1.0.0 | Design, run and analyze conjoint, MaxDiff, pricing and other research surveys i… |
-| 2026-12-13 13:39:10 | io.github.ahmadelhendawy1/ai4edutech | AI4EduTech | 1.0.0 | Read-only MCP server for AI4EduTech: AI teaching tools for teachers. |
-| 2026-12-13 13:42:20 | org.causaic/operator | Causaic Operator | 0.1.0 | Ask your club or group once: polls, headcounts, volunteers, files. Members answ… |
-| 2026-12-13 13:42:21 | org.causaic/contributor | Causaic Contributor | 0.1.0 | Answer polls, headcounts and calls for help from your clubs, groups and causes… |
-| 2026-12-13 13:44:00 | [io.github.KEithwy1030/opuas-mcp](https://github.com/KEithwy1030/opuas-mcp) | OpuAs Football Data | 0.1.0 | Football event-level data: live win probability, xG shots, pass networks for 10… |
-| 2026-12-13 13:45:37 | [io.github.miOS99/specjalista-od-allegro-mcp](https://github.com/miOS99/specjalista-od-allegro-mcp) | Specjalista od Allegro MCP | 1.0.0 | Connects ChatGPT, Claude and Grok to your Allegro seller account and Allegro Ad… |
-| 2026-12-13 13:47:08 | [io.github.ashanpicture-hue/narrowband](https://github.com/ashanpicture-hue/narrowband) |  | 0.1.1 | Drop-in stdio MCP proxy that slims tool definitions and bounds oversized respon… |
-| 2026-12-13 13:48:42 | [org.synthub/osc-bridge](https://gitlab.com/Roomi-Fields/osc-bridge) | osc-bridge | 0.28.0 | OSC ↔ MIDI bridge for synthesizers and DAWs, with the SyntHub catalogue. A MIDI… |
-| 2026-12-13 13:48:45 | [io.github.evios/agent-inbox](https://github.com/evios/evios-mcp-servers) | AgentInbox MCP Server | 1.0.0 | Disposable email inboxes and webhook catchers with server-side /wait OTP extrac… |
-| 2026-12-13 13:48:45 | [io.github.evios/cite-check](https://github.com/evios/evios-mcp-servers) | CiteCheck MCP Server | 1.0.0 | Deterministic citation verifier across OpenAlex, Crossref, arXiv, and PubMed +… |
-| 2026-12-13 13:48:45 | [io.github.evios/mcp-gateway](https://github.com/evios/evios-mcp-servers) | MCPGateway MCP Server | 1.0.0 | Multi-server MCP edge proxy with Read-Only Guardrails, PII redaction, and audit… |
-| 2026-12-13 13:48:46 | [io.github.evios/pdf-to-json](https://github.com/evios/evios-mcp-servers) | PDFtoJSON MCP Server | 1.0.0 | Schema-validated bank statement and invoice PDF extraction to verified JSON and… |
-| 2026-12-13 13:48:46 | [io.github.evios/sign-check](https://github.com/evios/evios-mcp-servers) | SignCheck MCP Server | 1.0.0 | 12-point agreement risk checker and modular SaaS, NDA, freelance, and SOW contr… |
-| 2026-12-13 13:48:46 | [io.github.evios/vibe-security](https://github.com/evios/evios-mcp-servers) | VibeSecurity MCP Server | 1.0.0 | 80-check external security scanner mapped to OWASP, SOC 2, ISO 27001, and PCI D… |
-| 2026-12-13 13:50:45 | [io.github.dirty1234dirty-dev/fons-mnemosyne](https://github.com/dirty1234dirty-dev/fons-mnemosyne) | Fons-Mnemosyne's | 0.6.1 | Local-first, event-sourced AI memory with a hash-chained ledger, hybrid retriev… |
-| 2026-12-13 13:51:48 | com.magpiemill/magpiemill | Magpie Mill | 0.1.0 | Generate and edit AI images and videos over MCP, paid per use with permanent CD… |
-| 2026-12-13 13:52:31 | io.github.prakh-yat/awwtomation | Awwtomation MCP | 1.0.0 | One OAuth MCP URL for 100+ SaaS tools like Shopify, HubSpot and Stripe. Read-on… |
-| 2026-12-13 13:52:58 | com.coachrocks/coachrocks | CoachRocks | 1.0.0 | Reviews one coaching session transcript against the ICF Core Competencies, with… |
-| 2026-12-13 13:56:02 | [io.github.vijay-ps/officepilot-mcp](https://github.com/vijay-ps/OfficePilot-MCP) | OfficePilot MCP | 0.6.0 | OfficePilot MCP for Windows: Word, Excel, PowerPoint, and LibreOffice Writer, C… |
-| 2026-12-13 14:00:34 | [io.github.pavel-holub/x402-data-quality-agent-kit](https://github.com/pavel-holub/x402-data-quality-agent-kit) | x402 Data Quality | 0.1.0 | Offline plans and synthetic examples for paid CSV, JSON and public email DNS re… |
-| 2026-12-13 14:06:08 | [dev.liveme/liveme](https://github.com/otwacloud/liveme-mcp) | liveme.dev | 1.5.0 | Free liveme.dev hosting from your AI: deploy, starters, site audit, logs, domai… |
-| 2026-12-13 14:10:12 | ai.tryklint/klint | Klint | 1.0.0 | Live social data across TikTok, Instagram, YouTube, X, Reddit and LinkedIn, plu… |
-| 2026-12-13 14:10:20 | cloud.alsaba/alsaba-cloud-mcp | Alsaba Cloud — Saudi Construction & GTP… | 1.0.0 | Free Saudi construction calculators: GTPL Art. 72 delay penalty, 15% VAT IPC &… |
-| 2026-12-13 14:15:33 | [io.github.AgentTanuki/x402-payment-recovery](https://github.com/AgentTanuki/agent-guild) |  | 2.10.0 | Free x402 payment recovery checks for lost responses, duplicate charges and mis… |
-| 2026-12-13 14:15:34 | com.lineterminal/lineterminal | LineTerminal | 0.5.0 | Live sports odds, player props, EV scans, NHL goalies, Money Flow & parlay pric… |
-| 2026-12-13 14:18:32 | [io.github.fhria5/phantomskill](https://github.com/fhria5/phantomskill) | PhantomSkill | 0.2.2 | Local skill router: security-scans agent skills, loads only matches via MCP. |
+| 2026-12-13 14:23:54 | io.github.cyber-tribe/fpga-testbench | CyberTribe FPGA Testbench | 1.0.0 | Run Icarus Verilog testbenches in the cloud; returns simulation output and a wa… |
+| 2026-12-13 14:25:51 | com.rulemat/desk-sizer | RuleMat: Desk Mat Sizing, Keyboard Foot… | 1.0.0 | Calculate desk mat sizing for 60% to 100% keyboards and compare felt, leatheret… |
+| 2026-12-13 14:25:58 | co.com.i-me/ime-cliente | I-ME · Equipos biomédicos | 1.0.0 | Search the I-ME medical equipment catalog (Colombia), get datasheets and reques… |
+| 2026-12-13 14:28:39 | io.github.architech-group/architech | ArchiTech Studio | 0.1.0 | OMI property valuations, floor plans and zone watchlists for Italian real estat… |
+| 2026-12-13 14:29:36 | solutions.efficio/bidup | BIDUP - Israeli public tenders | 1.0.0 | Search open Israeli public tenders and register a business for its owner (email… |
+| 2026-12-13 14:41:34 | uk.co.tubehound/hound | Tube Hound — Live London Transit | 1.1.4 | Live London Tube, Overground, Elizabeth line, DLR, strikes, weekend closures, s… |
+| 2026-12-13 14:42:03 | [io.github.danishashko/cliniko-mcp](https://github.com/danishashko/cliniko-mcp) | Cliniko (unofficial) | 0.1.0 | Unofficial Cliniko MCP server, not affiliated with Cliniko. Read-only schedules… |
+| 2026-12-13 14:48:26 | [io.github.CoderSufiyan/apimend-mail](https://github.com/CoderSufiyan/apimend) | Apimend Mail | 0.2.0 | Send, test, and inspect app & AI-agent email via Hosted Remote MCP (OAuth 2.1)… |
+| 2026-12-13 14:50:39 | io.estuarinemapping/estuarine-mapping | Estuarine mapping | 0.1.0 | Draw estuarine maps from text, with a picture and links to open, share and chan… |
+| 2026-12-13 14:53:22 | [io.github.sechot/sechot-mcp](https://github.com/sechot/sechot-mcp) | SecHOT — Live CISA KEV, EPSS & CVE Inte… | 1.0.1 | Free MCP for CISA KEV, EPSS, CVE lookups, vendor advisories, and daily security… |
+| 2026-12-13 14:53:41 | com.subnomic/subnomic | Subnomic | 1.1.0 | Scoped, recorded access for AI agents to Kubernetes, hosts and databases. Sign… |
+| 2026-12-13 14:55:34 | com.greencoastinvestments/gci-real-estate | Green Coast Investments — Costa Rica re… | 0.106.1 | Read-only Costa Rica listings for AI agents: search, detail, locations, and inq… |
+| 2026-12-13 15:00:56 | [io.github.federicolucca/mbyt-mcp](https://github.com/federicolucca/measure-before-you-train) | Measure Before You Train | 0.15.1 | Does your AI agent beat a do-nothing baseline? Intervals and a ship/fix/not-sho… |
+| 2026-12-13 15:01:36 | ch.kidesk/catalog | KIDESK | 1.0.0 | Search active products and services and look up their selling prices in your KI… |
+| 2026-12-13 15:02:44 | [co.hiasynth/humanity](https://github.com/hi-synth/hiasynth-mcp-server) | Hiasynth Humanity — European demographi… | 1.0.2 | Europe's population layer: demographic and market data to 1 km², shaped into yo… |
+| 2026-12-13 15:04:16 | it.sseenn/sseenn | sseenn | 1.0.0 | Your film watchlist: what to watch from your own list, where it streams, and li… |
+| 2026-12-13 15:06:17 | [io.github.quod-lang/quodlang](https://github.com/quod-lang/quodlang) | Quod (quodlang) | 1.2.0 | Proved functions: Z3 checks each contract, and contracts that leave the result… |
+| 2026-12-13 15:09:14 | com.to-domaster/todomaster | TodoMaster | 1.0.0 | Tasks, notes and a daily schedule your AI can read and write. What you say in c… |
+| 2026-12-13 15:12:33 | de.deutschland-termine/events | Deutschland-Termine | 1.0.0 | Search ~40,000 public events across Germany by region, date, category, price, a… |
+| 2026-12-13 15:13:07 | com.lumeedit/lumeedit | LumeEdit | 1.0.0 | Turn long videos into short captioned clips, then export, post and schedule the… |
+| 2026-12-13 15:13:07 | [io.github.MrManny/drone-path](https://github.com/MrManny/drone-path) | Drone Path | 2.4.2 | Search DJI drone recording archives, inspect telemetry, extract keyframes, and… |
+| 2026-12-13 15:13:35 | com.foundercatalog/directory | FounderCatalog | 1.1.0 | Find startups and open-source alternatives. Compare costs and migration guides… |
+| 2026-12-13 15:14:08 | [io.github.PeterBooker/kazari](https://github.com/PeterBooker/kazari) | Kazari | 1.7.1 | Publish, edit and share HTML pages from AI agents on your own domain |
+| 2026-12-13 15:16:37 | [io.github.BetaBots-LLC/latticegate](https://github.com/BetaBots-LLC/latticegate) | latticegate | 0.2.0 | Post-quantum (ML-DSA) token, policy and token-size answers for coding assistant… |
+| 2026-12-13 15:18:09 | [com.kronveno/mcp](https://github.com/rozetyp/kronveno-mcp) | Kronveno | 1.0.0 | Where AI engines cite you, and what to write to get cited. GEO/AEO measurement… |
+| 2026-12-13 15:18:33 | [io.github.musakurel/kugu](https://github.com/musakurel/kugu-cli) | Kugu — App Store Screenshot Designer | 1.2.1 | Design 1320x2868 iPhone App Store screenshots from an App Store URL or 3 captur… |
+| 2026-12-13 15:21:16 | [io.github.sriharideveloper/thamara-mcp](https://github.com/sriharideveloper/thamara-mcp) | Thamara Risk Oracle MCP | 1.0.0 | Calibrated financial risk quantiles, CVaR, crash odds & Mean-CVaR weights over… |
 
 ## Data source
 
