@@ -1,0 +1,41 @@
+created_at,server,title,version,repository,transports,description
+2026-12-13T16:22:38.443229Z,com.surfparking/surf-parking,Surf Parking,1.0.0,,streamable-http,"Search live, bookable beach parking with real spaces left and prices. Book at surfparking.com."
+2026-12-13T16:23:03.007512Z,com.speedscale/proxymock,proxymock,2.5.1616,,,"Record, mock, and replay real API and database traffic so coding agents can test against it."
+2026-12-13T16:23:08.078093Z,com.trisferico.x402/aegis-402,AEGIS-402 Base DeFi & Risk MCP,1.0.0,,streamable-http,"Base L2 DeFi risk, anti-honeypot preflight veto & web-to-md API paid via x402 USDC."
+2026-12-13T16:25:49.447116Z,com.firstvendorin/new-business-counts,FirstVendorIn,1.0.0,,streamable-http,"Counts of new business openings, moves, build-outs and inspection warnings by US city and ZIP."
+2026-12-13T16:31:07.351349Z,ai.ablion/ablion-zdr-mcp,ABLION,2.1.0,,streamable-http,"Run AI chat, coordinate agents with Legion, and use ABLION tools for search and image generation."
+2026-12-13T16:31:25.996967Z,io.github.Ponchia/riscontro,Riscontro,0.2.0-beta.4,https://github.com/Ponchia/riscontro,,"Review GitHub, npm, search and site trends locally. Starts with a read-only synthetic demo."
+2026-12-13T16:34:40.382658Z,com.deploytowp/deploytowp,DeployToWP,0.1.0,,,Convert a website to Elementor JSON using a DeployToWP account from the CLI or MCP.
+2026-12-13T16:39:25.629298Z,app.casatax/casatax,CasaTax,1.0.0,,streamable-http,"Spanish property taxes for owners: Modelo 210, holiday-let VAT, deadlines, IBI and Cadastre."
+2026-12-13T16:39:28.778868Z,io.github.adamtomsltd/teams-message-extractor,Teams Message Extractor,0.1.0,,,Read-only access to your Microsoft Teams messages via the Teams Message Extractor extension.
+2026-12-13T16:41:46.348577Z,ai.makedrama/makedrama,MakeDrama,0.1.0,,streamable-http,"Short drama series from chat: scripts, cast, shot lists and cast pictures. Paid plans soon."
+2026-12-13T16:43:38.7689Z,com.fundclash/fundclash-readonly,FundClash (read-only),1.0.0,,streamable-http,"Read-only FundClash discovery for bots: contests, standings, market status, docs."
+2026-12-13T16:44:42.021552Z,tech.theatre-of-sloth/catalogue,,1.0.0,,streamable-http,"Digital downloads for small businesses, $0.38-$6, payable per item over x402 in USDC on Solana."
+2026-12-13T16:45:23.806517Z,com.usenadia/mcp,UseNadia,1.0.0,,streamable-http,"Schedule and publish social posts, read analytics, answer comments and DMs on your own channels."
+2026-12-13T16:46:05.85891Z,io.github.m121/archseed,Archseed,0.3.3,https://github.com/m121/art_ai,,"Local MCP for coding agents: project contracts, architecture scans, baseline checks, and agent sync."
+2026-12-13T16:48:01.525086Z,io.github.AIKitLLC/agul,AGUL,0.1.1,https://github.com/AIKitLLC/Adaptive-Generative-UI-Library-AGUL,,Generate admin UI configs from OpenAPI or JSON Schema documents for AI agents.
+2026-12-13T16:49:26.947454Z,io.github.VCoder25/vugola-mcp,Vugola,1.4.2,https://github.com/VCoder25/vugola-mcp,streamable-http,"Clip videos into captioned shorts, add captions, and schedule posts from AI agents."
+2026-12-13T16:49:50.02808Z,io.github.zeyadelshreef99/local-memory-bridge,,0.1.2,https://github.com/zeyadelshreef99/local-memory-bridge,,"Encrypted local project memory shared by Codex, Claude Code and Antigravity via MCP."
+2026-12-13T16:50:13.642023Z,co.givelink/mcp,Givelink,0.1.0,,streamable-http,"Find US and Greek nonprofits on Givelink, see what they need, and check fit. Read-only, no sign-in."
+2026-12-13T16:51:07.43364Z,io.github.doricstack/mcp-broker,mcp-broker,2.2.0,https://github.com/doricstack/mcp-broker,,Local MCP broker that exposes one compact entry for many upstream servers.
+2026-12-13T16:53:47.685109Z,nl.korrhaus/custom-grip-socks,KORRHAUS Custom Grip Socks,2.2.0,,streamable-http,"Design custom grip socks for studios and brands, estimate costs and start a quote on KORRHAUS."
+2026-12-13T16:54:10.28779Z,io.github.HYPD-AI/ads,HYPD AI - Paid Ads & Analytics,1.3.0,https://github.com/HYPD-AI/hypd-mcp-registry,streamable-http,"Google Ads, Meta (Facebook) Ads, GA4 and Merchant Center analysis in plain language."
+2026-12-13T16:54:57.114912Z,run.bead/bead,bead,0.1.0,,streamable-http,"Linux machines in the cloud for AI agents: create, pause, snapshot, fork, delete, run commands."
+2026-12-13T16:55:59.522141Z,com.dutigo/dutigo,Dutigo: tariff codes and import duty,1.1.0,,streamable-http,"HTS codes and import duty for the US, UK, EU, Canada and Australia, from the official tariffs."
+2026-12-13T16:56:26.375419Z,io.github.Ary0520/leaka,Leaka,0.1.0,https://github.com/Ary0520/Leaka-AI,,Uses your web app in a real browser like a person would. Reports only bugs it can reproduce twice.
+2026-12-13T16:56:34.517873Z,fm.callboard/connector,Callboard,1.0.1,https://github.com/callboardfm/callboard-mcp,streamable-http; sse,Concert booking intelligence: run and read Promoter Briefs from Claude or ChatGPT.
+2026-12-13T17:00:20.652899Z,io.github.tuan10208-prog/shopify-products-price-drift-mcp,"Shopify Products, Prices & Drift Monitor (MCP)",1.0.0,https://github.com/tuan10208-prog/shopify-products-price-drift-mcp,streamable-http,"Pure-HTTP Shopify products, prices, stock availability & batch drift monitor MCP."
+2026-12-13T17:00:23.112545Z,io.github.tuan10208-prog/b2b-domain-lead-enricher-mcp,"Website Contact, Email & Tech Stack Scraper (B2B MCP)",1.0.0,https://github.com/tuan10208-prog/b2b-domain-lead-enricher-mcp,streamable-http,"Pure-HTTP B2B domain contact, GDPR-safe role email, MX/SPF/DMARC & tech stack intelligence MCP."
+2026-12-13T17:01:17.394469Z,com.tallysol/mcp,TallySol ERP & POS,1.0.0,https://github.com/tallysol/antigravity-plugin,streamable-http; streamable-http,"Hosted OAuth 2.1 MCP server for TallySol POS, inventory, purchasing, receivables & IVA reporting."
+2026-12-13T17:02:29.272501Z,com.notifizz/mcp,Notifizz,1.0.0,,streamable-http,"Create and test product, transactional and marketing notifications. Your team publishes."
+2026-12-13T17:03:42.95093Z,com.ghostreports/ghost-reports,Ghost Reports,1.0.0,,streamable-http,Verify npm/PyPI packages and US case citations. Every answer has a verifiable receipt.
+2026-12-13T17:05:36.569495Z,io.sellster/sellster,Sellster,1.10.0,,streamable-http,"Run your online business: sales pages, checkout, contacts, newsletters, courses and automations."
+2026-12-13T17:09:46.20366Z,com.everylisting/mcp,EveryListing: Dominican Republic real estate,1.0.0,,streamable-http,"Every public property listing in the Dominican Republic: search, comparables, market stats, guides."
+2026-12-13T17:10:41.769665Z,com.mindtherapyny/mcp,Mind Therapy NY,1.0.0,,streamable-http,"Read-only search of Mind Therapy NY: online therapy in New York, insurance, cost and articles."
+2026-12-13T17:13:27.340513Z,com.brandexa/mcp,Brandexa — Brand Data & Intelligence,1.4.0,,streamable-http,"Discover, compare and benchmark brands with structured brand data and intelligence."
+2026-12-13T17:13:45.032395Z,com.autolay/floor-planner,Autolay floor planner,1.0.0,,streamable-http,"Plan a floor in any room: layout, waste, cut pieces and packs to buy."
+2026-12-13T17:14:11.006536Z,io.github.alphaonedev/ai-memory,ai-memory,1.0.0,https://github.com/alphaonedev/ai-memory-mcp,,"Persistent local-first memory for AI agents: SQLite MCP server, HTTPS API and CLI. Apache-2.0."
+2026-12-13T17:15:12.702888Z,co.mysophos/sophos,Sophos Scripture Practice,1.0.0,,streamable-http,"Full Sophos membership required. Verify Scripture, read daily prompts and answer timed steps."
+2026-12-13T17:16:19.948568Z,com.faxsprout/faxsprout,FaxSprout,1.2.0,,streamable-http,Quote and prepare US and Canadian faxes for human approval. Check status and delivery receipts.
+2026-12-13T17:17:44.320342Z,io.github.gamai-io/proofgate-runtime,ProofGate Runtime,0.3.16,https://github.com/gamai-io/proofgate-runtime,,Evidence-first claim verification and signed receipts for AI agents.
+2026-12-13T17:18:24.732227Z,io.github.oozoofrog/aistats,AIStats,0.5.1,https://github.com/oozoofrog/aistats,,"Local macOS hardware monitor and <4 KiB MCP server for CPU, GPU, memory, process trees & orphans."
