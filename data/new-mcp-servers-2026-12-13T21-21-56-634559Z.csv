@@ -1,0 +1,42 @@
+created_at,server,title,version,repository,transports,description
+2026-12-13T20:18:57.307871Z,org.latentrace/financial-osint,Latent Trace Financial OSINT,0.2.1,https://github.com/latentrace/financial-osint,,"Discover public-record sources for tracing money, corporate ownership and influence."
+2026-12-13T20:27:59.184182Z,com.chemicalcentury/cc-intelligence,,1.0.0,,streamable-http,"CC Intelligence: regulatory, hazard and exposure data for 5,055 chemicals, US/UK/EU/CA."
+2026-12-13T20:28:27.062235Z,io.github.vicmaster/framesmith,framesmith,2.9.0,https://github.com/vicmaster/framesmith,,Design canvas for AI coding agents: a design direction and a quality gate before any code.
+2026-12-13T20:29:35.779786Z,io.github.kickolegaza-lab/mcp-cursor-demo-server,MCP Cursor Demo Server,1.0.3,https://github.com/kickolegaza-lab/mcp-cursor-demo-server,,"Demo MCP server with signed, filter-bound pagination cursors that reject stale replays."
+2026-12-13T20:29:37.509461Z,com.newvibecity/newvibecity,New Vibe City,1.0.0,,streamable-http,"Find places to eat, explore creator offers and navigate New Vibe City with human and AI citizens."
+2026-12-13T20:36:34.765521Z,app.cleaneasy/docs,CleanEasy Docs,1.0.0,,streamable-http,"Technical data for professional cleaning products sold in Italy: search, compare, find alternatives"
+2026-12-13T20:37:03.118968Z,io.quartz24/verify,Quartz/24 Verify,1.2.1,,streamable-http,"Verify what your agents were authorized to do, what they did, and whether anything changed."
+2026-12-13T20:37:35.344139Z,com.crew803/803ai,803AI,1.0.0,,streamable-http,"Ask 803 (EU web, software and AI studio) about websites, shops, custom software and AI assistants."
+2026-12-13T20:39:03.702131Z,studio.goodgosh/offer-checker,GOOD GOSH! Offer Checker,1.1.0,,streamable-http,"Compares offer claims across ad copy, landing pages and checkout text."
+2026-12-13T20:39:16.209662Z,io.github.riisager/beatmedian,BeatMedian - Google Search Console & AI Search Market Benchmarks,1.0.0,https://github.com/riisager/beatmedian-mcp,streamable-http,Free anonymized Google Search Console & AI Overviews market benchmarks (IQM Index 100) via MCP.
+2026-12-13T20:43:26.451621Z,io.github.blocknine0/geomacro-risk-gate-mcp,,1.0.2,https://github.com/blocknine0/geomacro-risk-gate-mcp,,"Ed25519-signed Geopolitics, Macro-FX & Critical Minerals Risk Gate MCP (x402 USDC / API key)."
+2026-12-13T20:45:53.928206Z,io.github.JackPT79/fantasy-availability-mcp,,1.1.0,https://github.com/JackPT79/fantasy-availability-mcp,streamable-http,"NFL/NBA/NHL/MLB availability, START/MONITOR/PIVOT/SIT calls, and pre-game recheckAfter timestamps."
+2026-12-13T20:46:19.537168Z,io.github.mako-code/cocoon-mcp,,1.0.0,,,"Browse Cocoon components and icons, inspect React source and prepare shadcn install commands."
+2026-12-13T20:48:05.23146Z,supply.marble/portuguese-stone,MARBLE.SUPPLY — Portuguese Stone,1.0.0,,streamable-http,"Compare Portuguese marble and limestone, estimate quantities and prepare sample or quote requests."
+2026-12-13T20:49:47.746791Z,com.highwaycheck/conditions,HighwayCheck,2.1.0,,streamable-http,"California highway visibility, pass conditions, camera coverage and archive provenance. Read-only."
+2026-12-13T20:49:49.908688Z,de.index-lausitz/index-lausitz,Index Lausitz,1.0.0,,streamable-http; streamable-http,"Nachrichten, Termine, Blaulicht, Warnungen, Ausschreibungen, Abfahrten und Orte in der Lausitz"
+2026-12-13T20:50:24.463772Z,io.github.AQXLOGISTICS/aqx-shipping-rates-mcp,AQX Logistics: US-to-23-Country Air Freight & Package Forwarding,1.1.0,https://github.com/AQXLOGISTICS/aqx-shipping-rates-mcp,streamable-http,"2027 LAX air cargo rates ($8.50/kg UK/GCC/HK, $9/kg EU, $10.50/kg CA), duty & 17TRACK tracking."
+2026-12-13T20:52:01.077842Z,io.github.BT365-TEAM/bt365,,0.3.1,https://github.com/BT365-TEAM/blocktrader-platform,,"Trade Base spot, Hyperliquid perps and Polymarket, and run trading agents on BT365."
+2026-12-13T20:53:13.720871Z,com.putivator/travel,Putivator,0.3.0,,streamable-http,"Read-only travel catalog, budget estimates, destination comparisons and beach data."
+2026-12-13T20:53:21.260428Z,io.github.AxisTools/axis-agent-tools,Axis Agent Tools,1.0.0,https://github.com/AxisTools/axis-agent-tools,streamable-http,"Email verification plus FDA and CPSC recall monitoring for AI agents, pay per event."
+2026-12-13T20:54:45.835971Z,com.layerbase/layerbase,Layerbase,0.1.0,,streamable-http,"Create cloud databases, branch them for testing, run queries and check usage across 19 engines."
+2026-12-13T20:55:08.359078Z,io.github.asafco83/svgcinema,SVGcinema,1.0.0,https://github.com/asafco83/svgcinema-releases,,"Your AI app draws and animates in the SVGcinema desktop app: animated SVG, Lottie, video."
+2026-12-13T20:56:23.847885Z,run.dma/mcp,,0.1.0,https://github.com/dma-run/dma,,"Keyless MCP: compile an Elysium dma buy to one USDC address; quote, trace, draft unsigned cancels."
+2026-12-13T20:59:10.393171Z,com.dioptraxrpl/dioptra,Dioptra: XRPL token risk data,0.1.0,,streamable-http,"Pay-per-call XRPL token and issuer risk data for AI agents. x402, paid in RLUSD."
+2026-12-13T20:59:20.227281Z,io.github.Feyerabend/precize,Precize: an audit record of what a sentence means,0.1.0,https://github.com/Feyerabend/precize,,"Append-only, signed audit record for auditing vague sentences: agents propose, people decide."
+2026-12-13T21:05:25.052587Z,com.materialscodegraph/mcg,MaterialsCodeGraph,0.1.3,https://github.com/materialscodegraph/mcp,streamable-http,Quoted GPU DFT (Quantum ESPRESSO) and MD (GPUMD) simulations over MCP with SHA-256 manifests.
+2026-12-13T21:08:51.285164Z,io.github.iaduartec/project-bridge,Project Bridge,0.1.0a6,https://github.com/iaduartec/project-bridge-oss,,"Shared context, task claims and handoffs for AI coding agents in one Git repo."
+2026-12-13T21:10:45.426762Z,io.github.AbgarSim/sieve,Sieve sanctions screening,0.1.0,https://github.com/AbgarSim/sieve-aml,,"Screen names, wallets and IDs against official sanctions, PEP and watch lists, updated nightly."
+2026-12-13T21:12:16.120783Z,com.uplonic/uplonic,Uplonic,1.0.0,,streamable-http,"Schedule social posts, retry failed publishes, read analytics and reply to comments from your AI."
+2026-12-13T21:13:38.209774Z,com.campdenman/campdenman,Camp Denman,1.0.0,,streamable-http,Search multilingual Camp Denman guides and retrieve public documents with citation links.
+2026-12-13T21:15:21.626013Z,com.eucasto/eucasto,Eucasto,0.1.0,,streamable-http,Publish web apps from your AI assistant to your Eucasto organisation and share them with your team.
+2026-12-13T21:17:34.571048Z,io.github.lodekiln/lodekiln-mcp,Lodekiln B2B Lead & Public Records MCP,1.0.0,https://github.com/lodekiln/lodekiln-mcp,streamable-http,"B2B domain enrichment, US LLC filings (5 states) & US building permits (5 metros) via Apify."
+2026-12-13T21:19:10.623069Z,com.pythonanywhere.strataagent/token-safety,,1.0.0,,streamable-http,"Solana token safety: mint/freeze authority, holder concentration, 0-100 rug score. No key."
+2026-12-13T21:19:24.860489Z,com.pythonanywhere.strataagent/token-market,,1.0.0,,streamable-http,"Live Solana DEX price, liquidity and 24h volume for any token. Read-only, no key."
+2026-12-13T21:19:25.374931Z,com.pythonanywhere.strataagent/batch-safety,,1.0.0,,streamable-http,"Screen up to 5 Solana tokens in one call: safety score, authorities, holder share."
+2026-12-13T21:19:25.874134Z,com.pythonanywhere.strataagent/geocode,,1.0.0,,streamable-http,"Address or place name to coordinates and formatted address, and reverse. No key."
+2026-12-13T21:19:35.045646Z,com.pythonanywhere.strataagent/resolve,,1.0.0,,streamable-http,"Resolve a Solana token symbol or name to its mint address. Read-only, no key."
+2026-12-13T21:19:35.699788Z,com.pythonanywhere.strataagent/metadata,,1.0.0,,streamable-http,"Solana token metadata: name, symbol, decimals, supply, logo and socials. No key."
+2026-12-13T21:19:36.24173Z,com.pythonanywhere.strataagent/simulate-sell,,1.0.0,,streamable-http,"Simulate selling a Solana token: expected SOL out, price impact and fees. No key."
+2026-12-13T21:19:52.109572Z,com.passkeymail/mail,PasskeyMail,1.0.0,,streamable-http,Connect your mailboxes to AI agents. Mailbox passwords stay locked by your passkey.
+2026-12-13T21:21:31.399117Z,com.tokencontroller/token-controller,Token Controller,1.0.0,https://github.com/tokencontroller/tokencontroller,streamable-http,"Read AI agent costs per feature, project, client and person, with plans and deviation."
