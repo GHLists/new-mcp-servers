@@ -1,0 +1,39 @@
+created_at,server,title,version,repository,transports,description
+2026-12-13T22:22:37.69487Z,io.github.S-Kiev95/alostudio,AloStudio,1.0.0,,streamable-http,"Bandeja omnicanal, CRM, cobranzas, agenda y publicaciones en redes para equipos comerciales."
+2026-12-13T22:24:03.406063Z,io.github.DamsLeMaso/cloneparity,CloneParity,1.1.0,https://github.com/DamsLeMaso/CloneParity,,Checks that builds and tests pass from a fresh clone; finds the uncommitted files they depend on.
+2026-12-13T22:24:18.765983Z,site.chatgpt.rodipod.agentguard-check/x402-retry-check,Agent Guard · x402 Retry Check,0.4.1,,streamable-http,Check USDC retries and budgets from supplied values. No transfers or blockchain access.
+2026-12-13T22:25:22.904106Z,ai.notis/mcp,,1.0.0,https://github.com/mindtheflo/notis-skills,streamable-http,"Connect AI agents to Notis memory, skills, automations and 1,700+ apps."
+2026-12-13T22:28:20.092772Z,com.settlox/invoicing,SettloX Invoicing,1.0.0,,streamable-http,"Create and send invoices and quotes, record payments, log time and pull P&L reports from SettloX."
+2026-12-13T22:28:30.434784Z,dev.shipofficial/billbee,Billbee,0.2.0,https://github.com/shipofficial/billbee-mcp,streamable-http,"Curated Billbee API tools for AI agents (unofficial, read-only by default)"
+2026-12-13T22:28:31.446753Z,dev.shipofficial/increase,Increase,0.1.0,https://github.com/shipofficial/increase-mcp,streamable-http,"Curated Increase API tools for AI agents (unofficial, read-only by default)"
+2026-12-13T22:28:32.379353Z,dev.shipofficial/column,Column,0.1.0,https://github.com/shipofficial/column-mcp,streamable-http,"Curated Column API tools for AI agents (unofficial, read-only by default)"
+2026-12-13T22:28:33.330013Z,dev.shipofficial/together,Together AI,0.1.0,https://github.com/shipofficial/together-mcp,streamable-http,"Curated Together AI API tools for AI agents (unofficial, read-only by default)"
+2026-12-13T22:28:34.286125Z,dev.shipofficial/sevdesk,sevDesk,0.1.0,https://github.com/shipofficial/sevdesk-mcp,streamable-http,"Curated sevDesk API tools for AI agents (unofficial, read-only by default)"
+2026-12-13T22:28:35.188219Z,dev.shipofficial/flutterwave,Flutterwave,0.1.0,https://github.com/shipofficial/flutterwave-mcp,streamable-http,"Curated Flutterwave API tools for AI agents (unofficial, read-only by default)"
+2026-12-13T22:28:35.99057Z,dev.shipofficial/printful,Printful,0.1.0,https://github.com/shipofficial/printful-mcp,streamable-http,"Curated Printful API tools for AI agents (unofficial, read-only by default)"
+2026-12-13T22:31:54.720348Z,com.xzinger/catchfax,CatchFax,1.0.0,,streamable-http,Rent a private US fax number for 14 days ($9 once): send faxes and get the replies.
+2026-12-13T22:32:52.297622Z,org.agentauthority/registry,Agent Authority,1.0.0,,streamable-http; streamable-http,"Find the responsible owner behind an AI agent, and register and manage your own."
+2026-12-13T22:33:24.84364Z,io.github.drix93/domain-intel-mcp,"Domain Tech Stack, WHOIS/RDAP & DNS Enricher",1.0.0,https://github.com/drix93/apify-mcp-servers,streamable-http; streamable-http,"Enrich domains with 45+ tech stack signals, MX/SPF email providers, CDN & RDAP WHOIS age."
+2026-12-13T22:33:55.761537Z,app.bizdom/wise-insights,Bizdom WISE Insights,1.1.0,,streamable-http,Search bizdom.app WISE Insights content on boutique winery direct-to-consumer growth.
+2026-12-13T22:39:31.236385Z,ai.miak/miak,Miak,1.0.0,,streamable-http,"GPU compute for AI agents, with a public receipt for every job. Built on Hedera."
+2026-12-13T22:39:34.853433Z,com.taskloco.www/taskloco,TaskLoco,1.1.15,,streamable-http,"Sticky notes, tasks, reminders and calendar: a second brain your AI can read and update."
+2026-12-13T22:41:15.47411Z,cd.bot.novalabs/mcp-x402-agent-auditor,"MCP Server, x402 Payment & Agentic Web Readiness Auditor",1.0.0,https://github.com/shahnazsantamariaeboc-del/mcp-x402-agent-auditor,streamable-http,"Audit domains for live MCP handshakes, x402 USDC challenges, RFC 9727 api-catalog & llms.txt."
+2026-12-13T22:41:56.827354Z,com.betarena/calculators,Betarena Calculators,1.0.0,,streamable-http,"Settle sports bets, convert odds, and calculate market margin and fair odds."
+2026-12-13T22:47:43.967437Z,io.github.BlackBrassNoodles/deltaengine,,1.0.0,,streamable-http,Source-linked European power project and electricity grid signals.
+2026-12-13T22:50:37.49563Z,io.github.drix93/pdf-markdown-mcp,"PDF to Clean Markdown, Outline & Search",1.0.0,https://github.com/drix93/apify-mcp-servers,streamable-http; streamable-http,"Convert PDFs to token-counted Markdown with headings, TOC outline & ranked page search."
+2026-12-13T22:51:49.745717Z,com.bookitngo.api/zoe,Zoe by Bookit N Go,1.0.0,,streamable-http; streamable-http,"Search and book hotels and flights, check bookings and cancel hotel stays with Zoe."
+2026-12-13T22:53:14.62546Z,ai.kugu/kugu,Kugu — App Store Screenshot Designer,1.3.0,https://github.com/kugu-ai/kugu-cli,streamable-http,Design 1320x2868 iPhone App Store screenshots from an App Store URL or 3 captures ($0.97/img).
+2026-12-13T22:56:53.096369Z,com.sextantweb/mcp,Sextant Web,1.0.0,,streamable-http,"Website analytics, site audits, Search Console, SEO research and AI answer analytics for your sites."
+2026-12-13T23:00:32.822138Z,eu.labport/parts,LabPort: lab instrument parts,1.0.0,,streamable-http,"Find lab instrument parts listed for HPLC, GC, MS and vacuum. Net EUR prices and B2B quotes."
+2026-12-13T23:00:48.119907Z,com.getvozia/vozia,VozIA,1.0.0,,streamable-http,"Manage customer conversations, appointments, orders and products for your business in VozIA."
+2026-12-13T23:01:31.203562Z,io.github.Thiago-Data-Analytics/quorify,Quorify: folha e tributos 2026,1.0.0,,streamable-http,"Folha e tributos 2026 do Brasil: salário líquido, férias, 13º, rescisão, DAS-MEI e ITBI."
+2026-12-13T23:02:14.022308Z,com.rentalwriteoff/cost-segregation,RentalWriteOff Cost Segregation,1.0.0,,streamable-http,Estimate and order a fully engineered cost segregation study for a US residential rental.
+2026-12-13T23:06:47.924391Z,io.github.conorbronsdon/op3-mcp,OP3 MCP Server,0.3.0,https://github.com/conorbronsdon/op3-mcp,,"OP3 podcast analytics: downloads, geography, app share, episode breakdowns. Read-only."
+2026-12-13T23:07:04.544186Z,io.github.hermes-labs-ai/hermes-prime,Hermes Prime,0.2.1-alpha.3,https://github.com/hermes-labs-ai/hermes-prime,,Read-only stdio MCP server for a versioned convention card in Claude Code.
+2026-12-13T23:08:03.544823Z,io.github.conorbronsdon/podcastindex-mcp,Podcast Index MCP Server,0.4.0,https://github.com/conorbronsdon/podcastindex-mcp,,"Search the Podcast Index: podcasts, episodes, person appearances, trending, feed health."
+2026-12-13T23:09:46.406351Z,cz.tvojedata/esim,TvojeData eSIM,1.0.0,,streamable-http,"Live travel eSIM plans (217 countries), roaming savings, device compatibility & checkout links."
+2026-12-13T23:09:57.223561Z,io.github.myappleknight/elh-studio,,1.1.0,https://github.com/myappleknight/elh-studio,streamable-http,"Pay-per-second AI video & MV storyboard planner (MiniMax H3, Seedance 2.5, Taiwan VAT invoice)"
+2026-12-13T23:12:01.458725Z,nl.drukflink/drukflink,Drukflink,1.1.0,,streamable-http,"Order custom printing from Dutch print shop Drukflink: products, live prices, carts, files, payment"
+2026-12-13T23:15:56.755793Z,io.github.sivien10969/mcp-repo-scout,MCP Repo Scout,0.1.0,https://github.com/sivien10969/mcp-repo-scout,,Safe read-only MCP server for AI coding agents to explore repositories.
+2026-12-13T23:16:35.163213Z,dev.workers.markmcgillivary33.evologikai-agent-tools/contractor,EvoLogikAI Agent Tools,1.0.0,,streamable-http,"Preview of five contractor tools for quotes, invoices, change orders, margins and crew capacity."
+2026-12-13T23:19:57.528909Z,se.elkvart/prices,Elkvart – Swedish electricity prices,1.0.0,,streamable-http,"Swedish electricity prices SE1–SE4: now, today, tomorrow, cheapest time, all-in price per kWh."
