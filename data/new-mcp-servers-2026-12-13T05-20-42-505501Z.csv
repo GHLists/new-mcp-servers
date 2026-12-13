@@ -1,0 +1,23 @@
+created_at,server,title,version,repository,transports,description
+2026-12-13T04:20:57.941339Z,com.hearthandlinepress/ledger-and-loom,Ledger & Loom Agent Commerce,1.0.0,https://github.com/alexcarney460-hue/ledger-and-loom-agent-commerce,streamable-http,"Remote MCP for 70 live SKUs: dropship kits, offline apps & 2027 Financial OS (x402 Base USDC)."
+2026-12-13T04:21:25.801284Z,com.ubunex/ubunex,Ubunex,1.0.0,,streamable-http,"Discover learning, opportunities and institutions, and plan around your Ubunex schedule."
+2026-12-13T04:26:39.44922Z,com.shell-vox/great-again,Great Again,0.3.0,,streamable-http,"Browse 1950–2025 in five-year steps: films, music, books and games, with sources and work links."
+2026-12-13T04:27:45.199456Z,com.desitoglobal/india-trade-agreements,DesiToGlobal: India's trade agreements,1.0.0,,streamable-http,"Duty rates, rules and official links for Indian exporters, by product and country."
+2026-12-13T04:29:41.580645Z,com.wangbae/procurely,왕배 입찰 MCP (나라장터),1.0.0,,streamable-http,"나라장터 용역·공사 입찰공고·사전규격·개찰·낙찰·계약을 찾고, 회사 업종·지역으로 참가 자격 조건을 대조합니다."
+2026-12-13T04:32:21.51639Z,io.github.folkkey/dutymeter-mcp,DutyMeter 2026 Cross-Border Tariffs & EU 82 Cosmetic Allergens,1.1.1,https://github.com/folkkey/mcp-compliance-servers,streamable-http,"2026 landed cost, US Section 321 repeal, EU EUR 3+2 IOSS duty, de minimis & EU 82 cosmetic allergens"
+2026-12-13T04:32:21.702809Z,io.github.folkkey/exploitfirst-mcp,ExploitFirst CISA KEV/EPSS SBOM & EU CRA OpenVEX,1.0.1,https://github.com/folkkey/mcp-compliance-servers,,"Defensive CISA KEV + FIRST EPSS SBOM audits, EU CRA OpenVEX v0.2.0 & ENISA Article 14 24h deadlines"
+2026-12-13T04:32:40.230216Z,com.aisandboxhunt/sandboxes,AI Sandbox Hunt,1.0.0,,streamable-http,"Sourced, dated prices, free tiers, limits and scores for 100+ AI agent sandbox providers."
+2026-12-13T04:40:18.344913Z,com.nextthinggtd/mcp,NextThing GTD,1.0.0,https://github.com/dmit4mit/nextthing-ai-plugins,streamable-http,"Getting Things Done tasks: capture, inbox processing, next actions, agenda and weekly review."
+2026-12-13T04:42:37.757038Z,com.polynesianparadisepark/polynesian-paradise-park,Polynesian Paradise Park,1.0.0,,streamable-http,"Polynesian Paradise Park agent interface: packet, digital twin, briefing, summit, register interest."
+2026-12-13T04:43:48.738228Z,io.github.Mojeshahr/payam-resan,Payam Resan,0.3.0,https://github.com/Mojeshahr/mcp-sms-webservice,,"Payam Resan API V4: SMS, voice OTP, contacts, and campaigns."
+2026-12-13T04:45:30.114555Z,com.batchatlas/reports,BatchAtlas,1.0.0,,streamable-http,Search public peptide lab report metadata and check identifier coverage and source attribution.
+2026-12-13T04:54:06.748417Z,com.xfeixie.apps/gamekit,GameKit Game Assets,1.0.0,,streamable-http,"Generate game covers, sampled music, sound effects, low-poly GLB props and looping backgrounds."
+2026-12-13T04:58:22.304249Z,br.com.expy/mcp,expy,1.0.0,,streamable-http,"Free JSON checks agents cannot run in a sandbox: TLS, domain expiry, SPF/DMARC, DNS, ports, cron."
+2026-12-13T04:59:03.845727Z,io.github.Hormonaly-ai/hormonaly,Hormonaly Clinical Intelligence,1.1.1,https://github.com/Hormonaly-ai/hormonaly-public,streamable-http; sse,"Evidence-graded answers on hormones, peptides and longevity. 17 tools; partner API key required."
+2026-12-13T04:59:29.623704Z,com.sofrosine.agents/google-tag-manager,Google Tag Manager MCP server,1.0.0,,streamable-http,"Review tags, triggers and variables, change workspaces and publish Google Tag Manager versions."
+2026-12-13T05:00:00.553529Z,ai.papergarden/papergarden,papergarden,1.0.0,https://github.com/ocluf/papergarden-mcp,streamable-http,Make a children's picture book in a chat and order it as a printed hardcover.
+2026-12-13T05:02:19.820415Z,ru.simtrip/esim-prices,SimTrip eSIM prices,1.0.0,,streamable-http,Travel eSIM data plans and ruble prices by country from SimTrip (simtrip.ru). Read-only.
+2026-12-13T05:05:07.926523Z,io.github.jimidetiana/wifree-pool,WiFree 共享池,0.1.0,https://github.com/jimidetiana/wifree,,"Publish and fetch concrete needs, abilities and products in a WiFree shared pool."
+2026-12-13T05:09:57.467079Z,com.xenkloud/mcp,Xenkloud,1.0.0,,streamable-http,"Deploy sites and functions, run managed Postgres, add domains and monitors, all on Xenkloud."
+2026-12-13T05:11:31.172395Z,com.mapltoursdr/booking,MAPL Tours Dominican Republic,1.1.0,,streamable-http,"Private airport rides to Puerto Plata, Sosúa and Cabarete from four airports, plus private tours"
+2026-12-13T05:13:03.918022Z,xyz.holosol/superrpc,Holosol x402 SuperRPC,1.0.0,https://github.com/staccDOTsol/holosol-iaas,streamable-http,Pay-per-call x402 v2 RPC/WSS/gRPC MCP server for Solana and 13 EVM chains. Zero keys.
