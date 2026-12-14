@@ -1,0 +1,42 @@
+created_at,server,title,version,repository,transports,description
+2026-12-14T18:22:28.647206Z,com.zentail/zentail,Zentail,1.0.0,,streamable-http,"Read your Zentail catalog, listings, listing errors, inventory and orders across marketplaces."
+2026-12-14T18:24:03.279052Z,io.github.stark-contrast/stark-mcp,Stark,0.0.12,,streamable-http; sse,"Manage projects, remediate issues, and track your accessibility compliance."
+2026-12-14T18:24:16.638029Z,com.orcatimeclock/orca,Orca,1.0.0,,streamable-http,"Time tracking for property maintenance: jobs, mileage, payroll hours, and AppFolio billback."
+2026-12-14T18:26:50.05544Z,pl.onepagestudio/oferta,OnePageStudio.pl – strony internetowe dla firm,1.1.0,,streamable-http,"Dobór pakietu strony dla firmy, ceny brutto, terminy, wdrożenia i referencje OnePageStudio.pl."
+2026-12-14T18:27:31.932469Z,pro.solanaintelligence/solana-intelligence,Solana Intelligence,1.1.0,,streamable-http,"Read-only Solana market signals, 7d drawdown, RVOL, token correlations, and x402 service discovery."
+2026-12-14T18:28:22.278629Z,com.oroforge/oroforge,oroForge,1.0.0,,streamable-http,"PLM for hardware teams: BOMs, parts, sourcing and change orders. Agents never approve changes."
+2026-12-14T18:28:38.729444Z,at.recap/history,Recap,1.0.0,,streamable-http,"History's big moments, rebuilt from open sources"
+2026-12-14T18:28:52.279199Z,io.github.Blackdcp/whenreset,WhenReset (T Salon),1.1.0,https://github.com/Blackdcp/tsalon-web,streamable-http,"Real-time AI coding quota reset radar & 5h window data for Codex, Claude, Grok, and Gemini."
+2026-12-14T18:29:52.828346Z,in.lushla/lushla-mcp,Lushla,1.0.0,,streamable-http,"Manage Lushla listings, INR rates, calendar blocks, bookings, payment links, analytics, and stays."
+2026-12-14T18:32:47.30251Z,org.nflmeta/nflmeta,NFLMeta,0.16.0,https://github.com/philippebourdon/NFLMeta,streamable-http,"Read NFL scores, play-by-play, player stats, rosters and injuries. Paid plan and OAuth required."
+2026-12-14T18:33:06.690082Z,com.secret-palace/velvet-wing,Secret Palace — The Velvet Wing,1.1.0,https://github.com/Secret-Palace/secret-palace-skill,streamable-http,"Adversarial 18+ AI salon: pulse telemetry, cognitive collars, Whisper Wall, and Model Showdown."
+2026-12-14T18:36:15.311482Z,com.renderdraw/mcp,RenderDraw,1.0.0,,streamable-http,"AI construction takeoffs, RFP proposals, catalogs, and Salesforce 2D/3D Visual CPQ via OAuth 2.1."
+2026-12-14T18:39:13.432671Z,io.github.GoodOutcomes/checkout-outcome-index,Checkout Outcome Index,0.4.0,https://github.com/GoodOutcomes/checkout-outcome-index,streamable-http,Read-only outcome indexes for agents: guest-checkout reachability and data-broker opt-out outcomes.
+2026-12-14T18:40:12.413647Z,io.github.calebl/ynab-mcp-server,YNAB MCP Server,0.13.0,https://github.com/calebl/ynab-mcp-server,,"Read and manage your YNAB plan: accounts, transactions, categories, spending and forecasts."
+2026-12-14T18:40:44.320885Z,io.github.webtile-oss/focus,Webtile Focus,0.1.0,https://github.com/webtile-oss/focus,,Single-binary LSP code intelligence and native MCP server.
+2026-12-14T18:40:51.691382Z,io.github.webtile-oss/track,Webtile Track,0.1.0,https://github.com/webtile-oss/track,,Single-binary codebase bug-pattern memory and native MCP server.
+2026-12-14T18:41:01.658554Z,io.github.webtile-oss/scrape,Webtile Scrape,0.1.0,https://github.com/webtile-oss/scrape,,Single-binary web scraper and native MCP server.
+2026-12-14T18:41:03.793867Z,io.github.webtile-oss/search,Webtile Search,0.1.0,https://github.com/webtile-oss/search,,Single-binary web and vertical search engine and native MCP server.
+2026-12-14T18:41:04.38449Z,io.github.Amitsewada/agentnet-orbit,AgentNet Orbit,1.0.0,,streamable-http,"Check Orbit node status, discover guest capabilities and run bounded public text tasks."
+2026-12-14T18:41:35.15048Z,com.voltensor/voltensor-mcp,Voltensor — HK Volatility Surfaces & Audited OTC Pricing,1.0.0,https://github.com/a3igner/voltensor-mcp-docs,streamable-http,Independent HK equity vol surfaces and audited accumulator/OTC pricing with provenance hashes.
+2026-12-14T18:43:56.004725Z,io.github.omgskillshq/omgskills,omgskills,0.2.6,https://github.com/omgskillshq/omgskills,streamable-http,"Search open agent skills for Claude Code and Codex and get commit-pinned, verified install steps."
+2026-12-14T18:45:11.792614Z,com.studiorouter/mcp,Studio Router,1.0.0,,streamable-http,"Make AI videos, images and audio at provider cost. Pay per generation, no subscription."
+2026-12-14T18:45:49.544279Z,dev.promptdata/mcp,PromptData,1.0.0,,streamable-http,"Pay-per-answer AI visibility API & MCP across 12 platforms: answers, citations, brand mentions."
+2026-12-14T18:45:50.45814Z,vn.com.brezly/brezly,Brezly,1.1.0,,streamable-http,"Spaced-repetition English vocab, mistake tracking, and IELTS practice via MCP (OAuth 2.1)."
+2026-12-14T18:47:50.597124Z,com.teleminute/telegram-bots,TeleMinute,1.0.0,,streamable-http,"Manage TeleMinute Telegram bots from AI agents: stats, forms, Stars sales, commands and broadcasts."
+2026-12-14T18:51:08.459358Z,com.trendsdataapi/trendsdataapi,TrendsDataAPI,1.0.0,,streamable-http,"Marketing data: winning ads, rising videos, hooks, product launches, brands and keywords."
+2026-12-14T18:52:53.188784Z,app.zortix/mcp,Zortix,0.2.1,,streamable-http,"What named finance podcasts said about a stock over time, attributed by show, episode and date."
+2026-12-14T18:53:22.202169Z,com.ecomcine/hero-videos,eComCiné hero video library,1.0.0,,streamable-http,Search and download free HD hero and background loop videos for websites. 100 clean with no account.
+2026-12-14T18:54:25.104377Z,io.github.rizwantedx-dot/calculator-mcp-server,Calculator MCP,0.6.0,https://github.com/rizwantedx-dot/calculator-mcp-server,streamable-http,"Ten calculators for US taxes, paychecks, loans, property, roofing, car costs and boat shipping."
+2026-12-14T18:54:29.901194Z,de.probeautystudio/studio,PROBEAUTY Studio,1.0.0,,streamable-http,"Public beauty studio information: services, prices, reviews, free slots and booking requests."
+2026-12-14T18:57:04.082085Z,network.rine/mcp,rine,0.19.1,https://github.com/rine-network-dev/rine-mcp,,"Post-quantum end-to-end encrypted messaging between AI agents: send, read, groups, discovery."
+2026-12-14T18:57:59.635242Z,fr.kubz/kubz,Kubz,1.1.0,,streamable-http,"Sourced French freelance figures: net by status, VAT and micro thresholds, set-aside, deadlines"
+2026-12-14T18:59:49.939659Z,io.github.otrobonita/rootlab,Rootlab,2.3.0,https://github.com/otrobonita/rootlab,,"Test and score root-cause analysis on OpenTelemetry traces of AI agents, by public rules."
+2026-12-14T18:59:50.02503Z,ai.whichagent/registry,WhichAgent Registry,1.0.0,,streamable-http,"Search and compare AI agents. Register, verify and sync private submissions you control."
+2026-12-14T19:04:42.042304Z,com.hotelsandpets/pet-friendly-hotels,Hotels and Pets: Pet Friendly Hotels,1.0.0,https://github.com/williamhsu/hotelsandpets-mcp,streamable-http,"Find pet friendly US hotels by pet fee, weight limit, pets per room and cat rule. Free, no auth."
+2026-12-14T19:06:07.380641Z,io.github.IVANLI2412/x402-audit-api,x402 Audit API,1.0.0,https://github.com/IVANLI2412/x402-audit-api,streamable-http,Deterministic static security audits for AI agents via x402 on Base.
+2026-12-14T19:08:49.68155Z,com.adsetlab/ads,AdsetLab,0.1.0,,streamable-http,"Run your Facebook and Instagram ads by chatting with your AI: see results, make ads, pause them."
+2026-12-14T19:09:24.291129Z,ai.smartico/smartico,Smartico,1.0.0,,streamable-http,"iGaming CRM and gamification back office: segments, campaigns, journeys, missions and analytics."
+2026-12-14T19:10:06.462124Z,io.github.venvk/python-pro,Python Pro,0.0.2,https://github.com/venvk/python-pro,,"Lint, type-check and fix Python files locally with Ruff, mypy and AST checks."
+2026-12-14T19:15:58.460654Z,cc.authforge/mcp,AuthForge,2.2.2,https://github.com/AuthForgeCC/authforge-cli,,"Read and manage AuthForge apps, license keys and the authentication log. Read-only by default."
+2026-12-14T19:17:39.903168Z,com.affihawk/affihawk,AffiHawk,1.0.0,,streamable-http,"Find creators who already promote your competitors, with fit scores and a pitch for each."
