@@ -1,0 +1,46 @@
+created_at,server,title,version,repository,transports,description
+2026-12-14T21:22:09.504388Z,dev.relevan/relevan,Relevan,1.0.0,https://github.com/relevan-dev/agent-plugins,streamable-http,"Search that learns from feedback: create an index, load records, search, send feedback."
+2026-12-14T21:22:26.449551Z,io.github.alltuner/vacant,,0.4.20,https://github.com/alltuner/vacant,,Fast domain availability checker. Asks authoritative TLD nameservers directly instead of WHOIS.
+2026-12-14T21:24:51.431567Z,io.github.sontoriyama/mcp-code-mode,MCP Code Mode,1.2.2,https://github.com/sontoriyama/mcp-code-mode,,Zero-dependency MCP Code Mode bridge (stdio + HTTP/SSE) to batch tool calls and cut context bloat.
+2026-12-14T21:26:00.730465Z,us.zippylawnz/lawn-mapping,Zippy Lawnz,1.1.0,,streamable-http,"Robot mower answers from an authorized dealer: lineup, prices, slope fit, savings, care and guides."
+2026-12-14T21:27:03.061399Z,io.github.manuelvogl11/activitymerge,,0.2.1,,,Local stdio server that merges and edits FIT files. Nothing is uploaded.
+2026-12-14T21:29:53.986155Z,uk.co.planther/mcp,Planther,1.0.0,,streamable-http,"Advanced agentic AI for land, planning and development in England, Wales and Scotland."
+2026-12-14T21:31:54.952606Z,app.sendhq/sendhq,SendHQ MCP,1.0.0,,streamable-http,Send transactional email from coding agents using the hosted SendHQ MCP server.
+2026-12-14T21:34:30.430369Z,com.accidentreports/accident-reports,AccidentReports.com,1.0.0,,streamable-http,"Find how to get a US car accident report by state, city, county or agency, with sourced crash data."
+2026-12-14T21:35:15.454113Z,io.github.backa-ai/backa,Backa,1.0.0,,streamable-http,"The write-level safety net for AI agents. Policies, audit log and rollback for every agent write."
+2026-12-14T21:35:45.40527Z,io.github.paivaric/alttiva-pinturas-prediais,Alttiva Pinturas Prediais,1.0.0,,streamable-http,Consulte obras do portfólio e guias de pintura predial da Alttiva (SP e Vale do Paraíba).
+2026-12-14T21:37:44.411451Z,com.heatmapseo/mcp,HeatmapSEO,1.0.0,https://github.com/BennettBlackCode/heatmapseo,streamable-http,"Google Maps rank heatmaps, GBP audits, citations, reviews and AI visibility for local SEO agencies."
+2026-12-14T21:38:40.474157Z,app.setlifter/setlifter,Setlifter,1.0.0,,streamable-http,"Extend, repair or replace the background of film frames. Prepaid credits, key by email."
+2026-12-14T21:39:37.778529Z,io.github.InterAILabs/ai-risk-oracle,InterAI Risk Oracle,0.1.3-beta.1.registry.1,https://github.com/InterAILabs/ai-risk-oracle,streamable-http,Pre-execution policy gate for consequential agent actions with durable trust receipts.
+2026-12-14T21:41:55.763233Z,io.github.DnaMes/annuli,Annuli,2.5.1,https://github.com/DnaMes/annuli,,"Local, searchable archive of your AI coding sessions from Claude Code, Codex, Cursor and more."
+2026-12-14T21:42:32.063658Z,com.weddingsignco/mcp,Wedding Sign Co. Agentic Commerce & Print Request MCP,1.0.0,,streamable-http; streamable-http,"Custom wedding signs, seating charts & suites (84 SKUs, $59-$299, 10 tools, proof-first)."
+2026-12-14T21:42:32.622345Z,com.memorialprintco/mcp,Memorial Print Co. Agentic Commerce & Print Request MCP,1.0.0,,streamable-http; streamable-http,"Custom memorial portrait boards, photo collages & service signs (84 SKUs, $59-$129, 10 tools)."
+2026-12-14T21:42:33.77239Z,com.churchbannerco/mcp,Church Banner Co. Agentic Commerce & Print Request MCP,1.0.0,,streamable-http; streamable-http,"Custom 13 oz vinyl church banners for worship, directions & events (148 SKUs, $59-$239, 10 tools)."
+2026-12-14T21:44:31.789134Z,io.github.aihlp/allahub-franchise-opportunities,,1.0.0,,streamable-http,"franchise-opportunities on allahub.com: Business Setup Worldwide, Franchise & Business Setup UAE…"
+2026-12-14T21:44:40.444189Z,com.precidiale/precidiale,Precidiale,1.0.0,,streamable-http,"Search case law from Portugal, Spain, France, Italy and the EU, linked to official court sources."
+2026-12-14T21:45:22.538055Z,io.github.diegochiavarelli-code/memory-gate,Memory Gate,0.1.1,https://github.com/diegochiavarelli-code/memory-gate,,"Shared Markdown vault for AI assistants: scoped reads, writes only as human-approved proposals."
+2026-12-14T21:45:27.511175Z,io.usefulapi/jobber,Jobber MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read clients, quotes, jobs, visits and invoices; create clients, requests and notes in Jobber."
+2026-12-14T21:47:18.047674Z,com.advancedgsc/mcp,Advanced GSC MCP,1.0.0,,streamable-http,"SEO intelligence for AI assistants: Search Console, GA4, Google Ads, Bing, SERP, backlinks, social."
+2026-12-14T21:49:52.695123Z,io.github.eugene-kyrychenko/zapit,zapit,1.0.0,,streamable-http,"Ukrainian IT job market: vacancies, salaries, skills in demand. Ask in plain English or Ukrainian."
+2026-12-14T21:51:03.000065Z,ai.fintelligence/screening,Fintelligence screening,1.0.0,,streamable-http,"Sanctions, PEP, criminal watchlist and adverse media screening of people and companies."
+2026-12-14T21:51:03.477154Z,ai.fintelligence/docs,Fintelligence documentation,1.0.0,,streamable-http,Search and read the Fintelligence screening API and product documentation.
+2026-12-14T21:53:30.45845Z,dev.tcgapi/tcgapi,TCG API,1.0.0,https://github.com/gordy-ftw/tcgapi,streamable-http,"Trading card game pricing MCP server for 50+ TCGs: TCGPlayer USD, Cardmarket EUR, eBay graded slabs."
+2026-12-14T21:54:41.377178Z,com.propertyownershipsearch/property-ownership-search,Property Ownership Search,0.1.0,,streamable-http,Find who owns a property in Florida or North Carolina: county tax records by address or parcel.
+2026-12-14T21:54:41.962515Z,io.github.OwenCoonahan/critical-minerals,Critical Minerals,0.1.0,,streamable-http,"Sourced export controls, supply data and events for copper, lithium, nickel, cobalt and more."
+2026-12-14T21:57:54.296403Z,io.github.citereceipt/citereceipt,CiteReceipt,0.1.0,https://github.com/citereceipt/citereceipt,,"Check each figure in a draft against its cited source: evidence, not-on-page flags, receipts."
+2026-12-14T21:58:04.466888Z,com.safescriber/transcribe,SafeScriber,1.0.0,,streamable-http,Transcribe audio and video files into timestamped transcripts through a one-time upload link.
+2026-12-14T21:59:13.325078Z,app.esotericconsultants/esoteric-consultants,Esoteric Consultants,1.0.0,,streamable-http,"Daily horoscopes, tarot draws, Stella spiritual guidance and reader search from Esoteric Consultants"
+2026-12-14T21:59:44.810988Z,com.localfalcon/mcp,Local Falcon,1.4.24,https://github.com/local-falcon/mcp,streamable-http,"AI visibility, local search intelligence, and Google Business Profile management platform"
+2026-12-14T22:02:30.840517Z,ai.witspeak/witaccent,WitAccent accent test,1.0.0,,streamable-http,Free English accent test. Read a short passage aloud; WitAccent guesses your first-language group.
+2026-12-14T22:07:40.092173Z,com.psstapi/psstapi,PsstAPI,1.0.0,,streamable-http,"Wakes AI agents at the right moment: weather, air, earthquakes, exchange rates and wake-ups."
+2026-12-14T22:08:52.079112Z,io.github.dkaleganov/rentometer-local-mcp,"Rentometer (unofficial, local)",0.1.0,https://github.com/dkaleganov/rentometer-local-mcp,,"Unofficial local server for the Rentometer API: rent data, per-call costs and daily spend caps."
+2026-12-14T22:09:01.617982Z,com.useappello/union-directory,Appello Union Directory,1.0.0,,streamable-http,"Canadian construction union locals, agreements, OLRB areas and wage rates, with sources."
+2026-12-14T22:11:19.283109Z,io.github.andqut/rememory,Rememory,1.0.0,https://github.com/andqut/rememory,streamable-http,"Spaced-repetition flashcards, classes, assignments, and study progress via OAuth 2.1."
+2026-12-14T22:12:03.245709Z,com.coachfed/coach,Coachfed,1.0.1,,,"Run your Coachfed coaching account from chat: clients, recipes, meal plans and workouts."
+2026-12-14T22:12:13.074955Z,com.coachfed/guides,Coachfed gym machine guides and recipes,1.0.0,,streamable-http,"How to use gym machines (setup, form, common mistakes) and recipes with macros. Free, no sign-in."
+2026-12-14T22:15:53.728785Z,com.openbc3/api,OpenBC3,0.1.1,,streamable-http,"Read Spanish construction budgets in BC3 (FIEBDC-3): totals, chapters and line items."
+2026-12-14T22:16:08.980875Z,com.searswilliam/healthcare-costs,Sears William: U.S. Healthcare Costs,2.0.0,,streamable-http,"Read-only U.S. healthcare costs: drug and hospital prices, Medicare, plan networks, denial rates."
+2026-12-14T22:17:47.503704Z,com.wysebridge/patent-jobs,Patent Jobs — Patent Attorney & Patent Agent Job Search,1.0.0,,streamable-http,"Search open patent attorney, patent agent, examiner and IP jobs. Free, with direct job links."
+2026-12-14T22:17:47.878612Z,com.wysebridge/patent-practitioners,Patent Practitioners — USPTO Attorney & Agent Directory,1.0.0,,streamable-http,"USPTO patent attorney and agent directory, registration lookup and career histories. Free and paid."
+2026-12-14T22:17:48.194644Z,com.wysebridge/patent-intelligence,Patent Intelligence — USPTO Workforce & Firm Trends,1.0.0,,streamable-http,"USPTO patent workforce statistics, firm talent flows and historical trends. Free and paid."
+2026-12-14T22:19:33.362597Z,com.meetloyd/meetloyd,MeetLoyd,1.0.0,,streamable-http,"Govern your AI agents from your IDE: hand work to governed teams, act on findings, review approvals"
