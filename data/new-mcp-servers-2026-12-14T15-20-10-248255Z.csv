@@ -1,0 +1,62 @@
+created_at,server,title,version,repository,transports,description
+2026-12-14T14:20:34.45528Z,com.salesbriefai/mcp,SalesBriefAI,0.1.0,,streamable-http,"Order, find and read your briefings from Claude, ChatGPT or Copilot without leaving the chat."
+2026-12-14T14:22:14.219372Z,finance.norman/tax-calculators,Norman Tax Calculators,1.0.0,,streamable-http,"Free German, Polish and Austrian tax estimates. VAT, income tax, ZUS and SVS. No login required."
+2026-12-14T14:22:41.913088Z,com.bakedatlanta/directory,Baked Atlanta,1.0.0,,streamable-http,"Search a free directory of Atlanta-area home bakers by product, dietary option, and area. Read-only."
+2026-12-14T14:23:20.669883Z,tools.dns/dns-tools,DNS.TOOLS,1.0.0,,streamable-http,"DNS, WHOIS and RDAP, DNSSEC, SSL, email security, redirect and site checks for any domain or IP"
+2026-12-14T14:23:53.929106Z,dev.trased/browser,Trased,0.1.0,,streamable-http,"A real cloud browser for AI agents: open pages, read them as short text, click, type, screenshot."
+2026-12-14T14:25:20.234905Z,com.topiix/topiix,Topiix,1.0.0,,streamable-http,"SEO content optimization: analyze the pages that rank, score your draft, close the gaps."
+2026-12-14T14:25:30.076062Z,io.github.coldstack-dev/colddata,ColdData,1.0.0,https://github.com/ColdStack-dev/colddata-mcp,streamable-http,"Compare verified email, LLM, scraping & database API costs and preview datasets; exports paid."
+2026-12-14T14:28:03.880094Z,io.github.tswalkers-studio/tarot42,Tarot42,1.0.1,,streamable-http,"Interactive tarot readings (Food, Daily, Love, Yes/No) with a 78-card deck in EN, ZH, and PT."
+2026-12-14T14:29:07.83548Z,com.sproutgigs/mcp,SproutGigs,1.0.0,,streamable-http,"Read a SproutGigs buyer's jobs, tasks, lists and balances, and price new micro jobs."
+2026-12-14T14:29:29.570063Z,com.dielinecad/mcp,DielineCAD MCP Server,1.0.0,,streamable-http,Generate exact 1:1 packaging box dielines (ECMA & FEFCO standards) with board caliper.
+2026-12-14T14:30:29.16233Z,fr.onemcp/onemcp,OneMCP,0.6.0,,streamable-http,"Official French & EU public data for AI: companies, law, patents, real estate, risks."
+2026-12-14T14:33:39.501035Z,com.agencifyapp/ads,Agencify Ads,2.0.0,,streamable-http,"Manage Meta and Google Ads campaigns, metrics and diagnosis for your clients from your AI."
+2026-12-14T14:35:39.44806Z,software.inkwell/plot,Inkwell Plot,1.0.0,,streamable-http,"Read, search, export, and propose draft-line screenplay edits in Inkwell Plot."
+2026-12-14T14:35:46.169186Z,ai.fatemaster/fatemaster,FateMaster: BaZi & Zi Wei Dou Shu charts,0.1.0,https://github.com/fatemasterai/fatemaster-skill,streamable-http,"Accurate Chinese astrology charts: BaZi (Four Pillars), Zi Wei Dou Shu and two-person compatibility."
+2026-12-14T14:37:04.828235Z,io.github.Metraskeld/quote-intelligence,Metraskeld Quote Intelligence,1.0.0,,streamable-http,"Audit 2–5 structured supplier quotes for missing items, price errors and comparable totals."
+2026-12-14T14:37:17.862642Z,br.com.nota4you/nota4you,Nota4You,1.0.0,,streamable-http,Emita NFS-e Nacional com IBS e CBS por um assistente de IA.
+2026-12-14T14:38:25.684588Z,ai.bvlabs.eodata/fair-eo,FAIR-EO Hub,1.0.0,,streamable-http,"Read-only catalogue of AI-ready Earth observation (AI4EO) datasets, models and benchmark results."
+2026-12-14T14:39:28.42317Z,io.github.webinstudio-plugins/georisk-weather-mcp,"Webin Studio Global Supply-Chain Weather, Hazards, Marine & Space Weather MCP",1.0.0,https://github.com/webinstudio-plugins/webin-mcp-starter-kits,streamable-http,"Supply-chain weather, AQI, marine, USGS quakes & NOAA space weather MCP ($19/mo or x402)."
+2026-12-14T14:41:55.426773Z,app.ffly/ffly,ffly: cheap flights and multi-city trips,1.0.0,,streamable-http,"Cheap flights for AI assistants: budget explore, deals, price calendars, multi-city trip plans."
+2026-12-14T14:42:07.238857Z,io.github.bartoszgolebiowski/geobroll,GeoBroll,1.0.0,https://github.com/bartoszgolebiowski/geobroll-mcp,streamable-http,"Render 1080p Vox-style dot-matrix globe MP4 animations with ISO_A3 borders, arrows & callouts."
+2026-12-14T14:42:17.782701Z,com.disordia/atlas,Disordia Atlas,1.0.0,https://github.com/ownizo/disordia,,"HelloSafe travel quotes, purchase links, sales and card-cover gaps."
+2026-12-14T14:42:18.903728Z,run.dedi/mcp,Dedi,0.1.0,https://github.com/Telep-IO/dedi-mcp,streamable-http,Launch dedicated multiplayer game servers with browser play links. Card credits or x402 USDC.
+2026-12-14T14:42:44.473097Z,io.github.sofianbettayeb/aeo-copilot-mcp,AEO Copilot,2.4.1,https://github.com/sofianbettayeb/aeo-copilot-mcp,streamable-http,"See how ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews answer about your brand."
+2026-12-14T14:43:25.184902Z,io.github.saaduddinsony/kirki-mcp,Kirki MCP,0.5.3,https://github.com/saaduddinsony/Kirki-MCP,streamable-http,Build and edit Kirki WordPress sites from any MCP client. Self-hosted WordPress plugin.
+2026-12-14T14:44:11.563874Z,com.fetchedby/analytics,FetchedBy,0.1.0,https://github.com/knowledgeleaper/fetchedby,streamable-http,"Web analytics that tells people from AI agents: traffic, sources, sessions and page actions."
+2026-12-14T14:44:28.303574Z,com.memgraph/docs,Memgraph docs,0.1.0,,streamable-http,"Search and read the Memgraph documentation. Remote server, no API key."
+2026-12-14T14:44:39.427494Z,io.github.Aimino-Tech/chatautorun-mcp,ChatAutoRun MCP,0.2.4,https://github.com/Aimino-Tech/chatautorun-mcp,,Local ChatGPT Web bridge preview; requires a separate compatible Chrome companion.
+2026-12-14T14:46:17.319688Z,com.ekoslabs.app/ekos,Ekos,1.0.0,https://github.com/Ekos-Labs/ekos-leads,streamable-http,Find buyers with a live buying signal and run LinkedIn outreach from chat.
+2026-12-14T14:46:39.505035Z,io.github.sijunkim/db-gateway,,1.0.5,https://github.com/sijunkim/db-gateway,,"145+ tools across 8 databases: MySQL, PostgreSQL, Redshift, MongoDB, Redis, Kafka, and more"
+2026-12-14T14:47:12.941013Z,dev.signalbeam/sitelens,SignalBeam SiteLens,1.0.0,,streamable-http,"Instant domain audit: AI/GEO readiness, llms.txt, AI crawlers, MX/SPF/DMARC & 88 tech rules."
+2026-12-14T14:48:11.044845Z,dev.signalbeam/hiring-signals,SignalBeam Hiring Signals,1.0.0,,streamable-http,"Live B2B hiring signals & tech jobs across 340+ Greenhouse, Ashby & Lever boards."
+2026-12-14T14:51:23.530562Z,dev.workers.dotcomsolutions.mcp-donatemap/donatemap,DonateMap Donation Drop-off and Pickup Points,1.0.0,,streamable-http,"Find US donation drop-off and pickup points, accepted items and pickup rules from DonateMap."
+2026-12-14T14:52:41.644508Z,com.proofova/cited-pages,Proofova: pages AI engines cite,1.0.0,,streamable-http,"See which five pages AI engines cite most in a measured software category. Free, no sign-in."
+2026-12-14T14:53:35.803433Z,io.github.efand/formulint,formulint,0.1.0,https://github.com/efand/formulint,,"Lint Excel formulas: traced errors, broken ranges, hardcoded numbers, inconsistent copies"
+2026-12-14T14:53:48.469685Z,io.github.selflyx/inboxbird,Inboxbird,0.1.1,https://github.com/selflyx/inboxbird,,"Inbox triage and reply drafts in your tone, on your Claude Code or Codex plan. Never sends."
+2026-12-14T14:57:15.412229Z,org.failliet/monitor,Failliet Monitor,1.0.0,,streamable-http,Monitor Dutch companies (KvK) for bankruptcy and suspension of payments via the official register.
+2026-12-14T14:58:57.975876Z,dev.fly.bmo-site-inspector/site-inspector,BMO Site Inspector,1.0.0,,streamable-http,"Site, x402 endpoint and package risk checks. Pay per call in USDC via x402. get_prices is free."
+2026-12-14T14:59:18.403526Z,io.github.ovidiurg/preflight,Preflight,0.1.0,https://github.com/ovidiurg/preflight,streamable-http,"Email deliverability preflight: SPF, DKIM, DMARC, MTA-STS, DNSSEC, BIMI and MX TLS"
+2026-12-14T14:59:41.710075Z,app.vercel.yangdon-os/yangnam-donkatsu,양남돈까스 Yangnam Donkatsu,0.1.0,,streamable-http,"Seaside pork cutlet restaurant in Gyeongju, Korea (양남돈까스): hours, menu, directions, table booking"
+2026-12-14T14:59:53.901295Z,top.renapidesk/claude-code-gateway,"Ren API Desk — Multi-Model Claude, GPT & Gemini API Gateway",1.0.0,,streamable-http,"Prepaid OpenAI and Anthropic API gateway pricing, model catalog and Claude Code CLI setup."
+2026-12-14T14:59:58.492063Z,org.onekash/cloud-cve,Cloud CVEs,1.0.0,,streamable-http,"AWS, Microsoft Cloud, and Google Cloud security bulletins, sorted by what to do."
+2026-12-14T15:00:07.26068Z,top.veloxedge/network-pass,VeloxEdge — Tri-Region Cloud Routing & Network Pass,1.0.0,,streamable-http,"Tri-region cloud routing regions, multi-device pass tariffs and adaptive client profiles."
+2026-12-14T15:00:28.988065Z,top.psychlab/clinical-scales,PsychLab — 25 Validated Clinical & Personality Scales Catalog,1.0.0,,streamable-http,Catalog and scoring dimensions for 25 free browser-scored clinical and personality scales.
+2026-12-14T15:01:26.786013Z,org.myoptimal/optimal-being,Optimal Being,1.0.0,,streamable-http,"Life Begins With You™. Learn, grow and share with personalized care throughout your pregnancy."
+2026-12-14T15:05:44.5878Z,io.terradium/terradium,Terradium,1.3.3,,streamable-http,"Autopilot blog posting: plan a content calendar, write each article and publish it."
+2026-12-14T15:06:08.440438Z,io.github.lakeshorgr/personal-travel-concierge,Personal Travel Concierge,1.1.0,,streamable-http,"Search live hotel rates and compare stay totals, breakfast and cancellation terms. Book on our site."
+2026-12-14T15:06:40.357378Z,com.ruleproofhq/ruleproof,RuleProof: Prop Firm Automation Preflight,1.1.0,https://github.com/btradesdev/ruleproof-mcp,streamable-http,"Is your trading bot allowed at your prop firm? Automation preflight, firm finder, rollover, sizing."
+2026-12-14T15:07:09.135384Z,io.github.Mustafa-elsherif/splicairn,Splicairn,0.1.0,https://github.com/Mustafa-elsherif/splicairn,,Search local project memory and inspect cited context. Requires uv on PATH.
+2026-12-14T15:07:33.614624Z,io.github.ffroliva/musectl,musectl,0.2.0,https://github.com/ffroliva/musectl,,"MCP server and CLI for muse.ai: speech, images and video from Meta Muse"
+2026-12-14T15:08:29.02654Z,io.github.Openly-Useful/citewire,CiteWire,0.3.0,https://github.com/Openly-Useful/citewire,,Attribution-first MCP server for free news sources and free article APIs.
+2026-12-14T15:10:14.915926Z,co.nuway/nuway,NUWAY,1.0.0,https://github.com/nuwayco/nuway-mcp,streamable-http,"AI receptionist for calls, chat, SMS and email: leads, conversations, meetings, AI training."
+2026-12-14T15:10:57.725642Z,app.wirelit/mcp,Wirelit diagrams,0.1.0,,streamable-http,"Official AWS/Azure/GCP icons, live canvas your agent edits as you watch, playable flows. Free plan."
+2026-12-14T15:11:07.109463Z,ai.cuehuman/mcp,,1.0.2,https://github.com/cuehuman/mcp-server,,"Ask a human for a decision, a file or form data from an AI agent, and get the answer back."
+2026-12-14T15:14:29.808092Z,io.github.Heliopsy/scrim,scrim,3.2.0,https://github.com/Heliopsy/scrim,,"Agent tools to request, generate and capture secrets by reference; the model never sees a value"
+2026-12-14T15:16:08.915219Z,com.edgespeak/edgespeak,EdgeSpeak,0.8.0,https://github.com/lattifai/EdgeSpeak,,"On-device transcription, forced alignment, speaker diarization, and speech synthesis."
+2026-12-14T15:16:13.129813Z,com.vicebrief.www/field-guide,Vice Brief – GTA 6 Field Guide,1.1.0,,streamable-http,"Independent GTA 6 guides, mission help and collectible checklists with dated sources."
+2026-12-14T15:17:02.319254Z,com.remotefirstjobs/jobs,Remote First Jobs,1.0.0,https://github.com/remotefirstjobs/remote-jobs-mcp,,Search remote jobs from thousands of company career pages on Remote First Jobs.
+2026-12-14T15:18:22.653392Z,com.drawever/drawever,Drawever,0.1.0,https://github.com/Drawever/drawever-cli,,"Drawever's AI tools: photo to anime, image generation and editing, upscaling, video and voices."
+2026-12-14T15:18:23.051735Z,ai.forgecinema/forge,Forge,0.4.0,,streamable-http,"AI film pre-production: scripts, characters, storyboards, shots; image, video and sound generation."
+2026-12-14T15:18:35.487152Z,io.github.altahq/alta,Alta,1.0.0,https://github.com/altahq/skills,streamable-http,Alta is the AI platform built for go-to-market teams
+2026-12-14T15:19:50.280936Z,com.quantumbpm/quantumbpm-mcp,QuantumBPM,2.3.0,https://github.com/QuantumBPM/mcp-server,,"Evaluate FEEL, validate and test DMN, and dry run BPMN on the QuantumBPM engine, locally."
