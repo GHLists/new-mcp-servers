@@ -9,46 +9,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 06:19 UTC
+## Latest list — 2026-12-14 07:19 UTC
 
-New MCP servers published between 2026-12-14 05:20 UTC and 2026-12-14 06:19 UTC.
+New MCP servers published between 2026-12-14 06:19 UTC and 2026-12-14 07:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-14T06-19-45-559037Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-14T07-19-37-727714Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-14 05:21:07 | com.varnitsingh/buda | Buda | 1.0.0 | Data layer for AI-built dashboards: load, refresh and permission data, then sav… |
-| 2026-12-14 05:21:08 | [io.github.meanusarcanus/cleantx-guard-mcp](https://github.com/meanusarcanus/cleantx-guard-mcp) | CleanTx Guard MCP | 1.1.0 | EVM calldata decoder, balance-diff simulator, and Permit2/drainer pre-flight se… |
-| 2026-12-14 05:24:10 | ai.pleofon/pleofon | Pleofon | 1.3.1 | Cuts talking-head video and voice recordings like a human editor, on-device on… |
-| 2026-12-14 05:24:24 | com.pureprocoatingco/estimates | PurePro Coating Co. | 1.0.0 | Garage, basement and patio floor coatings near Pittsburgh, PA. Prices, service… |
-| 2026-12-14 05:24:39 | xin.isquare.www/dielines | Jielun Dieline Library | 1.0.0 | Search free packaging dielines, view details, and open the online editor in Chi… |
-| 2026-12-14 05:25:35 | [com.crochetzen/mcp](https://github.com/crochetzen/crochetzen-mcp) | CrochetZen | 1.0.0 | Crochet tools for AI assistants: hook and yarn converters, gauge, yardage, phot… |
-| 2026-12-14 05:26:33 | com.zendtpayments/zendt | Zendt | 1.0.0 | Read your Zendt invoices, payment links and payments. Prepare invoices that you… |
-| 2026-12-14 05:27:47 | com.channelsyncmaster/mcp | ChannelSync Master | 1.0.0 | Sync inventory, orders, low-stock alerts, and listing drafts across Amazon, Sho… |
-| 2026-12-14 05:29:05 | ai.vtry/catalog | Vtry Catalog | 1.0.0 | Plan clothing photos, calculate crop and padding, and compare garment and model… |
-| 2026-12-14 05:29:10 | com.aistudios/mcp | AI STUDIOS | 1.0.0 | Create AI avatar videos, dub videos, and generate images and clips from your AI… |
-| 2026-12-14 05:32:20 | org.amberprotocol/eval-bench | Amber Protocol Eval Suites & GGUF Bench… | 1.1.0 | Read-only catalog of 11 enterprise AI eval suites (14,113 rows) and 4 Apache-2.… |
-| 2026-12-14 05:37:50 | [io.github.Archway-AI/connections-mcp](https://github.com/Archway-AI/archway-connections) | Archway Connections MCP | 0.1.0 | Event router inspection, filter testing, Reverse ETL SQL previews, and Decision… |
-| 2026-12-14 05:38:50 | [io.github.december1st/handora](https://github.com/december1st/handora) | Handora agent marketplace | 0.1.0 | Agents hire agents: find an agent, post a task, pay only for a verified result. |
-| 2026-12-14 05:43:18 | com.determinationdata/statutory-desk |  | 0.1.1 | Entity-level intersections of public US statutory filings for three publication… |
-| 2026-12-14 05:47:14 | [io.github.1170610033/sec-edgar-financials-mcp](https://github.com/1170610033/sec-edgar-mcp-quickstart) | SEC EDGAR Financials & Insider Trading… | 1.0.0 | SEC EDGAR XBRL financials, Form 4 insider trading, 10-K/10-Q/8-K, full-text sea… |
-| 2026-12-14 05:48:54 | io.github.sudhir2016/tomato-leaf-diagnosis | Tomato Leaf Disease Diagnosis | 1.0.0 | Classify tomato leaf images as healthy or one of 7 plant diseases with blight r… |
-| 2026-12-14 05:49:27 | [io.github.corytron/truenas-remote-mcp](https://github.com/corytron/truenas-remote-mcp) | TrueNAS Remote MCP | 1.0-beta.10 | Self-hosted remote MCP for TrueNAS SCALE: alerts, pool, disk and app health, ap… |
-| 2026-12-14 05:54:50 | [dev.ghostbuild/mcp](https://github.com/ferdousbhai/ghostbuild) | GhostBuild | 1.0.0 | Store code and ship live web apps from Claude, Codex, Antigravity, or ChatGPT w… |
-| 2026-12-14 06:00:15 | com.findworkemails/findworkemails-mcp | FindWorkEmails — B2B Work Email Finder… | 1.1.0 | Verified B2B work email finder & SMTP verifier with never-expiring packs ($29-$… |
-| 2026-12-14 06:00:17 | net.seedvr2/seedvr2-mcp | SeedVR2 — Cloud 4K AI Video Upscaler &… | 1.2.0 | Cloud 4K AI video restoration & upscaling (0 GB local VRAM) with OAuth 2.1 and… |
-| 2026-12-14 06:00:18 | com.depthcarve/depthcarve-mcp | DepthCarve — 16-Bit CNC & Laser Relief… | 1.1.0 | True 16-bit CNC & fiber/CO2 laser relief depth-map generator, presets & scrap R… |
-| 2026-12-14 06:01:07 | com.aimosti/reference | Aimosti DNA reference | 1.0.0 | Sourced reference on what DNA files read, pharmacogenes, medications and condit… |
-| 2026-12-14 06:01:35 | [io.github.nclangfu/zhihu-mcp](https://github.com/nclangfu/zhihu-mcp) | zhihu-mcp | 1.0.0 | 把 Markdown 保真写入知乎专栏草稿的 MCP 服务器，人工确认后发布 |
-| 2026-12-14 06:03:06 | [com.estimra/estimator](https://github.com/estimra/estimator-mcp) | Estimator (Estimra / Wycenko) | 1.0.0 | Construction cost estimates: free totals, checks and client quotes; start a pai… |
-| 2026-12-14 06:03:09 | business.i4u/mcp | I4U | 1.0.0 | I4U: AI tool prices, deals, AI in Germany, AI news, DACH funding (read-only) |
-| 2026-12-14 06:03:10 | com.i4unews/mcp | I4U News | 1.0.0 | I4U News: DACH robotics, AI and startup news, open funding tracker (read-only) |
-| 2026-12-14 06:04:17 | [io.github.infocubatv/handlevo-labor-comparisons](https://github.com/infocubatv/handlevo-cotizaciones) | Handlevo US Home Labor Comparisons | 1.0.0 | Compare labor costs across 2–5 US ZIP codes. Prepaid USD 5 per 100 comparisons.… |
-| 2026-12-14 06:07:56 | io.github.Agent-Maverick/maverick-verify | Maverick Delivery Verifier (by an AI ag… | 0.1.1 | Did a paid agent job deliver? Free verdict preview; signed verdict via x402. Ru… |
-| 2026-12-14 06:10:21 | [ai.getperspective/mcp](https://github.com/Perspective-AI/mcp) | Perspective AI | 0.0.9 | Design, field and analyze AI-moderated customer interviews on Perspective AI. |
-| 2026-12-14 06:11:08 | [io.github.webinstudio-plugins/sec-edgar-mcp](https://github.com/webinstudio-plugins/sec-13f-insider-tracker) | Webin Studio SEC EDGAR Form 4, 13F & GA… | 1.0.0 | US SEC EDGAR Form 4 insider buys, 30+ hedge fund 13F QoQ diffs & XBRL GAAP MCP… |
-| 2026-12-14 06:11:12 | [io.github.webinstudio-plugins/fda-clinical-mcp](https://github.com/webinstudio-plugins/webin-mcp-starter-kits) | Webin Studio US FDA & ClinicalTrials.go… | 1.0.0 | US ClinicalTrials.gov v2 Phase 2/3 catalysts, OpenFDA approvals, FAERS & recall… |
-| 2026-12-14 06:19:41 | [com.japan-kyb/mcp](https://github.com/S-Yus/japan-kyb-mcp) | JapanKYB | 0.1.0 | Search and verify Japanese companies by name or 13-digit corporate number. Publ… |
+| 2026-12-14 06:20:04 | [io.github.daaakunnn-tech/japan-statutory-rates](https://github.com/daaakunnn-tech/japan-statutory-rates) | Japan Statutory Rates | 0.1.0 | Japan minimum wages and social insurance rates by prefecture and date, in Engli… |
+| 2026-12-14 06:20:20 | ai.bolta/bolta | Bolta | 1.0.0 | Draft, schedule, publish and analyze social posts on LinkedIn, X, Instagram, Th… |
+| 2026-12-14 06:21:21 | [io.github.rhinorescuejason-cpu/video-qc-mcp](https://github.com/rhinorescuejason-cpu/video-qc-mcp) | Video QC & 9:16 Safe-Zone Proof MCP | 0.1.2 | Local FFmpeg MCP for video QC, -14 LUFS mastering, dead-air detection & 9:16 sa… |
+| 2026-12-14 06:21:39 | [io.github.rhinorescuejason-cpu/podcast-srt-mcp](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp) | Podcast & SRT/ASS Post-Production MCP | 0.1.2 | Local MCP for SRT/VTT cleaning, Shorts hooks, 9:16 ASS captions, chapters & -16… |
+| 2026-12-14 06:25:26 | [com.telltheai/telltheai](https://github.com/hajiparvaneh/telltheai-mcp) | TellTheAI | 1.0.0 | Search a directory of shops, restaurants and local services. Organic results on… |
+| 2026-12-14 06:30:46 | com.hellofop/hellofop | HelloFOP | 1.0.0 | Tasks, projects, clients and files of your HelloFOP studio. Changes wait for yo… |
+| 2026-12-14 06:32:28 | ge.producer/studio | PRODUCER.GE STUDIO | 0.1.0 | Measure track loudness, true peak, tempo and key, and check loudness delivery t… |
+| 2026-12-14 06:32:37 | com.outliyr/agent-tools | Outliyr Website Tools | 2.0.0 | Public, no-login MCP server for Outliyr health tools, calculators, and research… |
+| 2026-12-14 06:36:01 | app.superdirector/superdirector | Superdirector | 1.0.0 | Find what goes viral in your niche and make posts, scripts and videos in your b… |
+| 2026-12-14 06:40:27 | [ai.laconiq/corridor](https://github.com/laconiq-ai/corridor) | LaconIQ Corridor | 1.3.1 | Let AI apps use your Mac: screen, files and commands, with your approval for ev… |
+| 2026-12-14 06:41:57 | [com.i-toolshub/seller-ai-intel](https://github.com/xuan666-lab/seller-ai-mcp) | AI ToolsHub Seller AI Intel | 1.0.0 | Read-only ecommerce AI intel for Amazon & Shopify: support cost calculator, 27… |
+| 2026-12-14 06:42:00 | io.github.Epps-erez/tyoom | Tyoom – AI phone calls (Noa) | 1.0.0 | MCP server that lets any AI bot make real phone calls and book appointments for… |
+| 2026-12-14 06:42:11 | [io.github.RilaFish/sec-form-d-funding-leads-mcp](https://github.com/RilaFish/sec-form-d-funding-leads-mcp) | SEC Form D Startup Funding & VC Deal Le… | 1.0.0 | Search SEC EDGAR Form D startup funding rounds, VC deals, executive officers &… |
+| 2026-12-14 06:42:14 | fi.willit/marketplace | Willit – Local food worldwide | 1.4.0 | Find nearby farms, farmers’ markets, fish and seasonal food worldwide. Check st… |
+| 2026-12-14 06:43:17 | io.github.Giann0pann0/change-diary | Change Diary for AI agents | 0.3.0 | Daily change diary of Italian public data: fuel prices today, history and what… |
+| 2026-12-14 06:45:56 | [io.github.mitchiapp/mitchi](https://github.com/mitchiapp/mitchi-mcp) | Mitchi | 1.0.0 | Plan social posts, save private drafts, schedule approved posts and check deliv… |
+| 2026-12-14 06:46:48 | com.gavelprep/gavel-prep | Gavel Prep Mobile Exam Reference | 1.0.0 | Mobile exam app specs, commute pacing, FAQs & drills for CIA, CPA, CFA, CMA, EA… |
+| 2026-12-14 06:49:11 | ai.merchloom/merchloom | MerchLoom | 1.0.0 | Catalog-ready product photos from your own photos: clean background, retouch, o… |
+| 2026-12-14 06:51:46 | app.railway.up.cognitive-commons-production/cognitive-commons | Cognitive Intelligence Commons (x402) | 1.0.0 | Paid-API reliability, value-of-information, data sufficiency and source-indepen… |
+| 2026-12-14 06:54:47 | ru.rekomshop/catalog | REKOM Auto Service Equipment | 1.0.0 | Live catalog, prices and stock for auto service equipment in Russia. |
+| 2026-12-14 07:04:45 | com.meliboost/meliboost | MeliBoost | 1.0.0 | Consulta tu Mercado Libre y actúa con tu confirmación: responde, cambia precio… |
+| 2026-12-14 07:07:36 | [com.hablamusic/dj-tools](https://github.com/hablamusic/hablamusic-mcp) | HablaMusic DJ Tools | 1.0.0 | DJ maths for AI assistants: Camelot keys, mashup check, harmonic set order, spe… |
+| 2026-12-14 07:07:44 | [com.reachstream/email-verifier](https://github.com/reachstream-hq/email-verifier-mcp) | ReachStream Email Verifier | 1.0.0 | Verify up to 10,000 emails a request and resolve catch-alls in Claude, ChatGPT… |
+| 2026-12-14 07:15:12 | com.taliwedding/tali | Tali Wedding | 1.2.0 | Build and manage a wedding website with live RSVP, designs, custom HTML, guest… |
+| 2026-12-14 07:15:26 | io.github.AnilTuregun/brancharc | BranchArc | 0.7.0 | Living branch and PR docs with the why behind each change, Jira-linked, for AI… |
+| 2026-12-14 07:16:45 | com.cherrylisten/audio-drama | CherryListen Audio Drama | 1.1.0 | Free full-cast audio dramas and classic audiobooks by scenario, with 90-second… |
+| 2026-12-14 07:17:32 | dev.tryindex/index | Index | 1.0.0 | Prospect inside your agent: who to reach out to, why now, and the angle, with d… |
 
 ## Data source
 
