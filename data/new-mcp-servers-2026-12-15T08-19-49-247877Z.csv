@@ -1,0 +1,43 @@
+created_at,server,title,version,repository,transports,description
+2026-12-15T07:21:21.777547Z,com.beiinghuman/foundation,Beiing Human Foundation,1.0.0,,streamable-http,"Foundation construction ERP for AI assistants: AP, job cost, WIP, pay apps and payroll."
+2026-12-15T07:21:22.791634Z,com.beiinghuman/viewpoint-vista,Beiing Human Viewpoint Vista,1.0.0,,streamable-http,"Viewpoint Vista ERP for AI assistants: AP, job cost, change orders, GL and retainage."
+2026-12-15T07:21:23.803214Z,com.beiinghuman/spectrum,Beiing Human Viewpoint Spectrum,1.0.0,,streamable-http,"Viewpoint Spectrum ERP for AI assistants: AP, job cost, POs, subcontracts and AR."
+2026-12-15T07:21:24.784287Z,com.beiinghuman/computerease,Beiing Human Deltek ComputerEase,1.0.0,,streamable-http,"Deltek ComputerEase for AI assistants: AP aging, checks, job cost, GL, POs and subcontracts."
+2026-12-15T07:21:25.751892Z,com.beiinghuman/clearstory,Beiing Human Clearstory,1.0.0,,streamable-http,Clearstory change orders and T&M tickets for AI assistants.
+2026-12-15T07:21:26.731039Z,com.beiinghuman/quickbooks-desktop,Beiing Human QuickBooks Desktop,1.0.0,,streamable-http,"QuickBooks Desktop for AI assistants: bills, vendor balances, POs and job profitability."
+2026-12-15T07:21:27.857032Z,com.beiinghuman/bank,Beiing Human Bank,1.0.0,,streamable-http,"Bank accounts and cards for AI assistants, for reconciling against construction ERPs."
+2026-12-15T07:23:58.412799Z,io.github.rhinorescuejason-cpu/social-video-packager-mcp,"Social Video Packager MCP (Shorts, Reels & X)",0.1.0,https://github.com/rhinorescuejason-cpu/social-video-packager-mcp,,"Local FFmpeg MCP packaging videos for YouTube Shorts, Instagram Reels, X Phoenix & TikTok."
+2026-12-15T07:23:58.538791Z,app.localdo/localdo,Localdo,1.0.0,,streamable-http,"Search public storefronts, compare product prices and check appointment times."
+2026-12-15T07:24:30.486849Z,com.getcromwell/cromwell-os,Cromwell OS,1.2.2,,streamable-http,"Read-only SMB OS MCP: 13-week cash stress-tests, SKU/SaaS margin audits, and RBAC sandbox."
+2026-12-15T07:24:53.799231Z,so.kalamos/linkedin,Kalamos: LinkedIn posts in your own voice,2.0.0,,streamable-http,"Write LinkedIn posts and comments that sound like you, from your own stories. You approve each one."
+2026-12-15T07:25:07.863729Z,io.github.Ciel-Tan/oss-guard,OSS Guard,1.0.1,,streamable-http,"Block typosquat/malware installs; audit CVEs/KEV, CycloneDX SBOMs, Terraform cost & containers"
+2026-12-15T07:27:05.173663Z,io.github.mrfentmen/linuxgsm-mcp,LinuxGSM MCP,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Keyless LinuxGSM MCP: list, status, details, logs, start, stop, restart, update servers."
+2026-12-15T07:29:04.270638Z,dev.threadapi/reddit,ThreadAPI,1.0.0,,streamable-http,"Reddit posts with full comment trees, subreddits, users, search and keyword monitors."
+2026-12-15T07:29:12.931129Z,io.github.leherbold-rgb/baton,,0.11.1,https://github.com/leherbold-rgb/baton,,Hand a live AI coding session and its uncommitted code to a teammate or their AI. Encrypted.
+2026-12-15T07:29:30.84054Z,com.tuk-ai/tukai-pro,Tukai Pro,1.0.0,,streamable-http,"CAD, 3D scenes, simulation and film tools in your open Tukai Pro browser tab. Changes are undoable."
+2026-12-15T07:35:30.759732Z,io.github.seogwang0701-creator/ssom-link,SSOM Link,0.2.0,https://github.com/seogwang0701-creator/ssom-link-mcp,streamable-http,"Track links, read click analytics, and manage bio pages from any AI assistant."
+2026-12-15T07:38:03.937333Z,app.oddslink/mcp,OddsLink,1.0.0,,streamable-http,"Sports odds from 53 books via 7 MCP tools: odds, player props, history, events, markets."
+2026-12-15T07:38:29.786485Z,com.metanoz/metanoz,Metanoz,1.0.0,,streamable-http,"Run your Metanoz website, store or restaurant by chat: products, orders, pages, blog and reports."
+2026-12-15T07:39:19.184416Z,io.github.astitvagarhewal-star/seam-mcp,Seam MCP,0.1.1,https://github.com/astitvagarhewal-star/seam-mcp,,"Single-binary Rust MCP server detecting cross-stack API, schema, and env contract drift."
+2026-12-15T07:39:48.600947Z,ai.hirey/directory,HiRey people search (no sign-in),0.1.0,,streamable-http,Search trusted people on HiRey with no account or sign-in. Read their Pages and meeting evidence.
+2026-12-15T07:42:05.385641Z,com.go-intrinsic/intrinsic,Intrinsic,1.0.0,,streamable-http,Value investment research: evaluate US companies qualitatively and quantitatively.
+2026-12-15T07:52:11.19109Z,io.github.Sercolabs/launchdirs,Launchdirs,0.1.0,,streamable-http,"Submit products to startup directories, track receipts and check published listings."
+2026-12-15T07:55:29.041494Z,io.github.LSDimi/pluginos,,1.0.0,https://github.com/LSDimi/PluginOS,,"Run Figma from any AI agent: audits, edits and multi-file sessions through one local MCP server."
+2026-12-15T08:00:41.124929Z,eu.gikiewicz/penny-apis,Penny APIs,1.0.0,,streamable-http,"52 pay-per-call APIs for AI agents: PL/EU business checks, tenders, data. USDC via x402."
+2026-12-15T08:00:42.067115Z,net.capit/capitnet,CAPIT.NET,1.0.0,https://github.com/alexiscomte/capit-net-mcp,streamable-http,"CAPIT.NET: chat, forum, mail, photo albums, SCAM, countries & cities API, studies and Jeanne."
+2026-12-15T08:02:24.912195Z,io.github.attocash/wallet-mcp,Atto Wallet,1.7.0,https://github.com/attocash/integrations,,"Check balances, monitor incoming payments and send ATTO within locally approved spending limits."
+2026-12-15T08:02:41.407993Z,com.dignite/seo,Dignite SEO,1.0.0,,streamable-http,"Assess a website and guide its SEO, with answers from a rule library that grades its evidence."
+2026-12-15T08:03:30.409601Z,ai.metag/metag,METAG.AI Film Studio,1.2.0,https://github.com/metagai/metag-mcp,streamable-http,"Quote-first AI film studio: storyboards, keyframe drafts, Shot-1 reels, and 48 kHz 4-stem audio."
+2026-12-15T08:09:43.337229Z,io.framebird/framebird,Framebird,3.5.2,,streamable-http,"Find, organize and share photos and videos, collect files and track client feedback in Framebird."
+2026-12-15T08:11:40.4939Z,io.github.Orion-Bridge-One/rigel-tools,Rigel Tools,1.0.0,https://github.com/Orion-Bridge-One/rigel-tools-examples,streamable-http,"14 data tools for AI agents: PDF to Markdown, OCR, transcripts, jobs, SEC, App Store, HN."
+2026-12-15T08:12:51.449436Z,io.github.tactic-500/tactic500,TacTic500,1.0.0,,streamable-http,Daily fantasy for the S&P 500: pick stocks and call Buy or Sell before the opening bell.
+2026-12-15T08:14:49.776483Z,io.github.Dawncoral/wallaby-memory,wallaby-memory,1.5.3,https://github.com/Dawncoral/wallaby-memory,,"Long-term memory for coding agents in plain Markdown: decisions, work in flight, a project map."
+2026-12-15T08:17:10.043601Z,app.sovrain/docs,Sovrain,1.0.0,,streamable-http,"Search Sovrain's docs, read its news, work out prices and compare it with other products."
+2026-12-15T08:17:27.239795Z,org.amberprotocol/t3-verifiable-auditor,Amber Verifiable Regulated-Data Auditor (Terminal 3 ADK + DID),1.0.0,,streamable-http,"HIPAA PHI, MCP Safety, Prior-Auth & ACORD-25 auditor with Terminal 3 DID + ECDSA P-256 receipts"
+2026-12-15T08:17:48.345916Z,ai.yokunaru/yokureco,ヨクレコ,0.1.0,,streamable-http,"Read Yokureco meeting reports, transcripts, and customers you can see."
+2026-12-15T08:18:13.848832Z,com.liteaso/mcp,LiteASO,1.0.0,,streamable-http,"App Store Optimization (ASO) for App Store and Google Play: keyword ranks, competitors, reviews."
+2026-12-15T08:18:32.225336Z,com.apikeg/whois-rdap,"API Keg — Domain WHOIS, RDAP & DNSSEC Lookup",1.0.0,,streamable-http,"Normalized domain WHOIS, RDAP registration lifecycle, registrar, abuse & DNSSEC lookups."
+2026-12-15T08:18:32.546608Z,com.apikeg/site-intel,"API Keg — Website Contacts, Tech Stack & SEO Inspector",1.0.0,,streamable-http,"Extract verified business contacts, detect website technology stacks, and audit technical SEO."
+2026-12-15T08:18:32.833295Z,com.apikeg/corp-registry,API Keg — Corporate Registry & Name-to-Domain,1.0.0,,streamable-http,Resolve company names to verified corporate domains using CC0 registries & live brand checks.
+2026-12-15T08:18:33.194461Z,com.apikeg/resume-parse,API Keg — Structured Resume & CV Parser,1.0.0,,streamable-http,"Stateless PDF, DOCX, RTF, HTML, and text resume parser for work history, education, and skills."
+2026-12-15T08:18:33.460863Z,com.apikeg/product-intel,API Keg — E-Commerce Product Intelligence,1.0.0,,streamable-http,"Extract structured pricing, variants, GTINs, specs, reviews, and stock from any store URL or HTML."
