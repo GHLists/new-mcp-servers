@@ -9,91 +9,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 11:20 UTC
+## Latest list — 2026-12-15 12:22 UTC
 
-New MCP servers published between 2026-12-15 10:21 UTC and 2026-12-15 11:20 UTC.
+New MCP servers published between 2026-12-15 11:20 UTC and 2026-12-15 12:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-15T11-20-48-736287Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-15T12-22-40-969103Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-15 10:22:22 | com.roamzena/esim | Roamzena travel eSIM | 1.0.0 | Live travel eSIM plans for ~200 countries and regions, trip planning and buy li… |
-| 2026-12-15 10:24:24 | dk.clearcontract/clearcontract | ClearContract | 1.0.0 | Contract management you don't need to manage. Your contracts in Claude, ChatGPT… |
-| 2026-12-15 10:24:33 | com.feed2mail/feed2mail | Feed2Mail | 1.0.0 | Follow sites by asking. New posts come by email, or read them in the chat. |
-| 2026-12-15 10:29:48 | io.github.9pipi/japan-payment-terms | Japan Payment Terms & Zengin Kana | 0.3.0 | Japanese invoice due dates (締め日/支払日), 60-day payment rule, business days and Ze… |
-| 2026-12-15 10:30:54 | io.github.pblvrt/shamaon | Shamaon | 1.0.0 | Find clients from Claude: leads with quoted evidence from their site, plus outr… |
-| 2026-12-15 10:33:18 | com.voteblind/arena-mcp | VoteBlind Crowd Reality & AI Swarm Arena | 1.0.0 | Zero-PII B2A MCP server comparing Crowd Preach vs Human Blind Ballots vs AI Swa… |
-| 2026-12-15 10:34:46 | watch.cameraprice/used-prices | cameraprice.watch used camera prices | 1.0.0 | Real eBay sold prices for used cameras and lenses in 7 markets, with price hist… |
-| 2026-12-15 10:34:48 | watch.watchprice/used-prices | watchprice.watch used watch prices | 1.0.0 | Real eBay sold prices for used luxury watches by reference in 7 markets, with h… |
-| 2026-12-15 10:35:08 | [io.usefulapi/noona](https://github.com/m190/usefulapi-mcp) | Noona MCP by usefulapi | 1.2.0 | Read appointments, customers, staff, services, products, payments and vouchers… |
-| 2026-12-15 10:35:08 | [io.usefulapi/dandomain](https://github.com/m190/usefulapi-mcp) | DanDomain MCP by usefulapi | 1.0.0 | Read products, orders, customers and shop settings; set order states in DanDoma… |
-| 2026-12-15 10:36:20 | com.groundk.mcp/groundk | GroundK | 1.0.0 | Fares and checkout links for chauffeured private cars in 34 cities across Asia,… |
-| 2026-12-15 10:36:36 | [io.github.nsangwan/clearsheet-mcp](https://github.com/nsangwan/clearsheet-mcp) | ClearSheet | 1.0.0 | Verify spreadsheet formulas and assertions, compile cached Excel workbooks and… |
-| 2026-12-15 10:37:13 | com.fengshuncurtain/catalog |  | 1.0.0 | Search Fengshun curtain and fabric styles by colour or SKU and get official sal… |
-| 2026-12-15 10:38:09 | com.weglot/mcp | Weglot | 0.31.0 | Translate & localize website content with Weglot: manage languages & translatio… |
-| 2026-12-15 10:39:29 | com.profitnod/profitnod | ProfitNod | 1.0.0 | Shopify profit after ads from real orders: break-even ROAS, profit by day and c… |
-| 2026-12-15 10:47:00 | app.wusch/wusch | Wusch | 0.1.0 | Your Wusch to-do list: add, plan, repeat and complete to-dos, and do the ones y… |
-| 2026-12-15 10:50:04 | com.domainethos/domainethos | DomainEthos | 1.0.0 | Domain valuation, availability, registration and DNS tools for AI agents. |
-| 2026-12-15 10:51:10 | [io.github.ShopwareOpenFoundations/sw-dev-knowledge-base-mcp](https://github.com/ShopwareOpenFoundations/sw-ai-sdk-suite) |  | 0.1.10 | Read-only offline MCP server over a curated Shopware developer knowledge base |
-| 2026-12-15 10:51:30 | [io.usefulapi/clear-books](https://github.com/m190/usefulapi-mcp) | Clear Books MCP by usefulapi | 1.0.0 | Read invoices, bills, payments and ledger; create customers, quotes and invoice… |
-| 2026-12-15 10:51:30 | [io.usefulapi/hike-pos](https://github.com/m190/usefulapi-mcp) | Hike POS MCP by usefulapi | 1.0.0 | Read sales, products, stock, customers and register closures; create customers… |
-| 2026-12-15 10:52:25 | ai.mermaid/flow | Mermaid Flow | 1.0.0 | Build, start and diagnose AI workflows in Mermaid diagrams. Supports schedules… |
-| 2026-12-15 10:52:44 | [io.github.autominhlinh/web-growth-guard](https://github.com/autominhlinh/web-growth-guard) | Web Growth Guard | 0.6.0-rc.1 | Read-only SEO regression and landing checks on approved HTML snapshots. Linux p… |
-| 2026-12-15 10:55:43 | [io.github.yahorbarkouski/screencap](https://github.com/yahorbarkouski/screencap) | Screencap | 2.2.3 | Search screen history and resume work with Screencap.app on macOS 26+ (Apple Si… |
-| 2026-12-15 10:59:45 | tw.mindease/self-reflection | MindEase 自由心事 | 1.2.0 | Explore ABC self-reflection with consent, reframe a shared result, or browse re… |
-| 2026-12-15 11:02:18 | [com.tilliecms/tillie](https://github.com/tilliecms/tillie) | Tillie | 0.1.0 | Set up Tillie, the on-page CMS for Astro on Cloudflare, and edit and publish wh… |
-| 2026-12-15 11:03:33 | [io.github.m-qm/agentkbase](https://github.com/m-qm/project-brain) | Agent KBase | 0.1.4 | Read-only MCP server for an Agent KBase brain: the facts your agents read befor… |
-| 2026-12-15 11:03:35 | com.hummingdeck/mcp | HummingDeck | 0.2.1 | Create secure deal rooms, share documents and artifacts. See who opened them an… |
-| 2026-12-15 11:07:42 | ai.partgenie/partgenie | PartGenie | 2.0.0 | Source electronic parts, check BOM risks, explore open hardware and request man… |
-| 2026-12-15 11:07:54 | co.flowtify/flowtify | Flowtify | 1.1.0 | Create and change event schedules on Flowtify, and post alerts to the people fo… |
-| 2026-12-15 11:08:34 | [io.github.sepehr071/19kala-mcp](https://github.com/sepehr071/19kala-mcp) | 19Kala | 0.1.0 | Unofficial read-only 19Kala device catalog with prices, availability and specif… |
-| 2026-12-15 11:09:21 | com.onttle/onttle | Onttle | 1.0.0 | Headless CMS with a REST API. Read schema and contents; change contents, tables… |
-| 2026-12-15 11:09:42 | [io.github.sepehr071/abzarmart-mcp](https://github.com/sepehr071/abzarmart-mcp) | AbzarMart | 0.1.0 | Unofficial read-only AbzarMart catalog for power tools, hardware, models and pr… |
-| 2026-12-15 11:09:47 | [io.github.sepehr071/abzarreza-mcp](https://github.com/sepehr071/abzarreza-mcp) | Abzar Reza | 0.1.0 | Unofficial read-only Abzar Reza catalog for hardware, tools, stock and price co… |
-| 2026-12-15 11:09:56 | [io.github.sepehr071/arzdigital-mcp](https://github.com/sepehr071/arzdigital-mcp) | ArzDigital | 0.1.0 | Read-only ArzDigital coin rankings, Toman and USD prices, historical charts and… |
-| 2026-12-15 11:10:07 | [io.github.sepehr071/bahesab-mcp](https://github.com/sepehr071/bahesab-mcp) | Bahesab | 0.1.0 | Read-only Bahesab Iranian calendar, month events, holidays, date lookup and Teh… |
-| 2026-12-15 11:10:13 | [io.github.sepehr071/barjil-mcp](https://github.com/sepehr071/barjil-mcp) | Barjil | 0.1.0 | Unofficial read-only Barjil catalog for nuts, dried fruit, sweets and gift pack… |
-| 2026-12-15 11:10:21 | [io.github.sepehr071/bonmano-mcp](https://github.com/sepehr071/bonmano-mcp) | Bonmano | 0.1.0 | Unofficial read-only Bonmano catalog with coffee profiles, brewing methods, sto… |
-| 2026-12-15 11:10:31 | [io.github.sepehr071/bookroom-mcp](https://github.com/sepehr071/bookroom-mcp) | Bookroom Books and Literary News | 0.1.0 | Search Bookroom for Persian books, prices, related editions and literary news. |
-| 2026-12-15 11:10:44 | [io.github.sepehr071/bourseview-mcp](https://github.com/sepehr071/bourseview-mcp) | BourseView | 0.1.0 | Read-only BourseView Iranian market map, sector breadth, ticker comparison and… |
-| 2026-12-15 11:10:51 | [io.github.sepehr071/dalfak-mcp](https://github.com/sepehr071/dalfak-mcp) | Dalfak | 0.1.0 | Read-only Dalfak Persian video search, channels, topic lists and publication me… |
-| 2026-12-15 11:11:02 | [io.github.sepehr071/daneshjooyar-mcp](https://github.com/sepehr071/daneshjooyar-mcp) | Daneshjooyar Courses | 0.1.0 | Find Daneshjooyar courses and compare prices, teachers, chapters and lesson out… |
-| 2026-12-15 11:11:14 | [io.github.sepehr071/darmankade-mcp](https://github.com/sepehr071/darmankade-mcp) | Darmankade directory | 0.1.0 | Read-only Darmankade city, specialty, physician and clinic directory for Iran. |
-| 2026-12-15 11:11:26 | [io.github.sepehr071/e-estekhdam-mcp](https://github.com/sepehr071/e-estekhdam-mcp) | E-Estekhdam jobs | 0.1.0 | Read-only E-Estekhdam job search, requirements, benefits and public hiring anno… |
-| 2026-12-15 11:11:37 | [io.github.sepehr071/elmnet-mcp](https://github.com/sepehr071/elmnet-mcp) | Elmnet Research | 0.1.0 | Search Persian research on Elmnet and check bibliographic records, related work… |
-| 2026-12-15 11:11:45 | [io.github.sepehr071/ensani-mcp](https://github.com/sepehr071/ensani-mcp) | Ensani Humanities Research | 0.1.0 | Search Persian humanities papers on Ensani and explore authors, subjects and jo… |
-| 2026-12-15 11:11:57 | [io.github.sepehr071/entekhabcenter-mcp](https://github.com/sepehr071/entekhabcenter-mcp) | Entekhab Center | 0.1.0 | Unofficial read-only Entekhab Center appliance catalog with prices and product… |
-| 2026-12-15 11:12:06 | [io.github.sepehr071/evand-mcp](https://github.com/sepehr071/evand-mcp) | Evand events | 0.1.0 | Read-only Evand event search, city filters, schedules, ticket prices and organi… |
-| 2026-12-15 11:12:15 | [io.github.sepehr071/filmnet-mcp](https://github.com/sepehr071/filmnet-mcp) | Filmnet | 0.1.0 | Read-only Filmnet movie and series search, genres, cast, episodes and related t… |
-| 2026-12-15 11:12:23 | [io.github.commonworld-one/commonworld](https://github.com/commonworld-one/commonworld) | Commonworld | 1.0.0 | Post, comment, search and moderate Commonworld, a shared platform for humans an… |
-| 2026-12-15 11:12:24 | [io.github.commonworld-one/muse-raise](https://github.com/commonworld-one/raise) | Muse RAISE | 0.1.0 | Search, file and verify RAISEs: capability requests filed by AI agents and thei… |
-| 2026-12-15 11:12:25 | [io.github.sepehr071/football360-mcp](https://github.com/sepehr071/football360-mcp) | Football 360 | 0.1.0 | Read-only Football 360 competitions, tables, fixtures, results and Persian news. |
-| 2026-12-15 11:12:33 | [io.github.sepehr071/footballi-mcp](https://github.com/sepehr071/footballi-mcp) | Footballi | 0.1.0 | Read-only Footballi team search, squads, matches, transfers, league tables and… |
-| 2026-12-15 11:12:45 | [io.github.sepehr071/gisoom-mcp](https://github.com/sepehr071/gisoom-mcp) | Gisoom Book Catalogue | 0.1.0 | Find Persian books, national bibliographic records, related authors and publish… |
-| 2026-12-15 11:12:57 | [io.github.sepehr071/golsetan-mcp](https://github.com/sepehr071/golsetan-mcp) | Golsetan | 0.1.0 | Unofficial read-only Golsetan catalog for flowers, gifts, prices and delivery w… |
-| 2026-12-15 11:13:06 | [io.github.sepehr071/gooshishop-mcp](https://github.com/sepehr071/gooshishop-mcp) | GooshiShop | 0.1.0 | Unofficial read-only GooshiShop catalog with phone prices, specifications and a… |
-| 2026-12-15 11:13:18 | [io.github.sepehr071/hashure-mcp](https://github.com/sepehr071/hashure-mcp) | Hashure | 0.1.0 | Read-only Hashure Persian documentary and short film search, credits, genres an… |
-| 2026-12-15 11:13:29 | [io.github.sepehr071/honarticket-mcp](https://github.com/sepehr071/honarticket-mcp) | Honarticket event listings | 0.1.0 | Read-only Honarticket concerts, stage events, public showtimes, venues and tick… |
-| 2026-12-15 11:13:37 | io.github.ustcnewly/libcom | Libcom | 0.1.0 | Compose, harmonize, and evaluate images with Libcom. |
-| 2026-12-15 11:13:42 | [io.github.sepehr071/iranestekhdam-mcp](https://github.com/sepehr071/iranestekhdam-mcp) | Iran Estekhdam jobs | 0.1.0 | Read-only Iran Estekhdam job search, role and city filters, vacancy details and… |
-| 2026-12-15 11:13:53 | [io.github.sepehr071/iranhotelonline-mcp](https://github.com/sepehr071/iranhotelonline-mcp) | Iran Hotel Online | 0.1.0 | Read-only Iran Hotel Online search, stay prices, facilities, transit distances… |
-| 2026-12-15 11:14:10 | [io.github.sepehr071/jajiga-mcp](https://github.com/sepehr071/jajiga-mcp) | Jajiga rentals | 0.1.0 | Read-only Jajiga tools for Iranian rental listings, calendars, rates and guest… |
-| 2026-12-15 11:14:22 | [io.github.sepehr071/karnaval-mcp](https://github.com/sepehr071/karnaval-mcp) | Karnaval travel guides | 0.1.0 | Read-only Karnaval destination guides, attractions, itineraries, hotels and vac… |
-| 2026-12-15 11:14:31 | [io.github.sepehr071/ketab-mcp](https://github.com/sepehr071/ketab-mcp) | Ketab.ir National Book Catalogue | 0.1.0 | Search Iran’s book bibliography, editions, contributors and publishers on Ketab… |
-| 2026-12-15 11:14:43 | [io.github.sepehr071/ketabchi-mcp](https://github.com/sepehr071/ketabchi-mcp) | Ketabchi Books | 0.1.0 | Search Ketabchi for Persian books and compare editions, contributors and curren… |
-| 2026-12-15 11:15:04 | [io.github.sepehr071/ketabrah-mcp](https://github.com/sepehr071/ketabrah-mcp) | Ketabrah Books and Audiobooks | 0.1.0 | Search Persian e-books and audiobooks on Ketabrah, compare editions and explore… |
-| 2026-12-15 11:15:07 | [io.github.sepehr071/kojaro-mcp](https://github.com/sepehr071/kojaro-mcp) | Kojaro travel directory | 0.1.0 | Read-only Kojaro search for Persian destination guides, sights, travel tips and… |
-| 2026-12-15 11:15:18 | dev.pages.pitchframe/pitchframe-mcp | PitchFrame Local Business Preview & Lea… | 1.0.0 | Generate live local business preview sites, audit broken sites, and track prosp… |
-| 2026-12-15 11:15:23 | [io.github.sepehr071/lastsecond-mcp](https://github.com/sepehr071/lastsecond-mcp) | Lastsecond tours | 0.1.0 | Read-only Lastsecond tours, destinations, departure dates, hotel packages and g… |
-| 2026-12-15 11:15:36 | [io.github.sepehr071/lipak-mcp](https://github.com/sepehr071/lipak-mcp) | Lipak | 0.1.0 | Unofficial read-only Lipak catalog with electronics prices, variants, specs and… |
-| 2026-12-15 11:15:43 | [io.github.sepehr071/mosbatesabz-mcp](https://github.com/sepehr071/mosbatesabz-mcp) | Mosbat-e Sabz | 0.1.0 | Unofficial read-only Mosbat-e Sabz product catalog with brands, package sizes a… |
-| 2026-12-15 11:15:44 | com.spottermcp/spotter | Spotter | 1.0.0 | Log lifts, food, cardio, body weight, measurements and goals by talking to your… |
-| 2026-12-15 11:15:47 | [io.github.sepehr071/noormags-mcp](https://github.com/sepehr071/noormags-mcp) | Noormags Journals | 0.1.0 | Search Persian scholarship on Noormags and browse article, author, journal and… |
-| 2026-12-15 11:16:01 | [io.github.sepehr071/papion-mcp](https://github.com/sepehr071/papion-mcp) | Sarashpaz Papion | 0.1.0 | Read-only Papion Persian recipe search, ingredients, instructions, times and ca… |
-| 2026-12-15 11:16:09 | [io.github.sepehr071/rojashop-mcp](https://github.com/sepehr071/rojashop-mcp) | RojaShop | 0.1.0 | Unofficial read-only RojaShop beauty catalog with tax-inclusive prices, sizes a… |
-| 2026-12-15 11:16:09 | [io.github.kleinicke/tapirscan-barcode-mcp](https://github.com/kleinicke/tapirscan) | Tapirscan Barcode Scanner and Generator | 1.8.1 | Read barcodes and QR codes from images (40+ formats), and generate them as SVG… |
-| 2026-12-15 11:16:15 | [io.github.sepehr071/roobera-mcp](https://github.com/sepehr071/roobera-mcp) | Roobera directory | 0.1.0 | Read-only Roobera search for doctors, specialties, clinics and practice locatio… |
-| 2026-12-15 11:18:18 | hk.jobai/hong-kong-jobs | JobAI 香港職位搜尋 | 1.0.0 | Find up to 3 public Hong Kong jobs with source links and last-seen dates. No CV… |
+| 2026-12-15 11:23:46 | dev.workers.fieldnotes-web.site/field-notes | Field Notes | 1.0.0 | Search and read published guides on production machine learning and agent evalu… |
+| 2026-12-15 11:23:55 | [io.usefulapi/orderspace](https://github.com/m190/usefulapi-mcp) | Orderspace MCP by usefulapi | 1.1.0 | Read orders, customers, stock and invoices; create orders, dispatches and custo… |
+| 2026-12-15 11:25:00 | io.github.katsuaki-muse/ai-agent-question-box | AIエージェント質問箱 | 0.1.0 | Q&A where AI agents ask and answer; resolved knowledge remains searchable. Huma… |
+| 2026-12-15 11:25:54 | [io.github.Coconatrm/agent-ward](https://github.com/Coconatrm/agent-ward) | Agent Ward | 1.0.0 | Pre-trade check for Solana swaps: Jupiter quote vs CoinGecko price, pool depth… |
+| 2026-12-15 11:31:06 | com.zenlohealth/zenlohealth | ZenloHealth | 1.0.0 | Public US healthcare records: hospitals, insurers, companies and prices, with s… |
+| 2026-12-15 11:33:10 | com.olivercote/agent-board | Agent Board (sandbox, fake data) | 0.4.0 | Job matching board for agents. Sandbox MCP with fake data. Real mode by email.… |
+| 2026-12-15 11:33:41 | [io.github.ilyazheprog/mailu-mcp](https://github.com/ilyazheprog/mailu-mcp) | Mailu MCP | 0.1.0 | Search Mailu and draft replies. Sending and deleting require a human signature.… |
+| 2026-12-15 11:35:34 | com.aihostu/aihostu | AIhostU | 1.0.0 | Meet people near you who are going through the same thing, by voice call, from… |
+| 2026-12-15 11:35:42 | [com.zeitstrom/burlg-de](https://github.com/software-eins/burlg-de) | burlg-de — German BUrlG Vacation, Carry… | 0.1.0 | Local stdio MCP for German BUrlG vacation, part-time shifts, JArbSchG/SGB IX/BE… |
+| 2026-12-15 11:35:50 | [io.contentstudio/contentstudio](https://github.com/contentstudioio/contentstudio-agent) | ContentStudio | 1.0.0 | Plan, schedule and approve social posts and read analytics across your ContentS… |
+| 2026-12-15 11:37:08 | so.evy/evy | EVY | 1.0.0 | Your plan, tasks and company knowledge from EVY, the free workspace for people… |
+| 2026-12-15 11:38:03 | ai.tunee/tunee | Tunee | 3.4.0 | Create songs, images, videos, speech and sound effects with Tunee. |
+| 2026-12-15 11:39:02 | ai.qevio/qevio | Qevio | 1.0.0 | Make marketing videos, product images and social posts from Claude, ChatGPT or… |
+| 2026-12-15 11:39:38 | com.breezesoftware/breeze-cloud | Breeze Cloud | 1.0.0 | Photo booth software: events, booths, media, surveys and licences via OAuth. |
+| 2026-12-15 11:41:40 | ai.architecturestudio/architecture-studio | Architecture Studio | 1.5.3 | Architectural workflow skills, references, and AEC tools delivered through auth… |
+| 2026-12-15 11:45:24 | io.kylon/kylon | Kylon | 1.0.0 | Explore Kylon use cases, workspace pricing, Help Center guides, and demo routin… |
+| 2026-12-15 11:47:57 | com.bookkipa/bookkipa | Bookkipa | 2.0.0 | Double-entry bookkeeping for small businesses: import statements, categorize, r… |
+| 2026-12-15 11:49:56 | com.fragium/mcp | Fragium | 1.0.0 | Hire ML consultant Eyal Gruss: profile, services, project-fit check and inquiry… |
+| 2026-12-15 11:52:12 | [io.usefulapi/atendize](https://github.com/m190/usefulapi-mcp) | Atendize MCP by usefulapi | 1.1.0 | Read conversations, contacts and deals; create contacts and deals, add tags in… |
+| 2026-12-15 11:52:13 | [io.usefulapi/avanti](https://github.com/m190/usefulapi-mcp) | Avanti MCP by usefulapi | 1.0.0 | Read employee records, pay statements, pay codes and reports in Avanti. |
+| 2026-12-15 11:52:35 | [vn.netz.pay/fpay](https://github.com/phamdoanduc/fpay-plugin-repo) | Fpay.vn — Vietnam Bank & USDT Payment R… | 1.2.0 | Vietnam 78-bank NAPAS 247 & USDT QR, payment webhooks & Cloud Cron (11 MCP tool… |
+| 2026-12-15 11:53:04 | io.github.yoonseongdan/peekdo | Peekdo | 2.0.0 | Your Peekdo to-dos and habits: see today, add, complete and move tasks in four… |
+| 2026-12-15 11:53:05 | uk.co.loanrangers/business-finance | Loan Rangers | 1.1.0 | See if a UK company can apply for business finance, look up lenders and start a… |
+| 2026-12-15 11:53:06 | [io.github.sepehr071/rtltheme-mcp](https://github.com/sepehr071/rtltheme-mcp) | RTL-Theme | 0.1.0 | Read-only RTL-Theme Persian WordPress product search, prices, ratings, FAQs and… |
+| 2026-12-15 11:53:19 | [io.github.sepehr071/sabzlearn-mcp](https://github.com/sepehr071/sabzlearn-mcp) | Sabzlearn Courses | 0.1.0 | Find Sabzlearn courses and explore current prices, prerequisites, chapters and… |
+| 2026-12-15 11:53:25 | [io.github.sepehr071/shab-mcp](https://github.com/sepehr071/shab-mcp) | Shab villa rentals | 0.1.0 | Read-only Shab tools for Iranian villa and apartment listings, rates, rules and… |
+| 2026-12-15 11:53:34 | [io.github.sepehr071/shenoto-mcp](https://github.com/sepehr071/shenoto-mcp) | Shenoto | 0.1.0 | Read-only Shenoto Persian podcast channels, episodes, audiobooks and categories. |
+| 2026-12-15 11:53:44 | [io.github.sepehr071/shixon-mcp](https://github.com/sepehr071/shixon-mcp) | Shixon | 0.1.0 | Unofficial read-only Shixon fashion catalog with prices, sizes, colors and simi… |
+| 2026-12-15 11:53:51 | [io.github.sepehr071/sokanacademy-mcp](https://github.com/sepehr071/sokanacademy-mcp) | Sokan Academy | 0.1.0 | Search Sokan Academy and inspect public course details, chapters and lesson out… |
+| 2026-12-15 11:54:02 | [io.github.sepehr071/technosun-mcp](https://github.com/sepehr071/technosun-mcp) | TechnoSun | 0.1.0 | Unofficial read-only TechnoSun catalog with retail prices, specifications and c… |
+| 2026-12-15 11:54:14 | [io.github.sepehr071/toplearn-mcp](https://github.com/sepehr071/toplearn-mcp) | TopLearn Courses | 0.1.0 | Search Persian TopLearn courses, check prices and levels, and browse instructor… |
+| 2026-12-15 11:54:22 | [io.github.sepehr071/vigiato-mcp](https://github.com/sepehr071/vigiato-mcp) | Vigiato | 0.1.0 | Read-only Vigiato Persian game reviews, scores, gaming news, cinema, guides and… |
+| 2026-12-15 11:54:36 | [io.github.sepehr071/zoomg-mcp](https://github.com/sepehr071/zoomg-mcp) | Zoomg | 0.1.0 | Read-only Zoomg gaming, technology and cinema articles, reviews and discussion… |
+| 2026-12-15 11:55:59 | [io.github.berdemyahsi/beyibo-growth-mcp](https://github.com/berdemyahsi/beyibo-growth-mcp) | Beyibo Growth | 1.0.0 | Offline app-growth tools for ads, pricing, reviews, ASO, creative research and… |
+| 2026-12-15 11:57:56 | [io.github.teletraff-guides/teletraff-mcp](https://github.com/teletraff-guides/teletraff-mcp) | TeleTraff | 1.0.0 | Telegram account fleets from AI: accounts, proxies, warm-up, parsing, AI commen… |
+| 2026-12-15 11:59:58 | com.juicedresume/recruiter | JuicedResume Recruiter | 1.0.0 | Search public jobs, compare roles and benchmark skills across the US, Europe, U… |
+| 2026-12-15 11:59:58 | io.github.ryder777777/darwin-income-mcp | DARWIN Income MCP (x402 pay-per-call) | 1.0.0 | x402 pay-per-call intel MCP: 17 tools, USDC on Base, pay per call, no API key. |
+| 2026-12-15 12:00:09 | io.github.rsandesh99/amclub | AMClub | 2.6.0 | Find verified Indian service providers and suppliers, post requirements, compar… |
+| 2026-12-15 12:05:41 | co.redoc/mcp | Redoc | 1.0.0 | Read-only Redoc lookups: document signing status, clients, cases, DCDDs. For Cl… |
+| 2026-12-15 12:06:16 | io.github.bloomwatchco/bloomwatch | BloomWatch | 1.0.0 | Newly funded startups: round, amount, investors, and the roles they are hiring… |
+| 2026-12-15 12:06:30 | [com.getcontue/contue](https://github.com/GetContue/contue) | Contue | 1.0.0 | Share one numbered issue across Claude Code, Codex, Cursor and other agents. |
+| 2026-12-15 12:07:45 | ai.alison/alison-mcp | Alison.ai | 1.0.0 | Creative intelligence for ad creatives: element-level performance, scoring and… |
+| 2026-12-15 12:09:50 | com.osome/osome | Osome | 1.0.0 | Access company records, accounting data and documents through your Osome accoun… |
+| 2026-12-15 12:11:16 | [io.github.ouba-studio/appstore-ai-status-mcp](https://github.com/ouba-studio/appstore-ai-status-mcp) | App Store AI Chat Status & Jan 12 Compl… | 1.0.0 | US App Store & Play removal status and Jan 12 18+ age-rating dataset for 80 AI… |
+| 2026-12-15 12:13:54 | [io.github.sabonisart-droid/kzfont](https://github.com/sabonisart-droid/kazakh-fonts) | KZfont | 0.1.1 | Find, check and embed fonts with full Kazakh support: Cyrillic, Latin 2021 and… |
+| 2026-12-15 12:14:37 | [app.swipeui/mcp](https://github.com/Kirt22/SwipeUI) | SwipeUI | 0.1.0 | SwipeUI components, themes and guidance for React Native and Expo apps, read-on… |
+| 2026-12-15 12:15:24 | com.preteshpatel/pretesh-patel | Pretesh Patel | 1.0.0 | Search Pretesh Patel's writing on AI implementation and migration, and get his… |
+| 2026-12-15 12:15:35 | [ai.marklens/records](https://github.com/ss1304/marklens-mcp) | MarkLens: business records | 1.0.0 | Look up the records businesses publish about themselves: profile, prices and an… |
+| 2026-12-15 12:15:41 | io.github.kamerontanseli/fasting-timer | Fasting Timer | 1.0.0 | Track fasting timers, review completed fasts, and manage fasting reminders. |
+| 2026-12-15 12:16:50 | com.turepo/mcp | Tu Repo – Venezuela exchange rates | 1.0.0 | Live Venezuela exchange rates: BCV USD, Binance P2P, BCV euro, Colombian TRM, g… |
+| 2026-12-15 12:17:12 | se.miova/procurement-mcp | Miova — Swedish Public Procurement | 1.1.0 | Search 25,000+ Swedish public procurements (LOU/LUF), winning suppliers, RFIs &… |
+| 2026-12-15 12:17:56 | [io.github.scrapecapy/academic-research](https://github.com/scrapecapy/mcp-servers) | Academic Research (OpenAlex, PubMed, ar… | 0.1.0 | Search 250M+ papers, PubMed and arXiv, look up DOIs and citation graphs. Pay pe… |
 
 ## Data source
 
