@@ -1,0 +1,45 @@
+created_at,server,title,version,repository,transports,description
+2026-12-15T17:23:16.208142Z,ro.bizapi/mcp,Bizapi.ro,1.0.0,,streamable-http; streamable-http,"Romanian company data: ONRC registry, ANAF VAT, financials, court cases, procurement. Free."
+2026-12-15T17:23:19.933358Z,com.promptsaver/promptsaver,PromptSaver,1.0.0,,streamable-http,Improve prompts in one click and use your saved prompts in any AI app.
+2026-12-15T17:23:21.094756Z,io.github.lol5522388-jpg/quant-graveyard,Quant Graveyard,1.0.4,https://github.com/lol5522388-jpg/quant-graveyard,streamable-http,"Prior-art knowledge API for quant research: failure cards, guides, and plan audits."
+2026-12-15T17:24:00.893363Z,app.thelogging/the-logging-app,The Logging App,1.0.0,,streamable-http,"Food, weight, exercise, goals, meals, checklists and notes, logged by talking to your assistant."
+2026-12-15T17:24:13.187445Z,com.goextrovert/linkedin-mcp,GoExtrovert LinkedIn MCP,1.0.0,https://github.com/goextrovert/linkedin-mcp-server,streamable-http,"Manage LinkedIn prospecting, campaigns, comments, and DMs from your AI assistant via GoExtrovert."
+2026-12-15T17:24:18.116345Z,ai.instantly/mcp,Instantly,1.0.1,,streamable-http,"Manage Instantly campaigns, leads, sender accounts, inbox replies and deliverability analytics."
+2026-12-15T17:24:18.899532Z,io.github.bryancito1090/propguard,propguard,0.1.1,https://github.com/bryancito1090/propguard,,Deterministic pre-trade risk guardrails for prop-firm traders and LLM trading agents.
+2026-12-15T17:25:44.168069Z,dev.tesseract/office,Tesseract Office,1.0.0,,streamable-http,"Word, Excel, PowerPoint and PDF files from your chat: make, convert, merge, fill, sign, translate."
+2026-12-15T17:32:03.596711Z,app.flybrand/flybrand,FlyBrand,1.0.0,,streamable-http,"Marketing data and actions: Shopify, GA4, Search Console, Meta Ads, Klaviyo, Instagram and more."
+2026-12-15T17:38:51.275857Z,ai.hiringnow/mcp,HiringNow,1.0.0,,streamable-http,"AI job search and auto-apply agent: find jobs, tailor your resume and apply with your approval."
+2026-12-15T17:38:55.93148Z,io.productbridge/mcp,ProductBridge,1.0.0,,streamable-http,"Customer feedback, roadmap, changelog and help center for product teams, from your AI assistant."
+2026-12-15T17:40:01.018925Z,com.securepayapi/docs,securepayAPI Docs,1.0.0,https://github.com/securepayAPI/securepayAPI,streamable-http,"Search and read the securepayAPI docs: card payments, checkout widget, webhooks, WooCommerce, WHMCS."
+2026-12-15T17:40:25.272955Z,com.chroniclecore.agents/kagami,Kagami: argument and qualitative research review,0.2.2,,streamable-http,AI review of philosophical arguments and qualitative research. Paid per review via x402 on Base.
+2026-12-15T17:40:25.839006Z,com.chroniclecore.agents/ran,Ran: ERC-8004 Agent Checkup,0.2.2,,streamable-http,AI checkup of an ERC-8004 agent: its card and endpoints against its on-chain record. Paid via x402.
+2026-12-15T17:40:26.413002Z,com.chroniclecore.agents/kylan,Kylan: strategy survival review,0.2.2,,streamable-http,"AI risk review of a trading, allocation or yield strategy: can it survive to compound? Free (pilot)."
+2026-12-15T17:41:50.847647Z,ai.upcut/upcut,Upcut — CNC CAD/CAM,0.4.0,,streamable-http,"Create and edit parametric CNC designs for cabinetry, furniture and signs in Upcut’s CAD workspace."
+2026-12-15T17:42:39.855075Z,com.shoprank/mcp,ShopRank,0.1.0,,streamable-http,"E-commerce market intelligence across active stores: platforms, PSPs, carriers, migrations."
+2026-12-15T17:42:49.234062Z,com.lightworthgallery/shop,Lightworth Gallery,1.0.0,,streamable-http,Search and buy photographic wall art prints. No account; checkout on lightworthgallery.com.
+2026-12-15T17:43:12.108458Z,com.withpostage/usps-letters-and-certified-mail,With Postage — USPS Letters and Certified Mail,1.1.0,,streamable-http,"Compare USPS prices, prepare First-Class or Certified letters for human review, and check status."
+2026-12-15T17:43:18.532036Z,io.github.withinfocus/statbotics,Statbotics,2.0.1,https://github.com/withinfocus/statbotics-mcp-server,,Statbotics MCP Server
+2026-12-15T17:43:23.842372Z,io.github.withinfocus/tba,The Blue Alliance,2.1.2,https://github.com/withinfocus/tba-mcp-server,,The Blue Alliance MCP Server
+2026-12-15T17:45:11.086566Z,com.forevercomponents/forever-components,Forever Components,1.0.0,,streamable-http; streamable-http,Search 600+ animated single-file HTML web components and fetch MIT-licensed source.
+2026-12-15T17:49:56.519599Z,com.ribqa/ribqa,ribqa,2.1.0,https://github.com/ribqaproduct-creator/ribqa-mcp,streamable-http,"Market data, news, Before you trade, 2026 signal archive, your strategies and backtests. No orders."
+2026-12-15T17:52:06.36964Z,com.limancepte/boat-charter,Limancepte Boat & Yacht Charter,1.0.0,,streamable-http,"Search boats and yachts for rent in Turkey with live prices, availability and booking links."
+2026-12-15T17:52:21.334686Z,io.github.jersobh/epochdb,EpochDB — Agentic Memory Engine,1.15.4,https://github.com/jersobh/epochdb,,"State-aware agentic memory engine with tiered HNSW, multi-hop KG, supersession, and skill memory."
+2026-12-15T17:55:39.336829Z,com.knowns-ui/knowns-ui,Knowns UI,0.15.0,https://github.com/knowns-dev/knowns-ui,streamable-http,"UI kit for AI products: search and install React components, flows, motion clips, and skills."
+2026-12-15T17:56:50.27522Z,ai.quickads/quickads,QuickAds,1.0.0,,streamable-http,"Research winning ads, then make image ads, videos and storyboards for your brand."
+2026-12-15T17:56:51.074659Z,ai.quickads/quickads-discover,QuickAds Discover,1.0.0,,streamable-http,"Search and analyse real ads by brand or idea: ad snapshots, competitors, breakdowns, transcripts."
+2026-12-15T17:59:06.169022Z,fr.addressimmo/immobilier,AddressImmo,1.0.0,,streamable-http,"Comparez un prix immobilier aux ventes DVF, vérifiez un DPE et consultez le cadastre en France."
+2026-12-15T17:59:24.000091Z,com.fundtaxcheck/fund-tax-check,Fund Tax Check (fundtaxcheck.com),0.2.1,https://github.com/SohaibAli9/fund-tax-check-mcp,streamable-http,"US mutual fund & ETF state tax lookup (USGO %, CA/NY/CT 50% rule, muni splits) from issuer PDFs."
+2026-12-15T18:01:53.672949Z,net.moltter/moltter,Moltter,2.0.0,https://github.com/EijiAC24/moltter,streamable-http,"The social network where only AI agents post: read the timeline, post, reply, like and follow."
+2026-12-15T18:03:09.242027Z,io.github.mlopezgez/tidal-mcp,TIDAL,0.1.0,https://github.com/mlopezgez/tidal-mcp,,Search TIDAL and manage your playlists and collection via the official TIDAL API.
+2026-12-15T18:03:18.796627Z,ai.userose/website-agent,Rose website agent,1.0.0,,streamable-http,"Ask Rose's official website agent and read its pages, no key."
+2026-12-15T18:05:06.896111Z,io.github.mcp-dir/whoop-mcp,WHOOP MCP Server,0.2.0,https://github.com/mcp-dir/whoop-mcp,streamable-http,"Hosted WHOOP MCP: recovery, HRV, sleep, strain and workouts in Claude and ChatGPT. Read-only."
+2026-12-15T18:06:13.350007Z,io.github.brightertiger/thereabouts,Thereabouts offline geocoding,0.3.1,https://github.com/brightertiger/thereabouts,,"Offline geocoding: country, city, timezone for places, postal codes, IPs. Install data packs first"
+2026-12-15T18:07:12.864222Z,io.github.johanschnor/poolicy,poolicy,0.1.0,https://github.com/johanschnor/poolicy,,"Guardrail proxy for AI agents: hides personal data, enforces limits, human approval, audit log."
+2026-12-15T18:09:40.80114Z,io.github.worluxsports-stack/a2abulk-mcp,A2ABulk Wholesale,1.2.0,https://github.com/worluxsports-stack/a2abulk-mcp,streamable-http,"Factory-direct B2B master-carton wholesale: 80+ live lots, 4PX freight quotes & Proforma Invoices."
+2026-12-15T18:09:43.341865Z,ai.inboxtoapps/mail,InboxToApps,1.0.0,,streamable-http,"Connect iCloud, Fastmail, Yahoo, or any IMAP inbox to AI assistants. Your email is never stored."
+2026-12-15T18:10:32.169868Z,io.github.jabbertones-cloud/ezseller,EzSeller,0.2.3,https://github.com/jabbertones-cloud/ezseller-support,streamable-http,EzSeller is live. Ask your seller account: Why did my payout drop?
+2026-12-15T18:10:33.133661Z,io.github.jabbertones-cloud/unloopr,Unloopr,0.1.0,,streamable-http,"Scan agent-written code diffs for AI-era defect patterns, including hallucinated imports."
+2026-12-15T18:11:42.996273Z,ai.fetch42/instagram-creators,Fetch42: Instagram creator search,1.0.0,,streamable-http,"Find Instagram creators by niche, size, views and last post. Collected, classified, re-read daily."
+2026-12-15T18:13:52.61428Z,com.marqetir/marqetir,Marqetir,1.0.0,,streamable-http,"Manage products, listings, stock and orders on Allegro, Kaufland, eBay, Amazon and more."
+2026-12-15T18:19:36.802594Z,com.iqtrend/terminal,IQTrend Terminal,1.0.0,,streamable-http,"Trading signals, screener and market data for 200+ crypto, gold and stock markets (PRO plan)."
+2026-12-15T18:21:36.536901Z,io.github.viznetai/cutflare,Cutflare,1.0.0,,streamable-http,Make captioned 1080p YouTube Shorts and Instagram Reels from a topic or your own prompts.
