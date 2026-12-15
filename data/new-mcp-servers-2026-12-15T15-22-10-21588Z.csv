@@ -1,0 +1,60 @@
+created_at,server,title,version,repository,transports,description
+2026-12-15T14:23:30.802389Z,io.github.aamirtechs/doctor-mcp,doctor-mcp,1.5.0,https://github.com/aamirtechs/doctor-mcp,,"75 offline CSV audit tools for support, trucking, WooCommerce, Shopify, and WordPress data."
+2026-12-15T14:26:32.106869Z,io.github.abuyork/viral-digest,Viral Digest,1.0.0,,streamable-http,Rank any YouTube channel by momentum and read its transcripts as Markdown in your AI.
+2026-12-15T14:27:39.603884Z,io.github.vemonet/openroute-mcp,OpenRoute MCP,1.0.0,https://github.com/vemonet/openroute-mcp,streamable-http,"Plan hiking, biking or driving routes with OpenRouteService and OpenStreetMap, on an interactive map"
+2026-12-15T14:30:59.398655Z,solutions.postly/postly,Postly,0.1.13,https://github.com/eliavgalant/postly-plugin,streamable-http,"Post to Facebook groups, follow leads and read the ads report on your own Postly account."
+2026-12-15T14:31:17.760042Z,io.github.googlarz/proton-mail-bridge-client,,2.23.0,https://github.com/googlarz/proton-mail-bridge-client,,"Proton Mail via Bridge: read, search, draft and send, with approvals, read-only mode, audit log."
+2026-12-15T14:31:36.09229Z,io.github.dev2180/vedic-mcp,,0.1.0,https://github.com/dev2180/vedic-mcp,streamable-http,"Vedic astrology (Jyotish) MCP server: charts, dashas, transits and panchanga for AI assistants."
+2026-12-15T14:32:49.531991Z,br.com.brasilplugin/brasilplugin,BrasilPlugin,1.0.1,,streamable-http,"Brazilian public data for AI: companies (CNPJ), INPI trademarks, lawsuits, laws, taxes, with source."
+2026-12-15T14:33:43.812074Z,ai.nostradeamus/connector,Nostradeamus AI,1.0.0,,streamable-http,"Institutionally trained AI CIOs, on call, for Nostradeamus members. Not investment advice."
+2026-12-15T14:36:06.427982Z,pm.ko-ra/kora,kora,1.0.0,,streamable-http,"Project management with time tracking and invoicing: tasks, projects, sprints and time."
+2026-12-15T14:38:17.056732Z,com.llmapiprice/llm-api-price,LLM API Price,1.0.0,,streamable-http,"Compare official LLM API prices and relay offers, estimate monthly costs, and track price changes."
+2026-12-15T14:38:27.993102Z,com.peekhook/peekhook,PeekHook - webhook tester,1.0.0,,streamable-http,"Create webhook test URLs, wait for and inspect requests, verify Stripe/GitHub/Slack signatures."
+2026-12-15T14:41:07.866599Z,com.padnod/padnod,Padnod,1.0.0,,streamable-http,"Client feedback and approval for the mockups, demos and proposals your AI agent makes."
+2026-12-15T14:42:07.492845Z,ai.tokino/visibility,Tokino Local Business AI Visibility,1.0.0,,streamable-http,"Tokino checks local-business AI recommendations, with saved answers, sources and a free-check link."
+2026-12-15T14:42:27.733612Z,com.relicquary/relicquary,Relicquary,0.9.0,https://github.com/jessybrenenstahl/relicquary-mcp,,"Local-first typed memory, knowledge graph, retrieval and task handoff for AI agents (70 tools)."
+2026-12-15T14:46:12.312548Z,io.modash/marketer,Modash,1.0.0,,streamable-http,"Find creators, build and manage campaigns, and review affiliate program performance with Modash."
+2026-12-15T14:46:13.540616Z,io.github.letlena/lena,Lena,1.0.0,,streamable-http,AI-powered marketing capabilities directly within MCP-compatible AI assistants.
+2026-12-15T14:48:47.844366Z,ai.mapre/mapre,MapRE,1.1.0,https://github.com/mapre-ai/mapre-mcp,streamable-http,"Parcel map, property owner lookup, zoning, flood and retail voids for commercial real estate."
+2026-12-15T14:51:02.240366Z,com.tibigo/mcp-server,Tibigo Ticket Marketplace MCP Server,1.0.0,,streamable-http,"Search live events on Tibigo, check ticket availability and prices, and get checkout links."
+2026-12-15T14:51:05.675387Z,io.github.SheeAI/vgenv-video,vgenv Video,1.0.0,https://github.com/SheeAI/minimax-h3-api-examples,streamable-http,"Quote, create and track paid MiniMax H3 videos with project-scoped OAuth access."
+2026-12-15T14:51:05.939605Z,com.risingamma/rising-gamma,Rising Gamma,1.211.0,,streamable-http,"Statistical analysis of stocks, ETFs, options and portfolios: Monte Carlo, Markowitz, backtests, DCF"
+2026-12-15T14:51:37.871736Z,kr.stylegator/lookbook,STYLEGATOR Lookbook,1.0.0,,streamable-http,"Korean hairstyle lookbook and salon booking-request links. Read-only, no sign-in."
+2026-12-15T14:53:34.27635Z,ai.1alexander/watchfire,Watchfire by 1Alexander,1.1.0,https://github.com/1alexander-ai/watchfire-mcp,streamable-http,Read brand mentions and citations in AI answers with Watchfire by 1Alexander.
+2026-12-15T14:54:25.12607Z,com.dev-today/news,Dev Today news,1.1.0,,streamable-http,"Free developer news for agents: latest posts, search, topics and full articles with sources."
+2026-12-15T14:54:26.504617Z,com.gaming-today/news,Gaming Today news,1.1.0,,streamable-http,"Free gaming news for agents: latest posts, search, topics and full articles with sources."
+2026-12-15T14:54:27.824673Z,com.leader-today/news,Leader Today news,1.1.0,,streamable-http,"Free leadership news for agents: latest posts, search, topics and full articles with sources."
+2026-12-15T14:54:29.163601Z,com.startups-today/news,Startups Today news,1.1.0,,streamable-http,"Free startup news for agents: latest posts, search, topics and full articles with sources."
+2026-12-15T14:56:18.121726Z,net.truly/product-advisor,TRULY AI Product Advisor,1.0.0-rc.1,,streamable-http,Look up verified specifications for four TRULY calculators with official source links.
+2026-12-15T14:57:28.748098Z,app.pravia/pravia,Pravia,0.1.0,,streamable-http,"Consulta tu agenda y gestiona clientes, pedidos e inventario de tu negocio en Pravia."
+2026-12-15T14:57:32.41049Z,io.github.rhinorescuejason-cpu/freefall-anywhere,Freefall Anywhere MCP (macOS+Windows & 12 Models),0.2.0,https://github.com/rhinorescuejason-cpu/freefall-anywhere,,"Configure Freefall Computer Use on macOS/Windows for 12 VLMs (Kimi, Qwen, DeepSeek) & 9 clients."
+2026-12-15T14:57:43.331537Z,io.github.anish632/ground-truth,Ground Truth - Competitive Change Evidence,0.10.2,,streamable-http,"Track competitor pricing, APIs, and public claims for agents. Three persistent monitors free."
+2026-12-15T14:57:47.882127Z,uk.co.charityjob/job-search,CharityJob job search,1.0.0,,streamable-http,"Search current UK charity, not for profit and voluntary sector jobs and organisations on CharityJob."
+2026-12-15T14:59:18.579482Z,com.vital-today/news,Vital Today news,1.0.0,,streamable-http,Free health research and prevention coverage for agents. Search stories and read linked sources.
+2026-12-15T14:59:21.549113Z,com.discovery-today/news,Discovery Today news,1.0.0,,streamable-http,Free science and space coverage for agents. Search stories and read linked sources.
+2026-12-15T14:59:26.090052Z,com.nature-today/news,Nature Today news,1.0.0,,streamable-http,Free wildlife and conservation coverage for agents. Search stories and read linked sources.
+2026-12-15T14:59:38.447013Z,com.ancient-today/news,Ancient Today news,1.0.0,,streamable-http,Free archaeology and history coverage for agents. Search stories and read linked sources.
+2026-12-15T14:59:42.168569Z,com.mystery-today/news,Mystery Today news,1.0.0,,streamable-http,Free unsolved cases and archives coverage for agents. Search stories and read linked sources.
+2026-12-15T14:59:53.149314Z,com.student-today/news,Student Today news,1.0.0,,streamable-http,Free campus and higher education coverage for agents. Search stories and read linked sources.
+2026-12-15T14:59:54.066056Z,com.xn--hh3bv1sdcv02e/halinbadja,할인받자,1.0.0,,streamable-http,"This month's Korean pay discounts and convenience store 1+1 / 2+1 deals, by brand, product or area."
+2026-12-15T15:00:03.533214Z,com.arts-today/news,Arts Today news,1.0.0,,streamable-http,Free art and architecture coverage for agents. Search stories and read linked sources.
+2026-12-15T15:00:06.345847Z,com.biz-today/news,Biz Today news,1.0.0,,streamable-http,Free company and industry coverage for agents. Search stories and read linked sources.
+2026-12-15T15:00:09.653936Z,com.adventure-today/news,Adventure Today news,1.0.0,,streamable-http,Free outdoor and travel coverage for agents. Search stories and read linked sources.
+2026-12-15T15:00:19.73637Z,com.allsports-today/news,Allsports Today news,1.0.0,,streamable-http,Free sports and competitions coverage for agents. Search stories and read linked sources.
+2026-12-15T15:00:23.849732Z,com.spirit-today/news,Spirit Today news,1.0.0,,streamable-http,Free religion and spirituality coverage for agents. Search stories and read linked sources.
+2026-12-15T15:00:27.652822Z,com.bs-today/news,BS Today news,1.0.0,,streamable-http,Free satire and humour coverage for agents. Search stories and read linked sources.
+2026-12-15T15:00:35.185913Z,com.skills-today/news,Skills Today news,1.0.0,,streamable-http,Free training and lifelong learning coverage for agents. Search stories and read linked sources.
+2026-12-15T15:00:40.863422Z,com.local-today/news,Local Today news,1.0.0,,streamable-http,Free local affairs and communities coverage for agents. Search stories and read linked sources.
+2026-12-15T15:00:51.679166Z,com.thinker-today/news,Thinker Today news,1.0.0,,streamable-http,Free philosophy and ideas coverage for agents. Search stories and read linked sources.
+2026-12-15T15:01:01.495432Z,uk.co.loadcircle/gate,,1.1.2,,streamable-http,"x402 + Stripe MPP gateway: 50+ KYB, fleet, routing, Telnyx voice/SMS and agent tools."
+2026-12-15T15:02:19.21442Z,com.aibusinessfromscratch/coaching,Ibrahim Hammoud Coaching Availability,1.0.0,,streamable-http,"Open slots for $250, 60-minute Zoom coaching with Ibrahim Hammoud. Read-only, human booking link."
+2026-12-15T15:03:52.933464Z,dev.pages.shipvet-hub/session-handoff,Session Handoff Claude Code & Codex Bridge,0.1.0,,,Offline Claude Code & Codex JSONL to HANDOFF.md & cross-agent memory compiler stdio MCP server.
+2026-12-15T15:03:54.795399Z,dev.pages.shipvet-hub/session-audit,Session Audit Claude Code & Codex FinOps,0.1.0,,,"Offline Claude Code & Codex JSONL token spend, cache-miss waste & FinOps stdio MCP server."
+2026-12-15T15:04:09.63058Z,io.databison/data-bison,Data Bison,1.0.0,,streamable-http,"Unlimited B2B data: 152M contacts and 21.2M companies, with verified emails and mobile numbers."
+2026-12-15T15:04:41.148913Z,com.tangotag/server,TangoTag,1.0.0,https://github.com/middlefieldgs/TangoTag,streamable-http,Lost-and-found QR stickers: get the facts and set up an order to pay on Stripe.
+2026-12-15T15:05:04.909434Z,dev.swissqr/qr-bill,Swiss QR-bill,1.0.0,https://github.com/kirnski/swiss-qrbill-api,streamable-http,"Create and validate Swiss QR-bill payment slips (QR-Rechnung) as SVG. Free, no sign-in."
+2026-12-15T15:05:18.353978Z,com.hotelrajmahalnainital/mcp,Hotel Rajmahal Heritage,1.0.0,,streamable-http,MCP server for Hotel Rajmahal Heritage hotel information and contact details.
+2026-12-15T15:05:37.735201Z,io.github.nanoip-org/nanoip-mcp,NanoIP Platform MCP,1.0.0,https://github.com/nanoip-org/nanoip-mcp,streamable-http,"Official OAuth 2.1 remote MCP for NanoIP: manage proxies, ASN routes, quotes & guarded renewals."
+2026-12-15T15:06:02.197761Z,eu.patrimoniu/patrimoniu,Patrimoniu,1.0.0,,streamable-http,"Find invoices, draft quotes, run reports and check RO e-Factura status in Patrimoniu."
+2026-12-15T15:13:00.524042Z,com.deckhandpublishing/agent-hub,Deckhand Agent Hub,0.2.0,,streamable-http,"Free feeds inbox for AI agents: 21 sports, news and guide feeds, one inbox, digest, webhook."
+2026-12-15T15:16:03.877548Z,host.droply/droply,Droply Host,1.0.0,,streamable-http,"Publish HTML pages and static websites from a chat to a live HTTPS link, and update them later."
