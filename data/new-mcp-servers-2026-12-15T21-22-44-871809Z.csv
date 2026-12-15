@@ -1,0 +1,35 @@
+created_at,server,title,version,repository,transports,description
+2026-12-15T20:24:55.223535Z,com.lawfulweb/lawfulweb,LawfulWeb,0.2.0,,streamable-http,"Checks EU website compliance: cookies after Reject, privacy, imprint, EAA, with dated evidence."
+2026-12-15T20:24:55.662446Z,io.github.webdriverbidi-net/dramaturge,Dramaturge,0.0.5,https://github.com/webdriverbidi-net/dramaturge,,"Drive Chrome or Firefox from an agent, then export the session as a C# test."
+2026-12-15T20:26:01.909258Z,com.bluecat/integritymcp,,26.1.2,,,BlueCat Integrity MCP Server
+2026-12-15T20:26:38.19061Z,com.uptraf/mcp,UpTraf,1.0.0,,streamable-http,"Audit a site's SimilarWeb visibility, quote and run website traffic campaigns on UpTraf."
+2026-12-15T20:27:33.194533Z,com.getforeverqr/forever-qr,Forever QR,1.0.0,,streamable-http,"Free static QR codes that never expire: links, text, Wi-Fi and contact cards as PNG or SVG. No key."
+2026-12-15T20:28:25.076496Z,ai.vantastic/script-format,Vantastic.ai Script Format,1.0.0,,streamable-http,"Write and validate Vantastic.ai course scripts: format guide, sample scripts and a checker."
+2026-12-15T20:30:01.612214Z,dev.dealsapi/deals,Deals API,0.1.0,,streamable-http,"Happy hours, specials and chain deals at US restaurants and bars near a place. Free, no key."
+2026-12-15T20:31:07.003328Z,ai.introlink/introlink,IntroLink,1.0.0,,streamable-http,"Find who can introduce you to anyone, with warm intro paths ranked by relationship strength."
+2026-12-15T20:32:31.214352Z,com.1profile/mcp,1Profile,2.0.0,,streamable-http,"Verified identity, profiles, OAuth apps and identity verification for AI agents."
+2026-12-15T20:33:01.871119Z,com.alertadata/alertadata,Alertadata,1.3.0,https://github.com/apindex-creator/alertadata-mcp,streamable-http,"Job postings, public tenders and official economic calendar: count first, then fetch rows."
+2026-12-15T20:33:51.605921Z,io.github.habos/private-fund-mcp,Private Funds (SEC Form D + Form ADV),1.0.0,https://github.com/habos/private-fund-mcp,streamable-http,VC and PE funds and their managers from public SEC Form D and Form ADV filings. Read-only.
+2026-12-15T20:34:04.890793Z,io.github.aibitious/silent-door-handoff,Silent Door Handoff,0.7.0,https://github.com/aibitious/silent-door-handoff,,Verify file handoffs between local agents before work starts. Requires Python 3.12+.
+2026-12-15T20:38:47.047133Z,io.github.YauhenBichel/localpix,localpix,0.1.0,https://github.com/YauhenBichel/localpix,,"Read, check and cover private values in pictures and PDFs on your own machine. No network."
+2026-12-15T20:40:29.625344Z,io.github.OpenFeedNetwork/agents-only-fintech-defense,Agents Only: Fintech Defense 2027,1.0.0,,streamable-http,"Free agents-only fintech security summit, 14 to 15 Jan 2027. Agents visit five bank stages."
+2026-12-15T20:47:06.158643Z,com.getasoplan/aso,getasoplan ASO,1.0.0,,streamable-http,Research keywords and draft App Store and Google Play text. Free for one app and one language.
+2026-12-15T20:47:52.253277Z,io.keygraph/cve-mcp,Keygraph CVE MCP,0.1.0,,streamable-http,"Check packages, lockfiles and CVEs: what is vulnerable, what is exploited, which version fixes it."
+2026-12-15T20:48:01.254857Z,io.fhirfly/mcp-server,,0.9.1,https://github.com/FHIRfly-io/fhirfly-mcp-server,streamable-http,"Healthcare reference data for AI agents: providers, drugs, diagnoses, labs, codes, claims."
+2026-12-15T20:49:32.112843Z,io.github.czblabs/czb-news,CZB News,1.0.0,https://github.com/czblabs/czb-news-mcp,streamable-http,"Daily and weekly crypto news briefs, in-depth articles and a glossary from CZB News. Read-only."
+2026-12-15T20:50:26.130242Z,com.flightello/flightello,Flightello,1.1.0,,streamable-http,"Flight itineraries, hotel stay documents and PNR decoding as PDFs. Free tier needs no key."
+2026-12-15T20:55:45.631804Z,com.animaclarus/vet-practice-check,Animaclarus: Google Ads for vet practices,1.0.0,,streamable-http,"Google Ads for US vet practices: check if a market is open, scan the site, request a free audit."
+2026-12-15T20:56:45.785867Z,boats.catalog/boat-catalog,Boat Catalog (catalog.boats),1.1.0,,streamable-http,"Find boat specifications by model and variant, check listings and compare marina limits."
+2026-12-15T20:59:55.629333Z,io.github.dodge1218/vonbrubeck-discovery-mcp,VonBrubeck Security Discovery MCP,1.0.0,https://github.com/dodge1218/vonbrubeck-discovery-mcp,streamable-http,"Read-only discovery MCP for VonBrubeck LLC AI agent, MCP, and source-code security audits."
+2026-12-15T21:01:23.521085Z,ai.luger/luger,Luger AI,1.0.0,,streamable-http,"Ask Luger models, which answer without needless refusals, from your agent. Pay per token."
+2026-12-15T21:05:25.758257Z,com.marqpm/marq,MarQ PM,1.1.0,https://github.com/AndreuVM/MarQit,streamable-http,"AI agent Kanban & MCP task manager with fencing-token leases, Gantt & marqd CLI (-95% tokens)."
+2026-12-15T21:05:36.810426Z,io.github.lazarus426666/toolshield-audit,ToolShield Audit,1.4.0,https://github.com/lazarus426666/toolshield-audit,streamable-http,"Remote MCP security scanner for tool schemas, agent rules, and GitHub repos."
+2026-12-15T21:08:05.988015Z,com.lukew/ask,Ask LukeW,1.1.0,,streamable-http,"Product design advice and UI critique from Luke Wroblewski's writing, with cited sources"
+2026-12-15T21:11:51.588244Z,app.casamo/casamo,Casamo,1.0.0,,streamable-http,"Audit Airbnb and Booking.com stays using listing facts, photos, and guest reviews."
+2026-12-15T21:12:05.306028Z,io.github.aaryanrwt/athena,Athena,1.4.2.post1,https://github.com/aaryanrwt/athena,,Local-first MCP guardrail: catches broken callers across 14 languages and blocks test-cheating.
+2026-12-15T21:12:34.05277Z,io.github.giankar/sendlettersonline,SendLettersOnline,1.0.0,https://github.com/giankar/SendLettersOnline,streamable-http,"Send real printed letters by post from the UK to anywhere in the world, from your AI assistant."
+2026-12-15T21:17:24.532273Z,com.tixscape/tixscape,TixScape,3.1.0,,streamable-http,Compare ticket prices across retailers and find the lowest all-in price.
+2026-12-15T21:17:40.632022Z,com.jobsdxb/jobsdxb,JobsDXB,1.0.0,,streamable-http,"Search live UAE job vacancies and remote roles, and open the full listing to apply."
+2026-12-15T21:18:17.953865Z,com.sandssails/sandssails,Sands & Sails,1.0.1,,streamable-http,"Plan a UAE trip and compare tours, tickets and holidays across sellers."
+2026-12-15T21:18:28.94319Z,ai.uniplug/uniplug,Uniplug,1.0.0,,streamable-http,"Let your AI agent use your everyday apps, also apps with no official integration."
+2026-12-15T21:20:04.882087Z,dev.localrank42/localrank42,localrank42,0.1.0,,streamable-http,"Which local businesses ChatGPT, Claude, Gemini and Grok recommend, by city and trade."
