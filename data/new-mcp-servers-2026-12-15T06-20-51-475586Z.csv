@@ -1,0 +1,45 @@
+created_at,server,title,version,repository,transports,description
+2026-12-15T05:25:26.108934Z,io.github.psvcyber/satopen,,1.0.0,,streamable-http,SAT service directory and discovery
+2026-12-15T05:28:57.052698Z,io.github.psvcyber/satextract,,1.0.0,,streamable-http,Web content extraction
+2026-12-15T05:29:56.086521Z,com.chiarohq/mcp,Chiaro SOC 2,1.0.0,,streamable-http,"Chiaro MCP server for end-to-end SOC 2 readiness and audit, by Y Assurance PLLC."
+2026-12-15T05:30:36.415348Z,io.github.horsemanshandbook/horsemans-handbook,Horseman's Handbook,1.1.0,,streamable-http,"Horse trails, overnight stabling, vets, stores, travel rules, events and stock-horse sale averages."
+2026-12-15T05:30:47.90839Z,ai.cvil/deepchart,DeepChart by CVIL,0.1.0,https://github.com/cvil-ai/deepchart-js,streamable-http,"Chart image to calibrated CSV, JSON & Markdown in 2.5s at $0.003/img. Keyless 20/day (by CVIL)."
+2026-12-15T05:37:36.458915Z,com.icardpayment/icard,iCard payments,0.2.0,,streamable-http,"Take payments for a small business: payment links, invoices, refunds and payouts."
+2026-12-15T05:39:19.722868Z,io.github.devansh2396/cartspec,CartSpec,0.1.5,https://github.com/devansh2396/cartspec,,"Audit Shopify storefronts for AI shopping agents (ChatGPT, Perplexity, UCP) and generate JSON-LD."
+2026-12-15T05:41:39.131392Z,kr.gongong/procurement,공공알림 GONGONG — Korean public procurement,1.0.0,,streamable-http,"Korean public procurement facts (나라장터): bid notices, bid results, organizations, companies. No key."
+2026-12-15T05:43:09.090988Z,io.github.popcorncrm/popcorncrm-mcp-server,Popcorn CRM MCP Server,1.0.0,https://github.com/popcorncrm/Backend-Popcorn-v2.git,streamable-http,Popcorn CRM MCP server.
+2026-12-15T05:45:22.690572Z,io.github.psvcyber/satnamm,,1.0.0,,streamable-http,Bitcoin fee estimation
+2026-12-15T05:45:24.254863Z,io.github.rongzhai69-coder/dalrova-ai-scout,DALROVA AI Scout,0.3.0,,streamable-http,Check Framer quote calculator fit and try fictional USD line totals. No orders or credentials.
+2026-12-15T05:47:27.353392Z,io.github.velagridlabs/carriershield-mcp,CarrierShield,1.0.2,https://github.com/velagridlabs/carriershield-mcp,,"Verify FMCSA USDOT carriers, search by name and batch-screen risk via CarrierShield."
+2026-12-15T05:47:28.29365Z,io.github.velagridlabs/eu-einvoice-mcp,EU e-Invoice Validator,1.0.1,https://github.com/velagridlabs/eu-einvoice-mcp,,"Validate EU e-invoices: EN 16931, XRechnung, ZUGFeRD, Factur-X, KSeF FA(2)/(3), Facturae, Veri*factu"
+2026-12-15T05:48:57.514436Z,io.github.psvcyber/satnamm-agent,,1.0.0,,streamable-http,"Bitcoin fee, batching and optimization tools"
+2026-12-15T05:50:00.412123Z,com.theaidatabase/aidb,TheAIDatabase (AIDb),2.0.2,,streamable-http,"Verified, source-backed directory of AI models: vendors, release dates, status, pricing, licenses."
+2026-12-15T05:52:43.516254Z,io.github.psvcyber/satroute,,1.0.0,,streamable-http,Agent provider intelligence and swap quote support
+2026-12-15T05:54:59.050356Z,io.github.devlollc/swiss-uid-register,Swiss UID Register,0.2.0,https://github.com/devlollc/swiss-uid-register,,Search Swiss companies by name or look up a UID (CHE) in the federal UID register. No API key.
+2026-12-15T05:55:47.929837Z,io.github.lumpen-mya/rn-agent-devtools,,0.1.2,https://github.com/lumpen-mya/rn-agent-devtools,,"Debug React Native apps: inspect in-app WebViews, compare screens, shrink build logs."
+2026-12-15T05:56:30.785327Z,io.github.psvcyber/satarb,,1.0.0,,streamable-http,Base arbitrage estimation
+2026-12-15T05:56:39.015879Z,io.github.Esolang-NET/brainfuck-mcp,Brainfuck (Esolang-NET),3.2.2,https://github.com/Esolang-NET/Brainfuck,,Run Brainfuck programs from AI agents via a bounded brainfuck_run MCP tool.
+2026-12-15T05:56:39.103187Z,io.github.mrfentmen/tetrio-mcp,TETR.IO MCP,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Keyless TETR.IO MCP: player stats, leaderboards, records, news, and achievements."
+2026-12-15T05:56:41.827865Z,io.github.Esolang-NET/funge-mcp,Funge-98 (Esolang-NET),3.2.2,https://github.com/Esolang-NET/Funge,,Run Funge-98 programs from AI agents via a bounded funge_run MCP tool.
+2026-12-15T05:56:46.344252Z,io.github.Esolang-NET/piet-mcp,Piet (Esolang-NET),3.2.2,https://github.com/Esolang-NET/Piet,,Run Piet programs from AI agents via a bounded piet_run MCP tool.
+2026-12-15T05:58:41.660607Z,com.ipsadesk/patentlienradar,IPSA Desk,1.2.0,,streamable-http,Affirmative IP covenant monitoring for USPTO-recorded security interests — curable 6-month surcharge
+2026-12-15T05:58:42.757056Z,com.rcrafeed/hazwasteradar,RCRA Feed,1.2.0,,streamable-http,"Double-Hit SNC × National Hauler accounts, >200mi H-code distance arbitrage, and SQG-to-LQG escalati"
+2026-12-15T05:58:43.605647Z,com.huc8map/watershedsignal,HUC8 Map,1.2.0,,streamable-http,"Whale Individual Permit Section 404 deals (5–50+ credit transactions), spatially joined to RIBITS ba"
+2026-12-15T05:58:44.686505Z,com.fleet39/fleetadradar,Fleet 39,1.2.0,,streamable-http,"FAA Costs of Compliance, EASA Pre-FAA PADs, and S/N-scoped AD demand parsed for Part 145 MROs and MA"
+2026-12-15T05:58:45.47823Z,com.part2a/riariskradar,Part 2A,1.2.0,,streamable-http,"Spot Silent Part 2A Material Changes, Rule 203A-1 $110M & NY $25M SEC switches, and off-cycle RIA E&"
+2026-12-15T05:58:46.821717Z,com.air7460/airspacebuildradar,Air 7460,1.2.0,,streamable-http,"50-state FAA Form 7460-1 airspace intelligence — hyperscale mobilizations, mandatory AC 70/7460-1 li"
+2026-12-15T05:58:47.708038Z,com.huddesk/huddistressradar,HUD Desk,1.2.0,,streamable-http,"Dual-Desk HUD MAP origination paper (NSPIRE >=60, LIHTC Yr 11.5–13.5, HAP expiry) and <60 TPA/2530 d"
+2026-12-15T05:58:48.509706Z,com.mshadesk/minesafetyradar,MSHA Desk,1.2.0,,streamable-http,"Weekly MSHA 104(d) unwarrantable-failure chains, 107(a) withdrawals, 104(b) closures, and 30 CFR Par"
+2026-12-15T05:59:02.554385Z,io.github.niranravindran/siftctx,Siftctx,0.2.2,https://github.com/niranravindran/siftctx,,"Retrieve and search compressed tool output, and share memory across coding agents."
+2026-12-15T06:01:02.121022Z,day.every/calendar,Everyday,0.1.0,,streamable-http,"View and manage your Everyday calendar: agenda, create, reschedule, and delete events."
+2026-12-15T06:02:13.335097Z,com.bolaudit/bolaudit,BOL Audit — LTL Reweigh & 3PL Triage MCP Server,2.0.0,,streamable-http,"Deterministic NMFC Docket 2025-1 PCF density, DOE EIA diesel FSC & 3PL LTL reweigh triage."
+2026-12-15T06:02:50.164525Z,io.github.mrfentmen/leaguepedia-mcp,Leaguepedia MCP,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Keyless Leaguepedia MCP: League of Legends esports tournaments, matches, teams, players, stats."
+2026-12-15T06:03:06.465489Z,ai.emblemstudio/emblem-studio,Emblem Studio: popups and opt-in forms,1.4.135-beta,,streamable-http,"Build popups and opt-in forms on your website with AI. Lead capture, A/B tests, stats and surveys."
+2026-12-15T06:03:50.332567Z,io.github.gordongeraghty/fusion-bridge,Fusion Bridge,2.1.3,https://github.com/gordongeraghty/fusion-bridge,,"Zero-dependency local-first MCP router, cross-family critique, and Layer-1 safety gate."
+2026-12-15T06:08:19.995108Z,space.shian/autonomous-atlas,自動運転アトラス,0.2.0,,streamable-http,世界の自動運転の規制・許認可・実証を一次資料URL・確認日・確かさバッジつきで返すMCP（無料4ツールは匿名。安全データは要約が無料・個別検索は有料。有料はOAuth/APIキー）
+2026-12-15T06:09:01.148378Z,io.github.mrfentmen/awacy-mcp,Are We Anti-Cheat Yet MCP,1.0.0,https://github.com/mrfentmen/awesome-servers,,Keyless Are We Anti-Cheat Yet MCP: Linux and Steam Deck game compatibility and anti-cheat status.
+2026-12-15T06:11:45.447072Z,com.realfromai/checker,Real from AI,1.0.0,,streamable-http,"Checks if text, an image or a voice clip is likely AI. Says ""unclear"" when unsure. Free, no key."
+2026-12-15T06:18:09.648089Z,com.theartillerist/artist-intelligence,The Artillerist Intelligence,1.7.0,,streamable-http,"Company research, vendor risk and OFAC screening, art research, and art commission quotes via x402."
+2026-12-15T06:18:20.292643Z,io.github.himodeltunnelai/modeltunnel,ModelTunnel,1.0.0,https://github.com/himodeltunnelai/modeltunnel-mcp,streamable-http,"One API key for Claude, GPT, Gemini, DeepSeek, GLM, Qwen and more. Chat and check usage via MCP."
+2026-12-15T06:18:44.27632Z,io.github.mrfentmen/hearthstone-mcp,Hearthstone MCP,1.0.0,https://github.com/mrfentmen/awesome-servers,,"Keyless Hearthstone MCP: card search, card details, sets, classes, keywords, and card lists."
+2026-12-15T06:20:44.159275Z,io.github.devan191/mcp-security-gateway,MCP Security Gateway,0.1.0,https://github.com/devan191/MCP-Security-Gateway,,"One MCP server in front of many, with policy, poisoning detection, pinning, DLP and audit."
