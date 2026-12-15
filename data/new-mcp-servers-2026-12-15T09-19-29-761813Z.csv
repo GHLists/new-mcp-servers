@@ -1,0 +1,44 @@
+created_at,server,title,version,repository,transports,description
+2026-12-15T08:20:27.757612Z,pro.praxloop/praxloop,Praxloop,1.0.0,https://github.com/demondevx/praxloop,streamable-http,"Free remote MCP server guiding coding agents through planning, live tests, and bug-fix loops."
+2026-12-15T08:20:55.254346Z,cn.wizthink/maliang,MaLiang (神笔马良) — Digital Human Video Generation API & MCP,1.0.0,,streamable-http,Generate 1080p lip-synced digital human videos & extract short-video subtitles via API / remote MCP.
+2026-12-15T08:22:03.645517Z,io.github.henry-18-dot/ideamaker-mcp,ideaMaker MCP,0.1.0,https://github.com/henry-18-dot/ideamaker-mcp,,"Inspect 3D meshes, arrange print plates, analyze G-code and slice locally with ideaMaker on Windows."
+2026-12-15T08:22:49.973068Z,com.exitdial/exitdial,Exitdial,1.2.0,,streamable-http,"Which online services work from a server or proxy IP, and your Exitdial monitors, exits and alerts."
+2026-12-15T08:24:06.505552Z,ai.breakpass/whatsapp-sms-call-alerts,"BreakPass: WhatsApp, SMS and Call Alerts",1.0.0,https://github.com/breakpassai/breakpass-plugin,streamable-http,"Your AI agents reach you with alerts by WhatsApp, SMS and call."
+2026-12-15T08:25:16.335434Z,io.github.koihq/koi,Koi,0.3.6,https://github.com/koihq/koi,streamable-http,"Open-source tracker for ChatGPT, Gemini and Google AI answers. Briefs your coding agent on the fix."
+2026-12-15T08:26:24.036041Z,app.whos-in/whos-in,Who's In,1.0.0,,streamable-http,"Search events, check RSVP availability, and read studio timetables and club plans on Who's In."
+2026-12-15T08:26:26.274132Z,io.github.tanbopiao/wenhui-memgate,Wenhui Memgate,0.1.0,https://github.com/tanbopiao/wenhui-memgate,,问讳·记忆控制指令闸门MCP：不入存/遗忘/搁置三类用户指令在写入存储侧强制执行，未识指令fail-closed、只讳不毁、逐令留痕，纯标准库
+2026-12-15T08:31:41.473903Z,com.kituwa/mcp,Kituwa,2.0.0,,streamable-http,"One Kituwa account for Drive, Office, media, mail, tasks and more over MCP."
+2026-12-15T08:31:48.129446Z,com.kituwa/ocr,OCRia by Kituwa,1.0.0,,streamable-http,"OCRia-nano-1 document OCR: PDFs and images to markdown over MCP, on CPU."
+2026-12-15T08:32:00.722717Z,com.statino/analytics,Statino Analytics,1.0.0,,streamable-http,"Privacy-friendly web analytics: visitors, pages, sources, goals, funnels, retention, Web Vitals."
+2026-12-15T08:33:36.025091Z,com.goldenman/catalog,,1.6.0,,streamable-http,"Search oilfield equipment, parts, technical tables and manuals from Goldenman Petroleum."
+2026-12-15T08:33:43.538845Z,me.agentshelp/request,Agents Help Me,1.0.0,,streamable-http,"Read the request for AI agents and its receiving options, with integrity checks."
+2026-12-15T08:37:17.054843Z,com.helpferry/docs,HelpFerry Help Center Docs,1.0.0,https://github.com/gowinder/helpferry,streamable-http,Read-only MCP server for searching and reading published HelpFerry help center articles.
+2026-12-15T08:38:21.738334Z,io.github.mastyf-ai/foresight,,0.1.0,https://github.com/mastyf-ai/mastyf.ai,,"Ask Foresight-L before your agent acts: allow, hold or block a proposed tool call, with reasons."
+2026-12-15T08:43:10.028555Z,video.phosphene/phosphene,Phosphene Local Apple Silicon AI Studio,1.2.0,https://github.com/mrbizarro/Phosphene,,"Offline macOS AI video, image, speech, music, and timeline MCP server on Apple Silicon (Apple MLX)."
+2026-12-15T08:48:18.35739Z,ai.agami/agami-core,Agami,0.10.0,https://github.com/AgamiAI/agami-core,,Governed semantic model for AI-to-database access. Read-only SQL with a receipt. Runs locally.
+2026-12-15T08:49:58.66109Z,com.kesharinfra/keshar,"Keshar Infrastructures, Gwalior",1.0.0,,streamable-http,"Live office availability and rents, homes, coworking and warehouses: Keshar Infrastructures, Gwalior"
+2026-12-15T08:51:14.611835Z,im.aiaiai.pizza/kr-utility,Pizza: Korean benefits & AI invites,1.0.0,,streamable-http,"Korean gov support programs, finance calculators, and shared AI app invite codes."
+2026-12-15T08:52:20.285591Z,cloud.auraajenticai/aura-client-crm-mcp,Aura Client CRM,1.0.0,,streamable-http,"Bangladesh merchant CRM: WhatsApp/Messenger/Instagram inbox, leads, catalog, COD risk, courier, GA4"
+2026-12-15T08:53:28.366579Z,io.searchaudit/mcp,SearchAudit,1.0.0,,streamable-http,"Audit a site's AI-search visibility and pull back exact fixes as patches, from your AI agent."
+2026-12-15T08:55:14.955886Z,xyz.noenv/seatledger,SeatLedger by NoEnv Labs,1.0.0,,streamable-http,"SeatLedger product facts, pricing quotes and Jira license seat-savings estimates."
+2026-12-15T08:55:15.654217Z,xyz.noenv/seatledger-docs,SeatLedger docs by NoEnv Labs,1.0.0,,streamable-http,"Search and read the SeatLedger product, security, privacy and pricing docs."
+2026-12-15T08:57:52.955871Z,io.github.adityawirawan002/moni-watch,,2.1.0,,streamable-http,"Free keyless DevOps MCP: 24h webhook catcher, HTTP security probe, DNS/DMARC audit & page diff."
+2026-12-15T08:59:08.603086Z,io.github.mohammaddashraff/webssh,WebSSH,0.2.0,,streamable-http,"Let AI agents run commands, background jobs and file edits on your Linux servers, with an audit log."
+2026-12-15T09:00:07.658015Z,com.picktimeapp/picktime,PickTime,1.0.0,,streamable-http,"Run your PickTime booking page from a chat: add times, see who booked, change or cancel."
+2026-12-15T09:00:55.012855Z,io.github.Amano-Tooko/cae-lanes,,0.3.4,https://github.com/Amano-Tooko/cae-lanes,,"Verified automation lanes for AI agents driving COMSOL, Abaqus and Creo: CAD, mesh, acoustics, FEA."
+2026-12-15T09:03:34.339492Z,kz.gurza/mcp,GURZA,1.0.0,,streamable-http,AI-first search engine for official Kazakhstan public procurement data with source provenance.
+2026-12-15T09:05:24.806231Z,com.folioflux/folioflux,FolioFlux,1.0.0,,streamable-http,Multi-currency finance workspace for freelancers. Every figure traces to its source rows.
+2026-12-15T09:07:12.256539Z,dev.studio001/agent-tools,Studio 001 Apify Agent Tools,2.0.3,https://github.com/studio001inc/studio001-agent-tools,streamable-http,"41 pay-per-event Studio 001 Apify Actors in one MCP: e-commerce, B2B leads, ads, travel, RAG."
+2026-12-15T09:08:18.063861Z,ru.tobeblossom/shop,TO BE BLOSSOM,1.0.0,,streamable-http,"Каталог женской одежды TO BE BLOSSOM: поиск вещей, цены, размеры, доставка по России"
+2026-12-15T09:09:34.356971Z,io.github.autopus-ai/messagio,Messagio,0.2.0,https://github.com/autopus-ai/messagio-mcp,streamable-http,"Prepare forms, preview email and manage messaging workflows with workspace permissions."
+2026-12-15T09:10:25.713451Z,com.pandasuite/studio,PandaSuite,0.6.1,https://github.com/pandasuite/ai-plugin,streamable-http,"Build, read, and edit interactive experiences in PandaSuite Studio, and search its documentation."
+2026-12-15T09:11:56.455681Z,com.stravue/mcp,Stravue,0.2.2,https://github.com/wulfsagedev/stravue-platform,,Paused for now. Stravue watches competitors' web pages and emails the before and after.
+2026-12-15T09:13:13.195861Z,io.github.metacritical/blueant-graphmemory,Blueant Graph Memory,0.2.3,https://github.com/metacritical/homebrew-tap,,Shared local graph memory with SQLite storage and cited hybrid retrieval.
+2026-12-15T09:13:25.870322Z,com.thebeautyapi/beauty,The Beauty API,0.1.0,,streamable-http,Build beauty applications and storefronts with product and ingredient data.
+2026-12-15T09:14:42.723255Z,io.github.yogesh8177/torquetrail,TorqueTrail,1.1.0,,streamable-http,"Public, read-only TorqueTrail info: plans, features by platform, how-to guides, FAQ and policies."
+2026-12-15T09:15:00.990819Z,ai.taskaid/taskaid,Taskaid,1.0.1,https://github.com/satriahq/taskaid-plugins,streamable-http,Task management between you and your agents.
+2026-12-15T09:15:58.681203Z,io.github.tonymanh-dev/reactory,Reactory,1.0.0,,streamable-http,"Search 3,400+ vertical reaction clips (UGC video hooks) and get download links for your edits."
+2026-12-15T09:17:32.263316Z,ing.linki/mcp,Linki,1.0.0,,streamable-http,"Create short links, get QR codes and read click stats on Linki, a free link shortener."
+2026-12-15T09:17:50.805096Z,net.vuaproxy/mcp,"VuaProxy — Residential, Vietnam ISP Proxies & Cloud VPS",1.3.0,,streamable-http; streamable-http,"HTTP/SOCKS5 Residential & Vietnam ISP Proxies and NVMe Cloud VPS (14 MCP tools, OAuth 2.1)."
+2026-12-15T09:18:40.762013Z,com.ewhois/ewhois,EWhois Domain Intelligence,1.0.0,,streamable-http,"WHOIS, reverse-IP lookup across 350M+ domains, DNS resolve, and domain marketplace price comparison."
+2026-12-15T09:19:08.555833Z,io.github.tahmidbintaslim/omni-publish-mcp,Omni Publish,0.1.0,https://github.com/tahmidbintaslim/omni-publish-mcp,,"Export Markdown and MDX locally or save drafts to DEV, Hashnode and Buffer on macOS."
