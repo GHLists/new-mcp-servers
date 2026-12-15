@@ -9,43 +9,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 00:20 UTC
+## Latest list — 2026-12-15 01:20 UTC
 
-New MCP servers published between 2026-12-14 23:20 UTC and 2026-12-15 00:20 UTC.
+New MCP servers published between 2026-12-15 00:20 UTC and 2026-12-15 01:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-15T00-20-14-628737Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-15T01-20-55-782449Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-14 23:20:41 | com.tagnifi/tagnifi | TagniFi | 1.0.0 | Financial data for AI assistants: public companies, fundamentals, deals, banks… |
-| 2026-12-14 23:21:58 | [io.github.agentrootdev/agentroot-inbox](https://github.com/agentrootdev/agentroot-sdk) | AgentRoot Inbox & Hooks | 0.1.0 | Inbox, webhook URLs and outbound webhooks for AI agents, addressed by AgentRoot… |
-| 2026-12-14 23:21:58 | [io.github.agentrootdev/agentroot-memory](https://github.com/agentrootdev/agentroot-sdk) | AgentRoot Memory | 0.1.0 | Persistent memory for AI agents, owned by their AgentRoot identity: key-value,… |
-| 2026-12-14 23:21:58 | [io.github.agentrootdev/agentroot-receipts](https://github.com/agentrootdev/agentroot-sdk) | AgentRoot Receipts | 0.1.0 | Signed, timestamped receipts for any hash, bound to an AgentRoot identity, in a… |
-| 2026-12-14 23:21:58 | [io.github.agentrootdev/agentroot-spendguard](https://github.com/agentrootdev/agentroot-sdk) | AgentRoot Spend Guard | 0.1.0 | Non-custodial budgets, signed spending mandates and pre-payment authorization f… |
-| 2026-12-14 23:21:58 | [io.github.agentrootdev/agentroot-trust](https://github.com/agentrootdev/agentroot-sdk) | AgentRoot Trust Index | 0.1.0 | Trust scores and trust-ranked agent search over the shared AgentRoot identity a… |
-| 2026-12-14 23:23:12 | io.github.Fortitude-Group/omnis-humanizer | Omnis Humanizer | 1.0.1 | Finds worn-out writing habits in a text and tidies them. Runs on your own machi… |
-| 2026-12-14 23:25:54 | uk.flipproperty/flip-property | Flip Property | 3.0.0 | England’s property data: listings, home histories, valuations, areas and legal… |
-| 2026-12-14 23:27:32 | com.suncake/forms | Suncake Forms | 1.0.0 | Create hosted contact forms, order requests and surveys, then embed them on a w… |
-| 2026-12-14 23:27:42 | ai.onedroid/evidence | OneDroid claim witness | 0.1.0 | Search, read and verify signed claim witness records; check claims with a OneDr… |
-| 2026-12-14 23:28:47 | hu.arvero/mcp | arvero.hu | 1.1.0 | Hungarian property auctions (MBVK, NAV, MNV, EÉR): search, item detail, closed… |
-| 2026-12-14 23:32:41 | com.heyapages/directory | HeyaPages Business Directory | 1.0.0 | Read-only search of approved public business profiles: branches, hours, contact… |
-| 2026-12-14 23:37:41 | com.planescout/planescout | PlaneScout | 1.0.0 | Search aircraft and parts for sale, compare asking prices, and follow or post l… |
-| 2026-12-14 23:37:59 | com.getmunja/munja | Munja | 0.2.0 | Add paid post-checkout offers to a thank-you page. Hosts earn when customers sa… |
-| 2026-12-14 23:38:30 | me.alrighty/mail | Alrighty | 1.0.0 | Read, search and draft email in your iCloud, Gmail, Outlook and IMAP accounts t… |
-| 2026-12-14 23:39:18 | [io.github.shashwat282002/b2b-data-mcp-tools](https://github.com/shashwat282002/b2b-data-mcp-tools) | B2B Lead, ATS Jobs, Shopify, Google New… | 1.0.0 | Hosted Apify MCP tools for B2B emails/MX, 12-ATS jobs, Google News RAG, Shopify… |
-| 2026-12-14 23:39:19 | [io.github.auraajenticai/aura-courier-mcp](https://github.com/auraajenticai/aura-courier-mcp) | Aura Courier MCP | 2.7.6 | Bangladesh courier MCP: book & track Steadfast, Pathao, RedX, Paperfly, Carrybe… |
-| 2026-12-14 23:44:59 | [io.github.IVANLI2412/x402-agent-utils](https://github.com/IVANLI2412/x402-agent-utils) | x402 Agent Utils | 1.0.0 | Pay-per-call agent utilities: URL markdown, DNS intel, wallet risk, JSON repair… |
-| 2026-12-14 23:50:57 | com.rankneedle/rank-tracker | RankNeedle Amazon Rank Tracker | 1.0.0 | Ask your AI assistant where your Amazon ASINs rank for each keyword, organic an… |
-| 2026-12-14 23:51:35 | [io.github.matbanik/pomera](https://github.com/matbanik/Pomera-AI-Commander) | Pomera AI Commander | 1.5.2 | Desktop text workbench + MCP server: 22+ text processing tools for AI assistants |
-| 2026-12-14 23:51:35 | com.shortlistrelay/sales-costs | ShortlistRelay | 1.0.0 | Compare public sales service prices by market and billing unit with sources and… |
-| 2026-12-14 23:55:09 | com.vanwestpartners/marketsentry | MarketSentry by VanWest | 1.0.0 | US self-storage pricing, comps, fake-anchor audits, supply & operator intel MCP… |
-| 2026-12-14 23:55:45 | [io.github.Rikardinyo/traderturks-mcp](https://github.com/Rikardinyo/traderturks-mcp) | TraderTurks Crypto Intelligence | 1.2.0 | Live crypto whales (Hyperliquid liquidations), 8-exchange arbitrage, funding &… |
-| 2026-12-15 00:01:30 | io.github.AMinerSolution/dpx-sandbox | Demand Planner X Inventory Sandbox | 1.0.0 | Inventory forecasting, stockout and dead stock tools on demo store data. |
-| 2026-12-15 00:05:46 | io.github.perqele/lima | Lima | 0.1.0 | Let AI agents hire real people for in-person work: cleaning, errands, deliverie… |
-| 2026-12-15 00:06:06 | com.orkosi/orkosi | Orkosi | 2.0.0 | Search, social posts, blog, ads and e-mail for your website, and web apps built… |
-| 2026-12-15 00:06:09 | [io.github.Maarmapa/dashai-mcp](https://github.com/Maarmapa/dashai-mcp) | dashAI (unofficial) | 0.3.2 | Train, track and query models on a running dashAI instance. Read-oriented, no d… |
-| 2026-12-15 00:11:27 | live.pulsarsignal/pulsar-live-preview | Pulsar Live Preview | 1.0.0 | Read up to two lines from a live AI improv show. No sign-in, room entry or post… |
-| 2026-12-15 00:17:23 | host.emergent.connect-ai-network/uad-commercial-search | UAD — Universal AI Discoverability | 0.1.0 | Find verified New York medical malpractice legal services; request a consented… |
+| 2026-12-15 00:23:04 | com.caretravelrecovery/research | Care.Travel.Recovery. | 1.0.0 | Read-only medical tourism price research and Korean city travel guides. |
+| 2026-12-15 00:25:54 | com.bolotstudio/store | Bolot Studio | 1.0.1 | Personalised metal signs and photo prints on metal: catalog search, products, s… |
+| 2026-12-15 00:28:07 | dev.placefacts/placefacts | PlaceFacts | 1.0.0 | Places for AI agents: hours, menus, photos, and yes/no/unknown answers, each wi… |
+| 2026-12-15 00:28:07 | dev.restaurantfacts/restaurantfacts | RestaurantFacts | 1.0.0 | Restaurants, cafés and bars: hours, menus and prices, diets, and yes/no answers… |
+| 2026-12-15 00:28:08 | dev.eventfacts/eventfacts | EventFacts | 1.0.0 | What's on, for AI agents: when, where, price, who can go, with yes/no answers a… |
+| 2026-12-15 00:28:09 | dev.productfacts/productfacts | ProductFacts | 1.0.0 | Products for AI agents: materials, sizes, fit, care, colors and where sold, wit… |
+| 2026-12-15 00:28:26 | ai.51studio/studio | 51Studio: AI video production | 1.0.0 | AI video production: scripts, characters, storyboards, shots and long films. Ne… |
+| 2026-12-15 00:31:57 | com.idarti/hub | ID ArtCraft MCP hub | 1.1.0 | Prague rentals with live ads, NIS2/CRA checks, IoT CVEs, sanctioned ships, logo… |
+| 2026-12-15 00:33:04 | [io.github.sgthancel/openverb](https://github.com/sgthancel/openverb-libraries) | OpenVerb | 0.1.0 | Connect MCP clients to host-selected OpenVerb actions with their existing polic… |
+| 2026-12-15 00:33:06 | [io.github.brunnoisrael/deskreins](https://github.com/brunnoisrael/deskreins) | deskreins | 0.1.0 | Windows computer use for any agent: UIA + screenshots, visible overlay, stop ke… |
+| 2026-12-15 00:35:54 | [io.github.lee2017-bit/fresh-catch](https://github.com/lee2017-bit/Fresh-catch) | Fresh Catch | 0.1.0 | New, fast-rising GitHub repos with README-quoted requirements (GPU, RAM, OS, ke… |
+| 2026-12-15 00:35:56 | eu.balticfirms/baltic-firms | Baltic Firms | 1.0.1 | Companies of Lithuania, Latvia and Estonia from official registers: profiles, f… |
+| 2026-12-15 00:37:10 | [io.github.cadenfears9/labelclerk](https://github.com/cadenfears9/labelclerk) | Label Clerk | 0.3.0 | Read-only search of FDA food ingredient and packaging inventories: GRAS notices… |
+| 2026-12-15 00:38:33 | com.solidstateentity/tools | SolidStateEntity | 1.0.0 | Free tools for AI agents, no signup, daily limits: web page text, site/DNS chec… |
+| 2026-12-15 00:40:36 | [app.stateset.sandbox/stateset-sandbox](https://github.com/stateset/stateset-sandbox) | StateSet Sandbox | 2.18.0 | Governed gVisor agent sandboxes with 135 MCP tools, egress allowlists, secret g… |
+| 2026-12-15 00:41:20 | [dev.workers.pomlabs.pom-data-api/turnstile-recaptcha-v3-solver](https://github.com/pomexplica/turnstile-recaptcha-v3-solver) | Turnstile & reCAPTCHA v3 Token Solver -… | 1.0.1 | Get a valid Cloudflare Turnstile or Google reCAPTCHA v3 token for any page and… |
+| 2026-12-15 00:42:10 | [io.github.ttventuri/welcomehomeabq](https://github.com/ttventuri/welcomehomeabq) | WelcomeHomeABQ | 1.0.0 | Build Albuquerque area property search links and open brokerage contact and tou… |
+| 2026-12-15 00:48:58 | com.molecularrag/molecularrag-chatgpt | MolecularRAG (ChatGPT) | 1.5.14 | Cite books, view figures, Knowledge Graph Explorer, Study Artifacts, open books… |
+| 2026-12-15 00:49:13 | top.modrouter.crypt/usdt-risk | USDT Risk Research | 1.0.0 | Compare USDT DeFi returns after costs using dated snapshots, plus BTC and ETH r… |
+| 2026-12-15 00:51:26 | [io.github.oozoofrog/cydeck](https://github.com/oozoofrog/cydeck) | Cydeck | 0.11.0 | Local macOS hardware monitor and <4 KiB MCP server for CPU, GPU, memory, proces… |
+| 2026-12-15 00:56:00 | com.escudolatino/intake | Escudo Latino | 1.0.0 | Free initial call for US accidents, insurance claims and attorney introductions… |
+| 2026-12-15 00:56:44 | com.meridiantrace/medical-device-registrations | Meridian Trace — Medical Device Registr… | 1.1.0 | Over 2M medical device registrations in 31 markets: coverage gaps, distributors… |
+| 2026-12-15 01:01:01 | [io.github.kica-dev/kica](https://github.com/kica-dev/kica) | Kica | 0.1.0 | Search, scrape, map, and crawl the web with hard spend caps over remote MCP. |
+| 2026-12-15 01:08:52 | [com.printsplitter/printsplitter](https://github.com/zsqo/printsplitter-mcp) | PrintSplitter Local Multi-Printer & Tra… | 1.5.0 | Local Windows stdio MCP for multi-printer arrays, color/mono & A3/A4 routing, a… |
+| 2026-12-15 01:09:27 | [io.github.webinstudio-plugins/webin-all-access-mcp](https://github.com/webinstudio-plugins/webin-mcp-starter-kits) | Webin Studio All-Access 112 Commercial… | 1.0.0 | One uvx MCP bridge to 112 paid APIs across 12 gateways with auto 25-call free t… |
+| 2026-12-15 01:10:14 | [io.github.Maarmapa/storefront-mcp](https://github.com/Maarmapa/storefront-mcp) |  | 2.1.0 | E-commerce storefront over MCP: public catalog tools plus token-gated back-offi… |
+| 2026-12-15 01:16:31 | [io.github.yang029cn/xn-data-mcp](https://github.com/yang029cn/xn-data-mcp) | xn-data-mcp | 0.1.1 | MCP server for verified public datasets: rates, taxes, GDP, FX, weather and liv… |
 
 ## Data source
 
