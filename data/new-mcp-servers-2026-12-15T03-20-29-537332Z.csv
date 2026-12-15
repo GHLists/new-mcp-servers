@@ -1,0 +1,25 @@
+created_at,server,title,version,repository,transports,description
+2026-12-15T02:21:29.799456Z,dev.passed/passed,Passed,1.0.0,,streamable-http,Turn what you're learning with AI into verified coding exercises you solve in the browser.
+2026-12-15T02:22:00.084126Z,cn.vidtidy/vidtidy-mcp,VidTidy Video Tools,0.2.0,https://github.com/langgoo5249-a11y/vidtidy-mcp,streamable-http,"AI video tools: link parsing, transcripts, subtitle-area erase, HD enhancement."
+2026-12-15T02:23:27.378833Z,com.parliamentconnect/parliament-connect,Parliament Connect,1.0.0,,streamable-http,"Search UK Parliament video and transcripts: Commons, Lords, Westminster Hall and committees."
+2026-12-15T02:25:38.921453Z,io.github.NicolasCarrasco/trumanbox,TrumanBox,0.3.1,https://github.com/NicolasCarrasco/trumanbox,,"Self-hosted Chromium desktops for AI agents: persistent logins, one MCP endpoint, human takeover."
+2026-12-15T02:26:44.926501Z,dk.elgpriser/elgpriser,Elgpriser,1.0.0,,streamable-http,"Danish electricity prices (DK1/DK2): spot prices, cheapest hours, full price with grid tariff."
+2026-12-15T02:26:59.869343Z,dev.antapi/mcp,"AntAPI — Domain, Network & Web Intelligence MCP",1.0.0,https://github.com/antapi-dev/antapi-mcp,streamable-http,"19 OAuth tools for domain risk, WHOIS, DNS, email security, TLS, IP/ASN, web, OCR and speech."
+2026-12-15T02:30:42.972106Z,com.orient-one/travel-knowledge,Orient ONE China Travel Knowledge,0.3.0,,streamable-http,"Orient ONE published China travel knowledge, visa guidance, route comparison, and trip links."
+2026-12-15T02:31:26.019774Z,com.fitnito/fitnito,Fitnito,1.2.0,,streamable-http,"Schedule, members, and bookings in your AI tools"
+2026-12-15T02:33:27.13696Z,dev.mailverifier/mailverifier,MailVerifier,1.0.0,,streamable-http,"Verify email addresses from an AI assistant: one address now, or a list of up to 100,000."
+2026-12-15T02:36:07.470138Z,social.followr/followr,FollowR,1.0.0,,streamable-http,"See who unfollowed you on Instagram, without a password. Snapshots, unfollowers, not following back."
+2026-12-15T02:36:29.774Z,io.github.leejpsd/nextjs-cache-handler-mcp,,0.1.4,https://github.com/leejpsd/nextjs-cache-handler,,"Inspect and operate Next.js Redis caches: health, tag state, SWR simulation, safe invalidation."
+2026-12-15T02:44:19.440088Z,one.tokenz/mcp,Tokenz,2.6.4,,streamable-http,"Sell digital goods globally, tax handled. Add checkout, build a webshop, track sales and payouts."
+2026-12-15T02:47:35.668835Z,com.alongmyroute/alongmyroute,alongmyroute,0.13.0,https://github.com/Mvp2o-ai/alongmyroute-mcp,streamable-http,"The road ahead for RVs and long drives: rig-sized trips, places, limits, weather. Hosted; OAuth."
+2026-12-15T02:51:39.39696Z,io.github.santhoshse7en/news-fetch,news-fetch,1.2.1,https://github.com/santhoshse7en/news-fetch,,Fetch news articles as Markdown with confidence scores; discover articles via RSS and sitemaps.
+2026-12-15T02:51:54.004563Z,io.github.FabRouter/fabrouter,FabRouter,0.3.0,https://github.com/FabRouter/fabrouter,,"Design manufacturable parts from templates, check them, export STEP/PDF drawings, find makers."
+2026-12-15T03:02:08.913435Z,dev.228/228,228.dev,0.3.0,https://github.com/228dev/228,streamable-http,"Connect 228.dev to Claude Code, Codex or Grok Build and bring any design straight into your app."
+2026-12-15T03:02:13.012207Z,io.github.digitalfuture/pkgshield-x402,PkgShield — npm & PyPI Supply-Chain Security API,0.1.0,https://github.com/digitalfuture/pkgshield-x402,streamable-http,"Supply-chain CVE, malware (OSV), typosquatting & license auditor for npm/PyPI (x402 + MCP)."
+2026-12-15T03:04:13.643854Z,io.github.rahilp/second-brain,Second Brain,4.2.1,https://github.com/rahilp/second-brain-cloudflare,streamable-http,"One memory for Claude, ChatGPT, Cursor and other MCP tools, running on your own Cloudflare account."
+2026-12-15T03:07:04.326528Z,com.kadapt/knowledge,Kadapt Knowledge,1.0.0,,streamable-http,"Read-only Kadapt knowledge: real-estate listing reels from photos, and explainer videos. No key."
+2026-12-15T03:07:04.725374Z,com.kadapt/account,Kadapt Account,1.0.0,,streamable-http,"Your Kadapt account: real-estate reels from listing photos, and Creator explainer videos."
+2026-12-15T03:07:44.122401Z,com.the-dwell/port-data,The Dwell Data,1.0.0,,streamable-http,"U.S. port congestion data: vessel queues, container dwell, rail backlogs and port volumes. No key."
+2026-12-15T03:11:11.984496Z,com.papermark/mcp,Papermark,0.14.1,,streamable-http,"Manage Papermark data rooms, documents, share links, visitors, and analytics from your AI assistant."
+2026-12-15T03:11:57.235279Z,com.otterkeeper/otterkeeper,OtterKeeper,1.0.0,,streamable-http,Search the web pages you saved to OtterKeeper by typed fields such as rent or station. Read-only.
+2026-12-15T03:13:47.574483Z,ventures.p4013/municipal-intelligence,P4013 US Municipal Bid & Siting Intelligence,1.0.0,,streamable-http,"Verified US municipal bid unit prices and Data Center, BESS, and zoning siting filings."
