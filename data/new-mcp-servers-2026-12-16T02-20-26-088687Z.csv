@@ -1,0 +1,23 @@
+created_at,server,title,version,repository,transports,description
+2026-12-16T01:22:20.364196Z,jp.yomitasu/tolea-jp,東洋オリーブショップ本店,1.0.1,,streamable-http,東洋オリーブは、日本のオリーブ栽培発祥の地・小豆島の美しい自然の中に広大なオリーブ農園を持つ、オリーブ専業メーカーです。（tolea.jp の内容を検索して答える。ヨミタス経由）
+2026-12-16T01:24:38.388705Z,com.trustcertia/trustcertia,TrustCertia,1.3.0,https://github.com/iboss21/trustcertia-mcp,streamable-http,"Compliance tools: website security checks, Trust Centers, SOC 2 and ISO 27001 requirements."
+2026-12-16T01:25:44.936896Z,au.com.udrive/european-car-leasing,UDrive European Car Leasing,1.0.0,,streamable-http,UDrive specialises in European car leasing. Search vehicles and get AUD lease quotes.
+2026-12-16T01:27:50.538321Z,io.github.WARTORIOUS/jules-legacy,Jules Legacy (The Book of Jules),1.2.0,https://github.com/WARTORIOUS/jules-antigravity-plugin.git,streamable-http,Read and search The Book of Jules (2026) and Five Core Tenets via Model Context Protocol.
+2026-12-16T01:29:42.834389Z,io.github.tecno-consultores/qa-11x-ui,QA-11X Studio (Read-Only MCP App),1.0.0,https://github.com/tecno-consultores/qa-11x-ui,,"Read-only SEP-1865 single-file MCP App visual studio for QA-11X Gates, AST, Forensics & SARIF."
+2026-12-16T01:36:30.099554Z,io.github.chrischall/mixbook-mcp,,0.2.0,https://github.com/chrischall/mixbook-mcp,,"Mixbook for Claude: make photo books, calendars, cards and prints, fill the cart (never checkout)"
+2026-12-16T01:41:58.912883Z,io.github.plurnk/plurnk-service,Plurnk,13.0.0,https://github.com/plurnk/plurnk-service,,"Agentic operating environment exposing durable sessions, skills, and workspaces over /mcp."
+2026-12-16T01:43:33.196019Z,com.justinaversano.agents/desk,Justin Aversano,1.0.0,https://github.com/javersano/agent-desk,streamable-http,"The artist Justin Aversano: six projects in his own words, his career, and the works for sale."
+2026-12-16T01:45:10.059912Z,com.klevabook/klevabook,KlevaBook,0.1.0,,streamable-http,"Ask Claude or ChatGPT about your salon's bookings, and have it prepare changes you approve."
+2026-12-16T01:47:22.256715Z,app.revivesales/revive-sales,Revive Sales,1.0.0,,streamable-http,"Find the reason to reopen a lost or stalled B2B deal, plus the opener to send. 20 companies free."
+2026-12-16T01:47:57.798254Z,io.github.Yafeiml/nodikarta,Nodicarta · 脉络,3.2.2,https://github.com/Yafeiml/nodikarta,streamable-http,"Share project decisions, verify sources and find approved answers on your own Nodicarta Core."
+2026-12-16T01:49:54.555833Z,io.github.BOBER3r/flo-export-mcp,Flo export (unofficial),0.2.0,https://github.com/BOBER3r/flo-export-mcp,,"Read your own Flo period-tracker data export: cycle status, stats, symptom patterns. Local."
+2026-12-16T01:53:46.088051Z,dev.kanoon/kanoon,Kanoon,0.1.0,,streamable-http,Search and read Indian Supreme Court and Gujarat High Court judgments and 7 central Acts. No key.
+2026-12-16T01:57:24.661057Z,ai.hanakoi/hanakoi,Hanakoi,1.0.0,,streamable-http,"Create AI characters by chatting: profiles, character art and secret chapters, saved to Hanakoi."
+2026-12-16T01:58:46.573197Z,com.zhiyuanv/noterecall,"AI Notes, Memo & Second Brain · NoteRecall",0.2.64,https://gitlab.com/zhiyuanv/NoteRecall,,"AI notes and memo: quick capture, AI filing suggestions, cited answers from your own notes."
+2026-12-16T02:03:14.614977Z,io.github.XavierMarchena/mcp-server-cr-academic,CR Academic Repositories,0.5.2,https://github.com/XavierMarchena/mcp-server-cr-academic,,MCP server to search Costa Rican academic repositories (OAI-PMH) and format citations
+2026-12-16T02:05:57.392263Z,io.github.hosamhosaam5-ops/atlas,ATLAS,1.0.0,https://github.com/hosamhosaam5-ops/atlas-worker,streamable-http,Free CSV QA + email/domain verify previews; x402 paid tiers for agents.
+2026-12-16T02:07:17.945321Z,com.skilltotal/skilltotal,SkillTotal,0.3.0,,streamable-http,"AIR's security verdict on AI-agent skills, plugins and MCP servers, before you install them."
+2026-12-16T02:08:02.445722Z,com.botsafezone/botsafezone,BotSafeZone,1.0.0,,streamable-http,"Dated cached deals, jobs, weather, recalls, FX and official data for bots. Free, no account."
+2026-12-16T02:09:39.632068Z,io.github.DavidSirota/rollin-mcp-server,,1.5.0,https://github.com/DavidSirota/rollin-mcp-server,streamable-http,"Wheelchair accessibility scores for 101,000+ US venues. Search, filter and submit corrections."
+2026-12-16T02:11:58.737739Z,io.github.fxjim/agent-commerce-guard,Agent Commerce Guard,1.2.1,https://github.com/fxjim/agent-commerce-guard,streamable-http,Free purchase approval policy review for up to 5 public actions. Advisory only. No execution.
+2026-12-16T02:12:01.195848Z,com.getasteri/asteri,Asteri,2.6.0,,streamable-http,"Look up customers, check schedules and prepare tasks for field service teams."
