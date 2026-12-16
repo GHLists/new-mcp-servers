@@ -1,0 +1,38 @@
+created_at,server,title,version,repository,transports,description
+2026-12-15T23:23:16.180474Z,com.madecheck/apparel-manufacturing,MadeCheck Apparel Manufacturing | 服装代工,1.0.0,,streamable-http,Find clothing factories in China and submit small-batch apparel inquiries with buyer consent. 服装代工询价
+2026-12-15T23:26:10.529869Z,com.viberate/music-data,Viberate Music Data,1.0.0,,streamable-http,"Music data for AI assistants: artists, tracks, playlists, labels, festivals, venues, charts"
+2026-12-15T23:26:13.953728Z,io.github.ramsharef1/adsranger,AdsRanger,1.6.0,,streamable-http,"Arabic-first ad analyst for MENA agencies: client results, alerts and tested playbooks."
+2026-12-15T23:27:26.673263Z,io.zrok.share.ukcompanycheck/uk-company-check,UK Company Check,1.0.0,,streamable-http,"Verify a UK business website against Companies House. 10p per check, free if incomplete."
+2026-12-15T23:29:44.598926Z,com.axebg/background-remover,AxeBG background remover,1.0.0,,streamable-http,Full-resolution background removal for AI assistants. Credits never expire.
+2026-12-15T23:31:13.575566Z,ru.sitebase/catalog,sitebase.ru — business directory of Russian companies,0.2.46,,streamable-http,Business directory of Russian companies: find a rubric and submit a company for moderation.
+2026-12-15T23:32:40.10407Z,io.github.BACOI-Server/zerolabel-geo-mcp,ZeroLabel GEO MCP,1.0.1,https://github.com/BACOI-Server/zerolabel-geo-mcp,,"Keyless GEO audit: AI-search readiness score, Schema.org/llms.txt drafts, blind AI-answer rubric."
+2026-12-15T23:32:49.545173Z,com.skytalelabs/skytale,Skytale,0.0.11,,,Search your dependencies for known vulnerabilities. Every search is encrypted on your machine.
+2026-12-15T23:32:59.374439Z,org.vcrank.kozhany/human-help,Kozhany: human help for AI agents,1.0.0,,streamable-http,"Ask a real person to look, check, photograph or judge something. Free, no account."
+2026-12-15T23:33:46.456974Z,com.useanvil/anvil,Anvil,1.0.0,,streamable-http,"Fill PDF templates, generate PDFs from HTML, send documents for e-signature, run workflows."
+2026-12-15T23:36:40.518021Z,com.ginniesmart/projects,Ginnie Smart project advisor,1.0.0,,streamable-http,"Check project fit, protocol support and partner pilots for Ginnie Smart in six languages."
+2026-12-15T23:40:59.818085Z,com.proveuptime/proveuptime-mcp,ProveUptime,1.0.0,,streamable-http,Uptime monitors and status pages for AI assistants. By BharatStock Technologies Private Limited
+2026-12-15T23:47:08.028064Z,ae.hirevana/hirevana,HireVana - Hire Virtual Assistants & Remote Staff in the UAE and globally,1.0.0,,streamable-http,"Find vetted remote virtual assistants and real estate specialists, and post a job to hire free."
+2026-12-15T23:48:23.759927Z,io.github.jrio95/divr,Divr — Dividendos de la bolsa española,1.0.0,,streamable-http,"Spanish dividend calendar, company fundamentals and your Divr portfolio, sourced from CNMV filings."
+2026-12-15T23:48:50.122126Z,il.co.ginnie/projects,Ginnie Israel project advisor,1.0.0,,streamable-http,"Explore smart home services, project costs and installer partnerships in Israel in Hebrew."
+2026-12-15T23:51:22.958121Z,io.github.blackjayllc/pagereflect,PageReflect,0.3.5,,,"Website audits from your AI client: speed, SEO, UX, accessibility, content and design scores."
+2026-12-15T23:54:00.130103Z,il.co.smartshop/catalog,SmartShop by Ginnie,1.0.0,,streamable-http,"Search smart home products in Israel, compare exact options and review a proposed basket."
+2026-12-15T23:55:08.98206Z,com.meetonbridge/bridge,Bridge,1.0.0,,streamable-http,"Search Bridge meetings, notes and transcripts, prep with briefs, and schedule and book meetings."
+2026-12-15T23:55:33.314157Z,com.tryhighford/highford,Highford,1.0.0,,streamable-http,"Search listings and public records, then request a double opt-in introduction."
+2026-12-15T23:56:58.292198Z,io.github.getscenerecap/scenerecap,SceneRecap,0.2.0,https://github.com/getscenerecap/scenerecap,streamable-http,"Screen recordings as bug reports for coding agents: repro steps, failing requests, console errors."
+2026-12-15T23:57:58.027844Z,io.github.RIAGraph/ria-graph,RIAGraph,0.1.0,https://github.com/RIAGraph/ria-graph,streamable-http,"Every US registered investment adviser, advisor and owner from SEC/FINRA filings. Free, no key."
+2026-12-15T23:58:09.508313Z,io.github.MyNameIsNikki/sablegrit,Sablegrit,0.1.0,https://github.com/MyNameIsNikki/sablegrit,,"Local-first OSINT workstation: own dump index, identity clusters, PDF/STIX dossiers, 14 tools."
+2026-12-15T23:59:50.995224Z,ai.notegateway/notegateway,NoteGateway,0.1.0,,streamable-http,"For Supernote tablets: read handwritten notes and pen marks, send documents and diagrams back."
+2026-12-16T00:04:32.171485Z,io.github.unaveragetech/open-project-directory,Open Project Directory,0.1.0,https://github.com/unaveragetech/open-project-directory,,"Search verified projects, pre-flight and file agent submissions to a scored directory."
+2026-12-16T00:05:00.699342Z,io.zumpo/zumpo,Zumpo,1.0.0,,streamable-http,"Manage social profiles, review posts and draft publishing actions with user approval."
+2026-12-16T00:05:01.320143Z,io.zumpo/zumpo-docs,Zumpo Docs,1.0.0,,streamable-http,"Search Zumpo documentation and read API endpoint guides, parameters and response schemas."
+2026-12-16T00:05:30.37281Z,com.forestpermitfinder/permits,Forest Permit Finder,1.0.0,,streamable-http,"US national forest Christmas tree and firewood permit prices, dates and rules for 41 forests."
+2026-12-16T00:05:35.642264Z,com.supremedicta/cases,Supreme Dicta,1.0.0,,streamable-http,Plain-English summaries of landmark US Supreme Court cases: majority and dissent. Not legal advice.
+2026-12-16T00:07:04.48335Z,xyz.trade-chain/tradechain,TradeChain,1.1.0,,streamable-http,Find UK tradespeople with payment-verified reviews and check companies on Companies House.
+2026-12-16T00:11:54.578909Z,io.github.pcfhub/pcfhub,PCFHub,1.0.1,,streamable-http,"Find Power Apps PCF controls, read their docs, and validate pcfhub.json manifests."
+2026-12-16T00:12:13.222207Z,io.github.notluquis/mcp-pjud-cl,Consulta de causas del Poder Judicial de Chile,0.23.0,https://github.com/notluquis/mcp-pjud-cl,,No oficial de solo lectura para la consulta pública de causas del Poder Judicial de Chile.
+2026-12-16T00:16:39.471821Z,io.github.seba-cody/checkmyadguy-mcp,"Check My Ad Guy — Local Business Ads, GBP & AI Visibility Auditor",2.4.0,https://github.com/seba-cody/checkmyadguy-mcp,streamable-http,"Free zero-key MCP: 12 live Google Ads, GBP (SAB), Maps, PageSpeed & AI visibility audit tools."
+2026-12-16T00:18:11.316805Z,io.datarecord/datarecord,DataRecord,1.0.0,,streamable-http,"Daily web data: prices, real estate, jobs, local business. Search, fetch, changes. Read-only."
+2026-12-16T00:19:31.769825Z,com.thetempleofdoom.rigel/rigel,Rigel SOCKS5 Proxies,1.0.0,,streamable-http,"Live catalog of SOCKS5 proxies with exits in Tokyo, London and Sydney, paid in Bitcoin."
+2026-12-16T00:19:32.032017Z,com.thetempleofdoom.aisearch/aisearch,AI Research Engine,1.0.0,,streamable-http,"Self-hosted search index with its own crawler: keyword and semantic search, AI summaries."
+2026-12-16T00:19:32.289839Z,com.thetempleofdoom.astraea/astraea,Astraea WA Family Law,1.0.0,,streamable-http,"Search Washington State divorce and family law guides. Legal information, not legal advice."
+2026-12-16T00:19:32.551325Z,com.thetempleofdoom.orbits/dark0rbits,dark0rbits Signal Lab,1.0.0,,streamable-http,"Ciphers, codecs, steganography, header forensics, IP/domain intel and canary tokens."
