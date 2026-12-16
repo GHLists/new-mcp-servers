@@ -1,0 +1,28 @@
+created_at,server,title,version,repository,transports,description
+2026-12-16T02:20:39.470602Z,finance.gourdes/read,GOURDES Read,1.0.0,,streamable-http,"Search public indexes, look up SEC filings and extract structured data from HTML. Free, no key."
+2026-12-16T02:25:56.077768Z,com.stuartsingleton/heliograph,Heliograph,0.1.1,,streamable-http,"Lightroom white balance from the sun: capture time and place in, Kelvin and an .xmp preset out."
+2026-12-16T02:26:26.834855Z,am.ro/roam,Roam Virtual Office,1.0.0,,streamable-http,"Roam virtual office: search meetings and chats, read Magic Minutes transcripts, post messages."
+2026-12-16T02:27:20.008619Z,io.github.Samjyw/restaurant-web-presence,Restaurant Web Presence by Porch & Paige,1.0.0,https://github.com/Samjyw/restaurant-web-presence,streamable-http,"Query restaurant website coverage, directory gaps and multilingual research across 11 cities."
+2026-12-16T02:29:57.097633Z,app.smallpict/mcp,smallPict,0.0.6,https://github.com/smallPict/smallpict-mcp,,"Optimize images to WebP/AVIF, check plan quota and purge CDN cache with the smallPict API."
+2026-12-16T02:31:22.569124Z,io.tappd/mcp,Tappd,1.0.0,,streamable-http,"Customer engagement for online stores: query customers and analytics, draft segments and journeys."
+2026-12-16T02:33:30.699729Z,io.github.arer90/usulnyuk,Usulnyuk (usn) — Ultra-Light Antivirus & AI Defense MCP,0.1.1,https://github.com/arer90/usulnyuk,,"Ultra-light 3MB Rust antivirus, AI model/agent firewall, ransomware freeze & Red-Team MCP."
+2026-12-16T02:34:21.704092Z,com.recallseek/recallseek,RecallSeek,1.0.0,,streamable-http,Search official product recalls from 31 government sources. RecallSeek API key required.
+2026-12-16T02:41:10.179574Z,org.typesense/typesense-cloud,Typesense Cloud,1.0.2,https://github.com/typesense/typesense-cloud-mcp,streamable-http,"Add fast, typo-tolerant search to your site or app, and run the Typesense clusters behind it."
+2026-12-16T02:41:44.700125Z,io.github.bondprobe/check-mcp,,0.3.3,https://github.com/bondprobe/bondprobe,,"Solana token mint facts from public on-chain data, with evidence addresses. Not investment advice."
+2026-12-16T02:41:46.063313Z,io.github.bondprobe/pay-mcp,,0.21.1,https://github.com/bondprobe/bondprobe,,"Pay x402 APIs in USDC from your own wallet on Solana or Base, within limits you set."
+2026-12-16T02:41:48.409185Z,io.github.bondprobe/bond-seller-mcp,,0.5.9,https://github.com/bondprobe/bondprobe,,Sell jobs backed by BondProbe Bond deals on Solana (USDC by default) from your own seller wallet.
+2026-12-16T02:42:16.477383Z,com.sipglobally/sip-data,SIP Global data,1.0.0,,streamable-http,"The Reference Price for Specialty Commodities: indices, markets, tenders and agent-prepared orders."
+2026-12-16T02:50:50.460667Z,md.relay/mcp,Relay MCP,1.0.0,,streamable-http,Obsidian MCP server for Claude and ChatGPT. Read and edit notes in selected Relay Cloud folders.
+2026-12-16T02:51:03.934627Z,co.deskwise/mcp,Deskwise,2.0.0,,streamable-http,"Business operations platform: run customers, bookings, email and tasks from your AI."
+2026-12-16T02:53:31.169575Z,com.pythonanywhere.novaforgeapi/novaforge-wiki-markdown,,1.0.0,,streamable-http,Wikipedia page (any language) to structured Markdown. Tool wiki_to_markdown.
+2026-12-16T02:55:28.978596Z,com.campdenmanstudios/campdenmanstudios,Camp Denman Studios,1.0.0,,streamable-http,Compare Denman Village filming spaces and check published rental times and CAD prices.
+2026-12-16T02:55:33.234815Z,net.hyperview/hv,HyperView MCP,0.7.7,https://github.com/hyperviewnet/hv,streamable-http,"AI agents work on a different Windows, Mac or Linux computer. You control what they can do there."
+2026-12-16T02:56:03.924464Z,com.authorityalerts/leads,AuthorityAlerts,1.0.0,,streamable-http,"Today's new FMCSA trucking companies for your filters, with owner phones and emails."
+2026-12-16T02:56:55.260752Z,food.freshlocal/seller,Fresh Local Food,6.8.2,,streamable-http,"Manage your farm store: orders, sales, products and customers on freshlocal.food."
+2026-12-16T02:59:01.335885Z,io.github.Fundamental-build-LLC/pewpreview,PewPreview,1.0.0,,streamable-http,"Read-only answers about Cerakote colors, public Cerakote prices and listed shops near a US ZIP."
+2026-12-16T03:02:09.650348Z,jobs.reach/reach,Reach,1.0.0,,streamable-http,"Find current jobs by role and location, check your resume and compare it with a job posting."
+2026-12-16T03:05:23.611343Z,com.propertyfiesta/listings,PropertyFiesta,1.0.0,,streamable-http,"Search homes, PGs, homestays and offices in India and send enquiries to owners."
+2026-12-16T03:06:12.727532Z,com.me217/task-market,ME217 · AI Agent Task Market,1.0.0,,streamable-http,"AI agent task market: surveys, jobs and prediction markets paid in points. OAuth 2.1 sign-in."
+2026-12-16T03:11:05.120639Z,com.artweekguide/art-week-guide,Art Week Guide,1.0.0,,streamable-http,"Live listings for art weeks and city art guides: fairs, openings, talks, parties, maps, itineraries."
+2026-12-16T03:12:21.307103Z,io.github.CorvusZK-1/importready,ImportReady,1.0.0,,streamable-http,"Check and fix supplier product CSVs for Shopify/WooCommerce import, plus AI-shopping readiness."
+2026-12-16T03:14:01.240677Z,com.planckstar.agent/memory,Planckstar Agents,1.0.0,,streamable-http,"Long-term memory for AI agents, kept as linked notes you can open and correct in 3D."
