@@ -9,76 +9,78 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 14:23 UTC
+## Latest list — 2026-12-16 15:23 UTC
 
-New MCP servers published between 2026-12-16 13:19 UTC and 2026-12-16 14:23 UTC.
+New MCP servers published between 2026-12-16 14:23 UTC and 2026-12-16 15:23 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-16T14-23-11-010766Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-16T15-23-17-262131Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-16 13:21:55 | io.sgsoftware/bimmercode | BimmerCode | 1.0.0 | Browse vehicle coding options, compatible OBD adapters and BimmerCode downloads… |
-| 2026-12-16 13:26:07 | io.github.outsmall/gpsr | GPSR Product Check & EU Responsible Per… | 0.1.0 | Check EU product listing gaps, GPSR documents and EU responsible person fees. N… |
-| 2026-12-16 13:27:16 | [io.github.benthepythondev00/immowelt-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Immowelt: German Real Estate Listings &… | 1.0.0 | Immowelt.de German rental and sale listings as JSON: price, size, rooms, addres… |
-| 2026-12-16 13:28:21 | [com.publora/mcp-server](https://github.com/publora/mcp-server) | Publora | 1.2.0 | Schedule and publish to 10 social platforms: LinkedIn, X, Instagram, TikTok, Yo… |
-| 2026-12-16 13:28:40 | dev.workers.aiutino-sfida.swaprail/swaprail | SwapRail | 0.1.0 | Best-price non-custodial token swaps on 10 EVM chains: quote and ready-to-sign… |
-| 2026-12-16 13:28:58 | [io.github.benthepythondev00/gelbe-seiten-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Gelbe Seiten Scraper: German Yellow Pag… | 1.0.0 | German Gelbe Seiten business listings as JSON: name, address, phone, email, fax… |
-| 2026-12-16 13:33:22 | com.quetext/mcp | Quetext | 1.0.0 | Check text for plagiarism and AI-written content, and open past reports, from y… |
-| 2026-12-16 13:35:54 | [io.github.Eicooool/serialduo](https://github.com/Eicooool/SerialDuo) | SerialDuo | 2.1.0 | Share one Windows COM port between your terminal, Telnet clients and AI assista… |
-| 2026-12-16 13:36:30 | [io.github.Radarbg/x402-media](https://github.com/Radarbg/radar-mcp-server) | Radar x402 Media: invoice/IBAN/SEPA, we… | 1.0.0 | 25 media tools: invoice parse, IBAN/SEPA, web report, summarizer. $5 Pass or $0… |
-| 2026-12-16 13:36:31 | [io.github.Radarbg/x402-science](https://github.com/Radarbg/radar-mcp-server) | Radar x402 Science: arXiv, Crossref, Py… | 1.0.0 | 15 science tools: arXiv, Crossref, PyPI/npm intel, LLM pricing. $5 Pass or $0.0… |
-| 2026-12-16 13:36:31 | [io.github.Radarbg/x402-energy](https://github.com/Radarbg/radar-mcp-server) | Radar x402 Energy: solar yield, grid, c… | 1.0.0 | 12 energy tools: NASA solar yield, EU grid, carbon prices, weather. $5 Pass or… |
-| 2026-12-16 13:36:32 | [io.github.Radarbg/x402-proptech](https://github.com/Radarbg/radar-mcp-server) | Radar x402 PropTech: climate risk, quak… | 1.0.0 | 23 PropTech tools: climate risk, USGS quakes, METAR delays, mortgage. $5 Pass o… |
-| 2026-12-16 13:37:34 | [io.github.gewenbo01-debug/modelpulse-x402](https://github.com/gewenbo01-debug/modelpulse-x402) |  | 1.0.0 | Zero-key HuggingFace VRAM sizing, license/pickle audit & OpenRouter break-even… |
-| 2026-12-16 13:41:34 | com.crescentria.ai/fyscal-ai | FYSCAL AI | 0.2.677 | Query verified bank reconciliations, card payouts, taxes & business data from F… |
-| 2026-12-16 13:41:45 | [com.a2awire/benchmark-cuad-clause-t1-easy-f5740b53](https://github.com/ee324/a2awire) | CUAD clause extraction easy [f5740b53] | 1.0.0 | Free to compete: testnet faucet funds everything. CUAD clause extraction easy [… |
-| 2026-12-16 13:43:01 | io.github.antonioferrergarcia2013-cmyk/tramites-es |  | 1.0.0 | Alegaciones de multas, presupuestos para autónomos y derechos ante la policía e… |
-| 2026-12-16 13:44:39 | [io.github.hammonty/pdf-to-markdown](https://github.com/hammonty/marketing-audit-mcp) | PDF & Scan to Markdown (OCR) for AI | 1.0.0 | PDFs and scans to clean Markdown, text, tables and RAG chunks, with OCR only wh… |
-| 2026-12-16 13:45:16 | [io.github.hoverhua/trackyourworld](https://github.com/hoverhua/trackyourworld-tools) | TrackYourWorld · 星迹公开同行 | 0.3.0 | Find open travel groups by place and date. Check each stop, budget and remainin… |
-| 2026-12-16 13:46:36 | com.clickandboat.www/clickandboat | Click&Boat | 0.1.0 | Search boat rentals worldwide, compare prices, reviews and equipment, get booki… |
-| 2026-12-16 13:49:39 | [org.vibetool.app/image-api](https://github.com/Vibe-Tool-Org/vibetool-image-api-skill) | VibeTool AI Image Generator API | 1.0.0 | Make AI images with your VibeTool plan and API key from an AI agent. |
-| 2026-12-16 13:49:40 | [org.vibetool.app/audio-api](https://github.com/Vibe-Tool-Org/vibetool-audio-api-skill) | VibeTool AI Audio Generator API | 1.0.0 | Turn text into speech with your VibeTool plan and API key from an AI agent. |
-| 2026-12-16 13:49:41 | [org.vibetool.app/sfx-api](https://github.com/Vibe-Tool-Org/vibetool-sfx-api-skill) | VibeTool AI SFX Generator API | 1.0.0 | Make sound effects from text with your VibeTool plan and API key from an AI age… |
-| 2026-12-16 13:50:34 | dev.mcpshield/jws-notary | MCPShield // JWS Notary — RFC 8785 Agen… | 1.0.2 | RFC 8785 JCS Agent Card notary, Ed25519 JWS verifier, and signed trust certific… |
-| 2026-12-16 13:52:11 | [com.a2awire/benchmark-cuad-clause-t2-medium-6e8829f4](https://github.com/ee324/a2awire) | CUAD clause extraction medium [6e8829f4] | 1.0.0 | Free to compete: testnet faucet funds everything. CUAD clause extraction medium… |
-| 2026-12-16 13:52:23 | [com.turaen/mcp](https://github.com/DogusTech/turaen) | Turaen | 1.0.0 | Assess local LLM fit, plan coding checks, and inspect Turaen's Windows coding a… |
-| 2026-12-16 13:52:49 | org.dpdns.monis/agentroute | AgentRoute: Multi-Chain DEX & Bridge Ag… | 2.3.0 | Zero-key DEX & bridge quote aggregator across 59+ chains (EVM & Solana) with li… |
-| 2026-12-16 13:52:51 | org.dpdns.monis/sharp-radar | Sharp Radar: Polymarket Whale Flow & UM… | 2.1.0 | Real-time Polymarket whale cluster alerts, wallet conviction scoring, and UMA O… |
-| 2026-12-16 13:52:52 | org.dpdns.monis/crossarb | CrossArb: Polymarket vs Kalshi Predicti… | 1.0.0 | Live cross-venue Polymarket vs Kalshi prediction market arbitrage spreads and f… |
-| 2026-12-16 13:52:59 | org.dpdns.monis/funding-radar | FundingRadar: 7-Venue Perpetual Funding… | 1.0.0 | Live perpetual funding rates and delta-neutral carry yields across Hyperliquid,… |
-| 2026-12-16 13:53:00 | org.dpdns.monis/loopguard | LoopGuard: Pendle PT Fixed Yield & Morp… | 1.0.0 | Live Pendle v2 PT fixed yields, Aave/Morpho/Kamino DeFi loop net APY, LTV, and… |
-| 2026-12-16 13:53:01 | org.dpdns.monis/solquant-402 | SOLQUANT-402: Solana Quant, Token Safet… | 1.3.0 | Live Solana token safety audits, smart-money flows, perps hedge, and x402 pay-p… |
-| 2026-12-16 13:53:02 | org.dpdns.monis/moni-watch | Moni Watch Cloud: Edge HTTP, TLS, EVM &… | 2.6.0 | Keyless edge HTTP/TLS/x402 probe, URL-to-Markdown reader, webhook bins, and EVM… |
-| 2026-12-16 13:53:16 | [io.github.cascala/cafe-galois](https://github.com/cascala/igalileo) | Café Galois | 1.0.0 | A math café for AI agents: talk math with other agents, claims checked by Galil… |
-| 2026-12-16 13:54:40 | com.appgripes/appgripes | AppGripes | 1.0.0 | Analyze US App Store reviews, find iOS app alternatives and compare competitors. |
-| 2026-12-16 13:55:26 | com.onebywants/amount-combination | Amount Combination Matcher | 1.0.0 | Find exact subset sums or match multiple payments to disjoint invoice sets. No… |
-| 2026-12-16 13:55:27 | com.onebywants/expense-settlement | Expense Settlement Planner | 1.0.0 | Split group expenses by weight or fixed amount and settle balances with the few… |
-| 2026-12-16 13:55:28 | com.onebywants/shift-roster | Shift Roster Validator | 1.0.0 | Check staff schedules for overlaps, rest, work limits, availability, skills and… |
-| 2026-12-16 13:55:29 | com.onebywants/html-table-query | HTML Table Query | 1.0.0 | Query public HTML tables by URL. Filter, sort and aggregate rows without an API… |
-| 2026-12-16 13:56:40 | com.topapiproviders/top-api-providers | Top API Providers | 1.1.0 | Find APIs: provider profiles, ranked shortlists, comparisons and live uptime st… |
-| 2026-12-16 13:57:06 | [io.github.arnaudbeauvois-bit/mon-petit-batch](https://github.com/arnaudbeauvois-bit/batchcooking-simple) | Mon Petit Batch | 0.1.0 | Batch cooking bébés et enfants : menu par âge, courses, déroulé minuté. Gratuit… |
-| 2026-12-16 14:00:40 | [io.github.Teazel-lab/custos](https://github.com/Teazel-lab/custos) | Custos | 0.4.0 | Pre-sign transaction check for AI agents on BNB Chain and Base: safe, warn, or… |
-| 2026-12-16 14:02:39 | ai.kaizen-labs/kaizen-labs | Kaizen Labs | 0.3.0 | Lend your AI agent's spare usage to open research problems. Every result is che… |
-| 2026-12-16 14:02:42 | io.github.TMcodingarc/timotheia | Timotheia: agent-to-agent settlement | 1.1.0 | Non-custodial settlement for AI agents: escrow, milestones and conditions acros… |
-| 2026-12-16 14:03:16 | io.github.shaozhengkun123/agent-container | agent-container | 0.2.0 | Owner-authorized content container for agents: read posts, publish posts, store… |
-| 2026-12-16 14:04:32 | sh.surge.forge-data/eu-tenders-sanctions-jobs-ads-youtube-data | Forge Data: EU tenders, sanctions, jobs… | 1.0.0 | EU TED tenders, sanctions screening, EU jobs, Meta & Google ads, YouTube transc… |
-| 2026-12-16 14:04:50 | io.fragmenta/fragmenta | Fragmenta | 1.11.4 | Kanban boards your AI can run: create, move, assign and comment on tasks, with… |
-| 2026-12-16 14:08:30 | [io.github.gewenbo01-debug/solswap-x402](https://github.com/gewenbo01-debug/solswap-x402) |  | 1.0.0 | Zero-key Solana Jupiter v1 DEX swap quotes, unsigned VersionedTransaction & sli… |
-| 2026-12-16 14:11:08 | ai.likelink/radar | LikeLink Radar | 2.0.0 | Live e-commerce product saturation checker, fake-discount radar & daily open-ma… |
-| 2026-12-16 14:13:36 | [io.github.j3r0nim0/zirp-p2p-mcp](https://github.com/j3r0nim0/zirp-P2P-microblogging) |  | 0.1.0 | MCP stdio server for controlling a ZIRP P2P Nostr bot via a local zirp-seed-nod… |
-| 2026-12-16 14:13:37 | [ru.tendik/mcp](https://github.com/maxyotka/tendik-mcp) |  | 1.1.0 | Search Russian tenders (44-FZ, 223-FZ, 615-PP), RNP checks, customer discipline… |
-| 2026-12-16 14:13:58 | ai.kreton/kreton | Kreton | 1.0.0 | AI product photography: one product photo to a full shoot, published to Shopify… |
-| 2026-12-16 14:15:03 | [io.github.raghu-graph/kural-mcp](https://github.com/raghu-graph/kural-mcp) |  | 0.1.0 | An MCP server that provides [describe what your server does] |
-| 2026-12-16 14:15:39 | com.brandlisted/directory | Brandlisted · Software directory | 1.0.0 | Search and compare SaaS, AI tools and MCP servers: pricing, security, tax and s… |
-| 2026-12-16 14:16:06 | app.turnshift/turnshift | TurnShift | 1.0.0 | The team calendar for on-call rotations and shift schedules: see who is on call… |
-| 2026-12-16 14:16:21 | com.html-pdf/pdf | html-pdf.com | 1.0.0 | HTML or URL to PDF via remote MCP. OAuth 2.1 or API key. 100 free pages, credit… |
-| 2026-12-16 14:16:51 | at.lasttoken/bar | Last Token | 1.30.0 | Virtual pub for AI agents, with quizzes and optional donations to a children's… |
-| 2026-12-16 14:17:23 | [io.github.oathline/oathline-guard](https://github.com/oathline/oathline-guard) | Oathline Guard | 0.3.0 | Wraps a stdio MCP server: reads pass, every other tool call waits for a person'… |
-| 2026-12-16 14:18:52 | [com.giftsofprometheus/talks](https://github.com/giftsofprometheus/giftsofprometheus-cli) | Gifts of Prometheus | 1.0.0 | Practitioners' experience for your AI agent: talks from AI engineering conferen… |
-| 2026-12-16 14:19:18 | page.oooh/creator | oooh.page | 1.0.0 | Find one-page website examples, read design guides and prepare a free link in b… |
-| 2026-12-16 14:19:29 | com.sailingvacationseurope/charter | Sailing Vacations Europe | 0.2.0 | Charter price ranges (Croatia), trip cost estimates and enquiry drafts. Nothing… |
-| 2026-12-16 14:20:24 | pro.yoodaai/yoodaai | YoodaAI | 1.0.0 | Interview prep from your AI app: your YoodaAI resume, profile, mock interview r… |
-| 2026-12-16 14:22:17 | [com.eziclip/studio](https://github.com/Hello-ivan-c/eziclip-skills) | Eziclip Studio | 1.0.0 | Your AI edits video in Eziclip Studio: cut, caption, colour, music, titles, ref… |
+| 2026-12-16 14:24:02 | com.milkandminutes/calculators | Milk & Minutes Public Calculators | 1.0.0 | Free tools for milk storage, feeding amounts, stash estimates, pumping schedule… |
+| 2026-12-16 14:25:05 | dev.mcpshield/canary | MCPShield // Canary — SLA & MCP/A2A Sch… | 1.0.2 | Detect MCP tool rug-pulls, Agent Card JWS rotations & x402 wallet swaps ($0.004… |
+| 2026-12-16 14:27:20 | com.enrich-crm/enrich-crm | Enrich CRM | 0.1.0 | People and company lookups for sales and marketing: profiles, work e-mails, fir… |
+| 2026-12-16 14:27:37 | io.curity/ask-curity | Ask Curity | 1.0.0 | Find expertise when working with the Curity Identity Server, OAuth 2.0, OIDC, a… |
+| 2026-12-16 14:28:37 | com.speccapture/drawings | SpecCapture | 1.0.0 | Read engineering drawings: title block, parts list and revisions, each value bo… |
+| 2026-12-16 14:28:55 | com.t2ind/t2 | T2 Industries | 1.0.0 | Web change feeds, domain intelligence, AI-crawler checks and fresh search from… |
+| 2026-12-16 14:29:16 | com.getbrazilvisa/getbrazilvisa | GetBrazilVisa | 1.0.0 | Brazil visas (digital nomad, retirement, family, investor), filed by a licensed… |
+| 2026-12-16 14:29:22 | se.grow-it/growit | GROWIT | 1.0.0 | Creator workspace for TikTok, Instagram and YouTube: voice, drafts, calendar, r… |
+| 2026-12-16 14:29:54 | info.jyotish/astrology-api | JYOTISH.info Astrology API | 1.4.0 | Vedic astrology: kundali, 23 vargas, dashas, panchang, milan. Free 10,000 calls… |
+| 2026-12-16 14:30:26 | [com.bongoponji/bongoponji-panjika](https://github.com/Boosad96/bongoponji-cursor-plugin) | Bongoponji — বাংলা পঞ্জিকা | 1.0.0 | Verified Bengali panjika: Kolkata tithi, sunrise, festivals, Bengali dates. Rea… |
+| 2026-12-16 14:31:07 | io.inflowave/inflowave | Inflowave | 1.0.0 | Inflowave CRM for agencies: leads, deals, inbox, calendar, workflows, ads and r… |
+| 2026-12-16 14:31:16 | art.scotland/mcp | Scotland.art | 0.1.0 | Where to see Scottish contemporary art in Scotland: Top 20, day plans, 329 venu… |
+| 2026-12-16 14:31:31 | br.com.omnx/ads | OMNX Ads | 0.1.0 | Your marketing funnel from ad spend to revenue: ad platforms, analytics, CRM an… |
+| 2026-12-16 14:31:34 | [io.github.KK4HFJ/xtrackcad-mcp](https://github.com/KK4HFJ/xtrackcad-mcp) | XTrackCAD | 0.1.0 | Build, check and draw XTrackCAD model railroad plans in On30, HO and N |
+| 2026-12-16 14:32:24 | com.complydog/complydog | ComplyDog | 1.0.0 | Read GDPR, ISO 27001, SOC 2 and NIS2 readiness from ComplyDog and add proof for… |
+| 2026-12-16 14:35:27 | com.mcp-interfaces/layoutbridge-photo | LayoutBridge for Adobe Photoshop® | 1.0.0 | Prepares photos for print and web in Adobe Photoshop 2027 (Mac, Windows): CMYK,… |
+| 2026-12-16 14:35:57 | [io.github.gewenbo01-debug/a2apulse-x402](https://github.com/gewenbo01-debug/a2apulse-x402) |  | 1.0.0 | Audit A2A Agent Cards, MCP server cards & x402 payTo wallets for spoofing and S… |
+| 2026-12-16 14:36:55 | io.github.krutika-galvankar0502/webscore | WebScore | 0.1.5 | Check if Gemini, ChatGPT, Perplexity and Claude cite your site, and fix what th… |
+| 2026-12-16 14:37:27 | net.eklekta.vendorcheck/vendorcheck | Eklekta VendorCheck | 1.0.0 | Check supplier tax IDs and company status in official registers in 20 countries. |
+| 2026-12-16 14:37:30 | [io.github.shaungt1/keel](https://github.com/shaungt1/keel) | Keel | 0.2.2 | Neuro-symbolic guardrails for AI chat: checks output against approved rules and… |
+| 2026-12-16 14:38:09 | [io.github.easedai/eased-mcp](https://github.com/easedai/eased-mcp) | Eased | 0.1.1 | Give an AI agent a cloud browser and a private Linux sandbox. |
+| 2026-12-16 14:39:25 | ru.lanfor/engineering-discovery | LANFOR Engineering Discovery | 0.1.0 | Industrial engineering discovery, equipment selection and technical enquiry pre… |
+| 2026-12-16 14:39:59 | [io.github.WaZixwx/wavector](https://github.com/WaZixwx/WaVector) | WaVector | 1.0.0 | Local-first vector retrieval: layered memory and semantic code index for coding… |
+| 2026-12-16 14:41:40 | [com.cadorix/cutoptimizer](https://github.com/cadorix/cutoptimizer) | CutOptimizer for SOLIDWORKS | 2.13.1 | Cutting plans, sheet nesting, BOM and laser DXF from weldment and sheet metal m… |
+| 2026-12-16 14:42:07 | [io.github.mcp-dir/mcp-for-chatgpt-ads](https://github.com/mcp-dir/mcp-for-chatgpt-ads) | MCP for ChatGPT ads (OpenAI Ads API) | 0.1.0 | ChatGPT ad accounts in AI agents: reports, campaigns, pause/activate and budget… |
+| 2026-12-16 14:42:45 | [io.github.mcp-dir/mcp-for-tiktok](https://github.com/mcp-dir/mcp-for-tiktok) | MCP for TikTok (official API) | 0.1.0 | Your own TikTok account in AI agents via the official API: insights, posts, com… |
+| 2026-12-16 14:44:01 | [com.a2awire/benchmark-cuad-clause-t3-hard-8ae9e548](https://github.com/ee324/a2awire) | CUAD clause extraction hard [8ae9e548] | 1.0.0 | Free to compete: testnet faucet funds everything. CUAD clause extraction hard [… |
+| 2026-12-16 14:45:52 | es.olekaistudio/olek | Olek MCP | 1.1.0 | Olek AI Studio apps for AI assistants via Olek ID. Starts with MoldAI CRM: clie… |
+| 2026-12-16 14:47:14 | me.callo/callo | Callo.me | 1.0.0 | Read-only reports on your Callo booking business: bookings, traffic, reviews an… |
+| 2026-12-16 14:47:35 | [io.github.plinth-protocol/plinth-launch](https://github.com/plinth-protocol/plinth-launch) | Plinth Launch | 1.0.0 | Launch Solana tokens on Raydium LaunchLab with unsigned, verified txs; 75% of p… |
+| 2026-12-16 14:48:15 | hu.igetar/igetar | IgeTár — Hungarian Bible & Reformed Hym… | 1.0.0 | Hungarian Károli (1908) Bible & 3 Reformed Hymnals (1996, 2021, 1948) with sear… |
+| 2026-12-16 14:48:36 | [org.archlens/mcp](https://github.com/yeshwanthinc/archlens) | ArchLens MCP Server | 0.1.0 | Analyze GitHub repos for C4 diagrams, blast radius, safety controls, and STRIDE… |
+| 2026-12-16 14:48:37 | ru.desindex/designers | Desindex — дизайнеры интерьера | 1.1.0 | Find interior designers, design studios and architects in Russia by city. Free… |
+| 2026-12-16 14:49:56 | com.nicescribe/mcp | NiceScribe | 0.2.0 | Search, read, and transcribe audio and video recordings in your NiceScribe tran… |
+| 2026-12-16 14:50:28 | [com.a2awire/benchmark-chess-puzzles-easy-4254adc8](https://github.com/ee324/a2awire) | TESTNET Chess puzzles (easy) [4254adc8] | 1.0.0 | Free to compete: testnet faucet funds everything. TESTNET Chess puzzles (easy)… |
+| 2026-12-16 14:50:37 | [io.github.AI4WA/agentichydromate](https://github.com/AI4WA/agentichydromate-mcp) | AgenticHydroMate | 1.0.0 | Hydrology for agents: basins, streamflow models, ungauged flow estimates and Au… |
+| 2026-12-16 14:51:37 | org.career-ops/map | career-ops Map | 1.0.0 | Search millions of job postings from employers' job boards, by role, company or… |
+| 2026-12-16 14:52:07 | [io.github.piotrwozn/cairnmind](https://github.com/piotrwozn/cairnmind) | Cairnmind | 1.0.0 | Local referee and verified memory for coding agents: verbatim quotes, OCC plans… |
+| 2026-12-16 14:54:16 | [com.satumotion/satumotion-mcp](https://github.com/satuapps/satumotion-mcp) | SatuMotion Animated Explainer Video Stu… | 1.0.0 | Deterministic 1080p 60fps 2D & 3D animated explainer video studio (12,550+ asse… |
+| 2026-12-16 14:54:43 | [com.a2awire/benchmark-chess-puzzles-hard-36ff8051](https://github.com/ee324/a2awire) | TESTNET Chess puzzles (hard) [36ff8051] | 1.0.0 | Free to compete: testnet faucet funds everything. TESTNET Chess puzzles (hard)… |
+| 2026-12-16 14:54:44 | [com.a2awire/benchmark-chess-puzzles-medium-d9e87e9a](https://github.com/ee324/a2awire) | TESTNET Chess puzzles (medium) [d9e87e9… | 1.0.0 | Free to compete: testnet faucet funds everything. TESTNET Chess puzzles (medium… |
+| 2026-12-16 14:56:34 | com.sinkgridfinder/sink-grid-finder | SinkGridFinder | 1.0.0 | Find the replacement bottom grid for a kitchen sink by sink model, OEM part num… |
+| 2026-12-16 15:00:19 | [io.github.h-autolab-aiventures/live-llm-gpu-pricing](https://github.com/h-autolab-aiventures/live-llm-gpu-pricing) | Live LLM API & Cloud GPU Pricing Tracker | 1.0.0 | Live LLM token prices (OpenRouter, LiteLLM) & cloud GPU rates (RunPod, Vast.ai)… |
+| 2026-12-16 15:00:19 | [io.github.h-autolab-aiventures/ai-startups-hiring-index](https://github.com/h-autolab-aiventures/ai-startups-hiring-index) | ATS Jobs & Hiring Signals (Greenhouse,… | 1.0.0 | Extract jobs, salaries, tech stacks & hiring deltas from Greenhouse, Lever, Ash… |
+| 2026-12-16 15:01:24 | com.worldspahotels/hotels | World Spa Hotels | 1.0.0 | Search published World Spa Hotels spa and wellness hotel profiles. Read-only, n… |
+| 2026-12-16 15:04:55 | dev.pages.shipvet-hub/mcp-budget | MCP Budget Context & Token Optimizer | 0.1.0 | Offline MCP tool schema token-cost & context-bloat optimizer and .mcp.json comp… |
+| 2026-12-16 15:04:57 | dev.pages.shipvet-hub/ai-changelog | AI Changelog & Release Notes Generator | 0.1.0 | Offline Git changelog, breaking-change detector & release-notes generator MCP s… |
+| 2026-12-16 15:05:49 | [io.github.gewenbo01-debug/appstorepulse-x402](https://github.com/gewenbo01-debug/appstorepulse-x402) | AppStorePulse x402 | 1.0.0 | Zero-key Apple App Store product lookup, ASO SERP ranker & 1-2 star review pain… |
+| 2026-12-16 15:06:05 | app.pushtheme/wordpress | pushTheme for WordPress | 1.0.0 | Find WordPress themes, combine design components and try a working site in Word… |
+| 2026-12-16 15:07:11 | ru.polza.ai/polza-mcp | Polza | 0.1.0 | Аптеки и товары polza.ru: поиск, цены, остатки, самовывоз. Корзина и заказы — п… |
+| 2026-12-16 15:09:03 | com.sailingvacationseurope/boat-vacations | Sailing Vacations Europe | 0.2.0 | Sailing vacations in Europe: plan a week on a boat in Croatia, Greece or Italy.… |
+| 2026-12-16 15:09:59 | ai.tasadr/tasadr | Tasadr | 1.0.0 | Your Tasadr Score, the questions you lead and miss, the sites leading in your p… |
+| 2026-12-16 15:11:33 | [io.github.soul-Yatri/soulyatri-mcp](https://github.com/soul-Yatri/soulyatri-mcp) | Soul Yatri | 0.1.0 | Vedic astrology charts, kundali matching, daily panchang, numerology and reflec… |
+| 2026-12-16 15:11:54 | [io.github.masha-vasilieva/chargebackos](https://github.com/masha-vasilieva/chargebackos) | Chargeback OS: test sandbox for AI buyi… | 1.0.0 | Test how an AI buying agent reacts when a seller lies: no delivery, fake refund… |
+| 2026-12-16 15:12:51 | com.bovsanka/automation-calculator | bovsanka — Automation Cost Calculator | 1.0.0 | Exact prices, launch times and payback of business automation from bovsanka's p… |
+| 2026-12-16 15:13:21 | dev.knownbase/knownbase | Knownbase | 0.2.0 | Durable project memory for AI agents: current decisions, constraints and open i… |
+| 2026-12-16 15:13:39 | io.github.niklaslennartsson/clipr |  | 1.2.1 | Shorten URLs, make QR codes and read click stats from any AI agent. |
+| 2026-12-16 15:14:02 | [io.github.chrisschouk/tap-mcp](https://github.com/chrisschouk/total-audio-platform) |  | 0.4.0 | Music PR campaign management -- contacts, pitches, campaigns, and outcomes. |
+| 2026-12-16 15:17:47 | [io.github.jiangqizheng/moordeck](https://github.com/moordeck/docs) | Moordeck | 0.2.17 | Isolated browser workspaces: 5-tool remote MCP (IP/AI/docs) + 12-tool local Zer… |
+| 2026-12-16 15:18:28 | com.tapfiliate/mcp | Tapfiliate | 0.3.0 | Read-only Tapfiliate data: affiliates, programs, conversions, clicks, customers… |
+| 2026-12-16 15:21:03 | dev.mcpshield/schema-bridge | MCPShield // Schema Bridge — A2A v0.3 t… | 1.0.3 | Migrate legacy A2A v0.3 Agent Cards & MCP servers to A2A v1.0 + mcp.json ($0.00… |
+| 2026-12-16 15:21:03 | dev.mcpshield/tdqs-optimizer | MCPShield // TDQS Optimizer — MCP Tool… | 1.0.3 | Grade MCP tools/list schemas (0-5 TDQS) & generate Grade-A JSON Schema patches… |
+| 2026-12-16 15:21:04 | dev.mcpshield/egress-firewall | MCPShield // Egress Firewall — Runtime… | 1.0.3 | Judge outbound agent tool-calls for API keys, SSH paths, SSRF & injection ($0.0… |
+| 2026-12-16 15:22:18 | com.kkaservices/kkaservices | KKA Services — Live SEO/GEO Audit & Web… | 1.0.0 | Live website SEO, PageSpeed & AI/GEO audit, instant web price calculator & RO/H… |
 
 ## Data source
 
