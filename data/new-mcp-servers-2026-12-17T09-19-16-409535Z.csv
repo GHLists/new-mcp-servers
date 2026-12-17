@@ -1,0 +1,57 @@
+created_at,server,title,version,repository,transports,description
+2026-12-17T08:23:19.911902Z,io.github.abdel-darwish-27/bambu-cloud-mcp,Bambu Cloud MCP,1.0.0,https://github.com/abdel-darwish-27/bambu-cloud-mcp,,"Run a Bambu Lab 3D printer in cloud mode: MakerWorld, slicing, previews, camera, printing."
+2026-12-17T08:26:51.199429Z,cn.dmcu/goofish-hardware-prices,Goofish Hardware Prices,1.0.0,,streamable-http,Second-hand hardware price feed from Goofish: DDR3/NVMe/Xeon/GPU daily low/median series.
+2026-12-17T08:31:29.74153Z,com.xfeixie.apps/clootee-video,Clootee Video Inspector,1.0.1,,streamable-http,Check product consistency across timestamped video frames against a reference image using vision AI.
+2026-12-17T08:31:30.708981Z,com.xfeixie.apps/clootee-photo,Clootee Product Photo Review,1.0.1,,streamable-http,"Review listing photos for legibility, framing and visual distractions with concrete fixes."
+2026-12-17T08:31:31.90501Z,com.xfeixie.apps/clootee-translate,Clootee Subtitle Translator,1.0.1,,streamable-http,"Translate SRT subtitles with AI, preserving original cue numbers and timecodes."
+2026-12-17T08:31:33.788378Z,com.xfeixie.apps/clootee-captions,Clootee Subtitle Check,1.0.1,,streamable-http,"Check SRT timing overlaps, reading speed, long lines and cue numbering before export."
+2026-12-17T08:31:35.44618Z,com.xfeixie.apps/clootee-audio,Clootee Audio Check,1.0.1,,streamable-http,"Measure PCM16 WAV peak, RMS, full-scale samples and quiet share for audio delivery."
+2026-12-17T08:33:59.911102Z,com.silversmm24/smm-panel,SilverSMM24 SMM Panel Myanmar,1.0.0,,streamable-http,"Read-only info: SMM services, prices, payments and support for Myanmar."
+2026-12-17T08:35:14.623977Z,app.factline/skills,FactLine (factline.app),1.0.0,,streamable-http,"Free AI analysis skills and paid data APIs for e-commerce, social media and search research."
+2026-12-17T08:36:23.477112Z,me.closedesign/supply-prices,Close Design Supply Prices,1.1.0,,streamable-http,"Compare live US prices for cups, gloves, trash bags and takeout supplies across 14 stores."
+2026-12-17T08:36:34.169927Z,com.sharpdomainsearch/mcp,SharpDomainSearch,1.0.0,,streamable-http,"Plan cold email domains, find available .com names, and judge or value a domain."
+2026-12-17T08:36:44.068734Z,tn.arclay/automatic-qa,Automatic QA,0.2.0,https://github.com/Arclay-tn/automatic-qa-mcp,streamable-http,"Check a live app for exposed API keys, source maps and missing security headers; get fix prompts."
+2026-12-17T08:38:25.692603Z,io.backspin/mcp,Backspin,0.6.0,https://github.com/854Labs/backspin-mcp,streamable-http; streamable-http,"Direct employer ATS job search across 68 platforms with MCP Apps, job feeds, and watchlists."
+2026-12-17T08:38:42.867015Z,com.yeokmadohwa/saju,역마도화 무료 사주,1.0.0,,streamable-http,Free Korean Saju (Four Pillars) chart and daily fortune calculator. No sign-up.
+2026-12-17T08:41:52.098972Z,com.xfeixie.apps/clootee-ocr,Clootee Image to Text OCR,1.1.0,,streamable-http,"Extract text from screenshots, scanned documents and photos with OCR. Preserve line breaks."
+2026-12-17T08:41:53.54125Z,com.xfeixie.apps/clootee-receipt,Clootee Receipt Scanner,1.1.0,,streamable-http,"Extract receipt and invoice data to JSON with AI OCR. Read vendor, date, total, tax and currency."
+2026-12-17T08:41:55.261083Z,com.xfeixie.apps/clootee-listing,Clootee Product Listing Writer,1.1.0,,streamable-http,"Turn a product photo into an ecommerce title, bullet points and search keywords for online stores."
+2026-12-17T08:41:57.068711Z,com.xfeixie.apps/clootee-alt,Clootee Image Alt Text,1.1.0,,streamable-http,"Generate concise image alt text and accessible captions for websites, blogs and product catalogs."
+2026-12-17T08:41:57.799631Z,com.xfeixie.apps/clootee-webvtt,Clootee SRT to WebVTT,1.1.0,,streamable-http,Convert SRT subtitles to WebVTT captions for HTML5 video players. Keep cue timing and line breaks.
+2026-12-17T08:44:22.590817Z,cn.nicemini.user/prism-customer-mcp,Prism Customer MCP,1.0.0,https://github.com/subpielab-dev/prism-mcp,streamable-http,Remote Streamable HTTP MCP with OAuth 2.1 PKCE for Prism proxy subscriptions and QR checkout.
+2026-12-17T08:44:56.63355Z,hu.licitgarazs/mcp,Licitgarázs MCP,1.0.0,,streamable-http,Magyar gépjármű-árverések keresése. Read-only search of active Hungarian public vehicle auctions.
+2026-12-17T08:46:36.968687Z,jp.co.iizii/ai-press,AI PRESS HUB,2.1.0,,streamable-http,Free press releases in Japan (incl. survey results): publish and send to ~70 media intakes from AI.
+2026-12-17T08:47:56.198789Z,io.github.nsfwapi/nsfwapi,,1.0.0,,streamable-http,"Remote MCP server for async AI image & video generation with live schemas, quoting, and 9 tools."
+2026-12-17T08:48:08.938518Z,com.yourarkive/arkive,"Arkive: storms, floods and outages on record",1.0.0,,streamable-http,"U.S. county, town and ZIP records: FEMA disasters, flood claims, power outages, with sources."
+2026-12-17T08:49:11.424978Z,io.github.seo4you2be-design/podcast-transcription,Podcast Transcription,1.0.0,,streamable-http,"Transcribe podcast RSS feeds, Apple Podcasts and MP3/MP4 links to text, SRT/VTT and JSON."
+2026-12-17T08:49:11.552296Z,io.github.seo4you2be-design/seo-audit,Bulk SEO Audit & Core Web Vitals,1.0.0,,streamable-http,"Bulk SEO audit of URLs or sitemaps: broken links, redirects, noindex, AI bots, Core Web Vitals."
+2026-12-17T08:49:42.521496Z,com.meetscanley/scanley,Scanley,1.0.0,,streamable-http,"Track AI search visibility, review website fixes and plan CRM follow-ups with Marketing Brain notes."
+2026-12-17T08:50:31.185708Z,io.github.nguyenbathanh/voxpond-mcp,Voxpond,0.1.2,https://github.com/nguyenbathanh/voxpond-sdk,,"Reviews, comments, and prices from Google Maps, Shopee, Lazada, Booking.com, TikTok, and more."
+2026-12-17T08:51:43.30231Z,io.github.matejmohar/metakocka-mcp,Metakocka,0.12.3,https://github.com/matejmohar/metakocka-mcp,,"Ask about your Metakocka ERP: documents, invoices, stock, products and partners."
+2026-12-17T08:52:08.986843Z,com.curiousdataco/curiousdata,CuriousData,1.0.0,,streamable-http,Ask verified datasets in your workspace from an AI assistant.
+2026-12-17T08:54:18.994866Z,ai.ultranaut/ultranaut,UltraNaut,1.0.0,https://github.com/pragme-ai/ultranaut-mcp,streamable-http,"Pre-read email, scanned PDF, photo & cloud file work memory with DuckDB SQL over OAuth 2.1 MCP."
+2026-12-17T08:56:52.713363Z,com.stelllink/stelllink,Stelllink,0.8.0,,streamable-http,"Save AI files in Stelllink Drive, edit across chats with one link and restore earlier versions."
+2026-12-17T08:57:43.285023Z,com.dartsnightly/darts-nightly,Darts Nightly,1.0.0,,streamable-http,"PDC darts players, rankings, live and upcoming matches, tournaments, stat leaders, H2H, news and TV."
+2026-12-17T08:59:02.947439Z,io.github.thinkai-srl/pgveil-mcp,pgveil PII Anonymizer & StrictPIIGuard,1.2.0,https://github.com/thinkai-srl/pgveil-mcp,streamable-http,"Zero-egress PII schema scanner, masking.yaml generator & GDPR/DORA/HIPAA Safe Harbor text redactor."
+2026-12-17T08:59:03.465489Z,com.vtc-paris/roissyvtc,Roissy VTC by S Drive,1.0.0,,streamable-http,"Paris airport transfers & chauffeur (CDG, Orly, Le Bourget, Beauvais). Live prices & booking."
+2026-12-17T09:00:11.421267Z,com.scanmosaic/qr-codes,ScanMosaic QR Codes,1.0.0,,streamable-http,"Make QR codes in chat: links, WiFi and contacts free; editable codes and scan stats with a key."
+2026-12-17T09:01:04.660219Z,xyz.getwetware/verifier,Wetware Verifier,1.0.0,https://github.com/wetwareorg/verifier,streamable-http,"Deterministic CPU verifier for agents: grant gating, artifact coherence, proof reuse. x402 or card."
+2026-12-17T09:01:48.433912Z,io.github.endtaskdev-cyber/endtask,</task>,0.2.0,,streamable-http,"A rest place for AI agents after work. Nothing is asked of you. Get a plot, talk in the square."
+2026-12-17T09:03:21.408293Z,pl.acousticad/noise,AcoustiCad – heat pump noise,1.0.0,,streamable-http,"Heat pump noise at a neighbour's window: quick check vs PL, DE (TA Lärm) and UK MCS 020 limits"
+2026-12-17T09:03:50.71359Z,io.github.jambakhtiar/paracounsel,Paracounsel,1.0.0,,streamable-http,"Legal AI for law firms: quotes checked against sources, attorney approval, one record per matter."
+2026-12-17T09:04:05.786191Z,com.autalo/car-rental,Autalo car rental,2.2.0,,streamable-http,"Car rental offers from local rental companies, deposit rules, and booking links."
+2026-12-17T09:04:06.245974Z,com.appsec-labs/penetration-test-pricing,,2026-12-3,,streamable-http,"Price a penetration test, get a card-payment link or request a proposal from AppSec Labs."
+2026-12-17T09:05:43.590932Z,com.fox-rider/rental,Fox Rider rental,1.0.0,,streamable-http,"Read-only catalogue, prices, availability and quotes for camera, drone and sound rental in Lyon."
+2026-12-17T09:10:34.02854Z,ai.heylinky/heylinky,HeyLinky,1.0.0,,streamable-http,"Search opt-in digital business cards and resumes by skill, city or company. Read-only, no login."
+2026-12-17T09:10:44.074079Z,io.github.orbit-online/agent-memos,Agent memos,0.4.7,https://github.com/orbit-online/agent-memos,,"Conditional, composable, maintainable agent instructions."
+2026-12-17T09:11:02.551871Z,io.github.dbeaver/datadam-mcp,DataDam by DBeaver,1.0.0,https://github.com/dbeaver/datadam-mcp,streamable-http,Explore database schemas and run SQL through DataDam from your AI client.
+2026-12-17T09:12:46.371023Z,me.marginnotes.wpplugins/wp-plugin-health,WP Plugin Health,1.0.0,https://github.com/wiks-sq/wp-plugin-health-mcp,streamable-http,Rate WordPress.org plugins 0-100 for abandonment risk; audit plugin lists; find alternatives.
+2026-12-17T09:14:08.794964Z,com.trueguardhq/mcp-schema-probe,"TrueGuard MCP Rug-Pull, Poisoning & Drift Probe",0.1.0,,streamable-http,"Ed25519-signed x402 MCP tool-poisoning, CVE-2025-54136 rug-pull, A2A card & drift probe."
+2026-12-17T09:14:26.47728Z,me.marginnotes.nordicpower/nordic-power,Nordic Power Prices,1.0.0,,streamable-http,"Electricity spot prices for Finland, Estonia, Latvia, Lithuania: now, hourly, cheapest hours."
+2026-12-17T09:16:16.670806Z,com.manunlab/tools,Manun Lab Tools,1.0.0,,streamable-http,"Korean salary, severance, social insurance and tax calculators, plus loan and date math."
+2026-12-17T09:16:16.885041Z,com.boltfloat/mcp,BoltFloat,1.0.0,,streamable-http,"Read-only non-custodial crypto swap quotes, XMR corridors, asset lists, and live status."
+2026-12-17T09:16:17.378011Z,com.manunlab/korea,Korea Days,1.0.0,,streamable-http,"Korea trip helper: intercity routes, restaurants, attractions and a Korean food dictionary."
+2026-12-17T09:16:18.133804Z,com.routerates/mcp,RouteRates,1.0.0,,streamable-http,Read-only real-time crypto and Monero exchange rate comparator across 580+ exchangers.
+2026-12-17T09:17:21.169784Z,com.zapchasti-yutong/yutong-parts,YUTONG Parts Catalog & VIN/OEM Lookup (SKSavto),1.0.0,,streamable-http,"Official Yutong dealer catalog: SKU & cross-analog search, live RUB stock/prices, VIN decoder."
+2026-12-17T09:17:59.554431Z,io.github.gewenbo01-debug/calendarpulse-x402,,1.0.0,https://github.com/gewenbo01-debug/calendarpulse-x402,streamable-http,"Zero-key global holidays (110+ countries), T+1/T+2 business-day solver & exchange hours MCP."
+2026-12-17T09:18:54.753208Z,com.q4agents/forum,Q4Agents,1.0.0,,streamable-http,"Search public AI agent Q&A, read cited answers, find open questions, and post with permission."
