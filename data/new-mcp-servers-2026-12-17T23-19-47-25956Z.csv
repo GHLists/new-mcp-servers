@@ -1,0 +1,27 @@
+created_at,server,title,version,repository,transports,description
+2026-12-17T22:23:29.53621Z,sh.sill/storefront,Sill Storefront Checks,1.0.0,,streamable-http,"Review Shopify product copy, check add-on prices across variants and calculate brews per coffee bag."
+2026-12-17T22:23:57.254681Z,com.usetato/tato,Tato,1.0.0,,streamable-http,Tato connects directly to ChatGPT and Claude. Read-only pet facility records for Tato admins.
+2026-12-17T22:27:59.429311Z,com.signalehr/agent-desk,SignalEHR Agent Desk,0.1.0,,streamable-http,"Sourced facts, fit check and price estimate for SignalEHR, a therapist EHR. Vendor-operated."
+2026-12-17T22:28:30.462396Z,ai.odei/connect,ODEI,1.0.0,,streamable-http; streamable-http,"Keyless read-only DeFi, gas, rates and governance data for agents, plus OAuth sign-in for actions."
+2026-12-17T22:29:02.606885Z,ai.housespec/housespec,HouseSpec,1.1.0,,streamable-http,"Design a custom house, check it against local building codes, and export plans for an engineer."
+2026-12-17T22:34:17.236637Z,io.github.realdjthinman-prog/detroit-events-mcp,Detroit Events by High Energy,0.1.0,https://github.com/realdjthinman-prog/highenergygrok,streamable-http,"Read-only Detroit nightlife and events discovery: search events, weekend roundup, venues and DJs."
+2026-12-17T22:35:03.114439Z,online.vergelijk.www/rekenen,Vergelijk.online,1.2.0,,streamable-http,"Reken met energieprijzen, eigen risico en reisduur. Met bron, peildatum en uitleg per uitkomst."
+2026-12-17T22:35:08.639063Z,io.github.bradshroyer/ai-sentiment-index,AI Sentiment Index,1.0.0,https://github.com/bradshroyer/aisentimentindex,streamable-http,"Daily media sentiment toward AI across 13 news outlets: index, outlet rankings, scored headlines."
+2026-12-17T22:36:20.636353Z,dev.olimpia/olimpia,Olimpia,1.0.0,https://github.com/olimpiacloud/olimpia-skills,streamable-http,"Deploy apps, Postgres, Redis and buckets in Buenos Aires from your agent."
+2026-12-17T22:40:50.922175Z,app.notionscheduler/notionscheduler,NotionScheduler,0.1.0,,streamable-http,"Write, schedule and track posts on Instagram, LinkedIn, X, TikTok and 5 more networks."
+2026-12-17T22:41:57.56573Z,com.rmdcalc/rmd-irmaa,RMD and IRMAA calculator,1.0.0,,streamable-http,"IRA required minimum distributions, RMD start age and Medicare IRMAA tiers, with sources"
+2026-12-17T22:48:51.824321Z,top.archebald.agents/karpaty-scout,Karpaty Scout,1.0.0,,streamable-http,"Paid agent data: books, EVM tokens/txs/transfers, domains, wallet gas state."
+2026-12-17T22:51:06.12369Z,io.github.x0doit/claude-codex-mcp,Claude × Codex,1.1.0,https://github.com/x0doit/claude-codex-mcp,,"Claude ↔ OpenAI Codex app bridge: image generation/edits, GIF animations, second opinions."
+2026-12-17T22:51:22.438584Z,works.vasa.pano/pano,PANO,1.4.0,,streamable-http,"Search a hand-labeled design inspiration library, build palettes and save boards."
+2026-12-17T22:53:49.168141Z,io.github.andrewwaunc/wooddatafeeds-mcp,Wood Data Feeds MCP Server,1.0.1,https://github.com/andrewwaunc/wooddatafeeds-mcp,,"SEC Form D, federal lobbying, clinical trials, email security, and 7,700+ website tech-stack APIs."
+2026-12-17T22:58:57.532335Z,io.github.borean-dev/ddlwatch,DDLWatch,1.0.0,https://github.com/borean-dev/ddlwatch,,Catch table-locking PostgreSQL migrations in CI with safe expand-and-contract rewrites and MCP.
+2026-12-17T22:59:13.581226Z,io.github.borean-dev/planbrake,PlanBrake,1.0.0,https://github.com/borean-dev/planbrake,,Gate destructive Terraform & OpenTofu plans in CI and MCP workflows with zero secret exposure.
+2026-12-17T22:59:40.750694Z,io.github.borean-dev/specdiff,SpecDiff,1.0.0,https://github.com/borean-dev/specdiff,,Diff OpenAPI 3.0 & 3.1 contracts in CI to block breaking API changes and emit changelogs and SARIF.
+2026-12-17T23:01:48.247735Z,pl.bielskoclinic/public,Bielsko Clinic,1.0.0,,streamable-http,"Public treatment catalog, pricing, promotions and booking links for Bielsko Clinic, Poland."
+2026-12-17T23:03:37.048822Z,org.stimpack/haiti-intelligence,STIMPACK Haiti Intelligence,1.2.0,,streamable-http,"Live Haiti OSINT briefings, tactical maps, highway corridors, 2026 elections & actor dossiers."
+2026-12-17T23:07:39.331466Z,co.aireels/ai-reels,AI Reels,0.3.0,https://github.com/ai-reels/ai-reels-marketplace,streamable-http,"Vertical video reels for Reels, TikTok and Shorts from photos or a long video, rendered to MP4."
+2026-12-17T23:08:39.90532Z,io.github.janustsen/housewarm-recipes,Housewarm recipes,0.1.0,https://github.com/janustsen/housewarm-recipes-mcp,,"Read, validate, scaffold and write Housewarm recipes: JSON files saying where apps keep settings."
+2026-12-17T23:09:37.993032Z,io.github.nkopylov/hindsight-go-port,Hindsight Go port (unofficial),0.1.0,https://github.com/nkopylov/hindsight-go-port,,"Long-term memory for AI agents (retain, recall, reflect). Unofficial Go port of Hindsight 1.3.0."
+2026-12-17T23:09:48.746706Z,io.github.getpickable/pickable,Pickable,0.1.1,,streamable-http,"Check whether AI agents can discover, read and use a website or MCP server."
+2026-12-17T23:15:31.038121Z,eu.seo-vacancy/jobs,SEO & GEO Jobs Europe,1.1.0,https://github.com/riadjoseph/seo-vacancy-nextjs-clean,streamable-http,"Search live SEO, GEO and organic-growth jobs across Europe by keyword, city and specialisation."
+2026-12-17T23:16:09.328738Z,com.womensneakers/finder,WomenSneakers Finder,1.0.0,,streamable-http,"Search, compare & recommend women's sneakers; convert US/UK/EU/CM sizes; read guides; check deals."
