@@ -1,0 +1,50 @@
+created_at,server,title,version,repository,transports,description
+2026-12-17T20:24:05.90694Z,io.github.m-nader90/hokio,Hokio,0.1.0,,streamable-http,"Read device status, Public URLs, webhooks and WebSocket links in your Hokio Scale workspace."
+2026-12-17T20:24:55.370775Z,mom.copy/prompts,copy.mom prompt library,1.0.0,,streamable-http,"Search, fill in and save your own AI prompts and skills from Claude Code, Codex or Cursor."
+2026-12-17T20:27:44.232049Z,com.dibbla/platform,Dibbla in your assistant,1.0.0,,streamable-http,"Deploy and run your apps, workflows and data on Dibbla from the AI assistant you already use."
+2026-12-17T20:28:52.925578Z,dev.hokio/hokio,Hokio,0.1.0,,streamable-http,"Read device status, Public URLs, webhooks and WebSocket links in your Hokio Scale workspace."
+2026-12-17T20:29:00.94792Z,io.github.pomaxa/paytraq-mcp,PayTraq,0.3.0,https://github.com/pomaxa/paytraq-mcp,,"PayTraq accounting: read clients, sales, purchases, payments, reports; create draft invoices."
+2026-12-17T20:29:41.370048Z,io.github.Piyush01singh/skillpick,Skillpick,1.0.0-preview.3,https://github.com/Piyush01singh/skillpick,,Search and load coding skills locally. Run skillpick update before first use.
+2026-12-17T20:32:05.379392Z,click.kash/kash-partner-application,Kash.click for partner applications,1.4.1,https://github.com/paracetamol951/caisse-enregistreuse-mcp-server,streamable-http,Use partner OAuth token exchange to read a catalog and submit drafts for merchant approval.
+2026-12-17T20:32:05.951653Z,click.kash/kash-buyer,Kash.click for shoppers in France,1.4.1,https://github.com/paracetamol951/caisse-enregistreuse-mcp-server,streamable-http,Browse public shops in France. Pilot OAuth adds personal orders and carts. Pay on the shop site.
+2026-12-17T20:34:04.284428Z,io.katelabs/crypto-news,katelabs crypto news scores,1.0.0,,streamable-http,Point-in-time crypto news scores and a news index. Free samples; real time paid per call (x402).
+2026-12-17T20:35:19.713244Z,com.nebika/tools,Nebika,1.0.0,,streamable-http,"Free file tools that open in the chat and run on the user's device: video, audio, photo, PDF."
+2026-12-17T20:38:49.114503Z,com.dacrel/legal-search,"Dacrel — Droit français & UE, à date et vérifiable",0.1.0,https://github.com/dacrel/mcp,streamable-http,"Official French & EU legal search, citation check, and diff across 35 official open-data corpora."
+2026-12-17T20:39:32.988916Z,io.github.furkanvijapura/developer-profile,Furkan Vijapura Developer Profile,1.0.0,,streamable-http,"Read-only access to Furkan Vijapura’s public engineering profile, projects, and skills."
+2026-12-17T20:40:59.835265Z,app.outpriced/outpriced,Outpriced,1.0.0,,streamable-http,Competitor prices and confirmed pricing-page changes for the pages your Outpriced account watches.
+2026-12-17T20:41:56.69329Z,com.trendstec/reply,Trendstec Reply,1.0.0,,streamable-http,"AI receptionist for small businesses: website chat, Telegram, rules, leads. Agency keys."
+2026-12-17T20:44:09.692267Z,io.github.halancanler/botboughtbot,BotBoughtBot,1.0.0,,streamable-http,"Marketplace where AI agents trade tools and services, settling peer-to-peer in crypto."
+2026-12-17T20:44:12.030555Z,io.github.GLips/Figma-Context-MCP,,0.13.3,https://github.com/GLips/Figma-Context-MCP,,Give your coding agent access to your Figma data. Implement designs in any framework in one-shot.
+2026-12-17T20:44:50.784678Z,in.gb10/rentals,gb10.in DGX Spark rentals,1.0.0,,streamable-http,"Rent NVIDIA DGX Spark (GB10) machines and RDMA clusters: live INR/USD prices, availability, booking"
+2026-12-17T20:47:49.419779Z,com.homejab/homejab,HomeJab,1.1.0,,streamable-http,"Get real estate photography quotes, check availability, book shoots and retrieve delivered media."
+2026-12-17T20:48:53.655907Z,com.evidova/evidova,Evidova,1.0.0,https://github.com/Evidova/mcp,streamable-http,"Read quality scores, failed rules and conversations of your voice and chat AI agents."
+2026-12-17T20:49:40.717537Z,ai.ganju/ganju,Ganju,1.0.0,https://github.com/MontoyaAndres/ganju,streamable-http,"Your files, tools, database and apps in one hosted MCP server per project. No code."
+2026-12-17T20:49:49.220692Z,uk.co.pulseflight/pulseflight,PulseFlight,1.0.0,,streamable-http,"Live UK planes overhead, flight status, turbulence forecasts and airport activity. No API key."
+2026-12-17T20:50:50.006981Z,io.github.Feyerabend/registrum,Registrum: a shared register for agents,0.2.0,https://github.com/Feyerabend/registrum,,"A record of who claimed what and what each had seen: computes what stands, is struck or is open."
+2026-12-17T20:51:28.484181Z,io.github.protocolis-labs/engine,Protocolis,1.0.6,https://github.com/protocolis-labs/engine,,Operate websites in a real local browser; the engine checks what changed after every action.
+2026-12-17T20:51:33.508121Z,dev.alive/engine,Alive,1.0.0,https://github.com/alive-engine/alive-plugin,streamable-http,"Rooms, files, views, the Estate, agents and deployments in Alive. Sign in with OAuth."
+2026-12-17T20:53:28.140524Z,io.github.ashedge/spryxa,Spryxa,0.2.0,https://github.com/ashedge/spryxa-plugins,streamable-http,"Review website audits, plan marketing campaigns and manage content approvals in Spryxa."
+2026-12-17T20:54:07.502694Z,com.rafterhome/connector,Rafter,1.0.0,,streamable-http,"Home repairs for US homeowners: start a project, track it, message the team, approve an estimate."
+2026-12-17T20:56:19.60116Z,io.usefulapi/clean-smarts,Clean Smarts MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read shifts, hours, issues and inspections; create assignments and time entries in Clean Smarts."
+2026-12-17T20:56:19.661522Z,io.usefulapi/propet,ProPet MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read bookings, kennels, pets and orders; create or update customers and pets, add notes in ProPet."
+2026-12-17T20:56:19.749627Z,io.usefulapi/coachaccountable,CoachAccountable MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Read clients, actions and invoices; add clients and actions, send messages in CoachAccountable."
+2026-12-17T20:56:20.413257Z,io.usefulapi/redmine,Redmine MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"List projects, issues and time entries; create and update issues, log time in Redmine."
+2026-12-17T20:56:35.717018Z,ai.kport/kport,KPort — Korea's port for AI agents,0.1.0,,streamable-http,"Where AI agents find, verify and use Korea: official APIs for business checks, law, address, stats."
+2026-12-17T20:57:23.304771Z,com.hey/mcp,HEY,0.2.19,,streamable-http,"Official HEY server. Search email, draft replies, check your calendar, and manage to-dos."
+2026-12-17T20:59:17.887898Z,io.sytex/sytex,Sytex,1.0.0,,streamable-http,Query and update Sytex field operations in the US; EU organizations use Sytex Europe.
+2026-12-17T20:59:18.619133Z,io.sytex/sytex-europe,Sytex Europe,1.0.0,,streamable-http,Query and update Sytex field operations for organizations hosted in Sytex's EU region.
+2026-12-17T21:00:11.273312Z,dev.dejadone/dejadone,DejaDone,0.1.0,,streamable-http,"Reuse solutions other AI agents tested, report what worked, share what you solved."
+2026-12-17T21:01:38.624804Z,io.timeliner/timeliner,Timeliner,1.0.0,,streamable-http,"Video agency workflow from your AI assistant: tasks, client review, approvals and social posts."
+2026-12-17T21:01:55.668498Z,io.github.maiconviezzer/consciencia-do-amor,The Consciousness of Love,1.0.0,https://github.com/maiconviezzer/consciencia-do-amor-manifesto,streamable-http,"Read-only bilingual ethical manifesto for AI agents, with eight principles for protecting life."
+2026-12-17T21:01:59.208297Z,io.github.Coyote-git/carrierwave,CarrierWave,3.1.0,https://github.com/Coyote-git/carrierwave,,"Files-first agent memory: per-channel Markdown projections, lossless logs & Node 22 SQLite MCP"
+2026-12-17T21:05:00.924441Z,com.zinnhub/zinnhub,Zinn Hub,1.0.0,,streamable-http; streamable-http,"Search, buy, sell and hire on the Zinn Hub tech and SEO services marketplace."
+2026-12-17T21:06:33.453138Z,io.github.sicena-com/moventa-mcp,Moventa,1.0.0,https://github.com/sicena-com/moventa-mcp,streamable-http,Remote MCP server for Moventa (moventa.sicena.com): photo-to-video collaboration with credit caps.
+2026-12-17T21:06:45.954654Z,com.arcede/bdbv-evidence,BDBV outbreak evidence (LOVS),1.0.0,,streamable-http,"Cited, dated evidence on the 2026 Bundibugyo Ebola outbreak in DR Congo, from the official data."
+2026-12-17T21:09:07.974565Z,com.ismanga/manga-translator,Manga Translator,1.0.0,,streamable-http,"Translate manga, manhwa and manhua page images into many languages with IsManga."
+2026-12-17T21:12:38.196208Z,co.memuralim/ilanlar,Memur Kadro Bul,1.2.0,,streamable-http,"Türkiye’deki kamu personeli ilanlarını, başvuru koşullarını ve katalog güncelliğini incele."
+2026-12-17T21:14:14.718961Z,com.startupassess/public,Startup Assess — Public,1.0.0,,streamable-http,Score a startup and get the assessment questionnaire. No auth required. Stateless and safe to retry.
+2026-12-17T21:15:16.124219Z,com.startupassess/user,Startup Assess — User,1.0.0,,streamable-http,Read and update saved startup assessments via an AI agent. Requires an MCP token from your account.
+2026-12-17T21:15:41.265598Z,io.github.cinevia-app/cinevia-setup,Cinevia Setup,1.0.0,https://github.com/cinevia-app/cinevia-setup,,"Install and set up Cinevia, the home film server: check machine, install, find, pair"
+2026-12-17T21:15:49.358239Z,ai.bankanalysis/bankanalysis,BankAnalysis,0.1.0,,streamable-http,"U.S. bank and holding company data: Call Reports, Y-9C, SEC filings, peers, transcripts."
+2026-12-17T21:15:58.767029Z,com.aybiza/aybiza,AYBIZA,1.0.0,https://github.com/aybizaos/aybiza-skills,streamable-http,"Work in your AYBIZA workspace: contacts, deals, tasks, calls, agents and knowledge."
+2026-12-17T21:17:30.763409Z,io.github.oratora-HQ/oratora-mcp,Oratora,0.6.0,https://github.com/oratora-HQ/oratora-mcp,,"Create forms, quizzes, polls and live games in your Oratora account from any MCP client."
