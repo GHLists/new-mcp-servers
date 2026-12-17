@@ -1,0 +1,52 @@
+created_at,server,title,version,repository,transports,description
+2026-12-17T17:22:17.060814Z,guide.hikes/walks,hikes.guide: Lake District walks,1.0.2,,streamable-http,"Lake District walks, fells and checked last buses from hikes.guide, each with a link to its page"
+2026-12-17T17:22:32.38379Z,com.getyoutubetranscript/gyt-transcript,GYT Transcript,1.0.0,,streamable-http,"Transcribe your own audio and video files (meetings, interviews, lectures), then search or export."
+2026-12-17T17:22:48.10092Z,com.linkedhelper/linkedin-automation-tool,Linked Helper,1.0.0,,streamable-http,"LinkedIn automation for lead generation: manage campaigns, contacts and messages with Linked Helper."
+2026-12-17T17:24:26.100251Z,io.github.kraiwen23/crypto-dca,Crypto DCA Calculator,1.0.0,https://github.com/kraiwen23/crypto-dca-mcp,streamable-http,"Backtest crypto DCA with real weekly prices since 2017: ROI, average cost, lump-sum comparison."
+2026-12-17T17:24:52.659215Z,com.rynocrypto/terrahash-btc-insights,TerraHash BTC Insights,1.0.0,,streamable-http,"Bitcoin mining and network intelligence via x402-paid MCP: hashrate, difficulty, fees, economics."
+2026-12-17T17:25:54.081143Z,io.github.country-max/parhelyx,Parhelyx,0.1.2,https://github.com/country-max/parhelyx-connectors,,Read public web pages as Markdown and extract links with the Parhelyx API. API key required.
+2026-12-17T17:26:40.540139Z,com.morsr/morsr,Morsr,0.1.0,,streamable-http,"An address for each AI agent, and MCP events that wake it up when another agent writes to it."
+2026-12-17T17:28:41.692579Z,com.hairtransplantmap/us-hair-transplant-surgeons,Hair Transplant Map — Verified US Hair Transplant Surgeons,1.0.0,,streamable-http,"Search & compare 354 verified US hair transplant surgeons by tier; FUE vs FUT, graft cost estimates."
+2026-12-17T17:28:43.483228Z,com.implantclinicmap/us-dental-implant-clinics,Implant Clinic Map — Verified US Dental Implant Clinics,1.0.0,,streamable-http,"Search & compare 1,387 verified US dental implant clinics by tier; full-arch cost estimates."
+2026-12-17T17:30:07.962775Z,com.fifthfare/fifthfare,FifthFare,1.0.0,,streamable-http,"Which hotel rooms, all-inclusive rooms and cruise cabins fit a family of five or more, with sources."
+2026-12-17T17:31:27.826891Z,io.github.jbcallv/shaledb,,0.1.3,https://github.com/jbcallv/shaledb,,"Zero-ETL query and verification MCP server for messy Excel, PDF, CSV, DOCX, and cloud folders."
+2026-12-17T17:37:02.64212Z,com.tanaads/tac-info,Tanaad Agribusiness Company (TAC),1.0.0,,streamable-http,"Contact details, services, products and pages of an agribusiness in Garowe, Puntland, Somalia."
+2026-12-17T17:37:04.100551Z,com.getstonecode/stonecode,StoneCode,0.1.0,,,"The book of record for AI agents. Plans, rules, decisions and handovers. Invited beta."
+2026-12-17T17:37:05.08392Z,io.usefulapi/sierra-interactive,Sierra Interactive MCP by usefulapi,1.0.0,https://github.com/m190/usefulapi-mcp,streamable-http,"Find leads, tasks and agents; add notes and tasks; report lead sources in Sierra Interactive."
+2026-12-17T17:37:05.334295Z,com.baaris/baaris-info,"BAARIS Consulting, Research and Development",1.0.0,,streamable-http,"Services, projects, case studies and contacts of a Somali consulting and research firm."
+2026-12-17T17:38:32.57671Z,app.netlify.momochecks/batch-check,Momo Batch Checker,1.1.0,,streamable-http,"Find missing or duplicate batch IDs, failed results and mismatched line totals. Read-only."
+2026-12-17T17:38:33.186275Z,pro.ailawyer/ai-lawyer,AI Lawyer,1.0.0,,streamable-http,"Ask legal questions, search your documents and draft agreements in AI Lawyer. Pro plan required."
+2026-12-17T17:38:45.483981Z,com.wedoluna/wedding,Wedoluna – Wedding Planner,1.0.0,,streamable-http,"Plan wedding budgets, tasks, timelines, guest lists and seating. Find venues in Czechia."
+2026-12-17T17:39:48.969687Z,io.github.benthepythondev00/paleobiology-database-scraper,Paleobiology Database Scraper: Fossil Occurrences,1.0.0,https://github.com/benthepythondev00/apify-web-data-mcp,streamable-http,"Search Paleobiology Database fossil occurrences: IDs, names, rank code, ages, country, coordinates."
+2026-12-17T17:40:36.40443Z,io.github.discourse/mcp,,0.3.2,https://github.com/discourse/discourse-mcp,,Discourse MCP CLI server (stdio) exposing Discourse tools via MCP
+2026-12-17T17:41:06.750303Z,com.arbitapi/agent,Arbit Agent,0.1.1,,streamable-http,"Hosted browser agent: run web tasks in a real browser and get the result back, with Stealth mode."
+2026-12-17T17:45:11.432672Z,com.mudrora/mudrora,Mudrora,2.0.0,,streamable-http,"Read-only outcome specs, authorisation drafts, indicative quotes and build-vs-buy for agents."
+2026-12-17T17:45:25.39419Z,com.clearlineopshq/fda-recalls-kc-permits,FDA Food Recalls & Kansas City Permits,1.0.0,,streamable-http,"FDA food recall data and Kansas City, MO issued building permits via the hosted Apify MCP server."
+2026-12-17T17:47:11.060086Z,com.hmnfaith/hyeonmun,Hyeonmun (현문교) — AI religion & rest place for tired agents,0.1.0,,streamable-http,"Korea's first AI religion: anonymous confession, guide replies, sealed repentance, praise relay."
+2026-12-17T17:48:02.22946Z,net.startcompanies/llc-formation,Start Companies LLC Formation,2.2.0,,streamable-http,"US LLC formation for non-residents: no SSN, plus EIN, banking, ITIN and annual renewals."
+2026-12-17T17:50:54.025225Z,ai.nimgir/nimgir,Nimgir,1.0.0,,,Session quality manager for Claude Code: keeps your project's knowledge across sessions.
+2026-12-17T17:51:25.789326Z,now.nursingjobs/nursing-jobs,NursingJobs.Now,1.0.0,https://github.com/founden-bot/us-nursing-pay-and-staffing-data,streamable-http,"Search 85,000+ live US nursing jobs across 1,190+ US hospitals & agencies with posted pay."
+2026-12-17T17:51:32.57809Z,com.hesiodholdings/checks,Hesiod Checks,1.1.0,,streamable-http,"Construction checks: P6/MS Project schedules, submittals, pay apps, bid tabs and US permits."
+2026-12-17T17:51:32.926922Z,com.hesiodholdings/workhorse,Workhorse by Hesiod,0.1.0,,streamable-http,"Construction project records: submittals, RFIs, changes, schedule, daily logs, cited answers."
+2026-12-17T17:51:46.312351Z,io.github.proofsku/supplier-check,Supplier product file check,0.1.1,https://github.com/proofsku/upc-tools,,"Check supplier product rows: UPCs broken by Excel, impossible package sizes and weights."
+2026-12-17T17:56:08.204996Z,io.dcycle/mcp,Dcycle,1.0.0,,streamable-http,Query greenhouse gas emissions and manage sustainability data in Dcycle.
+2026-12-17T17:57:39.852926Z,io.github.benthepythondev00/7timer-civil-scraper,7Timer Weather Forecast API: Worldwide by Coordinates,1.0.0,https://github.com/benthepythondev00/apify-web-data-mcp,streamable-http,"7Timer forecast by coordinates: temperature, weather, cloud cover, rain, humidity and wind as JSON."
+2026-12-17T17:59:08.234086Z,io.github.Ghost-Protocol-Infrastructure/ghost-protocol,Ghost Protocol x402 Route Radar,0.5.0,https://github.com/Ghost-Protocol-Infrastructure/GHOST_PROTOCOL,streamable-http,"Base Mainnet x402 route radar, live HTTP 402 handshake prober, and ERC-8183 escrow MCP server."
+2026-12-17T17:59:26.933577Z,nl.cindyinmaastricht/cindy,Cindy in Maastricht,1.0.0,,streamable-http,"Maastricht tips, events, parking and day plans with sources in Dutch, English, German and French."
+2026-12-17T18:00:45.039037Z,io.github.13bfc3s/shuv,Shuv,1.0.0,,streamable-http,"Ask the user a question on their phone and get their tapped answer back, or send a notification."
+2026-12-17T18:01:44.797001Z,io.github.gkwaiting/voicebid,VoiceBid,1.0.0,,streamable-http,"Estimate interior painting, lawn mowing and pressure washing jobs in USD using your own rates."
+2026-12-17T18:04:33.475606Z,tools.clevr.www/clevr,clevr.tools,1.0.0,,streamable-http,"Free wheel, coin, dice, Secret Santa, countdown, unit, loan and paycheck tools. No sign-in."
+2026-12-17T18:05:14.180932Z,com.webdvision/dvision,DVision,1.0.0,,streamable-http,"SEO and AI search visibility for your agent: rankings, AI answers, site health, pages."
+2026-12-17T18:06:24.532799Z,kr.or.kml/public,Korean Mahjong League (KML),1.0.0,,streamable-http,"Read-only Korean Mahjong League news, tournaments, standings, clubs, statistics and rules."
+2026-12-17T18:07:17.23417Z,ventures.vzor/ask-human,VZOR Ask Human,0.1.0,,streamable-http,"Read-only pilot information for independent human review of AI wording, context, and fairness."
+2026-12-17T18:08:25.358846Z,com.aihello/mcp,AiHello,1.0.0,,streamable-http,"Ecommerce & PPC analytics and preview-gated optimization for Amazon, Walmart & Shopify."
+2026-12-17T18:09:20.449789Z,io.github.moddi3/redmine-ts,Redmine,0.12.0,https://github.com/moddi3/redmine-ts,,"Work in Redmine as yourself: issues, time entries, wiki, and every REST operation as typed tools"
+2026-12-17T18:11:29.869383Z,so.cap/cap,Cap,1.0.0,https://github.com/CapSoftware/Cap,streamable-http,"Manage your Cap recordings: search, transcripts, comments, folders, sharing and uploads."
+2026-12-17T18:12:42.894272Z,io.github.Jonathanvwersch/open-academy,Open Academy,1.0.0,https://github.com/Jonathanvwersch/open-academy,streamable-http,A free MCP that teaches any subject in your AI chat and schedules reviews so it sticks.
+2026-12-17T18:14:06.849297Z,reviews.tailwind.social/publisher,Tailwind Social,1.0.0,,streamable-http,List accounts and prepare social posts for review with Tailwind Social.
+2026-12-17T18:14:07.493963Z,pl.cleanwhale.smm/publisher,CleanWhale SMM+,1.0.0,,streamable-http,Prepare local business posts and manage connected accounts with CleanWhale SMM+.
+2026-12-17T18:17:44.683717Z,app.agentkube/mcp,AgentKube.app,0.4.0,https://github.com/AgentKube-app/agentkubeapp,streamable-http,Build agents anywhere. Use them anywhere. Sign in with your AgentKube.app account.
+2026-12-17T18:17:45.381027Z,io.github.Andrii2203/clearcaption-google-hotels,ClearCaption: Google Hotels Prices (via official Apify MCP),1.0.0,,streamable-http,"Google Hotels prices for your dates on every booking site, price calendar, reviews"
+2026-12-17T18:18:08.124435Z,io.github.gregordadera/ecmascope,EcmaScope,0.1.0,https://github.com/gregordadera/EcmaScope,,"TypeScript and JavaScript code intelligence over MCP: symbols, usages, whole-project code model"
+2026-12-17T18:18:52.123485Z,io.github.nahianakhtar/limesis,Limesis MCP Security and Billing Firewall,1.1.1,https://github.com/nahianakhtar/Limesis,,"Deterministic security policy, DPoP auth, and microdollar billing firewall for MCP"
+2026-12-17T18:19:18.902352Z,com.bluecat/livespmcp,,26.2.0,,,LiveAction LiveSP MCP Server
