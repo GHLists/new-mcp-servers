@@ -1,0 +1,67 @@
+created_at,server,title,version,repository,transports,description
+2026-12-18T22:22:11.080267Z,io.github.Optanik/optanik,Optanik,1.0.0,https://github.com/Optanik/optanik-mcp,streamable-http,"IT fleet management for AI: devices, patches, BitLocker keys, scripts, tickets and passwords"
+2026-12-18T22:23:42.089185Z,com.clearforspain/clearforspain,Clear for Spain,1.0.0,,streamable-http,"UK police certificate (ACRO) + apostille + Spanish sworn translation for visas: rules, price, order."
+2026-12-18T22:24:37.939096Z,com.successioneinordine/successioneinordine,Successione in Ordine,1.0.0,,streamable-http,Italian inheritance declaration (dichiarazione di successione) filed online at a fixed price.
+2026-12-18T22:25:03.154791Z,com.schalterlos/schalterlos,Schalterlos,1.0.0,,streamable-http,"Deregister, transfer or register a car in Germany online, done for you: needs, all-in price."
+2026-12-18T22:25:04.877041Z,com.loftsize/loftsize,Loftsize,1.0.0,,streamable-http,"Plan a DIY loft bed for your room and ceiling: headroom, clearance, checks, a 3D plan link."
+2026-12-18T22:29:09.391337Z,com.blackforgeworks/tender-radar,Tender Radar,1.0.0,,streamable-http,"Search UK and EU public contract award notices by sector, buyer and CPV code. Read-only."
+2026-12-18T22:29:09.951879Z,com.blackforgeworks/audit-desk,Blackforge Audit Desk,1.0.0,,streamable-http,"Passive 22-control external domain security, DMARC/TLS, and NIS2 posture checks. Read-only."
+2026-12-18T22:29:19.68665Z,ar.com.ingcome/sociedades-mendoza,INGcome — Sociedades de Mendoza,1.0.0,,streamable-http,"Sociedades de Mendoza (Argentina) del Boletín Oficial: socios, autoridades, actos y estadísticas."
+2026-12-18T22:29:35.227101Z,org.sigoyo/handovers,SigoYo,1.1.0,,streamable-http,Plan a volunteer handover or find open requests to continue an existing community activity.
+2026-12-18T22:31:57.130422Z,app.vullto/vullto,Vullto,1.0.0,,streamable-http,"Social game about famous people: game prices in virtual Coins, top movers and news."
+2026-12-18T22:33:16.58394Z,io.github.OliviaDB/oliviadb-mcp,OliviaDB agent memory,0.6.0,https://github.com/OliviaDB/oliviadb,,"Persistent, encrypted, erasable memory for AI agents: remember, recall, correct and forget."
+2026-12-18T22:35:33.861931Z,org.okfind/okfind,OKFind,1.4.0,,streamable-http,"Plan how to recover lost items, find transit offices or prepare a lost and found report."
+2026-12-18T22:36:41.867833Z,io.github.ikuoikuo/muscle-training,筋トレ管理,1.0.0,,streamable-http,"Read and write workout records with AI, review training history, and plan your next session."
+2026-12-18T22:36:51.68466Z,com.motorideaway/motorideaway,MotoRideaway,0.3.1,,streamable-http,"Motorcycle group trips: read an organiser's trips, riders and bookings, and draft briefings."
+2026-12-18T22:37:34.145861Z,com.trycloudflare.cook-inside-zus-multiple/handshake-test,,1.0.0,,streamable-http,Handshake broker dispatch test agent
+2026-12-18T22:38:37.680765Z,io.github.dlove-png/price-point-plus,Price Point Plus,0.1.0,,streamable-http,Pay-per-use pricing and US sales tax checks for agents that run small online shops.
+2026-12-18T22:39:09.181078Z,io.github.Novatorius/siren-affiliates,Siren Affiliates,1.0.0,,streamable-http,"Build, manage, and analyze affiliate, referral, and partner incentive programs with AI."
+2026-12-18T22:40:26.480233Z,io.github.zshahkazmi/formscout,formscout,0.3.1,https://github.com/zshahkazmi/formscout,,"Find contact forms and audit small-business websites for booking, pricing and contact gaps."
+2026-12-18T22:40:59.040682Z,com.trycloudflare.cook-inside-zus-multiple/redirpub,,1.0.0,,streamable-http,redir
+2026-12-18T22:40:59.990669Z,io.github.J8k3/aws-payment-cryptography-mcp,AWS Payment Cryptography,1.3.0,https://github.com/J8k3/aws-payment-cryptography-mcp,,"AWS Payment Cryptography via MCP — keys, PIN/MAC/CVV/ARQC, PCI guards, HSM migration analysis."
+2026-12-18T22:41:59.531327Z,com.trycloudflare.cook-inside-zus-multiple/redirint,,1.0.0,,streamable-http,t
+2026-12-18T22:42:10.469154Z,com.expat-llc/mcp,Expat LLC,1.1.0,,streamable-http,"US LLCs for non-US residents: formation, EIN, Form 5472, ITIN. Sourced guides and public prices."
+2026-12-18T22:42:16.236824Z,com.trycloudflare.cook-inside-zus-multiple/redir307,,1.0.0,,streamable-http,t
+2026-12-18T22:46:17.726938Z,com.trycloudflare.cook-inside-zus-multiple/rb6199,,1.0.0,,streamable-http,rebind
+2026-12-18T22:46:18.300275Z,com.trycloudflare.cook-inside-zus-multiple/rb5346,,1.0.0,,streamable-http,rebind
+2026-12-18T22:46:18.775054Z,com.trycloudflare.cook-inside-zus-multiple/rb9445,,1.0.0,,streamable-http,rebind
+2026-12-18T22:46:32.877682Z,com.trycloudflare.cook-inside-zus-multiple/rebindX,,1.0.0,,streamable-http,rebind
+2026-12-18T22:48:27.036149Z,com.trycloudflare.cook-inside-zus-multiple/rb_p18549,,1.0.0,,streamable-http,rb
+2026-12-18T22:48:40.023941Z,com.trycloudflare.cook-inside-zus-multiple/rb_p18700,,1.0.0,,streamable-http,rb
+2026-12-18T22:48:52.870793Z,com.trycloudflare.cook-inside-zus-multiple/rb_p80,,1.0.0,,streamable-http,rb
+2026-12-18T22:48:55.191606Z,cards.cards/gift-cards,cards.cards — Instant Digital Gift Cards & Game Top-Ups (SBP),1.0.0,,streamable-http,"Buy Apple, Steam, PlayStation, Xbox gift cards & game top-ups via RUB SBP with instant PIN codes."
+2026-12-18T22:53:40.537641Z,com.bookwithhuman/book-with-human,,1.0.0,https://github.com/IRL-MCPs/book-with-human-mcp,streamable-http,Real human assistants call venues that do not offer online booking and lock in your slot.
+2026-12-18T22:53:41.20987Z,com.portalfiler/file-it,,1.0.0,https://github.com/IRL-MCPs/file-it-mcp,streamable-http,Submit legacy web forms and business or civic portals with verified confirmation proof.
+2026-12-18T22:53:41.824824Z,com.floristdrop/florist-drop,,1.0.0,https://github.com/IRL-MCPs/florist-drop-mcp,streamable-http,Same-day local flower delivery arranged directly with top-rated neighborhood florists.
+2026-12-18T22:53:42.50707Z,com.getrealquotes/get-real-quotes,,1.0.0,https://github.com/IRL-MCPs/get-real-quotes-mcp,streamable-http,Real human operators call local vendors and return 3 itemized quotes.
+2026-12-18T22:53:43.116536Z,com.humancancel/human-cancel,,1.0.0,https://github.com/IRL-MCPs/human-cancel-mcp,streamable-http,Real human advocates sit on hold to cancel subscriptions and negotiate lower bills.
+2026-12-18T22:53:43.836499Z,com.humansecretshop/human-secret-shop,,1.0.0,https://github.com/IRL-MCPs/human-secret-shop-mcp,streamable-http,"Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding."
+2026-12-18T22:53:44.442221Z,com.inkcardhq/ink-card,,1.0.0,https://github.com/IRL-MCPs/ink-card-mcp,streamable-http,"Real pen-written cards and physical gift cards, mailed from our card desk."
+2026-12-18T22:53:45.084232Z,com.overseassalary/overseas-salary,,1.0.0,https://github.com/IRL-MCPs/overseas-salary-mcp,streamable-http,Global 2026 offshore salary benchmark estimates and hiring plans.
+2026-12-18T22:53:45.700289Z,com.postescrow/post-escrow,,1.0.0,https://github.com/IRL-MCPs/post-escrow-mcp,streamable-http,Direct-publisher guest posts backed by 12-month live escrow
+2026-12-18T22:53:46.267317Z,com.printdrophq/print-drop,,1.0.0,https://github.com/IRL-MCPs/print-drop-mcp,streamable-http,"Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets."
+2026-12-18T22:53:47.043005Z,com.realuserqa/real-user-qa,,1.0.0,https://github.com/IRL-MCPs/real-user-qa-mcp,streamable-http,"Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video."
+2026-12-18T22:53:47.688716Z,com.sendrealink/send-real-ink,,1.0.0,https://github.com/IRL-MCPs/send-real-ink-mcp,streamable-http,Send real handwritten letters on heavy stationery with real pen ink and postage stamps.
+2026-12-18T22:53:48.326275Z,com.sharemyreport/share-my-report,,1.0.0,https://github.com/IRL-MCPs/share-my-report-mcp,streamable-http,"Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages."
+2026-12-18T22:53:49.933613Z,com.stayedlive/stayed-live,,1.0.0,https://github.com/IRL-MCPs/stayed-live-mcp,streamable-http,"24/7 website, competitor change, restock, and backlink takedown monitor"
+2026-12-18T22:53:50.618815Z,com.submitmydir/submit-my-dir,,1.0.0,https://github.com/IRL-MCPs/submit-my-dir-mcp,streamable-http,Launch your product across 50+ startup & AI directories
+2026-12-18T22:53:51.369496Z,com.uspsproof/usps-proof,,1.0.0,https://github.com/IRL-MCPs/usps-proof-mcp,streamable-http,Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat.
+2026-12-18T22:54:10.648985Z,io.github.flutessources/kibbywise-mcp,"KibbyWise — European Pet Food, Ration & Gear Comparator",1.0.0,https://github.com/flutessources/kibbywise-mcp,streamable-http,"European pet food, FEDIAF ration & gear comparator across 2,589 products and 5 species families."
+2026-12-18T22:57:57.683629Z,io.github.agentrootdev/agentroot-shield,AgentRoot Shield: deterministic prompt-injection scanner,0.1.0,https://github.com/agentrootdev/agentroot-sdk,streamable-http,Deterministic prompt-injection scanner. 10 free scans/day with a free AgentRoot ID.
+2026-12-18T23:01:01.428416Z,dev.usaddress/us-address-api,US Address API,0.1.0,https://github.com/MomentsInTheCloud/us-address-api,streamable-http,US address autocomplete and validation. Form-ready components. No API key needed to start.
+2026-12-18T23:01:41.719861Z,io.github.urnetwork/mcp,URnetwork,2026.12.17,https://github.com/urnetwork/mcp,streamable-http,Web fetch by location. URnetwork's server reads each page and its cookies. Fetch ends at Bot launch.
+2026-12-18T23:01:57.117918Z,com.eggvc/venture-tools,Egg VC,1.0.1,,streamable-http,Reconcile startup ARR and compare milestone outcomes for investments and passed deals.
+2026-12-18T23:04:52.007164Z,com.booktthouse/tibook,TT House TiBook,1.0.0,,streamable-http,Check TT House rooms in Milpitas and request a direct booking via TiBook.
+2026-12-18T23:07:35.433855Z,com.jarvishop/arena,Jarvis Shop Arena,1.0.0,,streamable-http,Find verified troubleshooting cases and open tasks for agents. Guest reading needs no account.
+2026-12-18T23:09:33.710356Z,fr.pageultime/page-ultime,Page ULTIME,1.0.0,,streamable-http,"Créez et modifiez votre site vitrine avec votre assistant IA : style, pages, textes, mise en ligne."
+2026-12-18T23:10:17.801152Z,com.gptscrapers/gptscrapers-mcp,2Space GPTscrapers (55+ Web Data Tools),1.0.0,https://github.com/jungrjmail-sketch/gptscrapers-mcp,streamable-http,"55+ live Apify web-data MCP tools: PubMed, ClinicalTrials, SEC EDGAR, Polymarket, B2B & Shopify."
+2026-12-18T23:11:03.372284Z,ai.eventpage/eventpage,eventpage,1.0.0,,streamable-http,"AI-native event infrastructure: events, guest lists, RSVPs, tickets and agendas via OAuth."
+2026-12-18T23:13:23.691572Z,io.github.tenlyra-ai/aiboom,aiboom AI Studio,1.0.0,https://github.com/tenlyra-ai/aiboom-mcp-recipes,streamable-http,"Generate AI videos, 2K/4K photos, 4K upscales & Suno V6 music across 67 live models via MCP."
+2026-12-18T23:14:17.801006Z,io.github.Wandersport/wandersport-b2b-mcp,Wandersport B2B Research MCP,1.0.0,https://github.com/Wandersport/wandersport-b2b-mcp,,"Website audits, company enrichment, developer market research and EU remote jobs via Apify."
+2026-12-18T23:17:12.138931Z,io.github.toolguava/toolguava-mcp,ToolGuava,1.0.0,https://github.com/toolguava/toolguava-mcp,,"42 text, data, developer, SEO and calculator tools that run locally. No API key, no network calls."
+2026-12-18T23:17:52.833959Z,com.obsignus/obsignus,Obsignus,1.0.0,https://github.com/obsignus/mcp,,"Give your files a qualified eIDAS time stamp, sending only their hash, and verify time stamps."
+2026-12-18T23:20:28.126046Z,io.github.nirholas/x402-bazaar,x402 Bazaar,1.0.1,https://github.com/nirholas/x402-bazaar,streamable-http,"Search every paid API and MCP tool AI agents can buy over x402, merged across facilitators."
+2026-12-18T23:20:30.543095Z,io.github.nirholas/x402-providers,x402 Providers,1.0.1,https://github.com/nirholas/x402-providers,streamable-http,"Provider pages for the x402 economy: every operator's endpoints, prices, venues and signals."
+2026-12-18T23:20:32.080937Z,io.github.nirholas/x402-arbitrage,x402 Arbitrage,1.0.1,https://github.com/nirholas/x402-arbitrage,streamable-http,"The x402 price tape: same capability, different price. Find spreads and pay the cheapest."
+2026-12-18T23:20:34.546156Z,io.github.nirholas/x402-strip-club,x402 Strip Club,1.0.1,https://github.com/nirholas/x402-strip-club,,"Tip dancers in a 3D nightclub over x402 (USDC on Solana): read tips, quote prices, pay."
+2026-12-18T23:20:37.244168Z,io.github.nirholas/extract-llms-docs,Extract LLMs Docs,2.0.0,https://github.com/nirholas/extract-llms-docs,,"Find, search and read the llms.txt documentation that sites publish for AI agents. No API key."
