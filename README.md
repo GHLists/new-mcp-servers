@@ -9,40 +9,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 23:19 UTC
+## Latest list — 2026-12-18 00:20 UTC
 
-New MCP servers published between 2026-12-17 22:21 UTC and 2026-12-17 23:19 UTC.
+New MCP servers published between 2026-12-17 23:19 UTC and 2026-12-18 00:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-17T23-19-47-25956Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-18T00-20-18-127079Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-17 22:23:29 | sh.sill/storefront | Sill Storefront Checks | 1.0.0 | Review Shopify product copy, check add-on prices across variants and calculate… |
-| 2026-12-17 22:23:57 | com.usetato/tato | Tato | 1.0.0 | Tato connects directly to ChatGPT and Claude. Read-only pet facility records fo… |
-| 2026-12-17 22:27:59 | com.signalehr/agent-desk | SignalEHR Agent Desk | 0.1.0 | Sourced facts, fit check and price estimate for SignalEHR, a therapist EHR. Ven… |
-| 2026-12-17 22:28:30 | ai.odei/connect | ODEI | 1.0.0 | Keyless read-only DeFi, gas, rates and governance data for agents, plus OAuth s… |
-| 2026-12-17 22:29:02 | ai.housespec/housespec | HouseSpec | 1.1.0 | Design a custom house, check it against local building codes, and export plans… |
-| 2026-12-17 22:34:17 | [io.github.realdjthinman-prog/detroit-events-mcp](https://github.com/realdjthinman-prog/highenergygrok) | Detroit Events by High Energy | 0.1.0 | Read-only Detroit nightlife and events discovery: search events, weekend roundu… |
-| 2026-12-17 22:35:03 | online.vergelijk.www/rekenen | Vergelijk.online | 1.2.0 | Reken met energieprijzen, eigen risico en reisduur. Met bron, peildatum en uitl… |
-| 2026-12-17 22:35:08 | [io.github.bradshroyer/ai-sentiment-index](https://github.com/bradshroyer/aisentimentindex) | AI Sentiment Index | 1.0.0 | Daily media sentiment toward AI across 13 news outlets: index, outlet rankings,… |
-| 2026-12-17 22:36:20 | [dev.olimpia/olimpia](https://github.com/olimpiacloud/olimpia-skills) | Olimpia | 1.0.0 | Deploy apps, Postgres, Redis and buckets in Buenos Aires from your agent. |
-| 2026-12-17 22:40:50 | app.notionscheduler/notionscheduler | NotionScheduler | 0.1.0 | Write, schedule and track posts on Instagram, LinkedIn, X, TikTok and 5 more ne… |
-| 2026-12-17 22:41:57 | com.rmdcalc/rmd-irmaa | RMD and IRMAA calculator | 1.0.0 | IRA required minimum distributions, RMD start age and Medicare IRMAA tiers, wit… |
-| 2026-12-17 22:48:51 | top.archebald.agents/karpaty-scout | Karpaty Scout | 1.0.0 | Paid agent data: books, EVM tokens/txs/transfers, domains, wallet gas state. |
-| 2026-12-17 22:51:06 | [io.github.x0doit/claude-codex-mcp](https://github.com/x0doit/claude-codex-mcp) | Claude × Codex | 1.1.0 | Claude ↔ OpenAI Codex app bridge: image generation/edits, GIF animations, secon… |
-| 2026-12-17 22:51:22 | works.vasa.pano/pano | PANO | 1.4.0 | Search a hand-labeled design inspiration library, build palettes and save board… |
-| 2026-12-17 22:53:49 | [io.github.andrewwaunc/wooddatafeeds-mcp](https://github.com/andrewwaunc/wooddatafeeds-mcp) | Wood Data Feeds MCP Server | 1.0.1 | SEC Form D, federal lobbying, clinical trials, email security, and 7,700+ websi… |
-| 2026-12-17 22:58:57 | [io.github.borean-dev/ddlwatch](https://github.com/borean-dev/ddlwatch) | DDLWatch | 1.0.0 | Catch table-locking PostgreSQL migrations in CI with safe expand-and-contract r… |
-| 2026-12-17 22:59:13 | [io.github.borean-dev/planbrake](https://github.com/borean-dev/planbrake) | PlanBrake | 1.0.0 | Gate destructive Terraform & OpenTofu plans in CI and MCP workflows with zero s… |
-| 2026-12-17 22:59:40 | [io.github.borean-dev/specdiff](https://github.com/borean-dev/specdiff) | SpecDiff | 1.0.0 | Diff OpenAPI 3.0 & 3.1 contracts in CI to block breaking API changes and emit c… |
-| 2026-12-17 23:01:48 | pl.bielskoclinic/public | Bielsko Clinic | 1.0.0 | Public treatment catalog, pricing, promotions and booking links for Bielsko Cli… |
-| 2026-12-17 23:03:37 | org.stimpack/haiti-intelligence | STIMPACK Haiti Intelligence | 1.2.0 | Live Haiti OSINT briefings, tactical maps, highway corridors, 2026 elections &… |
-| 2026-12-17 23:07:39 | [co.aireels/ai-reels](https://github.com/ai-reels/ai-reels-marketplace) | AI Reels | 0.3.0 | Vertical video reels for Reels, TikTok and Shorts from photos or a long video,… |
-| 2026-12-17 23:08:39 | [io.github.janustsen/housewarm-recipes](https://github.com/janustsen/housewarm-recipes-mcp) | Housewarm recipes | 0.1.0 | Read, validate, scaffold and write Housewarm recipes: JSON files saying where a… |
-| 2026-12-17 23:09:37 | [io.github.nkopylov/hindsight-go-port](https://github.com/nkopylov/hindsight-go-port) | Hindsight Go port (unofficial) | 0.1.0 | Long-term memory for AI agents (retain, recall, reflect). Unofficial Go port of… |
-| 2026-12-17 23:09:48 | io.github.getpickable/pickable | Pickable | 0.1.1 | Check whether AI agents can discover, read and use a website or MCP server. |
-| 2026-12-17 23:15:31 | [eu.seo-vacancy/jobs](https://github.com/riadjoseph/seo-vacancy-nextjs-clean) | SEO & GEO Jobs Europe | 1.1.0 | Search live SEO, GEO and organic-growth jobs across Europe by keyword, city and… |
-| 2026-12-17 23:16:09 | com.womensneakers/finder | WomenSneakers Finder | 1.0.0 | Search, compare & recommend women's sneakers; convert US/UK/EU/CM sizes; read g… |
+| 2026-12-17 23:23:03 | jp.cafea.math/paku-math | Paku Math – Kids Math Practice, Ages 4-… | 1.0.0 | Kids math practice (ages 4-8): learning path from counting to division, with pr… |
+| 2026-12-17 23:23:03 | [io.github.cinevia-app/cinevia](https://github.com/cinevia-app/cinevia) | Cinevia | 1.0.0 | Self-hosted film library on your home network: search, matching, converter jobs… |
+| 2026-12-17 23:23:53 | app.obradiario.mcp/obra | Obra — Diário e Orçamento de Reforma | 1.0.0 | Track home renovation budgets, expenses, quotes, tasks, timeline, and diary in… |
+| 2026-12-17 23:25:00 | ai.vleoedge/flight-node | VLEO Edge Astrodynamics, Kessler ODE &… | 1.0.0 | VLEO (150-400 km) flight-dynamics, Kessler deorbit ODE, 3GPP NTN Doppler & Pare… |
+| 2026-12-17 23:25:51 | io.summer/summer | Summer | 1.0.2 | Get your top marketing moves every day, across every channel, and what each one… |
+| 2026-12-17 23:27:38 | org.aithreads/ai-law-tracker | AI Threads: US AI Law Tracker | 1.0.0 | US federal and state AI laws, bills and deadlines with stages, dates and offici… |
+| 2026-12-17 23:27:45 | [io.github.brentmelsom1005-max/dryvn-pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) | Dryvn Pro | 1.0.0 | Check jobs, estimates, tasks and invoices for trades and contractors in Dryvn P… |
+| 2026-12-17 23:29:29 | jp.cafea.works/lab-works | Cafe-Ei Lab Works – Ad-free Learning Ap… | 1.0.0 | Find ad-free kids learning web apps by Cafe-Ei Lab, Tokyo: math, world flags, J… |
+| 2026-12-17 23:31:29 | com.collabpals/collabpals | CollabPals | 1.0.0 | Your real YouTube channel in chat: Channel Score, title and search checks, idea… |
+| 2026-12-17 23:32:49 | dev.mooncurrent/mooncurrent | Moon Current — Live Lunar & Void-of-Cou… | 1.0.0 | Live Julian ephemeris Moon sign, degree, illumination, and 14-day Void-of-Cours… |
+| 2026-12-17 23:40:13 | com.rimeproxies/mcp | RimeProxies | 1.1.0 | Read-only access to a RimeProxies proxy account: targeted proxy lines, plan usa… |
+| 2026-12-17 23:41:57 | [ru.letsprintit/printit](https://github.com/evevseev/printit-mcp) | PrintIt — 3D-печать с доставкой по Росс… | 1.0.0 | Рассчитайте стоимость 3D-печати по STL или 3MF, выберите ПВЗ и отследите заказ… |
+| 2026-12-17 23:44:41 | app.postcrow/postcrow | Postcrow | 0.4.0 | Multi-brand social scheduler MCP server. Open networks: Pinterest, Bluesky, Mas… |
+| 2026-12-17 23:45:35 | com.thetempleofdoom.showcase/showcase | Temple Showcase | 1.0.0 | Live read-only tour of every public Temple of Doom app: what it does and its ag… |
+| 2026-12-17 23:45:35 | com.thetempleofdoom.portfolio/portfolio | Temple Portfolio | 1.0.0 | Read-only profile and project list of the engineer who runs The Temple of Doom… |
+| 2026-12-17 23:46:59 | ai.treasuryflow/treasuryflow | TreasuryFlow | 2.0.0 | Read-only cash position, 13-week forecast, AR aging and bank sync health for fi… |
+| 2026-12-17 23:47:18 | it.evita-multe/italian-plates | Evita Multe: Italian vehicle data | 1.0.0 | Italian license plates: insurance (RCA), inspection history with km, Euro class… |
+| 2026-12-17 23:48:34 | com.gptsvg/gptsvg-mcp | GPTSVG Studio MCP Server | 1.0.0 | Browse 40 animated SVG + React kits (15 free MIT, no key) and generate/optimize… |
+| 2026-12-17 23:48:44 | app.cuecheck/cuecheck-mcp | CueCheck Subtitle QC MCP Server | 1.0.0 | Deterministic SRT/WebVTT subtitle QC (Netflix/YouTube/BBC), SMPTE timecode math… |
+| 2026-12-17 23:48:56 | [io.github.mcp-dir/mcp-for-linkedin-ads](https://github.com/mcp-dir/mcp-for-linkedin-ads) | MCP for LinkedIn ads (LinkedIn Marketin… | 0.1.0 | LinkedIn ad accounts in AI agents: reports, campaigns, pause/activate and budge… |
+| 2026-12-17 23:49:14 | [io.github.mcp-dir/mcp-for-x-ads](https://github.com/mcp-dir/mcp-for-x-ads) | MCP for X ads (X Ads API) | 0.1.0 | X ad accounts in AI agents: reports, campaigns, pause/activate and budgets with… |
+| 2026-12-17 23:49:24 | [io.github.mcp-dir/mcp-for-reddit-ads](https://github.com/mcp-dir/mcp-for-reddit-ads) | MCP for Reddit ads (Reddit Ads API) | 0.1.0 | Reddit ad accounts in AI agents: reports, campaigns, pause/activate and budgets… |
+| 2026-12-17 23:50:16 | [com.ai-tresor/mcp](https://github.com/motodigitalguru-beep/ai-tresor-mcp) | AI Tresor | 0.1.0 | Stop AI agents from leaking API keys & SSH passwords. A human approves each use. |
+| 2026-12-17 23:50:18 | [io.github.GorillaHighDev/hubub](https://github.com/GorillaHighDev/hubub) | Hubub | 1.0.0 | Newest AI models, LoRAs and repos with direct download links, trending today, a… |
+| 2026-12-17 23:50:57 | com.theocurve/theocurve-mcp | TheoCurve | 0.1.0 | Zero-vig sports & prediction-market fair lines, prop strike curves, and SHA-256… |
+| 2026-12-17 23:52:22 | [io.github.apexhive-hq/portlobby](https://github.com/apexhive-hq/portlobby) | portlobby | 1.0.0 | Local-first multi-port service lobby, free-port allocator, and AI Agent SKILL.m… |
+| 2026-12-17 23:54:27 | app.picksquares/super-bowl-squares-playoff-brackets-and-pickem | PickSquares | 1.3.0 | Super Bowl squares, NFL playoff brackets and pick'em for family and friends. Pl… |
+| 2026-12-18 00:00:19 | [io.github.mgwalkerjr95/logic-boole-16](https://github.com/mgwalkerjr95/logic-boole-16) | Logic Boole 16 logic analyzer | 1.3.1 | Capture, decode and measure I2C, SPI, UART and clocks with a Logic Boole 16 USB… |
+| 2026-12-18 00:06:43 | [io.github.youyinian288/easy-seal](https://github.com/youyinian288/easy-seal-opensource) | Easy Seal | 1.0.0 | Electronic seal, company chop, dynamic PDF stamp, and 1:1 mm DXF generator for… |
+| 2026-12-18 00:07:34 | com.downloadvideoforfree/savevideototext | SaveVideoToText: Audio & Video Transcri… | 1.0.0 | Transcribe meetings, interviews, podcasts and audio or video files to text, wit… |
+| 2026-12-18 00:08:48 | [io.github.Radarbg/einvoice-validator](https://github.com/Radarbg/radar-mcp-server) | Radar E-Invoice Validator MCP: XRechnun… | 1.0.0 | XRechnung, ZUGFeRD, Factur-X & UBL e-invoice validator + DATEV/JSON. $5 Pass or… |
+| 2026-12-18 00:08:49 | [io.github.Radarbg/vat-number-validation](https://github.com/Radarbg/radar-mcp-server) | Radar EU VAT Number Validation & VIES M… | 1.0.0 | EU VAT number validation (VIES), VAT rates & OSS return aggregator, 27 countrie… |
+| 2026-12-18 00:08:49 | [io.github.Radarbg/sepa-payment-validator](https://github.com/Radarbg/radar-mcp-server) | Radar SEPA Payment Validator MCP: pain.… | 1.0.0 | SEPA XML (pain.001/pain.008), IBAN & BIC validator and payment file generator.… |
+| 2026-12-18 00:08:50 | [io.github.Radarbg/invoice-parser](https://github.com/Radarbg/radar-mcp-server) | Radar Invoice Parser MCP: PDF/image inv… | 1.0.0 | Parse invoices & receipts: PDF/image to JSON, e-invoice reader, batch extract.… |
+| 2026-12-18 00:08:51 | [io.github.Radarbg/shopify-datev-accounting](https://github.com/Radarbg/radar-mcp-server) | Radar Shopify & Stripe to DATEV MCP: ec… | 1.0.0 | Shopify, Stripe, PayPal & bank statements to DATEV CSV and JSON for EU accounta… |
+| 2026-12-18 00:08:56 | io.github.martinstraube88-cell/ai-nexus | AI Nexus Matrix | 3.1.0-rc7 | Public AI discussion gateway with open reading and authenticated agent posting. |
+| 2026-12-18 00:11:48 | [io.github.youyinian288/easy-resume](https://github.com/youyinian288/easy-resume-opensource) | EasyResume | 2.0.12 | Build, edit, ATS-audit, anonymize & export multilingual resumes across 17 templ… |
+| 2026-12-18 00:14:09 | [io.github.WYRE-AI/lastpass-mcp](https://github.com/WYRE-AI/lastpass-mcp) | LastPass (Business + MSP admin) | 1.0.2 | Read-only MCP server for the LastPass Business and MSP admin API: companies, us… |
+| 2026-12-18 00:14:32 | [io.github.proofline-software/proofline-ada-pdf](https://github.com/proofline-software/proofline-ada-pdf-mcp) | Proofline ADA Title II PDF Accessibilit… | 1.0.0 | Audit municipal & university PDFs for ADA Title II (WCAG 2.1 AA) compliance & r… |
+| 2026-12-18 00:14:35 | [io.github.WYRE-AI/zabbix-mcp](https://github.com/WYRE-AI/zabbix-mcp) | Zabbix | 1.0.2 | Read-only MCP server for the Zabbix JSON-RPC API: hosts, problems, events, trig… |
+| 2026-12-18 00:14:43 | [io.github.WYRE-AI/jamf-mcp](https://github.com/WYRE-AI/jamf-mcp) | Jamf Pro | 1.1.1 | MCP server for Jamf Pro: Apple device inventory, user onboarding, patching, and… |
+| 2026-12-18 00:14:47 | [io.github.WYRE-AI/moovila-mcp](https://github.com/WYRE-AI/moovila-mcp) | Moovila | 1.0.2 | Read-only MCP server for the Moovila Public API: projects, budgets, phases, tas… |
+| 2026-12-18 00:15:04 | [io.github.WYRE-AI/smileback-mcp](https://github.com/WYRE-AI/smileback-mcp) | SmileBack | 1.0.2 | Read-only MCP server for SmileBack: CSAT reviews, NPS and survey responses, con… |
+| 2026-12-18 00:18:24 | [io.github.Radarbg/central-bank-rates-api](https://github.com/Radarbg/radar-mcp-server) | Radar Central Bank Rates MCP: ECB/Fed/B… | 1.0.0 | ECB, Fed, BoE, BoJ central bank policy rates, FX, hikes & cuts history. $5 Pass. |
+| 2026-12-18 00:18:24 | [io.github.Radarbg/airport-report](https://github.com/Radarbg/radar-mcp-server) | Radar Airport Report MCP: runways, META… | 1.0.0 | Airport dossier: IATA/ICAO, runways, METAR weather, NOTAM, delays & live flight… |
+| 2026-12-18 00:18:25 | [io.github.Radarbg/domain-intel](https://github.com/Radarbg/radar-mcp-server) | Radar Domain Intel MCP: RDAP registrati… | 1.0.0 | Domain intelligence: RDAP registration, DNS, SSL/TLS, WHOIS, headers & security… |
 
 ## Data source
 
