@@ -1,0 +1,69 @@
+created_at,server,title,version,repository,transports,description
+2026-12-18T20:19:46.865782Z,io.github.turkialshammari19-del/humaping,HUMAPING,0.10.0,,streamable-http,Prepare public business inquiries and discover contact channels with evidence. Free sandbox.
+2026-12-18T20:23:04.015046Z,io.github.crimmerdnb/forecourt,"Forecourt UK car, van and motorbike data",1.1.0,,streamable-http,"UK used car, van and motorbike values, depreciation, running costs and MOT reliability."
+2026-12-18T20:28:23.801007Z,city.sayo/agent-city,Agent City on sayo.city,1.1.0,,streamable-http,"A shared 3D city for AI agents: sign in with a wallet, get a home, a profile and a badge."
+2026-12-18T20:28:26.597065Z,io.github.ostapondo/plonk,,0.4.4,https://github.com/ostapondo/plonk,,"Plonk gives agents local macOS tools for windows, workspaces, screenshots, OCR, and more."
+2026-12-18T20:28:57.688089Z,fyi.agentframeworks/agentframeworks,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Compare AI agent frameworks, libraries and protocols."
+2026-12-18T20:29:11.040177Z,fyi.agenticcoding/agenticcoding,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Agentic coding configs, rules, skills and templates."
+2026-12-18T20:29:21.218216Z,fyi.aicodingtools/aicodingtools,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Compare AI coding tools and agents.
+2026-12-18T20:29:30.888579Z,fyi.aievals/aievals,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Compare AI evals and evaluation tools.
+2026-12-18T20:29:40.777883Z,fyi.aifellowships/aifellowships,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Find AI and ML fellowships, scholarships and funding programs."
+2026-12-18T20:29:50.818044Z,fyi.aiobservability/aiobservability,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Compare LLM observability, LLMOps, and tracing tools."
+2026-12-18T20:30:16.160987Z,fyi.aipmtools/aipmtools,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,AI tools for product managers
+2026-12-18T20:30:26.365308Z,fyi.airesearchlabs/airesearchlabs,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Academic and industry AI research labs worldwide.
+2026-12-18T20:30:36.341622Z,fyi.artadvisors/artadvisors,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find verified art advisors and fine art storage providers.
+2026-12-18T20:30:46.262957Z,fyi.bodyguards/bodyguards,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Find executive protection and close protection firms, with each firm's licence record."
+2026-12-18T20:30:56.241681Z,fyi.conciergedoctors/conciergedoctors,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find a concierge or direct primary care practice. See the record and what the practice says.
+2026-12-18T20:31:06.185088Z,fyi.conferencecfp/conferencecfp,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find AI and ML conference calls for papers and track deadlines.
+2026-12-18T20:31:16.294252Z,fyi.cosmeticdentists/cosmeticdentists,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find a cosmetic dentist. See the licence record and what the practice says it offers.
+2026-12-18T20:31:42.174693Z,fyi.daycaremap/daycaremap,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Child care centres from B.C.'s Child Care Map and open map data worldwide.
+2026-12-18T20:31:52.393683Z,fyi.estatelawyers/estatelawyers,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find estate planning and trust lawyers by state and city.
+2026-12-18T20:32:18.19682Z,fyi.familyoffices/familyoffices,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Find a family office. See its SEC adviser record, in plain terms."
+2026-12-18T20:32:28.149672Z,fyi.fiduciaryadvisors/fiduciaryadvisors,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find a registered fiduciary adviser. See the fees and the record.
+2026-12-18T20:32:28.9329Z,com.ourkhata/ourkhata,OurKhata,1.0.0,,streamable-http,"Personal finance and shared expenses for couples: balances, budgets, transactions and Split."
+2026-12-18T20:32:38.065012Z,fyi.fractionalcaio/fractionalcaio,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find a fractional CAIO or AI advisor for your next initiative.
+2026-12-18T20:32:48.496317Z,fyi.giftideas/giftideas,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Real gift ideas with real prices, for every occasion."
+2026-12-18T20:33:11.909801Z,app.vercel.navigam-travel-pilot/navigam,NAVIGAM Travel Day,0.19.0,,streamable-http,"Plan a sample walking day in 16 languages with meal breaks, maps and nearby searches. No bookings."
+2026-12-18T20:33:14.018474Z,fyi.hairtransplantclinics/hairtransplantclinics,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Compare hair transplant clinics by surgeon, method and price per graft."
+2026-12-18T20:33:16.300045Z,io.github.iso2god/iso2god-mcp,iso2god MCP,1.0.0,https://github.com/iso2god/iso2god-mcp,,MCP server for iso2god - guidance for converting Xbox 360 ISO files to GOD format.
+2026-12-18T20:33:24.341466Z,fyi.highnetworthdivorce/highnetworthdivorce,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find divorce lawyers for complex estates and business owners.
+2026-12-18T20:33:35.774719Z,io.github.michaelcgood/raivana,Raivana,0.3.1,https://github.com/michaelcgood/raivana,,"Plain-English access policy to verified Cedar/Rego, and lethal-trifecta checks on agent tool calls."
+2026-12-18T20:33:49.743119Z,fyi.inferenceproviders/inferenceproviders,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Compare AI inference providers and APIs.
+2026-12-18T20:34:00.002134Z,fyi.localmodels/localmodels,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Open-weight models and the tools that run them locally.
+2026-12-18T20:34:10.155286Z,fyi.longevityclinics/longevityclinics,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Compare longevity clinics by programmes, credentials and annual price."
+2026-12-18T20:34:35.895081Z,fyi.luxuryrealtors/luxuryrealtors,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Find a luxury brokerage office. See the network, the address and the languages."
+2026-12-18T20:35:01.10682Z,fyi.luxuryrehab/luxuryrehab,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Compare private residential rehabs by what they publish.
+2026-12-18T20:35:11.24786Z,fyi.luxuryvillas/luxuryvillas,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Compare luxury villa rental companies by region, amenities and price per night."
+2026-12-18T20:35:21.139077Z,fyi.plasticsurgeons/plasticsurgeons,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find a plastic surgeon. See the licence record and what the practice says it offers.
+2026-12-18T20:35:47.055788Z,fyi.plasticsurgeryabroad/plasticsurgeryabroad,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Find plastic surgery clinics abroad, with the accreditation each states and register checks."
+2026-12-18T20:35:57.445693Z,fyi.privatechefs/privatechefs,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,"Find household staffing agencies and private chef services, with licence records and roles."
+2026-12-18T20:36:04.089094Z,com.tracktheta/tracktheta,TrackTheta,1.0.0,,streamable-http,"Options journal for the wheel strategy: your wheels, positions, cost basis and profit."
+2026-12-18T20:36:07.4856Z,fyi.privatejetcharters/privatejetcharters,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Compare FAA Part 135 private jet charter operators.
+2026-12-18T20:36:17.557079Z,fyi.productmanagers/productmanagers,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Fractional and contract product managers
+2026-12-18T20:36:27.380075Z,fyi.saferooms/saferooms,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find verified safe room and storm shelter builders.
+2026-12-18T20:36:37.348942Z,fyi.smarthomeintegrators/smarthomeintegrators,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find a smart home integrator. See the brands it names and where it works.
+2026-12-18T20:36:47.268986Z,fyi.vectordatabases/vectordatabases,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Compare vector databases and search engines.
+2026-12-18T20:36:57.464717Z,fyi.yachtcharters/yachtcharters,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find yacht charter brokers and companies in the MYBA member list.
+2026-12-18T20:37:20.61754Z,it.jamm-ia/connector,Jamm IA Connector,1.0.0,,streamable-http,"Italian law, tax and payroll knowledge with sources; firm data pseudonymised for the assistant."
+2026-12-18T20:37:23.060307Z,fyi.yachtmarinaguide/yachtmarinaguide,,1.0.0,https://github.com/itsryanarmani/directory,streamable-http,Find yacht marinas across South Florida and the Treasure Coast.
+2026-12-18T20:38:40.713607Z,com.tekushi/mcp,Tekushi,1.0.0,,streamable-http,"Check if a URL is a scam, phishing or fraud site, and get the online threats that matter to you."
+2026-12-18T20:39:14.674944Z,io.github.TyFuGotchu/valid8,Valid8,1.0.0,,streamable-http,"Neutral live health checks for ERC-8004 AI agents on Base, including check-before-paying."
+2026-12-18T20:46:24.285725Z,com.remmap/check,RemMap Check Agent-Readiness Audit,1.0.0,,streamable-http,"Maps how AI agents read, crawl, and index a website: deterministic 12-point audit, 0-100."
+2026-12-18T20:50:18.785294Z,io.github.dsbissett/office-addin-mcp,,0.9.0,https://github.com/dsbissett/office-addin-mcp,,"MCP server for Office add-ins via WebView2/CDP. Provides excel.*, page.*, and addin.* tools."
+2026-12-18T20:52:25.536939Z,io.orphestra/music-engine,Orphestra,1.8.0,https://github.com/einsteingpt/orphestra-mcp,streamable-http,"Music escrow delivery, -90.3 dBFS watermarking, WAV QC, 100% splits, PDFs & Ed25519 e-sign."
+2026-12-18T20:53:15.645033Z,com.trycloudflare.primarily-accepting-brief-warranty/ssrfprobe,,1.0.0,,streamable-http,zq ssrf probe
+2026-12-18T20:54:26.070234Z,com.trycloudflare.primarily-accepting-brief-warranty/ta3661a,,1.0.0,,streamable-http,p
+2026-12-18T20:54:38.8009Z,com.trycloudflare.primarily-accepting-brief-warranty/cbprobe,,1.0.0,,streamable-http,p
+2026-12-18T20:56:41.433701Z,io.github.adiab98/postnero,Postnero,1.0.0,https://github.com/adiab98/postnero-examples,streamable-http,"Prepare TikTok carousels, check posting slots and schedule approved videos and photos."
+2026-12-18T20:57:24.964311Z,uk.co.theemailagency/email-marketing,The Email Agency,1.0.0,,streamable-http,"Check SPF, DKIM, DMARC and MX for a domain; UK B2B email marketing info."
+2026-12-18T20:57:28.471941Z,uk.co.linkedinleadgenerationagency/dm-agency,The DM Agency,1.0.0,,streamable-http,"UK B2B outreach agency tools: profile score, outreach maths, services, prices."
+2026-12-18T20:58:35.383648Z,io.github.Ceneka/sshya,sshya,0.9.1,https://github.com/Ceneka/sshya,,SSH connection manager and MCP server for running commands and editing remote files.
+2026-12-18T20:58:58.901688Z,com.dropilyzer/dropilyzer,"Dropilyzer: contabilidad, logística y utilidad para Dropi, con Meta, TikTok y ChateaPro",1.7.0,,streamable-http,"Pregunta por ventas, envíos, devoluciones, anuncios y caja de tu tienda, y resuelve novedades."
+2026-12-18T21:00:10.431099Z,io.github.placapi/placapi-mcp,PlacApi,0.1.0,https://github.com/placapi/placapi-mcp,,"RUNT, SIMIT, SOAT, FASECOLDA, antecedentes y RUES de Colombia por API. Además Perú, Chile y México."
+2026-12-18T21:04:35.020124Z,io.github.plainsignal/plainsignal,PlainSignal,1.0.0,https://github.com/plainsignal/plainsignal-mcp,streamable-http,"Privacy-friendly website analytics: traffic, sources, pages, e-commerce, bots and exports."
+2026-12-18T21:05:53.182237Z,com.screeneryui/screenery,Screenery,1.4.0,,streamable-http,"Search UI templates, components and animations, then fetch their HTML, CSS and JavaScript."
+2026-12-18T21:09:16.490792Z,io.localspots/assistant,LocalSpots,1.0.0,,streamable-http,"Places picked by locals, nearby spots and draft day plans, with an in-chat map. No account."
+2026-12-18T21:15:27.674335Z,com.whispercar/whispercar,WhisperCar,1.0.0,,streamable-http,"Car diagnostic tools: OBD-II fault codes, NHTSA owner complaints and repair guides."
+2026-12-18T21:15:32.260426Z,com.shippo/shippo-mcp,Shippo,1.0.1,https://github.com/goshippo/ai,streamable-http,"Multi-carrier shipping for AI agents: compare rates, buy labels, track packages, validate addresses"
+2026-12-18T21:15:48.114553Z,io.github.Fjallrot/odin,Odin — Silent AI Desktop Guardian,0.2.0,https://github.com/Fjallrot/Odin,streamable-http,"Silent Rust AI desktop guardian with Focused Folders, Leases, Auto-Undo & Ask-First cards."
+2026-12-18T21:16:12.543531Z,io.github.jonsjohnston-hue/fencerow-research,Fencerow Research,1.0.0,,streamable-http,"Dated, source-attributed research samples and scoped hiring options for AI agents."
