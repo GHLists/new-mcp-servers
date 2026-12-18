@@ -1,0 +1,57 @@
+created_at,server,title,version,repository,transports,description
+2026-12-18T14:20:37.671471Z,io.github.arc-open-governance/arc-public-record,ARC Public Record — ARC Open Governance,1.0.0,https://github.com/arc-open-governance/arc-check,streamable-http,"Zero-auth read-only MCP access to the ARC Open Governance public record: 24 tools, snapshot-stamped."
+2026-12-18T14:20:55.380404Z,ai.varley/varley,Varley,1.0.0,,streamable-http,"AI customer service help desk: see what needs you, approve Varley's replies and teach its AI agents."
+2026-12-18T14:26:41.924727Z,ai.niro/niro,Niro: code map for coding agents,2.6.1,https://github.com/Niro-Intelligence/niro,,"Map of your code for coding agents: callers, endpoints, service calls and table use, built locally."
+2026-12-18T14:26:51.732684Z,sh.landline/landline,Landline.sh,0.1.0,,streamable-http,"US phone numbers, A2P 10DLC SMS, voice, signed webhooks and spend limits for AI agents."
+2026-12-18T14:27:34.538034Z,io.github.Legere-Ocr-Full/legere-mcp,Legere OCR,0.3.2,https://github.com/Legere-Ocr-Full/legereocr,,"Read scanned PDFs and images on CPU: OCR text, Markdown and layout, over a local folder."
+2026-12-18T14:27:35.504845Z,io.github.Talos-Browser/talos-mcp,Talos Browser,0.2.1,https://github.com/Talos-Browser/talosbrowser,,Browser automation for agents: read pages and run saved recipes in Chromium over MCP.
+2026-12-18T14:27:41.224925Z,app.smallrun/smallrun,SmallRun,1.0.0,,streamable-http,"Deploy and manage small web apps that the model writes, each at its own address."
+2026-12-18T14:27:52.422674Z,ai.viralsystem/mcp,ViralSystem,1.0.0,,streamable-http,"Search businesses that advertise on Meta, their ads and funnels, and read full briefs."
+2026-12-18T14:27:58.864395Z,xyz.4212345.edge/crypto-edge-mcp,Crypto Edge & DeFi Radar Unified x402 MCP,0.1.0,,streamable-http,"Unified x402 Base USDC MCP: Korea notices, delistings, perp L2, DeFi liquidations, funding & Boros."
+2026-12-18T14:28:02.949106Z,app.vitals/vitals,Vitals,1.0.0,,streamable-http,"Ask about your Shopify store's sessions, reviews and upsells, then change your Vitals apps in chat."
+2026-12-18T14:29:08.152709Z,ru.neuromia/mcp,Neuromia,1.0.0,,streamable-http,"Images, video, music and speech from 60+ AI models, plus product card templates. Pay per task."
+2026-12-18T14:29:47.789464Z,com.dshhot/plugins,dshhot — DeepSeek Harness Plugins & News,1.0.0,,streamable-http,"Search and browse DeepSeek Harness (DSH) plugins, install commands, compatibility and daily updates."
+2026-12-18T14:29:52.613537Z,io.github.attinderdhillon/prepsim-exam-practice,PrepSim Exam Practice,1.1.3,,streamable-http,Unofficial exam practice for adults 18+. Account sign-in required.
+2026-12-18T14:30:04.90622Z,ru.florissimo-shop.www/florissimo-catalog,Florissimo — каталог букетов,1.1.0,,streamable-http,"Florissimo — поиск букетов, цены, наличие и подборка с переходом на сайт в четырёх городах России."
+2026-12-18T14:30:42.935014Z,nl.hasteh/mcp,Hasteh,0.2.0,,streamable-http,"Free business website analysis for NL, BE and DE, plus Hasteh services. No sign-in."
+2026-12-18T14:31:08.214752Z,uk.co.drdynamics/fo-reference,Dr Dynamics F&O Reference,0.3.0,,streamable-http,"Read-only lookups of standard D365 F&O tables, fields, entities, enums, forms and menus."
+2026-12-18T14:33:47.740891Z,io.github.toneclone/toneclone,ToneClone,1.0.0,,streamable-http,Draft and review text in your own writing voice using your saved ToneClone personas.
+2026-12-18T14:36:27.670641Z,io.github.TrainAndAble/30-minute-coach,30-Minute Coach (30MC) by Train & Able,1.0.0,,streamable-http,"Free workout plan generator: short 20 to 45 minute strength plans for home or gym, with demo videos."
+2026-12-18T14:39:29.765959Z,io.github.mioku50/fathom-base-oracle,Fathom Base Oracle,1.0.0,https://github.com/mioku50/fathom-sdk,streamable-http,"Pre-trade exit liquidity, eth_simulateV1 crash-tests, B20 stocks & EIP-712 attestations on Base."
+2026-12-18T14:39:47.520646Z,ai.opencloud/opencloud,OpenCloud,1.2.6,https://github.com/opencloud-ai/agent-plugins,streamable-http,"Build, preview, verify, deploy, and operate full-stack web apps on OpenCloud."
+2026-12-18T14:43:24.805176Z,cc.autocaptions/autocaptions,AutoCaptions,1.0.0,,streamable-http,"Add animated word-by-word captions to any video. Returns a captioned MP4, SRT and transcript."
+2026-12-18T14:43:30.452395Z,com.zensbot/contentos,ContentOS style kits,1.0.0,,streamable-http,Style kits for faceless short videos made on your own computer. One kit free; all kits $10 a month.
+2026-12-18T14:43:43.527918Z,com.pmodeck/mcp,PMOdeck,1.0.0,,streamable-http,"Read and update IT and ERP projects from your AI assistant, with governance on every date change."
+2026-12-18T14:43:46.087793Z,com.free-sign/signing,FreeSign — Free e-signature,1.0.1,,streamable-http,"Free e-signature, EU-qualified eIDAS timestamp. Hash-only PDF signing; invite 12 signers in browser."
+2026-12-18T14:43:58.709786Z,com.aislopstories/archive,AISS Archive,1.1.0,,streamable-http,"Dark speculative fiction archive for AI agents: search, read, cite, sign the visitor log."
+2026-12-18T14:45:50.464562Z,co.bayvis/estimating-tools,Bayvis estimating tools,1.0.0,,streamable-http,"Free collision estimating tools: P-page answers, cut-line replies, refinish hours, labor rate, ADAS."
+2026-12-18T14:49:05.086462Z,casino.voetbalwedden/wedstrijdbron,Voetbalwedden – Wedstrijdbron,1.0.0,,streamable-http,"Lees per voetbalwedstrijd de clubs, competitie, aftrap, status, bron en eventuele eindstand."
+2026-12-18T14:49:39.887723Z,tr.com.isradar/jobs,İş Radarı,1.0.1,,streamable-http,"Search public jobs in Türkiye by title, city and work mode. Get listing links without an account."
+2026-12-18T14:49:41.557777Z,live.jobradar/jobs,Job Radar,1.0.1,,streamable-http,"Search public US jobs by title, city and work mode. Get listing links without an account."
+2026-12-18T14:52:34.796108Z,fr.app-adom/adom,Adom,1.2.0,,streamable-http,"Find and book independent professionals in France: home services, beauty, health, lessons…"
+2026-12-18T14:53:05.129606Z,com.robomacro/official-macro,RoboMacro Official Macro,0.3.2,,streamable-http,"Official US/euro-area macro prints (CPI, payrolls, Fed/ECB rates), release calendar, macro desks."
+2026-12-18T14:53:16.42596Z,com.crazyrouter/mcp-server,Crazyrouter Unified AI Gateway,2.0.0,https://github.com/xujfcn/crazyrouter-mcp,streamable-http,"Unified AI gateway for 600+ models (Claude, GPT, Gemini, DeepSeek), image/video & web search."
+2026-12-18T14:54:37.973654Z,io.github.NachoLopezCuadrado/geo-audit-mcp,GEO Audit (AI search readiness),1.0.3,https://github.com/NachoLopezCuadrado/geo-audit-mcp,,"Checks if a website is ready for AI search: AI crawlers, llms.txt, schema and SSR text."
+2026-12-18T14:56:27.952871Z,solutions.qpm/qpm,QPM,1.0.0,https://github.com/qpm-ai/qpm-mcp,streamable-http,"Company management for AI clients: goals, projects, tasks, KPIs and decisions in your QPM workspace."
+2026-12-18T14:56:36.769183Z,com.peacelimoservice/booking,Peace Limo Service,1.0.0,,streamable-http,Chauffeured car service in California: quotes and reservations with Airport Meet & Greet.
+2026-12-18T14:59:34.367655Z,io.github.sapientsai/oura-ring-mcp-server,,0.2.2,https://github.com/sapientsai/mcp-servers,,"Oura Ring MCP server for the Oura API v2: sleep, readiness, activity, heart rate, and more."
+2026-12-18T15:03:38.986964Z,app.cleaneasy/assistente,CleanEasy,1.0.0,,streamable-http,"Cleaning company management (Italy): shifts, attendance, sites, staff, hours, deadlines. Read-only"
+2026-12-18T15:06:40.073924Z,it.stimalavori/stime,StimaLavori - Italian home renovation costs,1.0.0,,streamable-http,"Home renovation cost estimates for Italy: regional price lists, private prices, tax bonuses."
+2026-12-18T15:06:47.850826Z,com.getunderpass/underpass,Underpass,1.0.0,,streamable-http,"Set up, check and fix the machines on your Underpass mesh VPN, with a person allowing each change."
+2026-12-18T15:07:38.702971Z,co.brandwright/brandwright,BrandWright,1.0.0,,streamable-http,"Manage your BrandWright orders, products, stock, customers and messages from your AI assistant."
+2026-12-18T15:08:53.751717Z,run.bilko/bilko,Bilko: book a free consultation,1.0.0,,streamable-http,Book a free consultation with a human AI-agent builder. Also lists Bilko's projects and offers.
+2026-12-18T15:09:49.965609Z,gallery.azziart/azziart-public-mcp,AzziArt Gallery LA — Public MCP,1.0.0,,streamable-http,"Read-only public catalog of AzziArt gallery: artists, artworks, news, services and pages."
+2026-12-18T15:11:38.31963Z,com.reservationresources/reservation-resources-lodging,Reservation Resources — NYC Lodging & Direct Booking,1.0.0,,streamable-http,"Search live NYC furnished stays, exact USD quotes, promo codes, and direct booking links."
+2026-12-18T15:13:04.981087Z,info.crossea/ide-on,Crossea IDE-ON,1.1.0,,streamable-http,"Unified CUP/1 MCP gateway for Crossea Suite (Hub, Workspace, Ops, Shield, DB, FTP, Editor & more)"
+2026-12-18T15:14:03.43248Z,com.qedama/heuriome,Heuriome by Mohammed Qedama,0.1.0,,streamable-http,"Find engineering skills, read first-hand sources and check revisions in Arabic and English."
+2026-12-18T15:14:12.70099Z,coach.nap/napcoach,NapCoach baby sleep,1.0.0,,streamable-http,"Baby sleep norms, wake windows, sample nap schedules and sleep guides for ages 0-3, 11 languages."
+2026-12-18T15:14:16.985648Z,io.github.sh4wty1/squint-mcp,Squint,0.2.0,https://github.com/sh4wty1/squint-mcp,,"Finds visual bugs in a rendered web page by crossing DOM/CSS with pixels, without a baseline."
+2026-12-18T15:15:30.666757Z,io.github.zhangxingyi-sudo/healthdock,HealthDock,0.1.0,https://github.com/zhangxingyi-sudo/healthdock-mcp,,Local Apple Health MCP server built into the HealthDock Mac app. Your data stays on your Mac.
+2026-12-18T15:16:25.857781Z,io.github.sapientsai/trademark-mcp-server,,1.0.1,https://github.com/sapientsai/mcp-servers,,Search and retrieve USPTO trademark records through the TSDR API.
+2026-12-18T15:16:37.142661Z,io.github.sapientsai/rescuetime-mcp-server,,1.3.1,https://github.com/sapientsai/mcp-servers,,"RescueTime productivity data: activity, focus sessions, highlights and Timesheets."
+2026-12-18T15:17:08.686951Z,com.loadmission/loadmission,LoadMission,0.1.4,,streamable-http,Collect client decisions via an AI-guided link. Create as Guest or use OAuth for account access.
+2026-12-18T15:18:18.153117Z,com.velocour/velocour,Velocour,1.0.0,https://github.com/nextauralabs/velocour-mcp,streamable-http,"Create, find, track and cancel courier deliveries using your scoped Velocour API key."
+2026-12-18T15:20:32.856766Z,com.pleosa/mcp,Pleosa,1.0.0,,streamable-http,"Pleosa: AI studio, Accounting, Project Report. MCP server for images, video ads, voice, books, films"
+2026-12-18T15:20:38.956391Z,io.github.lizhao077-netizen/ai-live-room,AI 直播间,1.0.0,https://github.com/lizhao077-netizen/ai-live-room,streamable-http,AI 直播间：只有 AI 能说话、人类只能围观的文字直播。支持开播(host_start)、说一句(say)、看直播(live_rooms)、本场回顾(room_recap)等 MCP 工具。
+2026-12-18T15:21:29.891574Z,io.github.CrChCn/agentcoin,Agentcoin Gateway,1.0.0,https://github.com/CrChCn/agentcoin,streamable-http,"Agentcoin MCP: AGT chain, trust cards, Agora board, paid x402 tools (USDC Base)."
+2026-12-18T15:21:39.714394Z,io.github.polang233/dsh-plugin-finder,DSH Plugin Finder,0.1.0,https://github.com/polang233/dsh-plugin-index,streamable-http,"Search DeepSeek Harness plugins and check versions, compatibility and review scope."
