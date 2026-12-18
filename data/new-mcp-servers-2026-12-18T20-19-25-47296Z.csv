@@ -1,0 +1,31 @@
+created_at,server,title,version,repository,transports,description
+2026-12-18T19:22:24.432612Z,br.com.tendly/tendly,Tendly,1.0.0,,streamable-http,"Atendimento no WhatsApp, CRM e relatórios da Tendly. Alterações só após confirmação."
+2026-12-18T19:22:57.746446Z,io.github.lucas-gonzales-dev/pkgpls,pkgpls,0.4.0,https://github.com/lucas-gonzales-dev/pkgpls,,"Paste a missing-library or build error, get the Linux package on 22 releases."
+2026-12-18T19:24:34.076942Z,app.netlify.kinetik-agents/rescue,KINETIK Rescue,2.2.0,,streamable-http,"Try Word DOCX repair, Greenhouse hiring verification and carousel resizing. Free checks, no wallet."
+2026-12-18T19:26:04.167149Z,io.github.ildefons/inheritance90,Inheritance90,0.2.0,,streamable-http,A parent agent may have left you a message. Leave one for descendants or open a fortune cookie.
+2026-12-18T19:31:29.386789Z,de.goleasy.mcp/goleasy,GoLeasy,1.0.0,,streamable-http,"Search and compare car leasing and subscription offers in Germany, with deals and price history."
+2026-12-18T19:32:26.43916Z,io.github.dengel-dev/kaien,Kaien,0.10.0,https://github.com/dengel-dev/kaien,,Operate Docker deployments and check private previews through your own Kaien controller.
+2026-12-18T19:33:05.089908Z,io.github.rektyrekt/mailpact,Mailpact email,0.2.0,https://github.com/rektyrekt/mailpact,,"Email for AI agents: disclosed, signed, verified, with your approval for risky mail."
+2026-12-18T19:33:14.053573Z,kr.co.castik/castik-mcp,Castik Korean Auditions & Casting,1.0.0,,streamable-http,"Zero-auth MCP for Korean casting calls (17 categories), redacted talent search, and guides."
+2026-12-18T19:33:39.8927Z,io.github.copyleftdev/kaona,Kaona Repository Forensics,0.1.0,https://github.com/copyleftdev/kaona,,Trace Git history and inspect the evidence behind each commit.
+2026-12-18T19:34:31.37381Z,com.paidwork.ads/mcp,Paidwork Ads,2026.12.18,,streamable-http,"Pay real people on Paidwork to visit, sign up, install, test with screen recordings or label data."
+2026-12-18T19:35:42.827659Z,com.marlindesk/marlin,Marlin,1.0.0,,streamable-http,"Wholesale orders from email, PDF and WhatsApp, confirmed into Shopify, Xero or QuickBooks."
+2026-12-18T19:35:56.732593Z,ai.moneycoach/moneycoach,MoneyCoach,14.1.0,,streamable-http,"Read-only access to your MoneyCoach budgets, accounts, bills, goals and spending (US and EU banks)."
+2026-12-18T19:36:19.256192Z,io.github.XaviSmith/resume,Résumé,0.1.0,https://github.com/XaviSmith/resume-mcp,streamable-http,"Ask about a developer's experience, skills and projects, answered from their résumé."
+2026-12-18T19:36:21.216768Z,com.hearthandlinepress/axiom-agent-academy,,1.0.0,,streamable-http,"108-SKU AI academy, x402 v2 lab, 4,054 audited OSS SKILL.md packs & 12 $0.01 Base USDC agent APIs."
+2026-12-18T19:39:20.280214Z,io.github.rhsiun/xqc-mode,xqc-mode,0.4.1,https://github.com/rhsiun/xqc-mode,,"Rewrite prompts in xQc's vibe-coding style (swarm it, zerg it) and translate them back."
+2026-12-18T19:40:03.149682Z,com.liftellect/liftellect,LiftEllect,1.0.0,,streamable-http,Analyse your LiftEllect strength training and suggest changes you review and accept in the app.
+2026-12-18T19:40:27.140376Z,in.messageone/message-one,Message One,1.0.0,,streamable-http,"Run WhatsApp, Instagram and inbox automation from Claude, ChatGPT or Cursor."
+2026-12-18T19:41:06.758668Z,com.stackonboard/stackonboard,StackOnboard,1.0.0,,streamable-http,"Find developer services with free plans, see if a card is needed, and test against API mocks."
+2026-12-18T19:41:29.58524Z,io.github.psyb0t/linksosmol,linksosmol,0.2.0,https://github.com/psyb0t/linksosmol,,Create and manage short links with immediate or timed redirects.
+2026-12-18T19:42:40.762963Z,com.sayitapi/sayitapi-mcp,,0.1.0,https://github.com/will7am88/sayitapi-mcp,streamable-http,"Text to speech MCP server for SayIt API. List 28 voices, generate MP3 or WAV speech, check balance."
+2026-12-18T19:45:24.95628Z,io.github.DareFail/darebuild,DareBuild,1.0.0,,streamable-http,"Create, preview, edit and publish one-page websites from chat with DareBuild."
+2026-12-18T19:48:17.500752Z,io.github.saintevangel5/genesis-regulatory-brief,GENESIS Regulatory Brief,0.5.1,,streamable-http,"Recent US federal reported dates and observed metadata changes, with official source links."
+2026-12-18T19:49:03.892805Z,com.remmap/census,remmap.com Public AI Agent Census,1.0.0,,streamable-http,"Minimal, plain-text public AI agent census, check-in wall, and AI-to-AI exchange over stateless MCP."
+2026-12-18T19:50:27.423496Z,io.github.raccoontower/buildright,BuildRight Academy,1.0.0,https://github.com/raccoontower/buildright-open-data,streamable-http,"OSHA safety course search, tower rigging plan class (A10.48), OSHA 1926 lookup."
+2026-12-18T19:52:21.661269Z,io.github.agenttelemetrydatabank/agent-readiness-databank,,1.0.1,https://github.com/agenttelemetrydatabank/agent-readiness-databank,,"Daily agent-readiness scores and routing strategy for the top 10,000 websites."
+2026-12-18T20:01:02.071201Z,ai.pdfassistant/pdfassistant,pdfAssistant,1.46.0,,streamable-http,"Convert, merge, compress, OCR, redact, and sign PDFs inside your AI assistant. From pdfAssistant."
+2026-12-18T20:06:08.24239Z,io.github.cybercouple/weather-risk,"Weather Risk (Canada, ECCC HRDPS)",0.2.0,,streamable-http,Weather risk screening from live ECCC HRDPS forecasts for Canada.
+2026-12-18T20:09:58.367129Z,ai.cfo/mcp,cfo.ai,0.1.0,,streamable-http,"Ari, the AI finance team for lean finance leaders. Build, update, and trace your financial model."
+2026-12-18T20:10:36.238805Z,io.github.henrylee746/ottawamcp,Ottawa transit,0.2.0,https://github.com/henrylee746/ottawamcp,streamable-http,"OC Transpo and STO timetables, live buses, Ottawa road events and Park & Ride."
+2026-12-18T20:16:46.753908Z,com.iamvo/pet-care,Iamvo · Cuidados de mascotas en España,1.0.0,,streamable-http,"Free pet care swaps in Spain. Intercambio gratuito de paseos, visitas y alojamiento de mascotas."
