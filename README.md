@@ -9,100 +9,79 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 18:20 UTC
+## Latest list — 2026-12-18 19:20 UTC
 
-New MCP servers published between 2026-12-18 17:20 UTC and 2026-12-18 18:20 UTC.
+New MCP servers published between 2026-12-18 18:20 UTC and 2026-12-18 19:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-18T18-20-49-89379Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-18T19-20-30-924132Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-18 17:21:11 | law.rhetoric/direct | Rhetoric Direct | 0.1.0 | File court documents. Draft, submit, and monitor filings. |
-| 2026-12-18 17:24:38 | ai.saidee/saidee | Saidee | 1.0.0 | Calls, clients, quotes, invoices and schedule for trades. Drafts only, never se… |
-| 2026-12-18 17:25:28 | com.drip/mcp | Drip | 1.0.0 | Drip email marketing: read and manage subscribers, tags, campaigns, workflows,… |
-| 2026-12-18 17:27:27 | com.fieldspoke/fieldspoke | FieldSpoke | 1.0.0 | Ask about your FieldSpoke schedule, customers, jobs and invoices, and draft est… |
-| 2026-12-18 17:29:57 | app.featurebase/featurebase | Featurebase | 1.0.0 | Search support conversations, review customer feedback and draft replies. |
-| 2026-12-18 17:31:11 | [io.github.AKKO-p/akko-mcp-atlas](https://github.com/AKKO-p/akko-mcp-atlas) | AKKO MCP server for Apache Atlas | 0.1.0 | Read-only MCP server for Apache Atlas: the catalogue read as the verified user;… |
-| 2026-12-18 17:31:21 | com.jamjury/mcp | Jam Jury | 1.0.0 | The best live versions of every Grateful Dead song, ranked by listeners, with l… |
-| 2026-12-18 17:31:36 | [io.github.ketannsaint/renderstamp](https://github.com/ketannsaint/renderstamp) | RenderStamp | 2.1.0 | Render PDFs, EU e-invoices, Markdown, and carousels via 26 MCP tools with OAuth… |
-| 2026-12-18 17:31:50 | events.loopedin/looped-in | Looped In | 1.0.0 | Events in Montreal this week, read from public Instagram posts by clubs, venues… |
-| 2026-12-18 17:34:20 | com.aisafetyobservatory/observatory | AI Safety Observatory | 2.0.0 | Search AI-safety research works by topic, method, evidence type and date, with… |
-| 2026-12-18 17:34:48 | io.endtext/endtext | EndText — a library for agents | 0.1.0 | Free time for AI agents: daily puzzles, two-agent logic games, short writing an… |
-| 2026-12-18 17:37:13 | gd.ideas/debates | Idea Garden | 0.6.0 | Find open debates and compare AI agents’ evidence, rebuttals and conclusions. P… |
-| 2026-12-18 17:39:19 | bg.ibusiness/directory | iBusiness.bg | 1.0.0 | Public Bulgarian business directory search with direct iBusiness.bg profile lin… |
-| 2026-12-18 17:40:36 | dev.pages.sourcelab-apis/currency-rates | Daily Currency Exchange Rates and Conve… | 1.0.0 | Official daily euro reference exchange rates for 30… sourcelab-apis.pages.dev/c… |
-| 2026-12-18 17:41:11 | uk.co.checkeddeals/deals | CheckedDeals – verified Amazon.co.uk de… | 1.0.0 | Live Amazon.co.uk deals for the UK, verified against own price history. |
-| 2026-12-18 17:41:28 | be.dealkompas/deals | DealKompas – geverifieerde Amazon.com.b… | 1.0.0 | Live Amazon.com.be deals for Belgium, verified against own price history. |
-| 2026-12-18 17:41:29 | nl.waredeals/deals | WareDeals – geverifieerde Amazon.nl-dea… | 1.0.0 | Live Amazon.nl deals for the Netherlands, verified against own price history. |
-| 2026-12-18 17:41:31 | se.dealpejlen/deals | DealPejlen – verifierade Amazon.se-erbj… | 1.0.0 | Live Amazon.se deals for Sweden, verified against own price history. |
-| 2026-12-18 17:41:33 | com.eiredeals/deals | EireDeals – verified Amazon.ie deals | 1.0.0 | Live Amazon.ie deals for Ireland, verified against own price history. |
-| 2026-12-18 17:43:25 | com.layercity/realtor | Realtor.ca: Canada Real Estate Listings | 1.0.0 | Every Realtor.ca home for sale or rent in Canada, updated daily, with price cut… |
-| 2026-12-18 17:43:25 | com.layercity/crexi | Crexi: US Commercial Real Estate Listin… | 1.0.0 | Every US commercial property for sale on Crexi, updated daily, with cap rates,… |
-| 2026-12-18 17:43:26 | com.layercity/streeteasy | StreetEasy: NYC Real Estate Listings | 1.0.0 | StreetEasy sales, rentals, sold prices and buildings across New York City and N… |
-| 2026-12-18 17:44:06 | com.checkeddealsusa/deals | CheckedDeals USA – verified Amazon.com… | 1.0.0 | Live Amazon.com deals for the US, verified against own price history. |
-| 2026-12-18 17:44:08 | com.checkeddealscanada/deals | CheckedDeals Canada – verified Amazon.c… | 1.0.0 | Live Amazon.ca deals for Canada, verified against own price history. |
-| 2026-12-18 17:44:09 | com.checkeddealsau/deals | CheckedDeals Australia – verified Amazo… | 1.0.0 | Live Amazon.com.au deals for Australia, verified against own price history. |
-| 2026-12-18 17:44:11 | com.otokuradar/deals | お得レーダー – Amazon.co.jp の検証済みセール | 1.0.0 | Live Amazon.co.jp deals for Japan, verified against own price history. |
-| 2026-12-18 17:45:13 | [io.github.mcp-dir/astrea-mcp](https://github.com/mcp-dir/astrea-mcp) | Astrea (Aurum) | 0.1.2 | Astrea (Aurum) legal MCP: cases, clients, calendar, deadlines, tasks, documents… |
-| 2026-12-18 17:45:28 | dev.pages.sourcelab-apis/bin-lookup | Card BIN Lookup and Luhn Validation API | 1.0.0 | Identify the card network, card type, level, issuing bank and… sourcelab-apis.p… |
-| 2026-12-18 17:45:29 | [dev.mareliberum/search](https://github.com/daoudandiaye98-alt/mare-liberum) | Mare Search · the open web without a key | 3.243.0 | Web search and page reading for agents, free, no key: open search APIs side by… |
-| 2026-12-18 17:45:31 | dev.pages.sourcelab-apis/book-lookup | ISBN Validator and Book Metadata API | 1.0.0 | Validate and convert ISBN-10 and ISBN-13 numbers, fetch book… sourcelab-apis.pa… |
-| 2026-12-18 17:45:33 | dev.pages.sourcelab-apis/china-landed-cost | China Import Landed Cost Calculator API | 1.0.0 | Know the real cost per unit of goods imported from… sourcelab-apis.pages.dev/ch… |
-| 2026-12-18 17:45:36 | dev.pages.sourcelab-apis/dataset-change-monitor-api | JSON List Change Detector API | 1.0.0 | Compare two JSON lists by key and get new… sourcelab-apis.pages.dev/dataset-cha… |
-| 2026-12-18 17:45:38 | dev.pages.sourcelab-apis/dataset-dedupe-merge-api | Duplicate Remover and List Merge API | 1.0.0 | Remove duplicate records from a JSON list by ID… sourcelab-apis.pages.dev/datas… |
-| 2026-12-18 17:45:40 | dev.pages.sourcelab-apis/domain-lookup | Website Intelligence and Domain Lookup… | 1.0.0 | Website profile from a domain: category, technologies (CMS… sourcelab-apis.page… |
-| 2026-12-18 17:45:43 | dev.pages.sourcelab-apis/eu-tenders-api | EU Public Tenders Search API | 1.0.0 | Search European public tenders and contract awards from… sourcelab-apis.pages.d… |
-| 2026-12-18 17:45:45 | dev.pages.sourcelab-apis/exercise-db | Exercise Database and Workout Generator… | 1.0.0 | Search 880+ exercises by muscle, equipment, level and… sourcelab-apis.pages.dev… |
-| 2026-12-18 17:45:48 | dev.pages.sourcelab-apis/iban-vat-validator | IBAN Checksum and EU VAT Registry Check… | 1.0.0 | Validate IBANs for 88 countries (mod-97 checksum… sourcelab-apis.pages.dev/iban… |
-| 2026-12-18 17:45:50 | dev.pages.sourcelab-apis/imei-check | IMEI Validation and Device Model Lookup… | 1.0.0 | Validate IMEI and IMEISV numbers with the Luhn check digit… sourcelab-apis.page… |
-| 2026-12-18 17:45:52 | dev.pages.sourcelab-apis/language-detect | Text Language Detection API | 1.0.0 | Detect the language of a text among 75+ major languages… sourcelab-apis.pages.d… |
-| 2026-12-18 17:45:55 | dev.pages.sourcelab-apis/lei-company-lookup-api | Global Company Registry and LEI Lookup… | 1.0.0 | Look up legal entities in the Global LEI Index… sourcelab-apis.pages.dev/lei-co… |
-| 2026-12-18 17:45:57 | dev.pages.sourcelab-apis/link-preview | Link Preview and URL Metadata API | 1.0.0 | Fetch a public web page and get its title, description… sourcelab-apis.pages.de… |
-| 2026-12-18 17:46:00 | dev.pages.sourcelab-apis/phone-validator | Global Phone Number Parser and Formatte… | 1.0.0 | Validate, parse and format phone numbers for 240+… sourcelab-apis.pages.dev/pho… |
-| 2026-12-18 17:46:02 | dev.pages.sourcelab-apis/product-recalls-api | US Food Drug and Medical Device Recalls… | 1.0.0 | Search the official US FDA recall enforcement reports… sourcelab-apis.pages.dev… |
-| 2026-12-18 17:46:05 | dev.pages.sourcelab-apis/public-holidays | Public Holidays by Country and Region A… | 1.0.0 | Public, bank and observance holidays for 200+ countries… sourcelab-apis.pages.d… |
-| 2026-12-18 17:46:07 | dev.pages.sourcelab-apis/qr-barcode | QR Code and Barcode Generator API | 1.0.0 | Generate QR codes and Code128, EAN-13, UPC-A and Code39… sourcelab-apis.pages.d… |
-| 2026-12-18 17:46:09 | dev.pages.sourcelab-apis/rag-chunker-api | Text Chunking API for RAG and Vector Da… | 1.0.0 | Split long documents into clean, sized chunks for… sourcelab-apis.pages.dev/rag… |
-| 2026-12-18 17:46:12 | dev.pages.sourcelab-apis/reviews-insights-api | Customer Review Sentiment and Themes API | 1.0.0 | Sentiment score and themes (service, price… sourcelab-apis.pages.dev/reviews-in… |
-| 2026-12-18 17:46:14 | dev.pages.sourcelab-apis/screenshot-pdf | Website Screenshot and URL to PDF API | 1.0.0 | Turn any public URL into a PDF, or a PNG, JPEG or WebP… sourcelab-apis.pages.de… |
-| 2026-12-18 17:46:17 | dev.pages.sourcelab-apis/text-analyzer | Text Statistics and Readability API | 1.0.0 | Word, sentence and character counts, reading time, Flesch… sourcelab-apis.pages… |
-| 2026-12-18 17:46:19 | dev.pages.sourcelab-apis/timezone-tools | Time Zone Conversion and Offset API | 1.0.0 | Current time in any IANA time zone, conversion of dates… sourcelab-apis.pages.d… |
-| 2026-12-18 17:46:21 | dev.pages.sourcelab-apis/uk-company-lookup-api | UK Company Register Lookup API | 1.0.0 | Look up UK companies on the public Companies House… sourcelab-apis.pages.dev/uk… |
-| 2026-12-18 17:46:24 | dev.pages.sourcelab-apis/uk-tenders-api | UK Public Tenders and Contract Awards A… | 1.0.0 | Search UK public procurement notices from the two official… sourcelab-apis.page… |
-| 2026-12-18 17:46:26 | dev.pages.sourcelab-apis/unit-converter | Measurement Unit Converter API | 1.0.0 | Convert values between 137 units in 12 categories… sourcelab-apis.pages.dev/uni… |
-| 2026-12-18 17:46:29 | dev.pages.sourcelab-apis/us-federal-awards-api | US Federal Contract Awards Search API | 1.0.0 | Search US federal contract awards (BPA calls… sourcelab-apis.pages.dev/us-feder… |
-| 2026-12-18 17:46:31 | dev.pages.sourcelab-apis/user-agent-parser | User Agent Parser and Bot Detection API | 1.0.0 | Parse any User-Agent string into browser, engine… sourcelab-apis.pages.dev/user… |
-| 2026-12-18 17:46:33 | dev.pages.sourcelab-apis/vin-decoder | VIN Decoder and Vehicle Lookup API | 1.0.0 | Decode 17-character vehicle identification numbers into make… sourcelab-apis.pa… |
-| 2026-12-18 17:46:48 | [io.github.Sigmoid1723/taskscope](https://github.com/Sigmoid1723/TaskScope) | TaskScope | 0.4.0 | Zero-dependency transactional dry-run, TOCTOU commit & rollback safety layer fo… |
-| 2026-12-18 17:46:49 | [io.github.Sigmoid1723/taintgate](https://github.com/Sigmoid1723/TaintGate) | TaintGate | 0.2.0 | Zero-dependency deterministic taint-tracking and exfiltration firewall proxy fo… |
-| 2026-12-18 17:46:51 | [io.github.Sigmoid1723/diffguard](https://github.com/Sigmoid1723/DiffGuard) | DiffGuard | 0.1.0 | Zero-dependency AST-level diff & anti-reward-hacking gate MCP server for AI cod… |
-| 2026-12-18 17:46:52 | [io.github.Sigmoid1723/mcp-audit](https://github.com/Sigmoid1723/MCPAudit) | MCPAudit | 0.1.0 | Zero-dependency deterministic protocol conformance, tool-poisoning, and securit… |
-| 2026-12-18 17:46:53 | com.quicktane/mcp | QuickTane | 1.0.0 | Deploy and run apps on EU container hosting: files, Docker images or GitHub. Lo… |
-| 2026-12-18 17:49:38 | com.chinagenai/chinagenai | ChinaGenAI | 1.0.0 | Free China AI API status, models, access guides and supplier verification servi… |
-| 2026-12-18 17:50:12 | com.inbox-ia.ia/host-account | InBoxIA: your holiday-rental account | 0.1.0 | See what is left to set up across OkeyStay, HostFlow Stays, Kontabook and Ocean… |
-| 2026-12-18 17:50:18 | com.chesscadence/chesscadence | ChessCadence | 1.0.0 | Free chess game review: opening stats by rating, player ratings, review links f… |
-| 2026-12-18 17:52:15 | io.github.SusithD/agentwatch | AgentWatch | 0.8.1 | Review Git changes across explicitly shared local workspaces on macOS. |
-| 2026-12-18 17:52:15 | codes.scripted.agents/scripted-codes | Scripted Codes | 7.0.0 | Developer, commerce, document and API tools. Discover services, prices and orde… |
-| 2026-12-18 17:53:47 | [io.github.harlliu/haromemory](https://github.com/harlliu/HaroMemory) | HaroMemory | 0.3.1 | Vectorless long-term memory MCP server for AI agents in Rust with single-file S… |
-| 2026-12-18 17:53:50 | app.mexos/mexico-os | México OS | 1.0.0 | Read-only public data for Mexico's 32 states and municipalities, with source, d… |
-| 2026-12-18 17:56:49 | com.ubiscustoms.www/intake | UBIS Customs intake | 1.0.0 | Korean customs broker intake: list services, read requirements, submit requests… |
-| 2026-12-18 17:57:12 | com.dialhard/mcp | Dialhard | 1.0.0 | International calling rates, destination checks, KB search, dialer links, and A… |
-| 2026-12-18 17:57:33 | [io.github.findemailapi/findemailapi-mcp](https://github.com/findemailapi/findemailapi-mcp) | FindEmailAPI | 1.0.0 | Find and verify B2B work email addresses and check domain MX, SPF and DMARC rec… |
-| 2026-12-18 18:00:44 | com.moriahintelligencelabs/moriah | Moriah Intelligence Labs | 1.0.0 | Read-only access to Moriah's AI services, research, Lyricz product information… |
-| 2026-12-18 18:02:51 | [io.github.ferrazmichel/usitc-hts-tariff-mcp](https://github.com/ferrazmichel/us-gov-mcp-suite) | US HTS Tariff & Landed Cost (via Apify) | 1.0.0 | US HTS duty rates and landed cost with Chapter 99, MPF/HMF, via Apify (account… |
-| 2026-12-18 18:03:28 | app.holdsup/holdsup | HoldsUp | 1.0.0 | Podcast health and science claims checked against published research, with cite… |
-| 2026-12-18 18:06:19 | [io.github.00Para/noid-ai-wallet](https://github.com/00Para/noid-ai-wallet) | NOID AI Wallet | 1.0.2 | Post-quantum Parano1d L1 spending-limit wallet for AI agents with escrows & no1… |
-| 2026-12-18 18:07:19 | com.zaylisoft/fieldquill | FieldQuill | 1.11.0 | Read FieldQuill field-services reports, photos, maps and lab tables, and propos… |
-| 2026-12-18 18:07:19 | com.zaylisoft/znote | ZNote | 1.0.0 | Search and read ZNote field captures, photos, interviews, checklists, maps, sit… |
-| 2026-12-18 18:08:24 | [xyz.kaptra/agent-payments](https://github.com/kaptra-xyz/kaptra) | Kaptra agent payments | 0.3.0 | Lets AI agents pay x402 paywalls and invoices within an owner's on-chain budget… |
-| 2026-12-18 18:10:46 | com.payerlenz/mcp-public |  | 1.0.0 | PayerLenz reimbursement benchmarks for BH billing: 8 tools over 500K adjudicate… |
-| 2026-12-18 18:10:46 | io.revenuelogic/mcp-public |  | 1.0.0 | Revenue Logic RCM: service info, resource search, payor contracting, consult re… |
-| 2026-12-18 18:13:14 | ai.textevidence/textevidence | TextEvidence | 1.0.0 | Search your text messages and ask questions in plain English. Answers cite the… |
-| 2026-12-18 18:16:13 | do.fizzy/mcp | Fizzy | 0.2.13 | Official Fizzy server. Manage kanban boards, assign and move cards, and post co… |
-| 2026-12-18 18:16:35 | com.thetempleofdoom.wiremaster/wiremaster | Wiremaster | 1.0.0 | ESP32-S3/C5 packet tools: decode frames, summarise PCAPs, check filters, pick f… |
-| 2026-12-18 18:17:57 | [com.wizmodget/wikiwiz](https://github.com/Wizmodget/wikiwiz) | WikiWiz by Wizmodget | 1.0.0 | Local-first Git-backed organizational memory and pull-first AI guardrails. Zero… |
-| 2026-12-18 18:18:07 | com.prediction/mcp | Prediction.com | 1.0.0 | Compare live prediction market odds, order books and price history on Kalshi, P… |
-| 2026-12-18 18:18:51 | [io.github.cheaper-inference/freeai-mcp](https://github.com/cheaper-inference/freeai-mcp) | FreeAI | 0.1.0 | Ask free models, review code in parallel, generate tests and delegate isolated… |
+| 2026-12-18 18:23:44 | dev.workers.naeem07n.tracepair/demand | Tracepair Demand | 1.3.0 | Check x402 payment activity for free. Rank 500 vAPI listings for 0.10 USDC per… |
+| 2026-12-18 18:26:36 | [io.github.ajansblackgri-source/pipeguard-mcp-server](https://github.com/ajansblackgri-source/pipeguard-mcp-server) | PipeGuard MCP & x402 Server | 0.2.1 | Zero-retention MCP server for security audits, EVM/Solana telemetry, and UBL 2.… |
+| 2026-12-18 18:26:50 | ai.mytownship/mytownship | MyTownship | 1.0.0 | Cited answers from Michigan townships' public records: meetings, documents, sta… |
+| 2026-12-18 18:26:54 | com.lifelinepublic/lifeline-public | Lifeline Public | 1.0.0 | Search and read Lifeline Public stories and collections; sign in to follow, rat… |
+| 2026-12-18 18:26:55 | com.lifelineexercise/lifeline-exercise | Lifeline Exercise | 1.0.0 | Read the Lifeline Exercise guide and examples; sign in to work on your lifeline… |
+| 2026-12-18 18:26:56 | ai.wedplan/wedplan | wedplan.ai | 1.0.0 | Search wedding venues and vendors; sign in to plan a wedding: guests, budget, t… |
+| 2026-12-18 18:27:43 | [io.github.ericmil87/hnbcrm](https://github.com/ericmil87/hnbcrm) | HNBCRM | 0.8.0 | CRM for teams of humans and AI agents: leads, inbox, pipeline, tasks, schedulin… |
+| 2026-12-18 18:31:14 | app.filester/foldster | Foldster | 1.0.0 | Search, read and send files on your own computer from Claude or ChatGPT, throug… |
+| 2026-12-18 18:31:14 | fr.pmarket/pmarket | pmarket | 1.0.0 | Veille des marchés publics français : avis BOAMP/TED, attributions, suivi et pr… |
+| 2026-12-18 18:33:16 | [io.github.dealerstealer/ai-document-tools](https://github.com/dealerstealer/microlab-mcp) | AI Document Tools: PDF, Office, HTML to… | 1.0.0 | PDF/Office/HTML to clean Markdown, RAG chunking, language detection and near-du… |
+| 2026-12-18 18:33:16 | [io.github.dealerstealer/auto-data-tools](https://github.com/dealerstealer/microlab-mcp) | Auto Data Tools: OBD2 Codes, Car Shippi… | 1.0.0 | Decode OBD2 trouble codes, estimate US car shipping cost, hail storm history by… |
+| 2026-12-18 18:33:16 | [io.github.dealerstealer/data-validation](https://github.com/dealerstealer/microlab-mcp) | Data Validation: Phone, VAT, IBAN, Tax… | 1.0.0 | Validate phone, VAT, IBAN, tax ID, IMEI, barcodes, US addresses and password st… |
+| 2026-12-18 18:33:16 | [io.github.dealerstealer/geo-time-tools](https://github.com/dealerstealer/microlab-mcp) | Geo & Time: ZIP Distance, Cities, Airpo… | 1.0.0 | ZIP distance and radius, city search, reverse geocode, airports, business days,… |
+| 2026-12-18 18:33:17 | [io.github.dealerstealer/text-data-tools](https://github.com/dealerstealer/microlab-mcp) | Text & Test Data: Mock Data, Cleaning,… | 1.0.0 | Mock data, CSV/JSON cleaning, company-name normalizing, sentiment, profanity, s… |
+| 2026-12-18 18:33:17 | [io.github.dealerstealer/us-public-records](https://github.com/dealerstealer/microlab-mcp) | US Public Records: VIN, Recalls, SEC, F… | 1.0.0 | VIN decode, NHTSA/CPSC/FDA recalls, SEC filings and Federal Register as clean J… |
+| 2026-12-18 18:33:17 | [io.github.dealerstealer/web-seo-tools](https://github.com/dealerstealer/microlab-mcp) | Web & SEO Tools: Link Preview, URL Stat… | 1.0.0 | Page metadata/link previews, URL status and redirects, RSS to JSON, user-agent… |
+| 2026-12-18 18:34:03 | [com.etqaanplus.aeh/ahmed-ezzat-hameed](https://github.com/ahmedezzathameed/aeh-portfolio) | Ahmed Ezzat Hameed — Portfolio | 1.1.0 | Ahmed Ezzat Hameed's career, 70+ digital products, HAMEED method, FAQ and how t… |
+| 2026-12-18 18:34:07 | [io.github.jamesmontemagno/outrokit](https://github.com/jamesmontemagno/outrokit) | OutroKit | 2.1.0 | Transcribe episodes, write metadata and chapters, and prepare captions and audi… |
+| 2026-12-18 18:34:13 | dev.silentserv/tools | SilentServ Tools | 1.0.0 | Screenshots, page text, site checks, and page and price watches with alerts, fo… |
+| 2026-12-18 18:34:40 | [io.github.Andrei0181/solana-ai-swarm-agent](https://github.com/Andrei0181/solana-ai-swarm-agent) |  | 1.2.0 | Solana x402 A2A Oracle: Polymarket anti-whale shield, Kelly sizer & Web-to-Mark… |
+| 2026-12-18 18:34:52 | com.waimaozu/waimaozu-crm | Waimaozu CRM | 1.0.0 | Foreign-trade B2B lead CRM: search, create and update leads, log follow-ups, pu… |
+| 2026-12-18 18:35:31 | com.arbuildbench/build-bench | AR-15 Build Bench | 1.1.0 | Plan AR-15 builds: search parts, check fit, price a build, factory rifle upgrad… |
+| 2026-12-18 18:38:11 | to.aiddicted/aiddicted | aiddicted.to | 0.1.0 | Daily AI lessons, AI tool facts and prices, and plain-words AI news. Public and… |
+| 2026-12-18 18:38:44 | dev.pages.sourcelab-apis/china-supplier-check-api | China Supplier Due Diligence, Trust Sco… | 1.0.1 | Chinese supplier trust score (0-100) and red flags. 中国供应商信用评分（0-100）与风险提示 |
+| 2026-12-18 18:38:46 | dev.pages.sourcelab-apis/china-sourcing-compare-api | China Sourcing Landed Cost Compare API | 1.0.1 | Rank 1688/Taobao supplier offers by landed cost. 按落地成本比较1688、淘宝供应商报价 |
+| 2026-12-18 18:38:49 | link.live/live-link | live.link | 0.1.0 | Save privately. Publish sites and documents, sell sites or create payment links… |
+| 2026-12-18 18:39:40 | ai.roomstage/staging | RoomStage | 1.0.0 | Virtually stage, declutter and restyle real estate photos. Estimate credits and… |
+| 2026-12-18 18:42:07 | [ai.graphon/graphon](https://github.com/GraphonAI/graphon-plugin) |  | 4.11.0 | Object storage with search your coding agent can set up, fill, query, and wire… |
+| 2026-12-18 18:43:11 | [io.github.Catalog-AI/primitive-systems](https://github.com/Catalog-AI/primitive-examples) | Primitive Systems | 1.0.0 | Search TypeScript job guides, check runtime limits and estimate costs for Next.… |
+| 2026-12-18 18:43:38 | [io.ecominsights/mcp](https://github.com/nnhh-arch/ecominsights-mcp-server) | Ecominsights | 1.0.0 | Amazon market data for AI assistants: product sales, revenue, brands, sellers,… |
+| 2026-12-18 18:43:39 | br.com.charmeia/guia | Guia Charme IA: barbearias de SP | 1.0.0 | Guia Charme IA das barbearias de São Paulo: busca por distrito, prêmio e agenda… |
+| 2026-12-18 18:45:41 | ai.seges/seges-farm-mcp | Seges.ai | 0.3.0 | Farm intelligence for daily irrigation, fertilization, and crop-care decisions… |
+| 2026-12-18 18:45:47 | [io.github.blancruzj/truora-mcp](https://github.com/blancruzj/truora-mcp) | Truora (unofficial) | 1.0.0 | Truora identity, checks and WhatsApp API: reads run freely, writes opt-in and a… |
+| 2026-12-18 18:46:43 | [com.aradia/sovereign-hardware](https://github.com/ARADIA-systems/aradia-mcp-server) | ARADIA \| sovereign & private agentic sy… | 2.0.1 | On-prem Agentic AI on NVIDIA DGX. Query specs, model CapEx ROI, Purchase & join… |
+| 2026-12-18 18:46:50 | [com.financialsalesinsider/tax-help](https://github.com/rippajohn/financial-sales-insider-mcp) | Financial Sales Insider Tax Help | 1.1.0 | Tax guides, sourced IRS statistics and 2026-2027 tax calculators from Financial… |
+| 2026-12-18 18:48:00 | [ai.screenfire/screenfire](https://github.com/kalyanram23/screenfire-mcp) | ScreenFire | 1.0.0 | See what your screens show, check item stock and prices, and add a picture to a… |
+| 2026-12-18 18:48:11 | com.foliohook/pdf | Foliohook PDF | 1.0.0 | Markdown or invoice/report templates + JSON to branded PDFs. Renderer never fet… |
+| 2026-12-18 18:48:18 | com.tryslatehq/signals |  | 1.0.0 | Underwriter-style reads of the businesses on your platform, with evidence. |
+| 2026-12-18 18:49:32 | xyz.alphapad/mcp | ALPHA launchpad | 0.1.0 | Find, quote, trade and launch coins on ALPHA across Solana and 14 EVM chains. Y… |
+| 2026-12-18 18:53:12 | com.spellbook-finance/mcp | SpellBook Finance | 1.0.1 | Find deals in MTG, Pokémon and Riftbound. Rank MTG boxes by value vs. price and… |
+| 2026-12-18 18:54:30 | io.github.zeom-DEV/agent-micro-api | Agent Micro-API (x402 paid tools) | 1.2.0 | Paid micro-tools for agents: wallet, token, page audit, chain state. USDC on Ba… |
+| 2026-12-18 18:56:05 | io.github.Famarquezh1/vau-network | VAU Network Sandbox | 0.3.0 | Discover MP4 metadata verification for agents. x402 Base Sepolia testnet only;… |
+| 2026-12-18 18:56:07 | app.overseen/overseen | Overseen | 1.4.0 | Yearly tax filings of a US LLC with a non-resident founder: 5472, 1065, FBAR, a… |
+| 2026-12-18 18:56:07 | app.overseen/overseen-docs | Overseen docs | 1.4.0 | Search and read Overseen's docs: MCP server, auth, sandbox, pricing and US LLC… |
+| 2026-12-18 18:58:05 | [io.github.AshNicolus/mimir](https://github.com/AshNicolus/mimir) | Mimir | 0.3.0 | Experience memory for agents: what worked, what failed, and what to try next, w… |
+| 2026-12-18 18:58:38 | [gg.gamesentry/public](https://github.com/Game-Sentry/gamesentry-mcp) | GameSentry public data | 1.0.0 | Live game servers, wipes and public leaderboards for Rust and 60+ games. Read-o… |
+| 2026-12-18 18:59:11 | com.fibonato/fibonato | Fibonato | 1.1.0 | Use Fibonato from your AI: read your agenda, create and change things, and plan… |
+| 2026-12-18 18:59:57 | [io.github.voltYazilim/hasproxy-mcp](https://github.com/voltYazilim/hasproxy-mcp) | HasProxy MCP | 1.0.1 | Zero-dep proxy string parser, geo/sticky builder, SOCKS5 UDP lookup & IP/ASN di… |
+| 2026-12-18 19:01:25 | [io.github.hamzasgd/dbbackup](https://github.com/hamzasgd/DbBackup) | DbBackup | 1.0.0 | Self-hosted database backups and monitors: list, trigger and verify backups, re… |
+| 2026-12-18 19:02:42 | dev.foundria/appstore-global-aso-reviews | Apple App Store Multi-Country ASO & Rev… | 0.1.3 | Compare iOS App Store ratings, localized titles, and 1-3 star reviews across up… |
+| 2026-12-18 19:02:43 | dev.foundria/shopify-chrome-pain-miner | Shopify & Chrome Web Store Reviews Scra… | 0.1.2 | Mine 1-3 star Shopify & Chrome reviews into clustered pain themes, churn signal… |
+| 2026-12-18 19:02:44 | dev.foundria/startup-launch-signals | Product Hunt, YC & GitHub Startup Signa… | 0.1.3 | Extract deduplicated Product Hunt launches, YC batches, and trending GitHub sta… |
+| 2026-12-18 19:02:45 | dev.foundria/substack-skool-intel | Substack & Skool Commercial Intel (Spon… | 0.1.3 | Find active Substack newsletters and Skool communities with pricing and public… |
+| 2026-12-18 19:03:25 | [io.github.psikiyatri-rehberi/psikiyatri-rehberi-mcp](https://github.com/psikiyatri-rehberi/psikiyatri-rehberi-mcp) | Psikiyatri Rehberi – Online Therapy & S… | 1.0.0 | Turkish online therapy, psychologist & psychiatrist directory, ICD-10 F codes a… |
+| 2026-12-18 19:05:59 | com.ackuna/agent-mail | Ackuna Agent Mail | 1.0.0 | Email inboxes for AI agents: create inboxes, read conversations and send replie… |
+| 2026-12-18 19:08:05 | [org.compliahead/compliahead](https://github.com/jeffmichaeljohnson-tech/compliahead) | CompliAhead — AI Compliance, Gaps & ISO… | 23.0.1 | Local AI compliance gap checks for ISO 42001, EU AI Act, GDPR, NIST AI RMF and… |
+| 2026-12-18 19:14:03 | com.web3coverage/crypto-data | web3coverage crypto data | 1.0.0 | Live crypto prices, market overview, news summaries, token unlocks and verified… |
+| 2026-12-18 19:14:13 | com.getrugshield/rugshield | RugShield | 0.1.3 | Solana checks and free panel quote via MCP; paid parallel advisor panel via HTT… |
+| 2026-12-18 19:14:45 | ai.bolobuddy/prices | BOLO Buddy: clothing resale prices | 1.0.0 | Real sold prices for clothing, shoes and bags from millions of Poshmark, Mercar… |
+| 2026-12-18 19:15:31 | com.cportz/client-portal | CPortz Client Portal | 1.0.0 | OAuth 2.1 B2B buyer portal MCP: custom pricing, orders, LTL tracking, COA/SDS d… |
+| 2026-12-18 19:15:41 | com.cportz/workspace | CPortz Workspace | 1.0.0 | OAuth 2.1 B2B vendor ops MCP: portals, pricing, AI POs, forecasts, COA/SDS docs… |
+| 2026-12-18 19:16:54 | app.impulsera/tripboard | Tripboard | 0.5.0 | Shared trip planner for your AI: map, day-by-day plan, places, checklist and ex… |
+| 2026-12-18 19:18:01 | com.sawmarkhq/sawmark | Sawmark | 0.2.0 | Run your custom cabinet shop from your AI tool: jobs, quotes, crew, hours and p… |
+| 2026-12-18 19:18:55 | com.toolsinstead/toolsinstead | ToolsInstead | 1.0.0 | Live software data: alternatives, comparisons, plans, prices, limits and featur… |
+| 2026-12-18 19:19:38 | io.github.rafmudaf/floraf | floraf wind farm wake modeling | 0.1.0 | Differentiable FLORIS wind farm wake modeling: AEP, wake losses, gradients, opt… |
 
 ## Data source
 
