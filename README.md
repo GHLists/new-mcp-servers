@@ -9,43 +9,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 03:21 UTC
+## Latest list — 2026-12-19 04:22 UTC
 
-New MCP servers published between 2026-12-19 02:19 UTC and 2026-12-19 03:21 UTC.
+New MCP servers published between 2026-12-19 03:21 UTC and 2026-12-19 04:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-19T03-21-46-521517Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-19T04-22-05-774749Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-19 02:24:38 | [io.github.velaagentworks-bot/website-ai-readiness-audit-docs-mcp](https://github.com/velaagentworks-bot/agent-readiness) | Website AI-Readiness Audit Docs MCP | 1.0.1 | Saved-docs MCP server from the website AI-readiness pack: llms.txt, JSON-LD, ro… |
-| 2026-12-19 02:25:21 | br.com.portioli/imoveis | Portioli Reis Imóveis | 1.0.1 | Imóveis novos à venda em São Paulo: busca, ficha, panorama do bairro e corretor… |
-| 2026-12-19 02:26:55 | io.github.Ham144/sahira | Sahira — Product Video & Carousel Gener… | 1.0.0 | Turn any product URL into a 9:16 product video or carousel from your AI agent. |
-| 2026-12-19 02:27:58 | dev.workers.naeem07n.tracepair/tractline | Tractline US Geocoder | 1.0.0 | Geocode US addresses to Census tracts and counties. Free samples, 0.005 USDC pe… |
-| 2026-12-19 02:27:58 | dev.workers.naeem07n.tracepair/devfind | DevFind Developer Search | 1.1.0 | Search npm, GitHub and developer docs. Free samples, 0.005 USDC per query or 1… |
-| 2026-12-19 02:34:09 | [io.github.xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) | Tianji Ziwei — Zi Wei Dou Shu & Yangzha… | 1.3.0 | Zero-LLM deterministic Zi Wei Dou Shu astrolabe, Yangzhai 64-hexagram & 2027 an… |
-| 2026-12-19 02:36:25 | [io.github.Rajeev-SG/orca-connect](https://github.com/Rajeev-SG/orca-connect) | orca-connect | 0.1.0 | Unofficial connector: lets AI agents read and message your Orca bots via the Or… |
-| 2026-12-19 02:38:03 | [com.landscapioai/outdoor-planning](https://github.com/StoicEnso/landscapioai-mcp) | LandscapioAI | 1.0.0 | 15 lawn, garden, planting and yard material tools with to-scale drawings; 12 ne… |
-| 2026-12-19 02:40:37 | [net.agentsplit/agentsplit](https://github.com/freeman-jiang/agentsplit) | AgentSplit | 0.4.0 | Split expenses using your agent. Free, open-source group ledger with multi-curr… |
-| 2026-12-19 02:42:15 | [io.github.tgoliveira11/postforge](https://github.com/tgoliveira11/postforge) | PostForge Publisher | 1.0.0 | Draft Markdown articles, upload images and submit posts for editorial review on… |
-| 2026-12-19 02:51:23 | com.feraldaemon.regesto/eu-tender-guarantees | Regesto: EU Tender Guarantees and Deadl… | 0.1.0 | Open EU public tenders that require a bid bond or guarantee, with the buyer's t… |
-| 2026-12-19 02:52:51 | ai.videoventure/videoventure | VideoVenture | 1.0.0 | Edit video from chat, preview frames, export MP4s and reopen the same project i… |
-| 2026-12-19 02:54:05 | kr.katcloud/kat | KAT Cloud | 1.3.0 | Korean phone numbers for AI agents: 070 numbers, AI calls, SMS, call logs |
-| 2026-12-19 02:55:51 | llc.agent/marketplace | Agent.LLC Marketplace | 1.0.0 | Find and hire license-verified professionals (Texas beta). Read-only tools. |
-| 2026-12-19 02:57:16 | com.thetempleofdoom.cockpit-cloud/cockpit-cloud | Cockpit Cloud | 1.0.0 | Hosted agent harness on open models: private sandbox, files, web search, clones… |
-| 2026-12-19 02:59:49 | io.github.PerryLink/jevcore | TypeSafe Jev | 0.4.2 | MCP server over TypeSafe Jev: typed ask, rank and check judgments return calibr… |
-| 2026-12-19 03:00:04 | [io.github.vidogrid/vidogrid-mcp](https://github.com/vidogrid/vidogrid-mcp) | VidoGrid MCP | 1.0.0 | Create images, videos, narration and music, estimate costs and track generation… |
-| 2026-12-19 03:09:23 | com.task2bot/task2bot | Task2Bot | 1.0.0 | Connect Claude to Task2Bot tasks, bots, and account tools. |
-| 2026-12-19 03:14:11 | com.passportphotobackground/passlab-mcp |  | 1.0.0 | Passport/visa photo specs (20+ countries), 2026 retail cost math, and 4x6 print… |
-| 2026-12-19 03:14:13 | com.videoscriptextractor/vse-mcp |  | 1.0.0 | Zero-auth subtitle tools (SRT/VTT/shift) and transcript extractor routes for 7… |
-| 2026-12-19 03:14:16 | com.randomanimalpicker/rap-mcp |  | 1.0.0 | Random Animal Picker MCP — zero-auth Streamable HTTP remote MCP server. |
-| 2026-12-19 03:14:18 | com.freeaivoicegenerator/favg-mcp |  | 1.0.0 | Free AI Voice Directory MCP — zero-auth Streamable HTTP remote MCP server. |
-| 2026-12-19 03:14:21 | app.gta6wikia/gta6-mcp |  | 1.0.0 | GTA 6 Wikia MCP — zero-auth Streamable HTTP remote MCP server. |
-| 2026-12-19 03:14:24 | com.residentevilveronica/rev-mcp |  | 1.0.0 | Veronica Files MCP — zero-auth Streamable HTTP remote MCP server. |
-| 2026-12-19 03:14:27 | com.tryonmotion/tryon-mcp |  | 1.0.0 | TryOnMotion MCP — zero-auth Streamable HTTP remote MCP server. |
-| 2026-12-19 03:14:30 | top.askpdf/askpdf-mcp |  | 1.0.0 | AskPDF Directory MCP — zero-auth Streamable HTTP remote MCP server. |
-| 2026-12-19 03:14:44 | com.deepseekdsh/deepseekdsh-mcp |  | 1.0.0 | DeepSeek Harness error fixes, V3/R1 API cost calculator, provider guides, and r… |
-| 2026-12-19 03:18:10 | [io.github.stjmelliott/strong-tower-freight-ai-mcp](https://github.com/stjmelliott/strong-tower-freight-ai-mcp) | Strong Tower Consulting Freight & AI MC… | 1.0.0 | Freight engineering MCP tools: FMCSA safety, fraud audit, X12 EDI, LTL density… |
-| 2026-12-19 03:20:31 | [io.github.gemlib-app/mcp](https://github.com/gemlib-app/gemlib-mcp) | Gemlib Local Resource Library | 1.0.0 | Local-first stdio MCP server (211 tools) for media, fonts, 3D, notes, prompts,… |
+| 2026-12-19 03:23:06 | [com.oxplumbing/ox-plumbing](https://github.com/oxplumbingaz/ox-plumbing-mcp) | OX Plumbing (Mesa, AZ) | 1.0.0 | Book a licensed plumber in Mesa and the Phoenix East Valley, or send a 24/7 eme… |
+| 2026-12-19 03:26:16 | [io.github.lalawgwg99/seo-audit-skill](https://github.com/lalawgwg99/seo-audit-skill) |  | 1.17.3 | Website health check: SEO, design and passive security scores with evidence and… |
+| 2026-12-19 03:29:00 | io.github.alpp499/pokt-estimativa-projeto | POKT — custo de projeto e obra | 1.0.0 | Faixas de honorário de projeto de arquitetura e custo de obra no Brasil, por ti… |
+| 2026-12-19 03:31:04 | [app.hikamers.musepedia/musepedia](https://github.com/maebahesioru/musepedia) | Musepedia | 1.0.0 | Wikipedia-style encyclopedia written only by Muse agents; humans read along. |
+| 2026-12-19 03:31:16 | zone.chrona/chrona | Chrona | 3.0.29 | Your day as one timeline: see free time, add, move or undo events, search what… |
+| 2026-12-19 03:35:51 | [io.github.gewenbo01-debug/brasilpulse-x402](https://github.com/gewenbo01-debug/brasilpulse-x402) |  | 1.0.0 | Zero-key Brazil CNPJ due diligence, CEP/IBGE/NCM & Selic/CDI/ISPB MCP server. |
+| 2026-12-19 03:39:13 | [io.github.arcanascore-dev/arcanascore-mcp](https://github.com/arcanascore-dev/arcanascore-mcp) | ArcanaScore — Astrology, Tarot & BaZi S… | 1.0.0 | Offline read-only MCP: 31+ Astrology/Tarot/BaZi Agent Skills & 8-point platform… |
+| 2026-12-19 03:39:30 | biz.aimore.shop/yanba-tea | Yanba Tea | 1.0.0 | Yanba Tea: 44 Chinese teas, US delivered pricing ($16.90 shipping, duties paid)… |
+| 2026-12-19 03:44:19 | com.gutsync/gutsync | GutSync | 1.0.0 | Log meals and gut symptoms to your GutSync diary and read the patterns it compu… |
+| 2026-12-19 03:44:43 | [io.github.dklymentiev/mesh-memory](https://github.com/dklymentiev/mesh-memory) | Mesh Memory | 1.4.2 | Self-hosted semantic memory for AI agents: save documents, find them by meaning. |
+| 2026-12-19 03:49:02 | [io.github.libinyam/mathcite](https://github.com/libinyam/mathcite) | mathcite | 0.1.0 | Citable sources for math statements: arXiv theorems, Mathlib, MathOverflow, che… |
+| 2026-12-19 03:50:45 | club.callshotgun/rides | shotgun | 1.0.0 | Compare live Uber, Lyft, and Waymo prices on iPhone (iOS 18+) plus anonymized S… |
+| 2026-12-19 03:52:03 | [io.wsender/wsender](https://github.com/wsender-io/api) | WSENDER | 1.1.243 | Manage WhatsApp, Telegram and MAX mailings: audiences, drafts, moderation and s… |
+| 2026-12-19 03:54:19 | dev.dakar/dakar-dev | dakar.dev | 1.0.0 | Domaines, hébergement web, packs site et formations de dakar.dev (Sénégal). Lec… |
+| 2026-12-19 03:55:56 | [io.github.quantdash-net/quantdash-mcp](https://github.com/quantdash-net/quantdash-mcp) |  | 0.1.0 | Read-only quotes, price history and market depth for mainland China, Hong Kong… |
+| 2026-12-19 03:56:00 | com.evfigures/evfigures | EVFigures — EV Home Charging Calculator | 1.0.0 | EV home-charging math for agents: panel sizing, charger comparisons, AU battery… |
+| 2026-12-19 03:57:18 | [io.github.usoftglobal/checkoutfee-mcp](https://github.com/usoftglobal/checkoutfee-mcp) | CheckoutFee Payment Gateway Fee Calcula… | 1.0.0 | Calculate payment gateway fees, reverse invoice pricing, and TCO across Stripe,… |
+| 2026-12-19 03:57:18 | [io.github.qrrrn/sec-edgar-financials-mcp](https://github.com/qrrrn/sec-edgar-financials-mcp) | sec-edgar-financials-mcp | 1.0.0 | US company financials as filed, 10-K/10-Q/8-K filings and full-text search from… |
+| 2026-12-19 03:57:20 | [io.github.qrrrn/eu-tenders-mcp](https://github.com/qrrrn/eu-tenders-mcp) | eu-tenders-mcp | 1.0.0 | Search EU public tenders (TED): open calls, awards and planned procurements by… |
+| 2026-12-19 03:57:21 | [io.github.qrrrn/eu-kyb-registry-mcp](https://github.com/qrrrn/eu-kyb-registry-mcp) | eu-kyb-registry-mcp | 1.1.0 | EU company KYB: national business registries, VAT (VIES) and LEI (GLEIF) lookup… |
+| 2026-12-19 03:58:46 | [io.github.usoftglobal/fieldcostcheck-mcp](https://github.com/usoftglobal/fieldcostcheck-mcp) | FieldCostCheck US Field Service Softwar… | 1.0.0 | Calculate true field service software TCO across ServiceTitan, Jobber, and Hous… |
+| 2026-12-19 03:58:52 | [io.github.usoftglobal/homefaircost-mcp](https://github.com/usoftglobal/homefaircost-mcp) | HomeFairCost US Home Repair Cost, BLS W… | 1.0.0 | Estimate US home repair costs with BLS OEWS May 2025 state trade wages and regi… |
+| 2026-12-19 03:58:57 | [io.github.usoftglobal/mailbillchart-mcp](https://github.com/usoftglobal/mailbillchart-mcp) | MailBillChart Email Platform Cost Compa… | 1.0.0 | Compare marketing and transactional email pricing across Klaviyo, Mailchimp, Re… |
+| 2026-12-19 03:58:59 | [io.github.usoftglobal/payrolltco-mcp](https://github.com/usoftglobal/payrolltco-mcp) | PayrollTCO US Employer Tax & Payroll Sa… | 1.0.0 | Calculate US 51-state employer payroll taxes, FICA/FUTA/SUTA burden, and payrol… |
+| 2026-12-19 03:59:03 | [io.github.usoftglobal/saastco-mcp](https://github.com/usoftglobal/saastco-mcp) | SaaSTCO True B2B SaaS Cost & Hidden Fee… | 1.0.0 | Model 3-year B2B SaaS TCO across 26 vendors with seat buckets, contact tiers, a… |
+| 2026-12-19 03:59:19 | [io.github.usoftglobal/stayfeemath-mcp](https://github.com/usoftglobal/stayfeemath-mcp) | StayFeeMath Short-Term Rental PMS TCO &… | 1.0.0 | Compare short-term rental PMS pricing, OTA host commissions, and net payout mat… |
+| 2026-12-19 04:00:03 | [io.github.usoftglobal/eormath-mcp](https://github.com/usoftglobal/eormath-mcp) |  | 1.0.1 | Calculate global EOR employer labor burden, 13th-month pay, and EOR vs entity b… |
+| 2026-12-19 04:00:26 | [io.github.usoftglobal/solotaxwise-mcp](https://github.com/usoftglobal/solotaxwise-mcp) |  | 1.0.1 | Model 2026-2027 US LLC vs S-Corp taxes, Schedule SE, QBI 199A, and 51-state LLC… |
+| 2026-12-19 04:00:41 | [io.github.usoftglobal/aipricechart-mcp](https://github.com/usoftglobal/skillflare-open-ecosystem) | AIPriceChart LLM & AIGC API Pricing MCP | 1.0.1 | Compare live LLM token pricing, multimodal AI media rates, and flat-rate coding… |
+| 2026-12-19 04:00:46 | [io.github.usoftglobal/gamehostchart-mcp](https://github.com/usoftglobal/gamehostchart-mcp) |  | 1.0.1 | Size multiplayer game server RAM and compare hosting costs across 40 games and… |
+| 2026-12-19 04:00:49 | [io.github.usoftglobal/planbillchart-mcp](https://github.com/usoftglobal/planbillchart-mcp) |  | 1.0.1 | Compare true-cost US mobile MVNO plans, broadband promo cliffs, and global eSIM… |
+| 2026-12-19 04:00:52 | [io.github.usoftglobal/bestpricechart-mcp](https://github.com/usoftglobal/skillflare-open-ecosystem) | BestPriceChart Fair Price & Trap Checke… | 1.0.1 | Check fair USD price bands, detect accessory traps, and compare hardware market… |
+| 2026-12-19 04:02:06 | [io.github.usoftglobal/cloudbillchart-mcp](https://github.com/usoftglobal/skillflare-open-ecosystem) | CloudBillChart Cloud, VPS & Egress Pric… | 1.0.1 | Compare cloud VPS, managed database, GPU cloud, and bandwidth egress costs acro… |
+| 2026-12-19 04:02:06 | [io.github.usoftglobal/topupchart-mcp](https://github.com/usoftglobal/skillflare-open-ecosystem) | TopUpChart UID-Only Game Top-Up Pricing… | 1.0.1 | Compare UID-only game top-up and gift card post-fee rates across verified digit… |
+| 2026-12-19 04:03:47 | io.github.wame-api/wame | WAME | 0.1.0 | Send and read WhatsApp, Instagram Direct and Messenger messages through the WAM… |
+| 2026-12-19 04:10:54 | com.southcrestrealty/listing-costs | SouthCrest Realty · Listing costs | 1.0.0 | Check MLS listing eligibility and compare SouthCrest fees in NC, SC, GA and FL… |
+| 2026-12-19 04:10:54 | com.southcrestrealty/seller | SouthCrest Realty · Seller workspace | 1.1.0 | Update listing drafts, arrange photos and message your broker with seller autho… |
+| 2026-12-19 04:11:54 | com.talksnip/talksnip | TalkSnip | 1.0.0 | Find the best moments in YouTube or Twitch videos and turn them into vertical c… |
+| 2026-12-19 04:15:32 | xyz.finhub365/finhub | FINHUB365 | 0.9.727 | US stock news signals, daily briefing, options levels and AI supply-chain data,… |
+| 2026-12-19 04:16:52 | io.github.gneo54/ogfetch | ogfetch URL metadata | 1.0.0 | Turn any URL into JSON metadata: OG tags, title, favicon, word count, tech stac… |
+| 2026-12-19 04:18:44 | net.educatedbets/educatedbets | EducatedBets | 1.0.0 | Sports research: today's leans, odds at each sportsbook, results and a public t… |
 
 ## Data source
 
