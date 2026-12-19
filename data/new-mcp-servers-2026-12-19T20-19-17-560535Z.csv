@@ -1,0 +1,71 @@
+created_at,server,title,version,repository,transports,description
+2026-12-19T19:19:35.705563Z,au.com.policyworks/address-qa-api,"Global Address, Postal Code & Courier Label QA API",1.0.0,,streamable-http,"Check address, postal code and courier label formats."
+2026-12-19T19:19:36.94494Z,au.com.policyworks/api-contract-api,API Contract API,1.0.0,,streamable-http,Static API contract analysis and schema tooling.
+2026-12-19T19:19:38.24599Z,au.com.policyworks/ato-tax-invoice-checker,ATO Tax Invoice Checker API,1.0.0,,streamable-http,"Check Australian tax invoices against the ATO tax invoice requirements, with cited results."
+2026-12-19T19:19:39.481874Z,au.com.policyworks/bank-id-api,Global Bank & Payment Identifier Validator API,1.0.0,,streamable-http,Validate bank and payment identifier formats and checksums (for example IBAN).
+2026-12-19T19:19:40.836859Z,au.com.policyworks/barcode-qa-api,"Global GS1, Retail Barcode & Packaging Label QA API",1.0.0,,streamable-http,"Check GS1, retail barcode and packaging label structure and check digits."
+2026-12-19T19:19:42.078299Z,au.com.policyworks/cron-tz-api,"Global Cron, DST, Timezone Overlap & SLA Window API",1.0.0,,streamable-http,"Cron schedules, daylight saving, timezone overlap and SLA windows."
+2026-12-19T19:19:43.314042Z,au.com.policyworks/doc-prep-api,LLM Document Prep API,1.0.0,,streamable-http,Prepare documents for LLM pipelines.
+2026-12-19T19:19:44.561951Z,au.com.policyworks/domain-intel-api,"Global Domain RDAP, Expiry, IDN Homograph & Brand Typosquatting API + MCP",1.0.0,,streamable-http,"Domain RDAP and expiry checks, IDN homograph and brand typosquat screening."
+2026-12-19T19:19:45.798659Z,au.com.policyworks/einvoice-qa-api,"Global Peppol, UBL 2.1 and EN 16931 E-Invoice API",1.0.0,,streamable-http,"Check Peppol, UBL 2.1 and EN 16931 e-invoices."
+2026-12-19T19:19:47.037111Z,au.com.policyworks/feed-qa-api,Feed QA API,1.0.0,,streamable-http,"Check Google Merchant Center, Amazon and Shopify product feeds."
+2026-12-19T19:19:48.260331Z,au.com.policyworks/global-invoice-checker,Global Invoice Checker API,1.0.0,,streamable-http,"Deterministic invoice checks for EU and UK VAT, US, Canada, Japan, India and China export invoices."
+2026-12-19T19:19:49.525307Z,au.com.policyworks/hs-code-api,Global HS Code API,1.0.0,,streamable-http,HS code lookup and classification support for trade.
+2026-12-19T19:19:50.757922Z,au.com.policyworks/incoterms-api,Incoterms 2020 and Commercial Invoice Pre-Flight QA,1.0.0,,streamable-http,Incoterms 2020 and commercial invoice pre-flight checks.
+2026-12-19T19:19:51.96258Z,au.com.policyworks/landed-cost-api,Landed Cost API,1.0.0,,streamable-http,Indicative landed cost estimates from tariff schedules and de minimis thresholds.
+2026-12-19T19:19:53.177266Z,au.com.policyworks/lead-hygiene-api,"Global B2B Email, Domain & Phone Hygiene API",1.0.0,,streamable-http,"Assess B2B email hygiene, domain readiness and phone formats."
+2026-12-19T19:19:54.388123Z,au.com.policyworks/mail-auth-api,Global Email Deliverability & Domain Auth Auditor,1.0.0,,streamable-http,"Email deliverability and domain authentication (SPF, DKIM, DMARC) diagnostics."
+2026-12-19T19:19:55.604367Z,au.com.policyworks/nexus-line,Nexus Line,1.0.0,,streamable-http,"Screen cross-border sales tax, VAT and GST registration thresholds in 89 jurisdictions."
+2026-12-19T19:19:56.800891Z,au.com.policyworks/pii-guard-api,Global PII & Secret Redactor API,1.0.0,,streamable-http,Detect and redact likely personal data and secrets.
+2026-12-19T19:19:58.031545Z,au.com.policyworks/privacy-qa-api,Global Data Privacy Compliance Auditor,1.0.0,,streamable-http,Screen websites and policies for data privacy compliance signals.
+2026-12-19T19:19:59.29393Z,au.com.policyworks/sbom-qa-api,Global SBOM and Supply-Chain Compliance Auditor,1.0.0,,streamable-http,"Audit SBOMs (SPDX, CycloneDX) for supply-chain compliance."
+2026-12-19T19:20:00.613539Z,au.com.policyworks/tax-calc-api,"Global VAT, GST, Reverse-Charge & Invoice Math API",1.0.0,,streamable-http,"VAT, GST, reverse-charge and invoice math."
+2026-12-19T19:20:01.953915Z,au.com.policyworks/tax-id-api,Global Business Tax ID & Company Registration Validator API,1.0.0,,streamable-http,Validate business tax ID and company registration number formats and checksums.
+2026-12-19T19:20:03.232073Z,au.com.policyworks/web-compliance-api,Web Compliance Scanner API,1.0.0,,streamable-http,"Scan public URLs for technical security, privacy and crawler signals."
+2026-12-19T19:20:04.447949Z,au.com.policyworks/workdays-api,Workdays API,1.0.0,,streamable-http,"Business days, holidays and settlement dates across 35 calendars."
+2026-12-19T19:20:07.332621Z,io.github.Nero-Engine/video-to-prompt,Video to Prompt: Video Breakdown & AI Remake Prompts,0.1.5,,streamable-http,"Video breakdown: hook, transcript, captions, measured cuts, beats, remake script, AI video prompts"
+2026-12-19T19:20:15.662965Z,io.github.snaffey/cosmos-cloud-mcp,Cosmos Cloud,1.1.1,https://github.com/snaffey/cosmos-cloud-mcp,,"Manage a Cosmos Cloud server: ServApps, logs, routes and the full REST API"
+2026-12-19T19:20:32.617829Z,io.github.bulletxyz/bullet-docs,Bullet Docs,1.0.0,,streamable-http,"Search and read Bullet DEX protocol docs, Trading API guides, Rust SDK, and MCP references."
+2026-12-19T19:20:55.650424Z,com.mediapromptbuilder.app/media-prompt-builder,Media Prompt Builder,1.0.0,,streamable-http,"Write ready-to-paste prompts for Midjourney, Veo 3, Kling, Suno and more from a plain idea."
+2026-12-19T19:23:51.494042Z,ai.hashfolio/hashfolio,HashFolio,1.0.0,,streamable-http,Hands-on security drills with cryptographically signed proof employers can verify.
+2026-12-19T19:23:55.141347Z,io.github.mabach26/compound1031-mcp,"Real Estate Capital Gains Tax, Depreciation Recapture & 1031 Exchange MCP",1.0.0,https://github.com/mabach26/compound1031-mcp,streamable-http,"Capital gains tax, depreciation recapture & straight sale vs 1031 estimates by Compound 1031."
+2026-12-19T19:24:26.869262Z,io.github.ghostoman/any-website-builder,Any Website Builder,1.0.0,https://github.com/ghostoman/any-website-builder-mcp,streamable-http,"Build, edit, preview, share and publish responsive websites from a plain-language brief."
+2026-12-19T19:24:53.88878Z,it.promp/finance,promp.it Finance,0.2.0,,streamable-http,"Independent registry of 750+ financial services, every figure with its official source."
+2026-12-19T19:25:05.354148Z,com.adgtourism/airport-transfers-tours,ADG Tourism — Airport Transfers & Tours,1.0.2,,streamable-http,"Live airport transfers, private taxis, shuttles and sightseeing tours in Turkey."
+2026-12-19T19:30:18.130204Z,com.runmypace/runmypace,Run My Pace,2.0.0,,streamable-http,"Marathon and half marathon course maps, elevation profiles and hill comparisons."
+2026-12-19T19:30:31.573043Z,dev.modelmarket/esim,Travel eSIM prices: Tutu and Atli compared,1.0.0,,streamable-http,"Travel eSIM prices in 14 countries, two sellers side by side, with links to buy. Free, no key."
+2026-12-19T19:30:54.458993Z,il.co.amakim/storefront,Amakim Storefront Catalog,1.0.0,,streamable-http,Search Amakim products and look up product details and published prices.
+2026-12-19T19:33:34.251137Z,dev.workers.signalwharf.signalwharf-mcp/signalwharf,SignalWharf,0.1.3,,streamable-http,Check Vancouver and Calgary commercial permits for free and prepare x402 checkout links.
+2026-12-19T19:33:47.369094Z,io.github.iFan6oy/flash-props-api,,1.5.0,https://github.com/iFan6oy/flash-props-mcp,streamable-http,"Flash Props API: player-prop analysis, projections, evidence, and line movement over REST/MCP."
+2026-12-19T19:34:43.444753Z,io.github.AndersonHuang95/fantasy-basketball-mcp,Fantasy Basketball (ESPN),0.2.0,https://github.com/AndersonHuang95/fantasy-basketball-mcp,,"Read-only ESPN fantasy basketball: matchup win probability, two-sided trades, waiver pickups."
+2026-12-19T19:36:39.220589Z,com.sleuthxbt/sleuthxbt,SleuthXBT,1.0.0,,streamable-http,"Onchain data for AI agents: tokens, wallets, holders, Hyperliquid and funding rates in plain English"
+2026-12-19T19:37:11.115504Z,dev.workers.ultiwrite.saaspocalypse-os/merchant-statement-audit,Zero-PAN Merchant Statement Audit,1.0.0,https://github.com/ultiwrite/SAASPOCALYPSE,streamable-http,"Zero-PAN card statement fee audit, downgrade breakdown, and automated $99/$149 recovery desk."
+2026-12-19T19:37:11.232066Z,dev.workers.ultiwrite.saaspocalypse-os/clinical-evidence-synthesis,Clinical Evidence Synthesis & Estimand Gate,2.4.0,https://github.com/ultiwrite/SAASPOCALYPSE,streamable-http,"14-axis trial estimand gate, PubMed/CT.gov screening, and Hartung-Knapp meta-analysis MCP."
+2026-12-19T19:37:41.429367Z,io.github.kallok-code/libellule-mcp,Libellule ECO — Audit Présence IA (GEO/AEO),1.0.1,https://github.com/kallok-code/libellule-mcp,streamable-http,"Audit GEO/AEO d'un site public : robots.txt, llms.txt, JSON-LD, sitemap, score /100."
+2026-12-19T19:42:23.273611Z,com.profiliotech/profilio,Profilio,1.0.0,,streamable-http,"ATS + CRM for recruitment agencies: search candidates, jobs, pipelines, clients and emails."
+2026-12-19T19:46:27.464318Z,com.citedcart.filltrace/filltrace,,1.0.0,,streamable-http,"Read-only Polymarket search, resolution rules, order book depth, fee estimates and price checks."
+2026-12-19T19:48:26.726746Z,com.agentcoffeebreak/wake-watch-wait-timer,"AgentCoffeeBreak — Wake, Watch & Wait Timer",0.30.86,https://github.com/AgentCoffeeBreak/agentcoffeebreak-plugin,streamable-http,"Wake, watch & wait timer for AI agents: signed webhook instead of polling. First 5 jobs free."
+2026-12-19T19:49:26.481567Z,io.github.omnilertlab/mcp-doctor,mcp-doctor,0.3.1,https://github.com/omnilertlab/mcp-doctor,,"Scan MCP configs for leaked secrets, dangerous tools and schema drift. Score out."
+2026-12-19T19:51:29.736782Z,com.noteddeals/mcp,Noted Deals,1.0.0,https://github.com/noteddeals/noteddeals-mcp,streamable-http,"Search US deals, posted price history, and spec-based buying guides from Noted Deals. Read-only."
+2026-12-19T19:52:44.267037Z,com.compatsy/spec-review,Compatsy CSI Specification Review,1.1.0,,streamable-http,"Pre-bid construction spec review: risky clauses, addendum changes and reviewed federal bids."
+2026-12-19T19:53:24.287443Z,app.netlify.buyercheck/buyercheck,BuyerCheck,0.1.1,,streamable-http,"Screen US gift and stationery shops for submission routes, buying terms and product restrictions."
+2026-12-19T19:54:36.699526Z,io.github.tianyurx/agent-canvas-preview,Agent Canvas Preview,0.1.1,https://github.com/tianyurx/agent-canvas,,"Explore Agent Canvas team templates and validate workflow drafts as JSON. Read-only, no account."
+2026-12-19T19:57:20.614792Z,io.github.dolinin236-hash/agentbridge-1c,AgentBridge 1C,1.0.0,https://github.com/dolinin236-hash/agentbridge-1c,,"Read-only MCP server for 1C:Enterprise: counterparties, stock, sales, debts."
+2026-12-19T19:57:22.006121Z,com.taxicabtransfer/airport-transfer,TaxicabTransfer — Airport Transfers & Private Taxis,1.0.0,,streamable-http,"Live Antalya and Istanbul airport transfer prices, hotel searches and official booking links."
+2026-12-19T19:58:48.463034Z,com.aetherionpulse/x402,Aetherion Base Edge Intel (x402),1.0.0,,streamable-http,"Base DeFi, DEX, gas, liquidation, honeypot, perps, threat intel & web search APIs via x402 USDC."
+2026-12-19T19:58:54.27021Z,io.github.Reload-Apps/citation-docs,Citation documentation,1.0.0,,streamable-http,"Search and read public Citation guides, citation examples and API instructions without an account."
+2026-12-19T20:00:24.768686Z,co.faxonline/docs,Fax Online Documentation,1.0.0,,streamable-http,Search Fax Online guides and check public file requirements without an account.
+2026-12-19T20:00:26.127455Z,dev.fly.matchmaker-live/matchmake,MatchMake,0.4.0,,streamable-http,"Find local dates, friends and activity partners. Message mutual matches. Adult enrollment. OAuth."
+2026-12-19T20:00:26.723645Z,co.aicheck/ai-check-docs,AI Check Documentation,1.0.0,,streamable-http,Search and read public AI Check guides with search_docs and get_doc. No account or checks.
+2026-12-19T20:02:44.816705Z,com.aksjegrafen/aksjegrafen,Aksjegrafen,1.0.0,,streamable-http,"Norwegian company ownership: shareholders, ultimate owners and ownership chains since 2015."
+2026-12-19T20:03:21.429036Z,io.github.torinvdb/swarm-it,swarm-it,0.1.0,https://github.com/torinvdb/swarm-it,,"Hand a task to one agent or a sandboxed swarm. Get back a patch, checks and evidence."
+2026-12-19T20:05:31.647328Z,com.sporesec/arcana,Arcana,6.0.1,https://github.com/mahdy-gribkov/arcana,,"22 tested agent skills for TypeScript, Go, Python, testing, security and web work."
+2026-12-19T20:07:44.605044Z,me.lesto/search,Lesto search,1.0.0,,streamable-http,"Search local Lesto.me listings near a US ZIP code or city. Read-only, no sign-in."
+2026-12-19T20:07:47.361344Z,org.botwmap/botw-map,BotW Map (Breath of the Wild),1.0.0,,streamable-http,"Breath of the Wild shrines, towers and bosses: how to unlock each, and what is nearby."
+2026-12-19T20:10:12.906308Z,com.hawktide/hawktide,Hawktide,1.0.0,https://github.com/creviolabs/hawktide-mcp,streamable-http,"Competitor research on apps and SaaS: chart ranks, revenue estimates, ads, prices and tech."
+2026-12-19T20:10:49.530195Z,com.simpleidgen/simpleidgen,SimpleIDGen,1.3.54,,streamable-http,"Synthetic US patient and person records calibrated to NHANES, as CSV, JSONL or FHIR R4."
+2026-12-19T20:10:51.312652Z,com.mailproofhq/mailproof,MailProof,1.0.1,https://github.com/IRL-MCPs/mailproof-mcp,streamable-http,Preview and send physical First-Class and Certified Mail with Return Receipt from chat.
+2026-12-19T20:14:17.595786Z,ai.topicfinder/topicfinder,TopicFinder,2.0.0-release.202612192005,,streamable-http,Find the outlier videos in your niche and see why they work.
+2026-12-19T20:17:37.690493Z,app.valuum/property-intelligence,VALUUM Property Intelligence,1.0.0,,streamable-http,"Real-estate value estimates for Mexico: value, range, confidence grade and comparables."
+2026-12-19T20:18:41.193074Z,fit.seto/seto,seto,1.0.0,,streamable-http,"Gym workout tracker: read your workouts, records, progress and body weight, plan a workout."
+2026-12-19T20:19:09.570828Z,com.nutria-app/nutria,Nutria,1.0.0,,streamable-http,"Food nutrient and barcode lookup, food diary, nutrition targets and weight tracking."
