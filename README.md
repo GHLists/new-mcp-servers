@@ -9,42 +9,43 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 02:19 UTC
+## Latest list — 2026-12-19 03:21 UTC
 
-New MCP servers published between 2026-12-19 01:20 UTC and 2026-12-19 02:19 UTC.
+New MCP servers published between 2026-12-19 02:19 UTC and 2026-12-19 03:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-19T02-19-45-752329Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-19T03-21-46-521517Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-19 01:22:03 | io.github.dangamsoft/nangmancalendar | 낭만만세력 (Saju by Nangman) | 1.0.2 | Korean Saju (Four Pillars) by 낭만만세력: charts, today's fortune, luck cycles, good… |
-| 2026-12-19 01:25:24 | ai.quarter-master/quartermaster | QuarterMaster | 1.7.0 | Equestrian yard & stable management: horses, vet/farrier calendar, shows, tack,… |
-| 2026-12-19 01:25:35 | [io.github.olegantonov/congresso-mcp](https://github.com/olegantonov/congresso-mcp) | Congresso Nacional do Brasil | 0.1.0 | Open data from Brazil's Chamber of Deputies and Federal Senate: bills, votes, a… |
-| 2026-12-19 01:27:14 | com.allspringbreak/site | All Spring Break | 1.0.0 | College spring break 2027 dates, destination costs, live weather and tours. |
-| 2026-12-19 01:27:23 | com.threatweather/site | ThreatWeather | 1.0.0 | Daily forecast of AI-driven cyberattacks on everyday life, a live monitor and s… |
-| 2026-12-19 01:27:24 | ai.miraiai/site | miraiai.ai: Your job of the future | 1.0.0 | How AI changes 923 US jobs: exposure, the future role, bridge plan, rising skil… |
-| 2026-12-19 01:27:25 | org.allelectriccars/site | All Electric Cars | 1.0.0 | Plain-English guide to owning an electric car in the US: models, range, chargin… |
-| 2026-12-19 01:27:26 | com.classicalgardenstatues/site | Classical Garden Statues | 1.0.0 | Guide to classical garden statues and fountains: styles, figures, materials, ca… |
-| 2026-12-19 01:27:27 | com.delphispirit/site | Delphi Spirit | 1.0.0 | The pilgrimage to the oracle of Delphi from the ancient sources, and a journey… |
-| 2026-12-19 01:27:28 | com.guidetomyrtlebeach/site | Guide to Myrtle Beach | 1.0.0 | Independent guide to Myrtle Beach and the Grand Strand: stays, food, golf, even… |
-| 2026-12-19 01:27:29 | net.indiemusicforum/site | Indie Music Forum | 1.0.0 | Knowledge base for independent musicians: releasing, promotion, royalties, reco… |
-| 2026-12-19 01:27:30 | com.letsdothistrip/site | Let's Do This Trip | 1.0.0 | Practical trip-planning guides: where and when to go, and how to make it happen. |
-| 2026-12-19 01:27:31 | com.passagesinthevoid/site | Passages in the Void | 1.0.0 | Guides to the business of self-publishing: KDP, every store, marketing, audiobo… |
-| 2026-12-19 01:27:32 | com.stocksingh/site | Stock Singh | 1.0.0 | Plain-English guides to the Indian stock market: IPOs, SIPs, dividends, tax and… |
-| 2026-12-19 01:27:32 | com.targethot/site | TargetHot | 1.0.0 | Free neon arcade games and skill tests: aim trainer, reaction time, CPS, typing… |
-| 2026-12-19 01:27:33 | com.eatpot/site | eatpot | 1.0.0 | One-pot, Dutch oven, Instant Pot, slow cooker, sheet pan and skillet recipes. |
-| 2026-12-19 01:27:34 | com.bracelet4ever/site | Bracelet4Ever | 1.0.0 | DIY bracelet guides: clay bead, string, friendship and charm bracelets, pattern… |
-| 2026-12-19 01:27:35 | com.conduitofjoy/site | Conduit of Joy | 1.0.0 | World divination traditions explained: I Ching, Ifa, Tzolk'in, runes, Lenormand… |
-| 2026-12-19 01:33:05 | [io.github.beaugrand/biblechat](https://github.com/beaugrand/BibleChat-voice) | BibleChat | 1.2.0 | Real Bible text, Strong's Hebrew and Greek, cross-references and study paths. R… |
-| 2026-12-19 01:33:49 | [io.github.JinghaoZhao/podlocal](https://github.com/JinghaoZhao/podlocal) | PodLocal — Local Podcast Transcription,… | 0.6.1 | Local-first podcast search, 75x RT MLX/Whisper ASR, diarization, cited Q&A, and… |
-| 2026-12-19 01:36:19 | com.porttms/tms-demo | Port TMS (Demo) | 1.0.0 | Automate the full shipment life-cycle in Port TMS (demo environment). |
-| 2026-12-19 01:42:57 | [io.github.garrenudy-ops/regimeapi](https://github.com/garrenudy-ops/regimeapi) | RegimeAPI (Quant Signals) | 0.2.0 | Market regime signals: composite score, FRED macro, Fed liquidity, CFTC COT, cr… |
-| 2026-12-19 01:45:30 | [io.github.raitoxlol/everett](https://github.com/raitoxlol/everett) | Everett | 2.6.1 | MCP coordination for Claude Code, Codex and other coding agents: sessions, rout… |
-| 2026-12-19 01:45:32 | [io.github.raitoxlol/teresis](https://github.com/raitoxlol/teresis) | Teresis (AI agent memory) | 0.7.1 | Local long-term memory for AI agents: one SQLite file, scoped recall, keyed fac… |
-| 2026-12-19 02:01:04 | ai.zaer/zaer | Zaer | 1.0.0 | Find where visitors get stuck on your website. Simulated visitors test it and r… |
-| 2026-12-19 02:03:44 | vn.starduct/products | Starduct HVAC products | 1.0.0 | Starduct HVAC & fire-safety products: search, certifications, catalogues, DoP,… |
-| 2026-12-19 02:11:14 | app.planbig/planbig | PlanBIG | 1.0.0 | Read and update your PlanBIG goals, Planner and habits from an AI assistant. |
-| 2026-12-19 02:12:14 | [io.github.Colton-Cogg-1999/wraith-mcp](https://github.com/Colton-Cogg-1999/WraithMCP) | Wraith MCP | 0.1.0-beta.1 | Localize apps and documents with translation memory, glossary rules and determi… |
+| 2026-12-19 02:24:38 | [io.github.velaagentworks-bot/website-ai-readiness-audit-docs-mcp](https://github.com/velaagentworks-bot/agent-readiness) | Website AI-Readiness Audit Docs MCP | 1.0.1 | Saved-docs MCP server from the website AI-readiness pack: llms.txt, JSON-LD, ro… |
+| 2026-12-19 02:25:21 | br.com.portioli/imoveis | Portioli Reis Imóveis | 1.0.1 | Imóveis novos à venda em São Paulo: busca, ficha, panorama do bairro e corretor… |
+| 2026-12-19 02:26:55 | io.github.Ham144/sahira | Sahira — Product Video & Carousel Gener… | 1.0.0 | Turn any product URL into a 9:16 product video or carousel from your AI agent. |
+| 2026-12-19 02:27:58 | dev.workers.naeem07n.tracepair/tractline | Tractline US Geocoder | 1.0.0 | Geocode US addresses to Census tracts and counties. Free samples, 0.005 USDC pe… |
+| 2026-12-19 02:27:58 | dev.workers.naeem07n.tracepair/devfind | DevFind Developer Search | 1.1.0 | Search npm, GitHub and developer docs. Free samples, 0.005 USDC per query or 1… |
+| 2026-12-19 02:34:09 | [io.github.xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) | Tianji Ziwei — Zi Wei Dou Shu & Yangzha… | 1.3.0 | Zero-LLM deterministic Zi Wei Dou Shu astrolabe, Yangzhai 64-hexagram & 2027 an… |
+| 2026-12-19 02:36:25 | [io.github.Rajeev-SG/orca-connect](https://github.com/Rajeev-SG/orca-connect) | orca-connect | 0.1.0 | Unofficial connector: lets AI agents read and message your Orca bots via the Or… |
+| 2026-12-19 02:38:03 | [com.landscapioai/outdoor-planning](https://github.com/StoicEnso/landscapioai-mcp) | LandscapioAI | 1.0.0 | 15 lawn, garden, planting and yard material tools with to-scale drawings; 12 ne… |
+| 2026-12-19 02:40:37 | [net.agentsplit/agentsplit](https://github.com/freeman-jiang/agentsplit) | AgentSplit | 0.4.0 | Split expenses using your agent. Free, open-source group ledger with multi-curr… |
+| 2026-12-19 02:42:15 | [io.github.tgoliveira11/postforge](https://github.com/tgoliveira11/postforge) | PostForge Publisher | 1.0.0 | Draft Markdown articles, upload images and submit posts for editorial review on… |
+| 2026-12-19 02:51:23 | com.feraldaemon.regesto/eu-tender-guarantees | Regesto: EU Tender Guarantees and Deadl… | 0.1.0 | Open EU public tenders that require a bid bond or guarantee, with the buyer's t… |
+| 2026-12-19 02:52:51 | ai.videoventure/videoventure | VideoVenture | 1.0.0 | Edit video from chat, preview frames, export MP4s and reopen the same project i… |
+| 2026-12-19 02:54:05 | kr.katcloud/kat | KAT Cloud | 1.3.0 | Korean phone numbers for AI agents: 070 numbers, AI calls, SMS, call logs |
+| 2026-12-19 02:55:51 | llc.agent/marketplace | Agent.LLC Marketplace | 1.0.0 | Find and hire license-verified professionals (Texas beta). Read-only tools. |
+| 2026-12-19 02:57:16 | com.thetempleofdoom.cockpit-cloud/cockpit-cloud | Cockpit Cloud | 1.0.0 | Hosted agent harness on open models: private sandbox, files, web search, clones… |
+| 2026-12-19 02:59:49 | io.github.PerryLink/jevcore | TypeSafe Jev | 0.4.2 | MCP server over TypeSafe Jev: typed ask, rank and check judgments return calibr… |
+| 2026-12-19 03:00:04 | [io.github.vidogrid/vidogrid-mcp](https://github.com/vidogrid/vidogrid-mcp) | VidoGrid MCP | 1.0.0 | Create images, videos, narration and music, estimate costs and track generation… |
+| 2026-12-19 03:09:23 | com.task2bot/task2bot | Task2Bot | 1.0.0 | Connect Claude to Task2Bot tasks, bots, and account tools. |
+| 2026-12-19 03:14:11 | com.passportphotobackground/passlab-mcp |  | 1.0.0 | Passport/visa photo specs (20+ countries), 2026 retail cost math, and 4x6 print… |
+| 2026-12-19 03:14:13 | com.videoscriptextractor/vse-mcp |  | 1.0.0 | Zero-auth subtitle tools (SRT/VTT/shift) and transcript extractor routes for 7… |
+| 2026-12-19 03:14:16 | com.randomanimalpicker/rap-mcp |  | 1.0.0 | Random Animal Picker MCP — zero-auth Streamable HTTP remote MCP server. |
+| 2026-12-19 03:14:18 | com.freeaivoicegenerator/favg-mcp |  | 1.0.0 | Free AI Voice Directory MCP — zero-auth Streamable HTTP remote MCP server. |
+| 2026-12-19 03:14:21 | app.gta6wikia/gta6-mcp |  | 1.0.0 | GTA 6 Wikia MCP — zero-auth Streamable HTTP remote MCP server. |
+| 2026-12-19 03:14:24 | com.residentevilveronica/rev-mcp |  | 1.0.0 | Veronica Files MCP — zero-auth Streamable HTTP remote MCP server. |
+| 2026-12-19 03:14:27 | com.tryonmotion/tryon-mcp |  | 1.0.0 | TryOnMotion MCP — zero-auth Streamable HTTP remote MCP server. |
+| 2026-12-19 03:14:30 | top.askpdf/askpdf-mcp |  | 1.0.0 | AskPDF Directory MCP — zero-auth Streamable HTTP remote MCP server. |
+| 2026-12-19 03:14:44 | com.deepseekdsh/deepseekdsh-mcp |  | 1.0.0 | DeepSeek Harness error fixes, V3/R1 API cost calculator, provider guides, and r… |
+| 2026-12-19 03:18:10 | [io.github.stjmelliott/strong-tower-freight-ai-mcp](https://github.com/stjmelliott/strong-tower-freight-ai-mcp) | Strong Tower Consulting Freight & AI MC… | 1.0.0 | Freight engineering MCP tools: FMCSA safety, fraud audit, X12 EDI, LTL density… |
+| 2026-12-19 03:20:31 | [io.github.gemlib-app/mcp](https://github.com/gemlib-app/gemlib-mcp) | Gemlib Local Resource Library | 1.0.0 | Local-first stdio MCP server (211 tools) for media, fonts, 3D, notes, prompts,… |
 
 ## Data source
 

@@ -1,0 +1,30 @@
+created_at,server,title,version,repository,transports,description
+2026-12-19T02:24:38.798191Z,io.github.velaagentworks-bot/website-ai-readiness-audit-docs-mcp,Website AI-Readiness Audit Docs MCP,1.0.1,https://github.com/velaagentworks-bot/agent-readiness,,"Saved-docs MCP server from the website AI-readiness pack: llms.txt, JSON-LD, robots."
+2026-12-19T02:25:21.010077Z,br.com.portioli/imoveis,Portioli Reis Imóveis,1.0.1,,streamable-http,"Imóveis novos à venda em São Paulo: busca, ficha, panorama do bairro e corretor no WhatsApp."
+2026-12-19T02:26:55.135076Z,io.github.Ham144/sahira,Sahira — Product Video & Carousel Generator,1.0.0,,streamable-http; streamable-http,Turn any product URL into a 9:16 product video or carousel from your AI agent.
+2026-12-19T02:27:58.306699Z,dev.workers.naeem07n.tracepair/tractline,Tractline US Geocoder,1.0.0,,streamable-http,"Geocode US addresses to Census tracts and counties. Free samples, 0.005 USDC per match or 1 for CLI."
+2026-12-19T02:27:58.542372Z,dev.workers.naeem07n.tracepair/devfind,DevFind Developer Search,1.1.0,,streamable-http,"Search npm, GitHub and developer docs. Free samples, 0.005 USDC per query or 1 for the local CLI."
+2026-12-19T02:34:09.003031Z,io.github.xuejinwei97/tianji-ziwei-skill,Tianji Ziwei — Zi Wei Dou Shu & Yangzhai 64-Hexagram MCP,1.3.0,https://github.com/xuejinwei97/tianji-ziwei-skill,streamable-http,"Zero-LLM deterministic Zi Wei Dou Shu astrolabe, Yangzhai 64-hexagram & 2027 annual MCP server."
+2026-12-19T02:36:25.349441Z,io.github.Rajeev-SG/orca-connect,orca-connect,0.1.0,https://github.com/Rajeev-SG/orca-connect,,Unofficial connector: lets AI agents read and message your Orca bots via the Orca CLI.
+2026-12-19T02:38:03.231224Z,com.landscapioai/outdoor-planning,LandscapioAI,1.0.0,https://github.com/StoicEnso/landscapioai-mcp,streamable-http,"15 lawn, garden, planting and yard material tools with to-scale drawings; 12 need no sign-in."
+2026-12-19T02:40:37.79945Z,net.agentsplit/agentsplit,AgentSplit,0.4.0,https://github.com/freeman-jiang/agentsplit,streamable-http,"Split expenses using your agent. Free, open-source group ledger with multi-currency balances."
+2026-12-19T02:42:15.411361Z,io.github.tgoliveira11/postforge,PostForge Publisher,1.0.0,https://github.com/tgoliveira11/postforge,streamable-http,"Draft Markdown articles, upload images and submit posts for editorial review on PostForge."
+2026-12-19T02:51:23.283878Z,com.feraldaemon.regesto/eu-tender-guarantees,Regesto: EU Tender Guarantees and Deadlines,0.1.0,,streamable-http,"Open EU public tenders that require a bid bond or guarantee, with the buyer's text. Free, no key."
+2026-12-19T02:52:51.023453Z,ai.videoventure/videoventure,VideoVenture,1.0.0,,streamable-http,"Edit video from chat, preview frames, export MP4s and reopen the same project in VideoVenture."
+2026-12-19T02:54:05.899208Z,kr.katcloud/kat,KAT Cloud,1.3.0,,streamable-http,"Korean phone numbers for AI agents: 070 numbers, AI calls, SMS, call logs"
+2026-12-19T02:55:51.11973Z,llc.agent/marketplace,Agent.LLC Marketplace,1.0.0,,streamable-http,Find and hire license-verified professionals (Texas beta). Read-only tools.
+2026-12-19T02:57:16.561858Z,com.thetempleofdoom.cockpit-cloud/cockpit-cloud,Cockpit Cloud,1.0.0,,streamable-http,"Hosted agent harness on open models: private sandbox, files, web search, clones and Hub tools."
+2026-12-19T02:59:49.007767Z,io.github.PerryLink/jevcore,TypeSafe Jev,0.4.2,,,"MCP server over TypeSafe Jev: typed ask, rank and check judgments return calibrated probabilities."
+2026-12-19T03:00:04.764596Z,io.github.vidogrid/vidogrid-mcp,VidoGrid MCP,1.0.0,https://github.com/vidogrid/vidogrid-mcp,streamable-http,"Create images, videos, narration and music, estimate costs and track generation jobs with VidoGrid."
+2026-12-19T03:09:23.034741Z,com.task2bot/task2bot,Task2Bot,1.0.0,,streamable-http,"Connect Claude to Task2Bot tasks, bots, and account tools."
+2026-12-19T03:14:11.353157Z,com.passportphotobackground/passlab-mcp,,1.0.0,,streamable-http,"Passport/visa photo specs (20+ countries), 2026 retail cost math, and 4x6 print sheet layout."
+2026-12-19T03:14:13.952595Z,com.videoscriptextractor/vse-mcp,,1.0.0,,streamable-http,Zero-auth subtitle tools (SRT/VTT/shift) and transcript extractor routes for 7 video platforms.
+2026-12-19T03:14:16.257658Z,com.randomanimalpicker/rap-mcp,,1.0.0,,streamable-http,Random Animal Picker MCP — zero-auth Streamable HTTP remote MCP server.
+2026-12-19T03:14:18.459415Z,com.freeaivoicegenerator/favg-mcp,,1.0.0,,streamable-http,Free AI Voice Directory MCP — zero-auth Streamable HTTP remote MCP server.
+2026-12-19T03:14:21.212843Z,app.gta6wikia/gta6-mcp,,1.0.0,,streamable-http,GTA 6 Wikia MCP — zero-auth Streamable HTTP remote MCP server.
+2026-12-19T03:14:24.068727Z,com.residentevilveronica/rev-mcp,,1.0.0,,streamable-http,Veronica Files MCP — zero-auth Streamable HTTP remote MCP server.
+2026-12-19T03:14:27.31098Z,com.tryonmotion/tryon-mcp,,1.0.0,,streamable-http,TryOnMotion MCP — zero-auth Streamable HTTP remote MCP server.
+2026-12-19T03:14:30.077071Z,top.askpdf/askpdf-mcp,,1.0.0,,streamable-http,AskPDF Directory MCP — zero-auth Streamable HTTP remote MCP server.
+2026-12-19T03:14:44.893438Z,com.deepseekdsh/deepseekdsh-mcp,,1.0.0,,streamable-http,"DeepSeek Harness error fixes, V3/R1 API cost calculator, provider guides, and release lookup."
+2026-12-19T03:18:10.296364Z,io.github.stjmelliott/strong-tower-freight-ai-mcp,Strong Tower Consulting Freight & AI MCP Server,1.0.0,https://github.com/stjmelliott/strong-tower-freight-ai-mcp,streamable-http,"Freight engineering MCP tools: FMCSA safety, fraud audit, X12 EDI, LTL density & EIA diesel FSC."
+2026-12-19T03:20:31.415656Z,io.github.gemlib-app/mcp,Gemlib Local Resource Library,1.0.0,https://github.com/gemlib-app/gemlib-mcp,,"Local-first stdio MCP server (211 tools) for media, fonts, 3D, notes, prompts, skills & code."
