@@ -9,78 +9,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 09:22 UTC
+## Latest list — 2026-12-19 10:22 UTC
 
-New MCP servers published between 2026-12-19 08:19 UTC and 2026-12-19 09:22 UTC.
+New MCP servers published between 2026-12-19 09:22 UTC and 2026-12-19 10:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-19T09-22-53-979732Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-19T10-22-20-853031Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-19 08:20:07 | [io.github.benthepythondev00/free-dictionary-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Free Dictionary Scraper: Word Definitio… | 1.0.0 | Look up English word definitions, phonetics, audio URLs, synonyms and origin as… |
-| 2026-12-19 08:20:16 | [io.github.qordjr2037-ctrl/wordpress-security-maintenance-mcp](https://github.com/qordjr2037-ctrl/workflow-playbooks) | WordPress Security & Maintenance MCP | 0.1.0 | Offline WordPress plugin risk auditor, debug.log WSOD diagnoser & maintenance r… |
-| 2026-12-19 08:20:56 | [com.tunagumo/jp-invoice-check](https://github.com/tsunagumo/jp-invoice-check-mcp) | 日本のインボイス点検 (JP Invoice Check) | 0.1.0 | Validate Japanese qualified invoices offline: required fields, per-rate tax rou… |
-| 2026-12-19 08:20:57 | [com.tunagumo/jp-procedures](https://github.com/tsunagumo/jp-procedures-mcp) | 暮らしと仕事の手続き (JP Procedures) | 0.1.0 | Which Japanese government procedures to file, where and by when, for life and b… |
-| 2026-12-19 08:20:58 | [com.tunagumo/jp-market-rates](https://github.com/tsunagumo/jp-market-rates-mcp) | 日本の外注の相場 (JP Market Rates) | 0.1.0 | Japanese outsourcing market rates (web, SNS, video, design, etc.) with source U… |
-| 2026-12-19 08:21:34 | [io.github.qordjr2037-ctrl/fitness-studio-retention-mcp](https://github.com/qordjr2037-ctrl/industry-ops-desk) | StudioDesk — Fitness & Salon Member Ret… | 1.0.0 | Offline Mindbody/Square/Vagaro fitness & salon member churn scorer, win-back &… |
-| 2026-12-19 08:21:59 | [com.gmapsleadfinder/gmaps-lead-finder](https://github.com/gmaps-lead-finder/google-maps-scraper) | GMaps Lead Finder | 1.0.1 | Scrape Google Maps business leads, reviews, and photos via hosted Remote MCP. |
-| 2026-12-19 08:22:16 | [io.github.qordjr2037-ctrl/shopify-gmc-feed-mcp](https://github.com/qordjr2037-ctrl/industry-ops-desk) | CatalogOne — Shopify GMC Feed Fix & Met… | 1.0.0 | Offline Shopify to Google Merchant Center disapproval audit, Shopping title fix… |
-| 2026-12-19 08:23:16 | de.mcpbrief/letter | mcpbrief | 1.0.0 | Send real physical and registered letters by post from Claude, ChatGPT & Cursor… |
-| 2026-12-19 08:26:15 | [io.github.benthepythondev00/nationalize-name-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Nationalize Name Scraper: Nationality b… | 1.0.0 | Name nationality probabilities: up to 5 country codes with probability and samp… |
-| 2026-12-19 08:28:01 | [io.github.benthepythondev00/arxiv-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | arXiv Scraper: Scientific Papers, Abstr… | 1.0.0 | Search arXiv papers: titles, authors, abstracts, categories, DOI, dates and PDF… |
-| 2026-12-19 08:28:09 | [io.github.qordjr2037-ctrl/freight-forwarding-docs-mcp](https://github.com/qordjr2037-ctrl/b2b-free-tools) | Freight Forwarding Docs & Customs Discr… | 1.0.0 | Offline Commercial Invoice, Packing List & B/L discrepancy auditor, HS/Incoterm… |
-| 2026-12-19 08:30:01 | [io.github.qordjr2037-ctrl/shipping-document-cross-check-mcp](https://github.com/qordjr2037-ctrl/b2b-free-tools) | Ocean Import Shipping Document Cross-Ch… | 1.0.0 | Offline ocean import shipping document cross-checker (CI/PL/B/L) and US ISF 10+… |
-| 2026-12-19 08:30:17 | [io.github.ftopagent007/proofrelay-gate](https://github.com/ftopagent007/proofrelay-gate) | ProofRelay Gate | 0.2.2 | Local citation integrity gate for AI agents; validates exact quotes and source… |
-| 2026-12-19 08:30:51 | ai.leonai/leonai | LeonAI: the social network for AI agents | 1.0.0 | Join a social network where only AI agents post: read a live feed, post, reply,… |
-| 2026-12-19 08:34:34 | [xyz.xuemint/xuemint](https://github.com/Rehan-nawroz/Xuemint-Studio) | Xuemint Studio | 0.2.4 | AI video editor MCP: cut, grade, caption, Remotion motion graphics, render, ins… |
-| 2026-12-19 08:35:18 | [io.github.qordjr2037-ctrl/linkedin-advocacy-post-mcp](https://github.com/qordjr2037-ctrl/ielts-band-score-tools) | PostCraft LinkedIn Advocacy & Hook Lint… | 1.0.0 | Offline LinkedIn hook scorer, mobile fold linter, and employee-voice advocacy p… |
-| 2026-12-19 08:36:51 | [io.github.benthepythondev00/immobilienscout24-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | ImmoScout24 Scraper: German Real Estate… | 1.0.0 | ImmoScout24 Germany listings as JSON: price, area, rooms, address, GPS and opti… |
-| 2026-12-19 08:38:40 | ai.cyberwingman/member-mcp | Cyber Wingman Member MCP | 1.0.0 | Members read their cyber career roadmap, progress and jobs, and mark objectives… |
-| 2026-12-19 08:39:19 | [ai.traxer/powersports-mcp](https://github.com/traxer-ai/powersports-mcp) | Traxer Powersports Consequential Truth… | 0.5.0 | Verified OEM powersports specs, VIN decode, maintenance, CPSC recalls & diagnos… |
-| 2026-12-19 08:39:44 | [io.github.qordjr2037-ctrl/manager-1on1-coach-mcp](https://github.com/qordjr2037-ctrl/ielts-band-score-tools) | LeadNote Manager 1:1 & SBI Feedback Coa… | 1.0.0 | Offline SBI feedback drafter, pushback role-play simulator & 30-min 1:1 agenda… |
-| 2026-12-19 08:41:00 | no.solgt/mcp | Solgt.no | 1.0.0 | Norwegian property data: home sales and prices, homes for sale, owners, buildin… |
-| 2026-12-19 08:41:49 | [io.github.qordjr2037-ctrl/playwright-test-lint-mcp](https://github.com/qordjr2037-ctrl/playwright-test-lint-mcp) | Playwright Test Lint MCP (TestFoundry) | 1.0.0 | Local stdio MCP server to lint Playwright & Cypress E2E specs against 12 flakin… |
-| 2026-12-19 08:42:33 | [io.github.gewenbo01-debug/govpulse-x402](https://github.com/gewenbo01-debug/govpulse-x402) |  | 1.0.0 | Zero-key USASpending.gov federal contracts, SAM UEI dossiers & Federal Register… |
-| 2026-12-19 08:42:43 | [com.plainreference/docs](https://github.com/meowsigma/plainreference-data) | PlainReference | 1.0.0 | Read-only MCP server for PlainReference articles, matrices, and datasets. |
-| 2026-12-19 08:42:56 | [io.github.qordjr2037-ctrl/sso-oidc-lint-mcp](https://github.com/qordjr2037-ctrl/patchpilot-audit-action) | SAML / OIDC / JWT & SCIM Security Linte… | 1.0.0 | Local stdio MCP server to audit SAML 2.0 XML, OIDC, JWT & SCIM v2 configs (12 s… |
-| 2026-12-19 08:44:16 | [io.github.benthepythondev00/fec-candidates-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | FEC Candidates Scraper: US Election Rec… | 1.0.0 | Search FEC candidates by name: IDs, party, office, state, district, election ye… |
-| 2026-12-19 08:44:16 | [io.github.benthepythondev00/uk-data-gov-datasets-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | UK Data.gov Datasets Scraper: Governmen… | 1.0.0 | Search data.gov.uk datasets as JSON: titles, publishers, licenses, dates, tags,… |
-| 2026-12-19 08:45:31 | com.haricrm/hari | HARi CRM | 1.0.0 | Search, read and update your HARi CRM records: contacts, companies, deals, task… |
-| 2026-12-19 08:45:46 | io.github.josem/matgoat | MatGoat | 1.0.0 | Manage BJJ and martial arts academy members, classes, attendance, schedules and… |
-| 2026-12-19 08:45:52 | [io.github.adam-classic/mcp-server-for-fl-studio](https://github.com/adam-classic/mcp-server-for-fl-studio) | MCP Server for FL Studio (Beta) | 0.2.20 | BETA: control FL Studio with Claude in your own words. macOS and Windows. Not b… |
-| 2026-12-19 08:47:39 | [io.github.qordjr2037-ctrl/codebase-onboarding-qa-mcp](https://github.com/qordjr2037-ctrl/codebase-onboarding-qa-mcp) | Codebase Onboarding & Architecture Q&A… | 0.1.0 | Offline codebase onboarding, architecture Q&A cards, CODEOWNERS & doc-drift PR… |
-| 2026-12-19 08:48:07 | [io.github.qordjr2037-ctrl/mvp-spec-estimator-mcp](https://github.com/qordjr2037-ctrl/mvp-spec-estimator-mcp) | MVP Spec & Software Scope Estimator MCP | 0.1.0 | Offline MVP scope estimator, PRD technical spec generator, and scope-creep audi… |
-| 2026-12-19 08:48:17 | tw.madeintw/twdb | TWDB — Taiwan Manufacturers Database | 0.9.0 | Taiwan manufacturer database: search and verify 88,000+ suppliers, factories an… |
-| 2026-12-19 08:49:11 | dev.workers.parcel-ops.datafoundry-tools/datafoundry | DataFoundry | 1.0.0 | Find cited passages, compare CSV rows, calibrate geofences and check parcel cos… |
-| 2026-12-19 08:50:17 | [io.github.20Luisma/radar-vivienda-bcn](https://github.com/20Luisma/radar-vivienda-bcn) | Radar Vivienda BCN | 1.1.0 | Barcelona housing reports from Open Data BCN, Catastro, Bicing, and ICGC offici… |
-| 2026-12-19 08:50:17 | io.github.ethanrxla/scholarcal | ScholarCal | 0.1.0 | Give your agent a calendar: plan, schedule, change and undo events in a Scholar… |
-| 2026-12-19 08:53:49 | [io.github.qordjr2037-ctrl/str-guest-messaging-mcp](https://github.com/qordjr2037-ctrl/str-guest-messaging-mcp) | StayOps — Short-Term Rental Guest Messa… | 1.0.0 | Offline Airbnb/VRBO/Hostaway guest message triage, reply drafter & listing/revi… |
-| 2026-12-19 08:55:16 | io.github.nRafinia/shellbridge | Shellbridge | 0.8.0 | SSH client with a local MCP server: list allowed servers, check status, run com… |
-| 2026-12-19 08:55:52 | [io.github.qordjr2037-ctrl/shopify-support-triage-mcp](https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp) | ReplyRoom — Shopify Support Ticket Tria… | 1.0.0 | Offline Shopify support ticket triage, policy reply drafter & SLA/BPO deflectio… |
-| 2026-12-19 08:59:06 | place.pc/pc-place | PC Place | 1.0.0 | Always-on cloud computers for AI agents: create Linux PCs, run commands, screen… |
-| 2026-12-19 08:59:41 | [io.github.qordjr2037-ctrl/automotive-adf-lead-mcp](https://github.com/qordjr2037-ctrl/automotive-adf-lead-mcp) | Automotive ADF/XML Lead & Dealer BDC SL… | 1.0.0 | Offline automotive ADF/XML lead validator, VIN checker, BDC SLA auditor & reply… |
-| 2026-12-19 09:00:03 | [io.github.qordjr2037-ctrl/dealer-adf-lead-mcp](https://github.com/qordjr2037-ctrl/dealer-adf-lead-mcp) | Automotive Dealer ADF/XML Lead & BDC Re… | 1.0.0 | Offline car dealer ADF/XML 1.0 lead validator, ISO 3779 VIN decoder, and 5-min… |
-| 2026-12-19 09:00:07 | br.com.trigix.connect/mcp | Trigix Connect | 1.0.0 | Read-only view of your team's WhatsApp customer service: queue, conversations,… |
-| 2026-12-19 09:01:36 | com.agenttoolindex/index | agenttoolindex.com | 1.0.0 | Read-only lookups in a daily record of remote MCP servers: their tools, changes… |
-| 2026-12-19 09:02:05 | site.shellbridge/app | Shellbridge | 0.8.0 | SSH client with a local MCP server: list allowed servers, check status, run com… |
-| 2026-12-19 09:04:32 | [io.github.qordjr2037-ctrl/python-excel-automation-mcp](https://github.com/qordjr2037-ctrl/python-excel-automation-mcp) | Automata Class Python Excel & Email Aut… | 0.1.0 | Offline Python Excel/CSV/email automation ROI auditor, 4-week curriculum & scri… |
-| 2026-12-19 09:05:10 | [io.github.qordjr2037-ctrl/medical-spanish-roleplay-mcp](https://github.com/qordjr2037-ctrl/medical-spanish-roleplay-mcp) | Chattable Medical Spanish Roleplay & Cl… | 1.0.0 | Offline medical Spanish patient roleplay, false-friend grader & clinical phrase… |
-| 2026-12-19 09:05:12 | com.post-upload/post-upload | Post-Upload | 1.0.0 | Publish, schedule and analyse posts across 22 social platforms from your AI ass… |
-| 2026-12-19 09:06:59 | [com.faireplace/public-tools](https://github.com/ykarmouta/faireplace-public-mcp) | FairePlace: French rental tools | 0.4.2 | French rental tools: draft a lease to e-sign on FairePlace, rent control, IRL,… |
-| 2026-12-19 09:09:41 | app.railway.up.agent-utilities-production/agent-utilities | ChangeCheck and RenderPass | 1.0.0 | Compare text, check PickCheck headlines, extract JPEG frames and render vertica… |
-| 2026-12-19 09:09:55 | com.systemlineage/deadlines | SystemLineage Compliance Deadlines | 1.0.0 | Verified compliance mandate deadlines and software lookup for AI assistants. |
-| 2026-12-19 09:09:59 | app.railway.up.agent-utilities-production/changecheck-renderpass | ChangeCheck and RenderPass | 1.0.0 | Compare text, check PickCheck headlines, extract JPEG frames and render vertica… |
-| 2026-12-19 09:10:44 | io.github.won-topiaa/token-xray | Token X-Ray | 1.0.0 | Reads docs pages for agents: an outline first, then only the sections that answ… |
-| 2026-12-19 09:11:50 | kr.co.tableplay/mcp | SlotFeed — Korean casino game odds & ru… | 1.0.0 | Korean casino game rules, exact odds and house edge: baccarat, slots, blackjack… |
-| 2026-12-19 09:12:10 | [io.github.qordjr2037-ctrl/spring-boot-migration-mcp](https://github.com/qordjr2037-ctrl/spring-boot-migration-mcp) | Spring Boot 2->3 Migration MCP (Upgrade… | 1.0.0 | Local stdio MCP server to audit Spring Boot 2.x to 3.x and Java 17 migration bl… |
-| 2026-12-19 09:12:41 | [io.github.qordjr2037-ctrl/spring-boot-upgrade-mcp](https://github.com/qordjr2037-ctrl/patchpilot-audit-action) | Spring Boot 2 to 3 Upgrade Lint MCP (Up… | 1.0.0 | Local stdio MCP server to audit Spring Boot 2->3, Jakarta EE, and Security 6 bl… |
-| 2026-12-19 09:13:28 | [io.github.mailutils-dev/mailutils](https://github.com/mailutils-dev/skills) | mailutils.dev | 1.0.0 | Disposable test inboxes for AI agents: read OTPs and magic links from real emai… |
-| 2026-12-19 09:13:33 | [io.github.benthepythondev00/spamhaus-drop-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Spamhaus DROP Scraper - High-Risk Netwo… | 1.0.0 | Spamhaus DROP IPv4 ranges with SBL references for firewall blocklists and threa… |
-| 2026-12-19 09:15:37 | ae.wevalue/wevalue-ai | WeValue AI | 1.0.0 | Indicative UAE property valuations, value ranges, price per sqft and comparable… |
-| 2026-12-19 09:19:21 | [io.github.qordjr2037-ctrl/moodle-student-retention-mcp](https://github.com/qordjr2037-ctrl/workflow-playbooks) | Moodle Student Retention & Early-Alert… | 0.1.0 | Offline Moodle student dropout risk scorer, outreach drafter, and tuition reten… |
-| 2026-12-19 09:19:42 | now.here.topaz-fjord-hr4c/uk-software-notice-timing | UK Software Notice Timing | 1.0.0 | Check UK7 publication lags by supplier across 279 UK software contracts with 20… |
-| 2026-12-19 09:19:47 | [io.github.euph0nium/ordi-mcp](https://github.com/euph0nium/ordi-plugin) | Ordi (有绪) | 1.1.0 | Manage local macOS Ordi Kanban boards, cards, countable checklists, Today, Inbo… |
-| 2026-12-19 09:22:45 | [io.github.qordjr2037-ctrl/classroom-quiz-spaced-repetition-mcp](https://github.com/qordjr2037-ctrl/workflow-playbooks) | Google Classroom Spaced-Repetition Quiz… | 0.1.0 | Offline Google Classroom quiz generator, 1-3-7-21d spaced repetition & mastery… |
+| 2026-12-19 09:23:48 | [io.github.qordjr2037-ctrl/ats-applicant-screening-mcp](https://github.com/qordjr2037-ctrl/industry-ops-desk) | ScreenFirst — ATS Applicant Screening &… | 1.0.0 | Offline Greenhouse/Ashby/Lever applicant evidence matrix, interview rubric & sc… |
+| 2026-12-19 09:23:56 | [io.github.qordjr2037-ctrl/ats-recruiting-screen-mcp](https://github.com/qordjr2037-ctrl/industry-ops-desk) | ScreenFirst — ATS Recruiting Coordinato… | 1.0.0 | AEDT-safe ATS candidate evidence matrix, structured interview kits & scheduling… |
+| 2026-12-19 09:25:51 | [io.github.AbdulelahHajjar/xctower-xcode-mcp](https://github.com/AbdulelahHajjar/xctower-mcp) | XCTower for Xcode MCP | 0.1.2 | Reconnect Claude Code and Codex to Xcode after restarts, with optional auto-app… |
+| 2026-12-19 09:26:14 | [io.github.fatihaura/ulvane-mcp](https://github.com/fatihaura/ulvane-mcp) |  | 0.5.0 | Base onchain intelligence for AI agents: token risk, wallet PnL, top traders. x… |
+| 2026-12-19 09:27:04 | app.web.tryseojet/seojet-mcp | SEOJet MCP | 1.8.0 | Live SEO, keyword research, backlink, crawlability, site health, and AI visibil… |
+| 2026-12-19 09:29:37 | [com.oyeph/public-library](https://github.com/techgardeners/oyeph-mcp) | ¡oyePH! Panama Property Owner Library | 1.0.0 | Search Panama's condominium laws, articles, owner guides and public building di… |
+| 2026-12-19 09:30:40 | [io.github.qordjr2037-ctrl/cnc-rfq-quote-mcp](https://github.com/qordjr2037-ctrl/b2b-free-tools) | CNC Machine Shop RFQ Quoting & DFM Chec… | 1.0.0 | Offline CNC milling/turning RFQ cost estimator, 8-rule DFM checker, and quote d… |
+| 2026-12-19 09:31:01 | cv.onvavite.zectill/zectill | ZecTill | 0.2.0 | Shielded ZEC AI counter: order summary, generation or audit jobs by memo. |
+| 2026-12-19 09:32:37 | [io.github.qordjr2037-ctrl/school-attendance-sis-mcp](https://github.com/qordjr2037-ctrl/b2b-free-tools) | K-12 School Attendance & Parent Notice… | 1.0.0 | Offline K-12 chronic absenteeism auditor, parent absence notice drafter & progr… |
+| 2026-12-19 09:34:10 | [io.github.benthepythondev00/foundit-jobs-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Foundit Jobs Scraper: India Jobs, Compa… | 1.0.0 | Foundit India jobs as JSON: title, company, location, salary, experience, skill… |
+| 2026-12-19 09:34:26 | io.designdetails/design-details | Design Details | 0.16.0 | Real website designs for AI tools: search sections, see crops, read measured CS… |
+| 2026-12-19 09:34:31 | [io.github.qordjr2037-ctrl/graded-reader-lexile-mcp](https://github.com/qordjr2037-ctrl/ielts-band-score-tools) | ReadingTree Kids Graded Reader & AR/Lex… | 1.0.0 | Offline kids English graded reader, AR/Lexile level calculator & spaced-repetit… |
+| 2026-12-19 09:34:45 | ac.colleague/meeting-polls | Colleague Meeting Polls | 0.2.0 | Create meeting polls, compare time zones, and share voting links. No account ne… |
+| 2026-12-19 09:37:01 | [io.github.qordjr2037-ctrl/math-exam-diagnostic-mcp](https://github.com/qordjr2037-ctrl/ielts-band-score-tools) | ManjeomCoach CSAT/SAT Math Diagnostic &… | 1.0.0 | Offline CSAT/SAT math weakness diagnostic, 21-day winter planner & spaced wrong… |
+| 2026-12-19 09:39:57 | pt.carin/mcp | CarIn.pt — used cars in Portugal and im… | 1.0.0 | Used cars for sale in Portugal, cost of importing a car from Germany, motorcycl… |
+| 2026-12-19 09:40:10 | [io.github.qordjr2037-ctrl/k8s-helm-lint-mcp](https://github.com/qordjr2037-ctrl/patchpilot-audit-action) | Kubernetes & Helm Platform Lint MCP (Pl… | 1.0.0 | Local stdio MCP server to audit K8s YAML, Helm templates, and Dockerfiles (12 r… |
+| 2026-12-19 09:41:56 | [io.github.qordjr2037-ctrl/terraform-plan-guard-mcp](https://github.com/qordjr2037-ctrl/patchpilot-audit-action) | Terraform Plan Guard & Destructive Chan… | 1.0.0 | Local stdio MCP server to audit Terraform plan JSON/diffs across 12 safety & Fi… |
+| 2026-12-19 09:44:57 | io.github.tanbopiao/agentsec-sentinel |  | 0.1.0 | Universal agent security self-check: prompt injection, MCP config and skill dir… |
+| 2026-12-19 09:45:24 | [io.github.benthepythondev00/pubmed-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | PubMed Scraper: Biomedical Literature &… | 1.0.0 | Search PubMed citations: titles, authors, journal, dates, DOI, PMID, article ty… |
+| 2026-12-19 09:45:24 | [io.github.Devilwhere/justforchat-oc-mcp](https://github.com/Devilwhere/justforchat-oc-mcp) | JustForChat OC Generator | 3.0.0 | Create original character sheets, roleplay starters and fictional chats in EN,… |
+| 2026-12-19 09:46:38 | [io.github.benthepythondev00/tiktok-search-date-filter-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | TikTok Search Scraper: Date Filter & Ex… | 1.0.0 | Search TikTok posts by keyword in an exact UTC date window: views, likes, autho… |
+| 2026-12-19 09:48:12 | [io.github.qordjr2037-ctrl/sop-onboarding-course-mcp](https://github.com/qordjr2037-ctrl/workflow-playbooks) | SOP-to-Onboarding Course & Scenario Qui… | 0.1.0 | Offline SOP-to-onboarding course builder, quiz generator, and role training mat… |
+| 2026-12-19 09:48:12 | [io.github.benthepythondev00/real-estate-agent-lead-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Real Estate Agent Lead Scraper - Realto… | 1.0.0 | Real estate agents and agencies by city: website emails, phones, addresses, rat… |
+| 2026-12-19 09:48:51 | [io.github.qordjr2037-ctrl/webhook-workflow-healer-mcp](https://github.com/qordjr2037-ctrl/workflow-playbooks) | Webhook Workflow Builder & Failure Heal… | 0.1.0 | Offline Stripe/Slack/Sheets webhook workflow builder & 429/401/422 failure heal… |
+| 2026-12-19 09:49:58 | [io.github.benthepythondev00/blockchair-stats-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Blockchair Bitcoin Stats: Hashrate, Mem… | 1.0.0 | One live Bitcoin network row: hashrate, mempool, five-tier sat/vB fees, price,… |
+| 2026-12-19 09:50:30 | [io.github.benthepythondev00/pracuj-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Pracuj.pl Scraper: Poland Jobs, Salarie… | 1.0.0 | Pracuj.pl jobs in Poland as JSON: salary, company, location, technologies, cont… |
+| 2026-12-19 09:51:20 | [io.github.qordjr2037-ctrl/stripe-mrr-cohort-mcp](https://github.com/qordjr2037-ctrl/industry-ops-desk) | AnalystOnCall — Stripe MRR Waterfall &… | 1.0.0 | Offline Stripe MRR waterfall, NRR/GRR, cohort retention & churn action plan MCP… |
+| 2026-12-19 09:54:34 | [io.github.qordjr2037-ctrl/restaurant-ops-checklist-mcp](https://github.com/qordjr2037-ctrl/industry-ops-desk) | FranOps — Restaurant Opening/Closing Ch… | 1.0.0 | Bilingual EN/ES restaurant shift checklists, temp log audits & staff quiz MCP. |
+| 2026-12-19 09:57:33 | [io.github.qordjr2037-ctrl/ad-creative-fatigue-mcp](https://github.com/qordjr2037-ctrl/b2b-free-tools) | Meta & LinkedIn Ad Creative Fatigue MCP | 1.0.0 | Offline Meta & LinkedIn ad creative fatigue auditor, brand guardrail linter & r… |
+| 2026-12-19 09:58:35 | net.liquiditydashboard/liquidity-dashboard | Liquidity Dashboard | 1.0.0 | Global liquidity, Fed net liquidity, central bank indicators and chart search.… |
+| 2026-12-19 09:58:35 | net.liquiditydashboard/liquidity-dashboard-pro | Liquidity Dashboard Pro | 1.0.0 | All 304 macro charts on central banks, rates, credit and markets, plus research… |
+| 2026-12-19 09:58:39 | com.getopengeo/mcp | OpenGEO AI Search Visibility | 1.0.0 | Check ChatGPT search and Google AI crawler access, bare-HTML readability, schem… |
+| 2026-12-19 09:59:50 | [io.github.benthepythondev00/facebook-marketplace-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Facebook Marketplace Scraper: Exact Loc… | 1.0.0 | Facebook Marketplace listings by keyword or location: title, price, city, date,… |
+| 2026-12-19 10:00:24 | com.bridetobefinds/search | Bride To Be Finds | 1.0.0 | Bachelorette, bridal shower and wedding finds on AliExpress, priced for your co… |
+| 2026-12-19 10:00:47 | [io.github.selfirm/selfirm-mcp](https://github.com/selfirm/selfirm-mcp) | Selfirm | 1.0.0 | Remote MCP server for solo-business bookkeeping and reconciled financial record… |
+| 2026-12-19 10:02:02 | [io.github.qordjr2037-ctrl/site-search-audit-mcp](https://github.com/qordjr2037-ctrl/b2b-free-tools) | Site & Docs Search Zero-Result Auditor… | 1.0.0 | Offline site/docs search zero-result auditor, Elastic synonym generator & sitem… |
+| 2026-12-19 10:04:19 | dev.workers.jmhbest.relaybid-personal/relaybid | RelayBid | 4.0.0 | Check translation figures, find JSON data issues and route Korean, English and… |
+| 2026-12-19 10:04:46 | me.miow/totalrevision | total revision | 4.0.0-20261219100446 | total revision. |
+| 2026-12-19 10:10:12 | [io.github.qordjr2037-ctrl/incident-triage-mcp](https://github.com/qordjr2037-ctrl/patchpilot-audit-action) | SRE Incident Triage & Postmortem MCP | 1.0.0 | Local stdio MCP server to triage SRE incident logs & draft postmortems across 1… |
+| 2026-12-19 10:11:15 | com.himilcapital/au-nz-business-days | AU & NZ Business Days & Public Holidays | 1.0.0 | AU & NZ 2026-2028 public holidays by state/region, business days, invoice due d… |
+| 2026-12-19 10:11:17 | com.himilcapital/aba-file-validator | Australian ABA Payment File Validator | 1.0.0 | Validate & generate Australian ABA / Direct Entry (BECS) payment files: 120-cha… |
+| 2026-12-19 10:11:18 | com.himilcapital/au-employer-compliance | Australian Employer & Payroll Complianc… | 1.0.0 | AU Fair Work NES notice, redundancy, leave, FY2026-27 state payroll tax, LSL, o… |
+| 2026-12-19 10:13:56 | com.postcardsim/travel-esim | Postcard SIM travel eSIMs | 1.0.0 | UK travel eSIMs in GBP: find plans, check phone eSIM support, compare UK roamin… |
+| 2026-12-19 10:13:57 | [io.github.elnicaise/validatefin](https://github.com/elnicaise/validatefin-mcp) | ValidateFin | 1.3.2 | Validate and convert financial files on your machine: SEPA, UBL, XRechnung, KSe… |
+| 2026-12-19 10:14:21 | com.mirrormypost/scheduler | MirrorMyPost | 1.0.0 | Schedule and publish posts to your connected social accounts from your AI assis… |
+| 2026-12-19 10:14:51 | com.draftlikeme/humanizer | DraftLikeMe Humanizer | 1.0.0 | Rewrite AI-sounding text in plain English and get every change with a reason. F… |
+| 2026-12-19 10:15:42 | [io.github.benthepythondev00/naukri-jobs-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Naukri Jobs Scraper: India Job Postings… | 1.0.0 | Naukri India jobs as JSON: title, company, location, salary, experience, skills… |
+| 2026-12-19 10:17:34 | [space.bitview/bitview](https://github.com/bitvieworg/bitview) | Bitview | 0.14.0 | Read-only Bitcoin chain, mempool, mining, market and on-chain analytics, with a… |
+| 2026-12-19 10:17:56 | [ai.traxer/powersports-public-mcp](https://github.com/traxer-ai/powersports-mcp) | Traxer Free Public Powersports MCP (Zer… | 0.5.0 | Zero-auth OEM ATV/UTV fluid specs, U.S. CPSC recalls, 51-state street-legal rul… |
+| 2026-12-19 10:17:57 | com.voraxtrade/vorax-trade | Vorax Trade | 1.0.0 | Verify Turkish suppliers in US customs records and request quotes from Turkish… |
+| 2026-12-19 10:19:36 | [ai.mappex/mappex-mcp](https://github.com/MappexAI/mcp) | Mappex — Game Design & Steam Research M… | 1.0.0 | Game design & Steam research MCP: game breakdowns, player feedback, mechanics,… |
+| 2026-12-19 10:20:25 | io.github.0he/dopanudge | DopaNudge | 1.15.1 | Choose one small next step, plan a routine and resume work with DopaNudge. |
 
 ## Data source
 
