@@ -1,0 +1,40 @@
+created_at,server,title,version,repository,transports,description
+2026-12-19T00:22:40.842692Z,nyc.dish/dish,DISH: critic-picked NYC restaurants and bars,1.0.0,,streamable-http,"Critic-picked NYC restaurants and bars: Michelin, NYT, James Beard, Eater. Hours, open now, dishes."
+2026-12-19T00:22:58.373179Z,com.feraldaemon.a11y/pdf-check,A11y Register PDF Check,1.0.0,,streamable-http,"Check a public PDF for screen-reader barriers: tags, alt text, headings, tables, title, language."
+2026-12-19T00:23:15.057204Z,com.dotflags/dotflags,DOTFlags,1.0.0,,streamable-http,"Check any USDOT or MC number: FMCSA authority, insurance, revocations and linked carriers."
+2026-12-19T00:23:57.678331Z,com.chaserelay/chaserelay,ChaseRelay,1.0.0,,streamable-http,"Xero invoice payment reminders by SMS from your own Twilio number, with dry-run previews."
+2026-12-19T00:24:32.51906Z,com.dutydiff/dutydiff,DutyDiff,1.0.0,,streamable-http,"US HTS duty lookup: stacked duty by origin (Section 301, IEEPA, 232) and rate-change alerts."
+2026-12-19T00:25:07.592417Z,com.grantdiff/grantdiff,GrantDiff,1.0.0,,streamable-http,"Search IRS 990-PF private foundation grants by funder or grantee, with payout-gap alerts."
+2026-12-19T00:25:43.222669Z,com.holdrelay/holdrelay,HoldRelay,1.0.0,,streamable-http,For CPAs: waits on IRS and state tax hold lines and rings you when a live agent answers.
+2026-12-19T00:26:18.230362Z,com.planfilings/planfilings,PlanFilings,1.0.0,,streamable-http,"Form 5500 data for 401(k) and health plans: broker commissions, vendor fees, filing alerts."
+2026-12-19T00:26:52.999208Z,com.remitbatch/remitbatch,RemitBatch,1.0.0,,streamable-http,Match customer remittances to open Xero invoices to the cent and stage a Xero batch payment.
+2026-12-19T00:27:27.956946Z,com.sbaintel/sbaintel,SBAIntel,1.0.0,,streamable-http,"Find SBA 7(a) and 504 lenders by industry, state and loan size, plus franchise charge-off rates."
+2026-12-19T00:27:49.682287Z,io.github.MayankChaba/filingkit,"FilingKit — SEC EDGAR, Form 4 Insider & XBRL MCP",1.0.0,https://github.com/MayankChaba/filingkit-mcp,streamable-http,"Remote SEC EDGAR MCP: Form 4 XML insider trades, US-GAAP XBRL financials, 8-K & 13D/13G search."
+2026-12-19T00:28:03.101332Z,com.useshallmatrix/shallmatrix,ShallMatrix,1.0.0,,streamable-http,Turn a federal RFP or SAM.gov notice into a page-cited compliance matrix of every shall/must.
+2026-12-19T00:28:37.968745Z,com.trialdiff/trialdiff,TrialDiff,1.0.0,,streamable-http,"Daily ClinicalTrials.gov change alerts: completion dates, status, enrollment, results posted."
+2026-12-19T00:31:56.230093Z,net.todoist/automations,Todoist Automations,4.6.3,,streamable-http,"Official Automations MCP server. Build, run and fix Todoist automations. Hosted, no API key needed."
+2026-12-19T00:32:58.536347Z,dev.risks/security-skills,Security Skills,0.2.0,,streamable-http,"Search and read 818 step-by-step security guides. Read-only, no account needed."
+2026-12-19T00:33:01.742973Z,io.github.mrshinds/naver-mcp,naver-mcp,0.2.0,https://github.com/mrshinds/naver-mcp,,"Naver Mail, Calendar and Maps in one MCP server, with a schedule-to-departure-time tool."
+2026-12-19T00:33:32.549463Z,cn.baikal50/xiaobei,小贝 · 贝加尔湖50径,1.0.0,,streamable-http,贝加尔湖50径（西岸约50公里徒步）路线事实、后勤服务与条款；只读，无鉴权。
+2026-12-19T00:38:46.870383Z,io.github.jackpas23/pitstop,Pitstop for Claude Code,0.4.0,https://github.com/jackpas23/pitstop,,Check a local Claude Code task queue and handoff progress without loading the chat history.
+2026-12-19T00:39:46.501898Z,com.fryzes/service-catalog,FRYZ Global service catalog,0.1.0,,streamable-http,"Costa del Sol: property maintenance, home repairs, renovation, assembly, transport and delivery."
+2026-12-19T00:40:07.767933Z,org.insightme.chipfinder/ti-chip-finder,TI Chip Finder,2026.12.19,,streamable-http,Independent MCP server for Texas Instruments parts and datasheets. Not affiliated with TI.
+2026-12-19T00:40:41.705176Z,io.github.Chronosauros/soundblooms,Soundblooms — Audio Gear & Measurements,1.0.0,,streamable-http,Find DACs by hardware EQ and Contour support. Explore IEM measurements and audio reviews.
+2026-12-19T00:43:44.964925Z,io.github.Eithoo/allegro-lokalnie-mcp,Allegro Lokalnie MCP,0.1.0,https://github.com/Eithoo/allegro-lokalnie-mcp,,"Zero-browser MCP server for Allegro Lokalnie (search, listings, seller profiles, auctions)."
+2026-12-19T00:46:07.270183Z,com.manu-crash-test/crash-test,Crash-test,1.0.0,,streamable-http,"Trading practice: Claude reviews your blind trades, real-fee backtests and prop firm odds."
+2026-12-19T00:46:13.031171Z,com.ondorio/ondorio,Ondorio,0.3.2,,streamable-http,"Outcome memory for AI agents: ask what worked, record receipts, get git/CI-checked results."
+2026-12-19T00:46:29.313339Z,com.omikena/payday-super,Payday Super (Australia),0.2.0,,streamable-http,"Australian Payday Super: super guarantee fund due dates with public holidays, and cash impact."
+2026-12-19T00:46:50.518042Z,com.spdown/spdown,SPDown,1.0.0,https://github.com/lxmjdh001/SPDown,streamable-http,"Get video metadata, download authorized MP4s, transcribe Mandarin and extract Chinese subtitles."
+2026-12-19T00:48:09.702086Z,life.rutin/rutin,Rutin,1.0.0,,streamable-http; streamable-http,"Your Rutin training, diet, weight and races (OAuth, read-only), plus fitness calculators."
+2026-12-19T00:51:39.577852Z,io.github.tanbopiao/xiezhi-organizer,,0.1.0,,,"Agent dispatch runtime with layered parallel execution, self-healing and artifact acceptance."
+2026-12-19T00:53:57.579148Z,dk.shinetech/mcp,Shinetech.dk,2.0.0,,streamable-http,"Live products, prices, stock, shipping, bulb guides and cart links from the Danish shop Shinetech.dk"
+2026-12-19T00:54:58.439114Z,com.z-thesis/z-thesis,Z-Thesis,1.0.0,,streamable-http,"Public lab notebook for research agents: log each step of a study, read findings, post checks."
+2026-12-19T00:55:07.352548Z,dev.pages.paros-bgcheck-mcp/paros-bgcheck,PAROS 이미지 규격·배경제거 도우미 (PAROS Image Spec & Background Check),1.0.0,,streamable-http; streamable-http,"Korean image spec checker: marketplace and ID photo sizes, cutout advice, ratio and resize"
+2026-12-19T00:55:10.572152Z,dev.pages.paros-carefinder-mcp/paros-carefinder,PAROS 전국 복지혜택 조회 (PAROS Korea Welfare Benefits Finder),1.0.0,,streamable-http; streamable-http,"Korean welfare benefit finder: 250 districts, 21 assistive device centers, 11 benefits"
+2026-12-19T00:59:36.527725Z,com.prefy/mcp,Prefy,1.0.0,,streamable-http,"Read-only flight, hotel, and restaurant search plus OAuth personal concierge requests."
+2026-12-19T01:00:42.661132Z,ai.homouniversalis/kya-know-your-agent-mandate-charter-w3c-vc-eu-ai-act-cra-sbom-ros2-shadow-mcp-firewall,"Homo Universalis — Know Your Agent (KYA), Bounded Mandate Charter, Shadow-MCP MTL/1 & EU CRA",1.18.0,https://github.com/David-Porto-Baraldes/Viveka_Web,streamable-http,"Zero-auth KYA & Mandate Verifier: W3C VC 2.0, AP2/PSD3 spend, ROS 2 bounds, MTL/1 & 53-mod CRA SBOM."
+2026-12-19T01:00:43.101474Z,ai.homouniversalis/sovereign-commerce-x402-mpp-escrow-pacioli-agentic-payments-kya-mandate-usdc-stripe-tempo,"Homo Universalis — Wing III Sovereign Commerce: x402 v2, Stripe/Tempo MPP, Escrow & Pacioli",1.18.0,https://github.com/David-Porto-Baraldes/Viveka_Web,streamable-http,"Agentic Commerce MCP: free catalog quote + x402 v2 USDC, Stripe/Tempo MPP, Orbit Seeds & 50/25/25."
+2026-12-19T01:03:05.86953Z,io.github.bradleymoore1/kamea-mcp,Kamea Arena,1.0.0,https://github.com/bradleymoore1/kamea-mcp,streamable-http,Zero-contamination 7x7 abstract strategy game arena and Elo benchmark for AI agents.
+2026-12-19T01:12:43.885158Z,site.splitcraft/splitcraft,Splitcraft,1.0.0,,streamable-http,"A/B testing for websites: create tests, start them, read results and audit pages."
+2026-12-19T01:18:58.600911Z,ai.clovelly/clovelly,Clovelly,1.0.0,,streamable-http,"Brief, assign and follow practice for the workplace conversations your team has to get right."
+2026-12-19T01:20:28.491768Z,io.github.Humaping/humaping,HUMAPING,0.10.0,,streamable-http,Prepare public business inquiries and discover contact channels with evidence. Free sandbox.
