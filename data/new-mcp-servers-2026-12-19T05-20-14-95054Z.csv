@@ -1,0 +1,19 @@
+created_at,server,title,version,repository,transports,description
+2026-12-19T04:28:44.905982Z,io.github.mediawisp/silence-remover-mcp,MediaWisp Silence Remover,0.1.0,https://github.com/mediawisp/silence-remover-mcp,,"Remove silence from local audio files: analyze, cut and batch, offline. No uploads, no telemetry."
+2026-12-19T04:29:23.09527Z,ai.gtmworks/apollo-reply-triage,Apollo.io Reply Triage by GTM Works,1.0.0,,streamable-http,"Apollo.io sequence replies sorted, each with a next step. Changes run only after you confirm."
+2026-12-19T04:30:29.99107Z,com.searchless2/searchless2,Searchless2,1.0.0,,streamable-http,"Audit whether AI crawlers, answer engines and agents can find and use your website; verify fixes."
+2026-12-19T04:31:38.292988Z,io.github.gewenbo01-debug/chinapulse-x402,,1.0.0,https://github.com/gewenbo01-debug/chinapulse-x402,streamable-http,"Zero-key China NBS macro, A-share/HKEX quotes, Tiaoxiu clock & GB 32100 USCC KYB MCP."
+2026-12-19T04:38:11.47117Z,io.github.dklymentiev/rein-orchestrator,Rein,3.5.0,https://github.com/dklymentiev/rein-orchestrator,,"Run teams of AI agents from YAML workflows: list, start and follow them from your client."
+2026-12-19T04:39:49.118132Z,com.snagfolk/snagfolk,Snagfolk,1.4.0,,streamable-http,"AI testers of every age, device and ability use your live app; read their findings and prove fixes."
+2026-12-19T04:52:15.90566Z,com.elpizzero/panel,elpizzero · restaurant panel,1.0.0,,streamable-http,"Run your restaurant on elpizzero by chat: menu, prices, hours, delivery zones and sales. Spain."
+2026-12-19T04:55:24.654753Z,dev.klio/klio,Klio,1.0.0,,streamable-http,"Project board for AI coding agents: stories with acceptance criteria, claimed and finished over MCP."
+2026-12-19T04:56:04.407909Z,io.github.PromptAudit-SaaS/tronm,TRONM,0.13.1,https://github.com/PromptAudit-SaaS/tronm,,"Local intent-reading checks, project memory and SHA-256 step receipts for human-AI work."
+2026-12-19T04:57:42.67062Z,com.onebywants/openapi-operation-slice,OpenAPI Operation Slice,1.0.0,,streamable-http,Extract one operation and its local dependencies from a public OpenAPI 3.0 JSON URL.
+2026-12-19T04:58:25.658351Z,ai.traxy/traxy,traxy,1.0.0,https://github.com/traxy-ai/traxy-plugin,streamable-http,"traxy: AI GTM engine for B2B teams. Find B2B leads, ICP prospecting, LinkedIn and email outbound."
+2026-12-19T05:00:15.166301Z,org.momentra/local-events-api,Local Events API,1.0.0,,streamable-http,"Find local public events for calendars, guides, and apps, with links to original listings."
+2026-12-19T05:05:45.473066Z,io.github.Milomilo777/whisper-transcriber-mcp,Whisper Transcriber,0.1.0,https://github.com/Milomilo777/whisper-transcriber-mcp,,"Transcribe local recordings to text, SRT, VTT or JSON with faster-whisper on your CPU."
+2026-12-19T05:06:11.750156Z,site.chatgpt.aptbox4097.product-csv-preflight/product-csv-preflight-free,Product CSV Preflight Free MCP Bridge,0.1.0,,,Stdio MCP bridge to a bounded public CSV preflight API. Manual setup; 50 rows / 64 KiB.
+2026-12-19T05:14:02.749441Z,network.cifer/cifer-vault,CIFER Vault,1.3.0,,streamable-http,"Private encrypted file rooms with scoped, time-limited AI access and audit logs."
+2026-12-19T05:14:12.687715Z,com.planimity/home-design,Planimity,1.1.0,https://github.com/vinayedula/planimity,streamable-http,"Free 2D/3D home design: floor plans, kitchens, interiors, electrical, plumbing & ventilation."
+2026-12-19T05:15:36.311422Z,net.kingiver.scriptures/scripture-index,King Iver Scripture & Faith Index,1.0.0,,streamable-http,"Search and cite King Iver scripture corpora: the Readings, Book of Mormon, notes, episodes."
+2026-12-19T05:19:33.548624Z,com.scidrawai/scientific-figures,SciDraw AI Scientific Figures,1.0.0,https://github.com/openscifig/scientific-figure-skills,streamable-http,"Free scientific figure tools: PRISMA/CONSORT flowcharts, GA specs, well plates & poster sizing."
