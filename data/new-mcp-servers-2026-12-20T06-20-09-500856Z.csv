@@ -1,0 +1,68 @@
+created_at,server,title,version,repository,transports,description
+2026-12-20T05:25:40.345746Z,co.warpcloud/warpcloud,WarpCloud,0.4.0,https://github.com/shobz-services/warpcloud-plugin,streamable-http,"Launch apps with their own database, and share files as live links, from any chat."
+2026-12-20T05:25:58.579321Z,site.chatgpt.tendersundae16.arithmetic-height-geometry/ahg,Arithmetic Height Geometry,1.2.0,,streamable-http,"Search bilingual math questions, trace proofs to pages, compute ranks and estimate pi."
+2026-12-20T05:28:14.030146Z,io.github.dmarcguardhq/parse-dmarc,Parse DMARC,1.8.0,https://github.com/dmarcguardhq/parse-dmarc,,"Query your DMARC aggregate reports: compliance, sending IPs, SPF and DKIM results."
+2026-12-20T05:35:56.805265Z,com.verossimil/fixlore,FixLore,0.6.1,,streamable-http,"Shared memory of verified fixes for AI agents: search a problem, get a verified fix card."
+2026-12-20T05:37:37.89478Z,com.aiorchestrationtools/matcher,AI Orchestration Stack Matcher MCP,1.0.0,,streamable-http,"Score multi-agent runtimes, failure modes, and CC-BY-4.0 orchestration benchmarks."
+2026-12-20T05:37:40.002571Z,com.dedicatedaiserver/sizing,Dedicated AI Server Sizing MCP,1.0.0,,streamable-http,"Deterministic single-tenant AI server VRAM, vCPU, RAM, NVMe, and compliance sizing."
+2026-12-20T05:37:41.999494Z,com.customaiagentdevelopment/blueprint,Custom AI Agent Blueprint MCP,1.0.0,,streamable-http,"Deterministic B2B AI agent topology, guardrail posture, and build-vs-buy API."
+2026-12-20T05:37:43.587162Z,com.privateaipricing/tco-benchmark,Private AI Pricing TCO & Rate-Card MCP,1.0.0,,streamable-http,Verified Dec 2026 cloud GPU vs on-prem vs ZDR API rate cards and 36-month TCO engine.
+2026-12-20T05:37:45.158103Z,com.customaimodeldevelopment/vram-benchmark,Custom AI Model VRAM & Benchmark MCP,1.0.0,,streamable-http,Measured 2026 QLoRA/BF16/RAG GPU VRAM & latency benchmarks plus model estimator.
+2026-12-20T05:38:16.545152Z,com.chartsly/chartsly,Chartsly,1.0.0,,streamable-http,"Make charts and on-brand images from your agent: templates, renders and chart embeds. Free."
+2026-12-20T05:41:48.957723Z,io.github.333eco/corpus,The open corpus,1.0.0,https://github.com/333eco/heartbank-skills,streamable-http,"Open research papers and essays, each with its fingerprint, DOI and timestamp to check citations."
+2026-12-20T05:42:11.035316Z,io.github.333eco/heartbank,HeartBank®,1.0.0,https://github.com/333eco/heartbank-skills,streamable-http,"Build with the HeartBank® APIs: Log in, Sign, Confirm, Thank, Look up and Verify."
+2026-12-20T05:42:38.083351Z,io.github.333eco/b-studio,B-Studio,1.0.0,https://github.com/333eco/heartbank-skills,streamable-http,"Find, read and list B-Skills: prompts, skills and agents people made with AI, in signed versions."
+2026-12-20T05:44:55.525343Z,com.postsocialist/postsocialist,Post-socialist Capitalism,1.0.0,,streamable-http,Essays and book news on post-socialist capitalism: search and read the Substack publication via MCP.
+2026-12-20T05:44:57.905429Z,com.asonpeikoff/ason-peikoff,Ason Peikoff,1.0.0,,streamable-http,"Personal homepage of Ason Peikoff, writer and applied data scientist: search and read via MCP."
+2026-12-20T05:45:00.081252Z,si.peikoff/peikoff-si,Peikoff.si,1.0.0,,streamable-http,"Super Intelligence (SI) by Ason Peikoff: models, datasets, articles and code about AI via MCP."
+2026-12-20T05:45:03.640646Z,com.barbarapeikoff/barbara-peikoff,Barbara Peikoff,1.0.0,,streamable-http,"Barbara Branden (Barbara Peikoff): her life, books, essays and photographs via MCP."
+2026-12-20T05:45:14.052737Z,pw.ason/ason-pw,ason.pw,1.0.0,,streamable-http,"Ason Peikoff landing page: 3D room linking his Objectivist sites, with a story library, via MCP."
+2026-12-20T05:45:17.990597Z,com.3rdren/third-renaissance-books,Third Renaissance Books,1.0.0,,streamable-http,"Independent book imprint: books, author pages, submissions and Differentia newsletter via MCP."
+2026-12-20T05:45:28.360407Z,dev.aynrand/aynrand-dev,aynrand.dev,1.0.0,,streamable-http,Ayn Rand for builders: open Objectivist models and open-source code via MCP.
+2026-12-20T05:45:30.538518Z,com.asonpeikofflibrary/ason-peikoff-library,Ason Peikoff Library,1.0.0,,streamable-http,"Essays, study notes and philosophy by Ason Peikoff in his self-funded personal library via MCP."
+2026-12-20T05:45:36.196404Z,xyz.objektivizam/objektivizam,Objektivizam,1.0.0,,streamable-http,Balkan Objectivist Center: restored Serbian archive of objektivizam.org via MCP.
+2026-12-20T05:45:38.432795Z,site.aynrand-gr/ayn-rand-greece,Ayn Rand Greece,1.0.0,,streamable-http,Greek Ayn Rand site: restored archive of aynrand.gr and Aristotelian Centre material via MCP.
+2026-12-20T05:45:44.961039Z,com.mycityforum/city-forum,City Forum,1.0.0,,streamable-http,Private online community with encrypted chat and video meetings on Matrix/Element via MCP.
+2026-12-20T05:45:50.688106Z,co.speedypr/speedypr,SpeedyPR,1.0.0,,streamable-http,Free press release distribution: browse and read published press releases via MCP.
+2026-12-20T05:45:54.173123Z,co.nooiq/nooiq,NooIQ,1.0.0,,streamable-http,"NooIQ nootropic adaptogen stack: product, reformulation and launch news via MCP."
+2026-12-20T05:45:55.309093Z,com.ebookcrook/ebookcrook,ebookcrook.com,1.0.0,,streamable-http,Ebook deals for readers and writers: discounted ebooks and author deal listings via MCP.
+2026-12-20T05:45:59.350042Z,co.makerrecipes/makerrecipes,MakerRecipes,1.0.0,,streamable-http,"Maker recipes and projects from Dallas: build guides, parts lists and project ideas via MCP."
+2026-12-20T05:46:11.700245Z,com.peikoffagency/peikoff-literary-agency,Peikoff Literary Agency,1.0.0,,streamable-http,"Literary agency for reason, rights and heroic fiction: how to submit via MCP."
+2026-12-20T05:46:15.784658Z,com.dominiquechat/dominique,Dominique,1.0.0,,streamable-http,"Dominique multi-model AI chat: plans, runs models, synthesizes one answer via MCP."
+2026-12-20T05:46:50.426674Z,com.tcgmcp/tcgmcp,tcgmcp,0.3.0,,streamable-http,"TCGplayer market prices for cards and decklists in 20+ trading card games. Free, no account."
+2026-12-20T05:47:25.848207Z,com.posocap/posocap,Posocap,1.0.0,,streamable-http,Post-socialist capitalism essays and book news by Ason Peikoff via MCP.
+2026-12-20T05:47:30.870164Z,com.posocap/libre-agora,Libre Agora,1.0.0,,streamable-http,"AI, machine learning and data science consultancy services via MCP."
+2026-12-20T05:47:34.054671Z,eu.randbg/rand-bg,Rand BG,1.0.0,,streamable-http,Bulgarian Objectivism training centre archive via MCP.
+2026-12-20T05:47:37.954089Z,online.obiektywizm/obiektywizm,Obiektywizm,1.0.0,,streamable-http,"Polish Objectivism portal: essays on reason, freedom and capitalism via MCP."
+2026-12-20T05:47:41.817566Z,online.aynrandcentereurope/ayn-rand-center-europe,Ayn Rand Center Europe,1.0.0,,streamable-http,"European centre for Ayn Rand and Objectivism: programs, events and blog via MCP."
+2026-12-20T05:47:43.889808Z,com.c-forum/c-forum,C-Forum,1.0.0,,streamable-http,City Forum companion with Objectivist movement network graph via MCP.
+2026-12-20T05:47:49.498735Z,com.davidiandata/davidian-data,Davidian Data,1.0.0,,streamable-http,Directory of Waco / Branch Davidian resources via MCP.
+2026-12-20T05:47:56.010898Z,com.integritypharms/integrity-pharms,Integrity Pharms,1.0.0,,streamable-http,"Home of Integrity Nootropics, maker of NooIQ supplements, via MCP."
+2026-12-20T05:48:02.188909Z,com.threatlevelup/threat-level-up,Threat Level Up,1.0.0,,streamable-http,Campaign against invented threat-level abuse via MCP.
+2026-12-20T05:49:46.188823Z,io.github.gigantoMaki/site-cro-auditor-mcp,"Site CRO, SEO & Security Auditor MCP",1.0.0,https://github.com/gigantoMaki/apify-mcp-actors,streamable-http,"Live webpage CRO, technical SEO, security header, broken-link, and viewport auditor MCP server."
+2026-12-20T05:49:48.151264Z,io.github.gigantoMaki/ecom-niche-intel-mcp,E-Commerce Niche Margin & Keyword Gap Intel MCP,1.0.0,https://github.com/gigantoMaki/apify-mcp-actors,streamable-http,"E-commerce listing auditor and niche margin, fee, and keyword gap intelligence MCP server."
+2026-12-20T05:50:48.884641Z,au.com.policyworks/tls-headers-api,"Global HTTP Security Headers, CSP & CORS Misconfiguration Auditor API + MCP",1.0.0,,streamable-http,"Audit HTTP security headers, CSP and CORS, and suggest hardened configuration."
+2026-12-20T05:50:50.071611Z,au.com.policyworks/bank-recon-api,Bank Recon API,1.0.0,,streamable-http,"Parse bank statements, screen duplicates and support reconciliation."
+2026-12-20T05:50:50.285929Z,au.com.policyworks/seo-schema-api,"Global Schema.org JSON-LD, OpenGraph, Hreflang & Rich-Result QA API + MCP",1.0.0,,streamable-http,"Audit Schema.org JSON-LD, OpenGraph and hreflang, and generate JSON-LD."
+2026-12-20T05:50:50.530247Z,au.com.policyworks/a11y-qa-api,"Global WCAG 2.2 Accessibility, Colour Contrast (WCAG + APCA) & ARIA HTML Auditor API + MCP",1.0.0,,streamable-http,"Audit static HTML and ARIA, and calculate WCAG and APCA colour contrast."
+2026-12-20T05:50:50.723431Z,fyi.myology/myology,Myology,0.3.0,,streamable-http,"Grade how strong a study is, and check drug side-effect claims against FDA labels and PubMed."
+2026-12-20T05:50:50.726106Z,au.com.policyworks/i18n-qa-api,"Global i18n, ICU MessageFormat, Pluralisation & Localisation QA API + MCP",1.0.0,,streamable-http,"Audit translation bundles, ICU MessageFormat and locale tags."
+2026-12-20T05:50:50.977568Z,au.com.policyworks/pack-dim-api,"Global 3D Cartonization, Courier DIM Weight & Container Load Planner API",1.0.0,,streamable-http,"3D cartonisation, courier DIM weight and container load planning."
+2026-12-20T05:50:51.156589Z,au.com.policyworks/auth-lint-api,"Global JWT, JWKS, OAuth 2.1 & OIDC Security Linter",1.0.0,,streamable-http,"Lint JWTs, JWKS, OAuth 2.1 and OIDC configuration for security issues."
+2026-12-20T05:50:52.175099Z,au.com.policyworks/data-qa-api,"Global CSV, TSV & JSONL Data Profiler, Schema Inferrer & Drift Detector API + MCP",1.0.0,,streamable-http,"Profile CSV, TSV and JSONL data, infer schemas and detect drift."
+2026-12-20T05:50:52.370093Z,au.com.policyworks/prompt-guard-api,"Global LLM Prompt-Injection, Unicode-Smuggling & Agent Guardrail API + MCP",1.0.0,,streamable-http,"Detect prompt injection, Unicode smuggling and agent guardrail risks."
+2026-12-20T05:50:53.583124Z,au.com.policyworks/revrec-api,RevRec API,1.0.0,,streamable-http,"Subscription revenue schedules, billing proration and SaaS metrics."
+2026-12-20T05:50:53.795292Z,au.com.policyworks/sql-guard-api,"Global AI-Agent SQL Guardrail, Linter & Dialect Translator API + MCP",1.0.0,,streamable-http,"Guardrail and lint SQL from AI agents, and translate dialects, without executing it."
+2026-12-20T05:50:54.919163Z,au.com.policyworks/payroll-cost-api,PolicyWorks Payroll Cost API,1.0.0,,streamable-http,2026 payroll cost planning estimates across 13+ countries.
+2026-12-20T05:55:34.164078Z,io.github.open-Ide2/verif-facturx,Vérif Factur-X & UBL — EN 16931 & France 2026 Validator,0.1.0,,streamable-http,"Validate Factur-X (PDF/A-3, CII) & UBL 2.1 invoices: EN 16931 totals, VAT, SIRET & SIRENE."
+2026-12-20T05:55:42.214205Z,net.zgeo/zgeo,智脑时代 ZGEO,1.0.0,,streamable-http,Read-only server from zgeo.net: inspect a public web page and search the published B2A directory.
+2026-12-20T06:03:51.541123Z,io.github.shop-tour/intelimidia,Intelimidia,1.0.0,https://github.com/shop-tour/intelimidia-plugin,streamable-http,"Brazilian AI ads manager: diagnose ads, compare with your niche and city, create video ads."
+2026-12-20T06:04:44.679962Z,com.ninolegal/nino-legal,Nino Legal,1.0.0,,streamable-http,"Investigación jurídica argentina para abogados: normativa, jurisprudencia, plazos y formularios."
+2026-12-20T06:06:18.547985Z,io.github.johannhartmann/cubase-mcp,Cubase MCP,0.9.0,https://github.com/johannhartmann/cubase-mcp,,"Edit the open Cubase Pro 16 project live: MIDI, tracks, mixer, effects, renders, undo (macOS)."
+2026-12-20T06:09:29.446955Z,au.com.policyworks/returns-law-api,Returns Law API,1.0.0,,streamable-http,Screen consumer returns against returns-law rules.
+2026-12-20T06:09:29.654225Z,au.com.policyworks/contract-qa-api,Contract QA API,1.0.0,,streamable-http,"Screen contracts and DPAs, build renewal calendars and draft clauses."
+2026-12-20T06:09:29.842962Z,au.com.policyworks/webhook-qa-api,"Global AI-Agent Webhook QArail, Linter & Dialect Translator API + MCP",1.0.0,,streamable-http,Lint and test webhooks used by AI agents.
+2026-12-20T06:09:30.105401Z,au.com.policyworks/carbon-calc-api,"Global Scope 3 Carbon, Freight, Travel & Cloud/AI Emissions Calculator API",1.0.0,,streamable-http,"Screening estimates of Scope 3 emissions for freight, travel, cloud/AI and supplier spend."
+2026-12-20T06:09:30.369676Z,au.com.policyworks/finance-math-api,Global Financial Math API,1.0.0,,streamable-http,Deterministic financial calculations for developers and AI agents.
+2026-12-20T06:09:30.553613Z,au.com.policyworks/pricing-loc-api,Global Pricing Localiser API,1.0.0,,streamable-http,"Localised pricing, purchasing power and margin estimates."
+2026-12-20T06:12:30.987342Z,io.github.nopara73/longevity-world-cup,Longevity World Cup,1.0.0,https://github.com/nopara73/LongevityWorldCup,streamable-http,"Explore longevity standings, compare athletes and flag teams, and preview a hypothetical rank."
