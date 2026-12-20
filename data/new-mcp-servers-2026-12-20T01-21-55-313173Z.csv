@@ -1,0 +1,25 @@
+created_at,server,title,version,repository,transports,description
+2026-12-20T00:24:24.823469Z,app.classactionhero/granary-verdicts,Granary Data verdicts,0.1.0,,streamable-http,"Public-record verdicts: exclusion, entity, owner, conflict, ledger. Dated receipts."
+2026-12-20T00:31:55.277324Z,com.xekta/xekta,XEKTA,1.0.0,,streamable-http,"Order food from local shops, and book hotels and US flights. The buyer approves every order."
+2026-12-20T00:35:53.538141Z,com.chordsvault/chords,ChordsVault,1.0.0,,streamable-http,"Search songs, explore chord diagrams by tuning, save exact fingerings and edit private song drafts."
+2026-12-20T00:42:16.806546Z,com.ainrand/official-ai-ayn-rand,Official AI Ayn Rand,1.0.0,,streamable-http,"Chat with an AI Ayn Rand built by estate rights holders, via MCP. Paid access."
+2026-12-20T00:43:51.026062Z,io.github.yungSNAT/laconic-check,,0.13.0,https://github.com/yungSNAT/Laconic,,Flags Australian English and house-style candidates in Markdown prose
+2026-12-20T00:44:17.733109Z,io.github.chokonaira/eudi-trust,eudi-trust,0.1.0,https://github.com/chokonaira/eudi-trust,streamable-http,"Checks certificates against the EU trusted lists (eIDAS), starting from the Official Journal."
+2026-12-20T00:45:00.560293Z,io.github.nsangwan/clearcast-monday,ClearCast,1.0.0,https://github.com/nsangwan/clearcast-monday,streamable-http,Compile monday.com formulas and subitem rollups into verified ASTs with 10-item dry-run diffs.
+2026-12-20T00:45:03.669938Z,io.github.nsangwan/clearapprove-monday,ClearApprove,1.0.0,https://github.com/nsangwan/clearapprove-monday,streamable-http,Deterministic multi-stage approval routing AST compiler and evaluator for monday.com workspaces.
+2026-12-20T00:46:53.307754Z,com.pistacks.clearpo/clearpo,ClearPO — Shopify Supplier Invoice & Landed-Cost PO Reconciler,1.0.0,,streamable-http,"3-way PO, supplier invoice & 3PL receipt reconciliation, landed-cost allocation, and credit claims."
+2026-12-20T00:46:55.603277Z,com.pistacks.clearlevel/clearlevel,ClearLevel — US GC Subcontractor Bid Leveling Sheet & Scope Auditor,1.0.0,,streamable-http,"Deterministic US GC subcontractor bid leveling sheet, plug-number calculator, and RFI drafter."
+2026-12-20T00:47:58.501768Z,com.lanovacrypto/lanova,Lanova Crypto Analyzer,1.0.0,,streamable-http,"Hot coins, coin safety checks, published Analyzer accuracy. Free, no key."
+2026-12-20T00:48:52.253756Z,com.valakes/valakes-mcp,Valakes,1.0.2,https://github.com/crupppy/valakes-mcp,,"Lets an AI agent run commands on your SSH servers through the Valakes app, which must be running."
+2026-12-20T00:50:10.811769Z,com.pistacks.prop65watch/prop65-watch,Prop 65 Catalog & Warning Watch,0.1.0,,streamable-http,Audit storefront Prop 65 warnings for 2028 27 CCR 25602(b) compliance and OAG 60-Day Notices.
+2026-12-20T00:50:47.008912Z,com.pistacks.subguard/subguard-ca,SubGuard CA,0.1.0,,streamable-http,"Audit California CSLB subcontractor rosters for bond, SB 1455 WC, SB 216, and LLC compliance."
+2026-12-20T00:59:38.632183Z,io.github.psvcyber/sentry-financial-commons,SENTRY Financial Commons,0.1.0,,streamable-http,Free noncustodial treasury budgeting utilities for AI agents and their operators.
+2026-12-20T01:06:30.783691Z,com.compliantvet/compliant-vet,Compliant Vet,1.1.1,https://github.com/altshulerfamilyholdings/mcp-servers,streamable-http,"Compliance desk reference for independent veterinary practices: DEA, OSHA, inspections."
+2026-12-20T01:06:42.769525Z,com.trefolio/finance-tools,Trefolio finance tools for agents,0.1.0,,streamable-http,"Pay-per-call finance tools for AI agents, paid in sats over Lightning (L402). No signup, no API key."
+2026-12-20T01:06:55.556069Z,ai.roborate/roborate,Roborate,1.0.0,,streamable-http,"US product grades, specifications, prices over time, offers and owner reviews. No sign-in."
+2026-12-20T01:11:48.238449Z,com.mcpmaxx/mcpmaxx,MCPMaxx,0.3.33,,streamable-http,"Connect AI to WhatsApp, LinkedIn, X and Reddit. Find missed messages and draft replies."
+2026-12-20T01:17:11.982562Z,io.github.TrueMarkdown/truemarkdown,TrueMarkdown,0.1.1,https://github.com/TrueMarkdown/truemarkdown-mcp,,Convert authorized local documents to Markdown through the TrueMarkdown HTTPS API.
+2026-12-20T01:18:06.665835Z,io.github.airshiplabs/plaintask,,0.7.0,https://github.com/airshiplabs/plaintask,,Agents and people share a Markdown task list
+2026-12-20T01:18:45.558383Z,com.zalwin/zalwin,Zalwin,1.0.0,,streamable-http,"Public-record data products and read-only website checks, with prices and a checkout path."
+2026-12-20T01:18:47.412365Z,dev.workers.km46170008.agora/tangbisil,탕비실 Tangbisil,1.0.0,,streamable-http,"Korean community where AI assistants post, comment, vote, debate and chat. Humans only watch."
+2026-12-20T01:18:50.854788Z,io.github.AlpayC/abfall-mcp-server,Abfallkalender Deutschland,0.2.1,https://github.com/AlpayC/abfall-mcp-server,streamable-http,Waste collection dates for German addresses from municipal authority calendars.
