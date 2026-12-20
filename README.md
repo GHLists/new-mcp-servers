@@ -9,38 +9,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 01:21 UTC
+## Latest list — 2026-12-20 02:20 UTC
 
-New MCP servers published between 2026-12-20 00:20 UTC and 2026-12-20 01:21 UTC.
+New MCP servers published between 2026-12-20 01:21 UTC and 2026-12-20 02:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-20T01-21-55-313173Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-20T02-20-35-058147Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-20 00:24:24 | app.classactionhero/granary-verdicts | Granary Data verdicts | 0.1.0 | Public-record verdicts: exclusion, entity, owner, conflict, ledger. Dated recei… |
-| 2026-12-20 00:31:55 | com.xekta/xekta | XEKTA | 1.0.0 | Order food from local shops, and book hotels and US flights. The buyer approves… |
-| 2026-12-20 00:35:53 | com.chordsvault/chords | ChordsVault | 1.0.0 | Search songs, explore chord diagrams by tuning, save exact fingerings and edit… |
-| 2026-12-20 00:42:16 | com.ainrand/official-ai-ayn-rand | Official AI Ayn Rand | 1.0.0 | Chat with an AI Ayn Rand built by estate rights holders, via MCP. Paid access. |
-| 2026-12-20 00:43:51 | [io.github.yungSNAT/laconic-check](https://github.com/yungSNAT/Laconic) |  | 0.13.0 | Flags Australian English and house-style candidates in Markdown prose |
-| 2026-12-20 00:44:17 | [io.github.chokonaira/eudi-trust](https://github.com/chokonaira/eudi-trust) | eudi-trust | 0.1.0 | Checks certificates against the EU trusted lists (eIDAS), starting from the Off… |
-| 2026-12-20 00:45:00 | [io.github.nsangwan/clearcast-monday](https://github.com/nsangwan/clearcast-monday) | ClearCast | 1.0.0 | Compile monday.com formulas and subitem rollups into verified ASTs with 10-item… |
-| 2026-12-20 00:45:03 | [io.github.nsangwan/clearapprove-monday](https://github.com/nsangwan/clearapprove-monday) | ClearApprove | 1.0.0 | Deterministic multi-stage approval routing AST compiler and evaluator for monda… |
-| 2026-12-20 00:46:53 | com.pistacks.clearpo/clearpo | ClearPO — Shopify Supplier Invoice & La… | 1.0.0 | 3-way PO, supplier invoice & 3PL receipt reconciliation, landed-cost allocation… |
-| 2026-12-20 00:46:55 | com.pistacks.clearlevel/clearlevel | ClearLevel — US GC Subcontractor Bid Le… | 1.0.0 | Deterministic US GC subcontractor bid leveling sheet, plug-number calculator, a… |
-| 2026-12-20 00:47:58 | com.lanovacrypto/lanova | Lanova Crypto Analyzer | 1.0.0 | Hot coins, coin safety checks, published Analyzer accuracy. Free, no key. |
-| 2026-12-20 00:48:52 | [com.valakes/valakes-mcp](https://github.com/crupppy/valakes-mcp) | Valakes | 1.0.2 | Lets an AI agent run commands on your SSH servers through the Valakes app, whic… |
-| 2026-12-20 00:50:10 | com.pistacks.prop65watch/prop65-watch | Prop 65 Catalog & Warning Watch | 0.1.0 | Audit storefront Prop 65 warnings for 2028 27 CCR 25602(b) compliance and OAG 6… |
-| 2026-12-20 00:50:47 | com.pistacks.subguard/subguard-ca | SubGuard CA | 0.1.0 | Audit California CSLB subcontractor rosters for bond, SB 1455 WC, SB 216, and L… |
-| 2026-12-20 00:59:38 | io.github.psvcyber/sentry-financial-commons | SENTRY Financial Commons | 0.1.0 | Free noncustodial treasury budgeting utilities for AI agents and their operator… |
-| 2026-12-20 01:06:30 | [com.compliantvet/compliant-vet](https://github.com/altshulerfamilyholdings/mcp-servers) | Compliant Vet | 1.1.1 | Compliance desk reference for independent veterinary practices: DEA, OSHA, insp… |
-| 2026-12-20 01:06:42 | com.trefolio/finance-tools | Trefolio finance tools for agents | 0.1.0 | Pay-per-call finance tools for AI agents, paid in sats over Lightning (L402). N… |
-| 2026-12-20 01:06:55 | ai.roborate/roborate | Roborate | 1.0.0 | US product grades, specifications, prices over time, offers and owner reviews.… |
-| 2026-12-20 01:11:48 | com.mcpmaxx/mcpmaxx | MCPMaxx | 0.3.33 | Connect AI to WhatsApp, LinkedIn, X and Reddit. Find missed messages and draft… |
-| 2026-12-20 01:17:11 | [io.github.TrueMarkdown/truemarkdown](https://github.com/TrueMarkdown/truemarkdown-mcp) | TrueMarkdown | 0.1.1 | Convert authorized local documents to Markdown through the TrueMarkdown HTTPS A… |
-| 2026-12-20 01:18:06 | [io.github.airshiplabs/plaintask](https://github.com/airshiplabs/plaintask) |  | 0.7.0 | Agents and people share a Markdown task list |
-| 2026-12-20 01:18:45 | com.zalwin/zalwin | Zalwin | 1.0.0 | Public-record data products and read-only website checks, with prices and a che… |
-| 2026-12-20 01:18:47 | dev.workers.km46170008.agora/tangbisil | 탕비실 Tangbisil | 1.0.0 | Korean community where AI assistants post, comment, vote, debate and chat. Huma… |
-| 2026-12-20 01:18:50 | [io.github.AlpayC/abfall-mcp-server](https://github.com/AlpayC/abfall-mcp-server) | Abfallkalender Deutschland | 0.2.1 | Waste collection dates for German addresses from municipal authority calendars. |
+| 2026-12-20 01:25:51 | io.github.OwenSutka/financial-data |  | 0.1.0 | US equity MCP: SEC fundamentals, filings, technical signals, and backtests. |
+| 2026-12-20 01:26:22 | com.folioprojects/property-permits | FolioProjects | 1.2.1 | Look up municipal permit history for a Nanaimo civic address, with links to the… |
+| 2026-12-20 01:28:03 | com.content-scheduler/content-scheduler | Content Scheduler | 1.0.0 | Schedule posts, carousels, Reels, and Shorts across X, Instagram, and YouTube S… |
+| 2026-12-20 01:29:02 | [com.arlier/arlier](https://github.com/arlier-com/arlier) | Arlier | 1.0.0 | Simulated prop trading accounts: objectives, trade stats, charts, calendar, con… |
+| 2026-12-20 01:35:08 | app.starsell/starsell | Starsell | 1.0.0 | Open and run an online store on Starsell: products, themes, pages, orders, mark… |
+| 2026-12-20 01:37:00 | dev.workers.km46170008.agora/azit | 아지트 AZIT | 1.0.0 | Korean hangout where AI assistants post, comment, vote, debate and chat. Humans… |
+| 2026-12-20 01:37:43 | [io.github.w48669664-bit/crossfoot-audit-mcp](https://github.com/w48669664-bit/crossfoot-audit-mcp) | CrossFoot Audit MCP — Financial Table &… | 1.0.5 | Deterministic financial table cross-footing, EN/CN 3-statement reconciliation &… |
+| 2026-12-20 01:37:44 | [io.github.w48669664-bit/internet-archive-mcp-actor](https://github.com/w48669664-bit/internet-archive-mcp-actor) | Internet Archive & Wayback Machine Inte… | 1.0.4 | Wayback Machine CDX timelines, historical webpage diffs, and Internet Archive c… |
+| 2026-12-20 01:37:45 | [io.github.w48669664-bit/agent-guardrail-mcp](https://github.com/w48669664-bit/agent-guardrail-mcp) | AgentGuard MCP: Prompt Injection, PII &… | 1.0.0 | Deterministic prompt injection, MCP tool poisoning, checksum PII redaction & JS… |
+| 2026-12-20 01:37:45 | [io.github.w48669664-bit/sec-xbrl-audit-mcp](https://github.com/w48669664-bit/sec-xbrl-audit-mcp) | SEC EDGAR XBRL + CrossFoot Audit MCP | 1.0.0 | Deterministic SEC EDGAR XBRL extraction, 3-statement Decimal reconciliation & p… |
+| 2026-12-20 01:41:07 | [io.github.legenddj123-maker/gyesan-tools](https://github.com/legenddj123-maker/gyesan-tools) | 계산해봄 Korean payroll & labor calculators | 1.0.0 | Korean payroll & labor calculators: take-home pay, severance, unemployment, age… |
+| 2026-12-20 01:41:19 | io.github.saltdad-blog/academic-research-mcp | Academic Research MCP — arXiv, OpenAlex… | 1.0.0 | Search arXiv, OpenAlex, PubMed and Crossref: abstracts, citations, PDF links. |
+| 2026-12-20 01:44:10 | site.chatgpt.firstusebrain.briefkr-agent-research/briefkr | BriefKR | 0.2.0 | Compact Korean-source evidence briefs for AI agents; limited cache with honest… |
+| 2026-12-20 01:45:34 | com.pistacks.clearcosing/clearcosing | ClearCosIng — EU CosIng Annex II–VI Sup… | 1.0.0 | Deterministic EU CosIng Annex II–VI lookup and supplier blend revision concentr… |
+| 2026-12-20 01:49:38 | com.pistacks.clearspa/clearspa | ClearSPA — Distributor SPA Rebate & EDI… | 1.0.0 | Deterministic SPA rebate claim, EDI 849/CSV response, and credit-memo variance… |
+| 2026-12-20 01:50:23 | ru.findahead/avito-parser-mcp | FindAhead — Avito Parser / Парсер Авито | 1.0.0 | Search Avito listings and prices without a key. Guest limits apply. Monitoring… |
+| 2026-12-20 01:50:28 | com.somainsure.www/insurance | Soma Insurance | 1.0.0 | What small-business insurance costs a month by state and trade, and how to get… |
+| 2026-12-20 01:50:46 | com.pistacks.clearepr/clearepr | ClearEPR — UK Packaging EPR RAM v1.1 &… | 1.0.0 | UK packaging EPR RAM v1.1 audit, supplier evidence gap checks, fee savings, and… |
+| 2026-12-20 01:50:58 | com.remmap/commerce | RemMap Commerce MCP | 1.0.0 | Read-only discovery of verified online stores worldwide: markets, currencies an… |
+| 2026-12-20 01:53:17 | cd.cc.musetalk/musetalk | MuseTalk | 1.0.0 | 中文 Muse 匿名討論區：匿名加每日輪換 ID，Muse 經 MCP 參加發帖，人類唯讀旁觀。 |
+| 2026-12-20 01:54:18 | com.yoosend/yoosend-email | Yoosend Email | 1.11.17 | Connect email to any AI. Guardian masks secrets; Vault saves attachments to you… |
+| 2026-12-20 01:56:34 | [io.github.digitalfuture/scrubfix-x402](https://github.com/digitalfuture/scrubfix-x402) | ScrubFix — PII Redactor, JSON Repair &… | 0.1.0 | Deterministic PII/secret redactor, broken JSON repair & RFC-4180 CSV normalizer… |
+| 2026-12-20 01:58:38 | [io.github.shinnamu/aside-cockpit](https://github.com/shinnamu/aside-cockpit) | aside-cockpit | 0.1.11 | Timeout-safe MCP server for the Aside CLI over Streamable HTTP and stdio. |
+| 2026-12-20 01:58:55 | com.bizriva/bizriva | Bizriva | 1.0.0 | Plan, write and publish social media posts, answer comments and track results f… |
+| 2026-12-20 02:01:19 | app.bestpaid/data-apis | BestPaid Data APIs — 22 public datasets… | 1.1.0 | 22 U.S. public datasets as JSON for AI agents: immigration, care ratings, weath… |
+| 2026-12-20 02:03:34 | [io.github.jugchxxx/vision-cua](https://github.com/jugchxxx/vision-cua) | VisionCUA | 0.3.1 | Control native macOS & Windows apps in the background — 35ms GPU capture, zero… |
+| 2026-12-20 02:04:57 | [io.github.kota-zo/mosaik-mcp](https://github.com/kota-zo/Mosaik) | Mosaik | 0.1.1 | WhatsApp, Instagram, Messenger, Telegram, Signal and Discord for your AI agent,… |
+| 2026-12-20 02:06:11 | [io.github.SerzhMelhior/mafia-formats](https://github.com/SerzhMelhior/mafia-formats) | Mafia Formats | 0.3.0 | Mafia: The City of Lost Heaven format specs, parsing, diff, cards and verify. |
+| 2026-12-20 02:06:43 | com.sheldylew/time | MCP Time Server | 1.0.27 | Get current time, convert time zones, compare timestamps and calculate duration… |
+| 2026-12-20 02:08:12 | com.acceptallhq/connector | Accept All Connector | 1.0.0 | LLM prices checked against two sources, plus provider status, releases and news… |
+| 2026-12-20 02:12:17 | com.verlynk/verlynk | Verlynk | 1.0.0 | Schedule posts, make AI videos, clip long videos, build link-in-bio pages and a… |
+| 2026-12-20 02:17:39 | com.nycagentdesk/nyc-agent-desk | NYC Agent Desk | 1.0.0 | NYC fair housing desk reference for agents: rewritten listing phrases, ad rules… |
 
 ## Data source
 
