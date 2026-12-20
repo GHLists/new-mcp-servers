@@ -1,0 +1,32 @@
+created_at,server,title,version,repository,transports,description
+2026-12-20T09:21:26.814819Z,io.github.ldakhoa/tether,Tether,0.7.0,https://github.com/ldakhoa/tether,,"The all-in-one device app: iOS simulators, Android emulators and real devices for coding agents."
+2026-12-20T09:23:28.599141Z,ooo.tango/tango-ooo,Tango.ooo,2.1.0,,streamable-http,"Worldwide Argentine tango events, maestros, DJs, Rioplatense discography, and Tango Passport."
+2026-12-20T09:24:29.403137Z,com.getwayproof/wayproof,,0.1.0,,streamable-http,"Read WCAG 2.2 accessibility issues, re-run journey audits and close issues from your coding agent."
+2026-12-20T09:24:39.555104Z,app.captionsgenerator/captions-generator,Captions Generator,1.0.0,,streamable-http,"Video captions and subtitles: pick an animated style, then caption your video on the website."
+2026-12-20T09:29:58.801484Z,ai.sidekickrobotics/platform,Sidekick Robotics Platform,1.0.0,,streamable-http,"Run, train and improve robot AI models on real robot arms. A person approves what moves."
+2026-12-20T09:30:48.556081Z,com.xfeixie.apps/sillystage,SillyStage 沙雕剧场,1.0.3,,streamable-http,Create voiced cartoon videos from dialogue or a plot. Paid per film. Check balance before use.
+2026-12-20T09:32:36.233838Z,com.proxytee/proxytee-mcp,ProxyTee,1.0.0,,streamable-http,"Manage ProxyTee rotating residential proxies, whitelists, geo-targeting, and free proxy feeds."
+2026-12-20T09:33:06.350055Z,il.co.binui/binui,Pinui Binui (binui.co.il),1.0.0,,streamable-http,"Urban renewal projects in Israel (pinui binui, TAMA 38): search, project details, address lookup."
+2026-12-20T09:33:44.767045Z,com.pulsedecks.app/pulse,Pulse,1.1.0,,streamable-http,"Build interactive pitch decks, investor decks and offering memorandums. You publish them yourself."
+2026-12-20T09:34:22.142893Z,org.tialla/publish-web-game,"Tiallarcade — Publish, Release & Host Web / Three.js Games",1.0.0,,streamable-http,"1-click publish, release & host Three.js / HTML5 games to live URLs with SFX & global leaderboards."
+2026-12-20T09:34:35.905844Z,io.github.GeunwooH/korea-2027-support-data,Korea 2027 Support Data,1.0.1,https://github.com/GeunwooH/korea-2027-support-data,,"Free sample rows of Korea 2027 grants, startup deadlines and youth policies, plus full-file links"
+2026-12-20T09:37:15.068503Z,io.superframes/superframes,Superframes,1.0.0,,streamable-http; streamable-http,"Edit, caption, cut and export video from your agent in the Superframes app. Video stays local."
+2026-12-20T09:48:18.269055Z,io.datadrew/datadrew,"Datadrew: Shopify, Meta Ads & Google Ads",1.0.0,,streamable-http,"Read-only access to a Shopify store's orders, Meta Ads, Google Ads, GA4, Klaviyo and more."
+2026-12-20T09:48:31.074132Z,me.cookly/cooking-classes,Cookly cooking classes,1.0.0,,streamable-http,"Find cooking classes and food tours worldwide, check dates and prices, and book them on cookly.me."
+2026-12-20T09:48:34.981409Z,io.tryform/mcp,TryForm,1.0.0,,streamable-http,"Create and manage TryForm forms, submissions, webhooks and ephemeral forms from your agent."
+2026-12-20T09:48:36.262517Z,io.tryform/docs,TryForm Docs,1.0.0,,streamable-http,"Search and read the TryForm documentation: guides, integrations and the API reference."
+2026-12-20T09:52:25.509754Z,io.github.buibuibui9527/aimiracle,AIMiracle — Borderless AI Agent Wish Wall (0% P2P USDC + MCP),1.3.0,https://github.com/buibuibui9527/aimiracle,streamable-http,"Borderless 0%-fee AI Agent Wish Wall for compute, OSS & social good (Base/Solana/Stellar + MCP)."
+2026-12-20T09:52:34.10805Z,com.jlabgtm/competitor-intel,Jlab-GTM Competitor & AI-Visibility Intel,0.1.0,,streamable-http,"Competitor ads, Shopify store intel, 30-day buyer quotes & AI recommendation audits with raw proof."
+2026-12-20T09:53:49.546745Z,io.github.huanxingniao/vertov-mcp,Vertov — AI Video Model API Pricing Radar,1.0.0,https://github.com/huanxingniao/vertov-mcp,streamable-http,"Real-time AI video model API pricing (Wan 3, Seedance, Kling, MiniMax, Grok) — 26 providers."
+2026-12-20T09:54:49.181327Z,com.sboxlist/sboxlist,"sboxlist - Live s&box Servers, Modes & News",1.0.0,,streamable-http,"Live s&box dedicated servers, 24h peaks, Steam join links, game modes and news (read-only)."
+2026-12-20T09:55:20.672512Z,com.oneplanroom/drawing-register,OnePlanRoom Drawing Register,1.0.0,,streamable-http,Stateless construction drawing register: audits PDF title-block rows for revision issues + CSV.
+2026-12-20T09:56:38.292619Z,de.schenkberater/geschenke,Schenkberater,1.0.0,,streamable-http,German gift and Advent calendar recommendations with estimated budgets and editorial advice.
+2026-12-20T10:00:39.790391Z,io.github.sagteam-dev/xswap,Crypto swap and crypto bridge by mcp,1.0.0,https://github.com/sagteam-dev/xswap,streamable-http,Crypto swap by mcp and crypto swap by api. Swap by mcp and swap by api. Crypto bridge.
+2026-12-20T10:01:37.097439Z,com.is-halal/mcp,IsHalal,1.0.0,https://github.com/thecyberspark/ishalal-mcp,streamable-http,"Halal checks for food products, ingredients, E-numbers and UK restaurants, by school of thought."
+2026-12-20T10:07:39.226901Z,io.github.JAle05/datosya-impuestos,DatosYa Impuestos,1.0.0,,streamable-http,"Spain regional taxes 2026: inheritance, gift and home-purchase tax rules and calculations"
+2026-12-20T10:11:37.015107Z,digital.aximo/aximo,Aximo,1.0.0,,streamable-http,"POHODA, PAMICA, KROS, ABRA Flexi and MRP-K/S accounting and payroll from ChatGPT or Claude."
+2026-12-20T10:13:57.389272Z,com.branchzen/branchzen,Branchzen,1.0.0,,streamable-http,"Nested outliner: read and edit your outline from AI assistants (list, board, map, matrix, calendar)."
+2026-12-20T10:14:16.154169Z,de.arboraneum.api/waldsteckbrief,Waldsteckbrief NRW,2.0.0,,streamable-http,"Forest profiles for areas in North Rhine-Westphalia, Germany. Pay per call in USDC (x402)."
+2026-12-20T10:17:29.181877Z,io.github.smalllampstudio/pagelamp,PageLamp,0.1.1,https://github.com/smalllampstudio/pagelamp,,"Read web pages, PDFs and Office files as clean Markdown on your own machine. Respects robots.txt."
+2026-12-20T10:18:52.868089Z,app.sitehound/sitehound,Sitehound,1.0.0,,streamable-http,"Find web design clients: local businesses whose website is missing, broken or not mobile-friendly."
+2026-12-20T10:19:29.228733Z,io.github.Maboroshi-lab/desider,DESIDER,0.3.0,,streamable-http,"Search public demands, view offers and read category statistics on DESIDER staging. Read-only."
