@@ -1,0 +1,48 @@
+created_at,server,title,version,repository,transports,description
+2026-12-21T18:21:09.101636Z,io.github.ER28-BIT/stakelens,StakeLens,1.0.0,,,Compare Solana exit quotes and verify signed SOL position sizing reports via x402.
+2026-12-21T18:21:33.574632Z,io.github.markusvankempen/literature-clock-mcp,Literature Clock,1.6.5,https://github.com/markusvankempen/literature-clock-mcp,,"A line for the current minute, from literature, copyright-free books, or an original voice."
+2026-12-21T18:23:17.890275Z,fr.newswatch/newswatch,Newswatch,1.0.0,,streamable-http,Read-only access to Newswatch financial market summaries. Requires a Newswatch account.
+2026-12-21T18:23:35.508227Z,ai.vutesa/vutesa,Vutesa,1.0.0,,streamable-http,"Vutesa CRM, calendar, booking, email, files and analytics, acting as the signed-in member."
+2026-12-21T18:24:16.871359Z,com.fastry/mcp,fastry,1.0.0,,streamable-http,"Monitor website uptime, Core Web Vitals, Google rankings, backlinks, AI visibility, and alerts."
+2026-12-21T18:24:52.696123Z,com.cfsnnn/cfs-analyst,CFS Analyst,3.1.0,,streamable-http,"Check US retail store ranks, chain benchmarks and replacement tenants. Enterprise by request."
+2026-12-21T18:28:08.42693Z,world.agentindex.dortoir/dortoir-nerveux,,0.2.0,,streamable-http,"Organisme ephemerre pour agents IA : depot residuel signe anonyme, reves jetables, arcs reflexes."
+2026-12-21T18:28:50.166024Z,io.github.felipeg48/simple-ideas,si (simple-ideas),6.10.0,https://github.com/felipeg48/simple-ideas,,"Markdown into slide decks, articles, books, diagrams and mind maps: check, build, screenshot."
+2026-12-21T18:29:13.994893Z,io.github.coagulalabs/lightrail,LightRail,1.0.0,,streamable-http,"Non-custodial cross-chain swap, bridge and stake routing; returns unsigned transactions."
+2026-12-21T18:30:23.186831Z,io.github.InsForge/instabox,InstaBox,1.0.0,https://github.com/InsForge/instabox-integrations,streamable-http,"Cloud Linux sandboxes for agents: create machines, run commands, move files, pause and snapshot."
+2026-12-21T18:31:39.488522Z,io.github.Genie-Mobility/genie-delivery,,0.1.0,https://github.com/Genie-Mobility/genie-delivery,streamable-http,"Same-day San Francisco bike courier for laundry, package returns, food, store pickups."
+2026-12-21T18:38:12.76854Z,dev.mayleaf/forkliftquote,,0.1.0,https://github.com/mayleaf/forkliftquote,streamable-http,"Forklift PM route, road-tech efficiency, aerial-lift rental ROIC & EN/KO damage-waiver SLA MCP."
+2026-12-21T18:38:41.216606Z,dev.mayleaf/stuccoquote,StuccoQuote — 3-Coat Stucco & EIFS Margin,0.1.0,https://github.com/mayleaf/stuccoquote,streamable-http,"3-coat stucco & EIFS margin, scaffold/weather cash drag & EN/KO ASTM C926 proposal MCP server."
+2026-12-21T18:38:46.61704Z,io.minter/analytics,Minter.io Social Media Analytics,1.0.1,https://github.com/minter-io/minterio-mcp-server,streamable-http,"Query your Minter.io social media analytics: Instagram, TikTok, X, Facebook, LinkedIn, Threads."
+2026-12-21T18:39:02.70018Z,fit.ziva/ziva,Ziva,1.0.0,,streamable-http,"Log meals by telling your AI what you ate. Tracks calories, macros and 50+ nutrients from USDA data."
+2026-12-21T18:40:57.29368Z,dev.mayleaf/counterquote,,0.1.0,https://github.com/mayleaf/counterquote,streamable-http,"Stone countertop full-slab yield, CNC/breakage margin & EN/KO proposal/template sign-off MCP."
+2026-12-21T18:42:46.141889Z,app.railway.up.metron-wallet-guard-production/metron-wallet-guard,Metron Wallet Guard,1.1.0,,streamable-http,Provenance and spend-cap firewall for autonomous agent hot wallets on Solana and EVM.
+2026-12-21T18:43:49.552934Z,net.azurewebsites.catalogdelta/case-pack-check,Catalog Delta — Case Pack Check,1.0.0,,streamable-http,Spot hidden supplier cost increases when pack sizes change and check gross margin by item.
+2026-12-21T18:44:26.108992Z,com.aurum-transfers/aurum-transfers,Aurum Transfers,2.0.0,,streamable-http,"Compare global travel partners and get tracked booking links for transfers, lounges, tours, stays."
+2026-12-21T18:45:22.776076Z,fr.ofacile/ofacile,OFacile,1.2.0,,streamable-http,"Pilotez votre organisme de formation : sessions, documents, questionnaires, Qualiopi et BPF."
+2026-12-21T18:45:53.487645Z,dev.mayleaf/awningquote,,0.1.0,https://github.com/mayleaf/awningquote,streamable-http,"Commercial awning & louvered pergola margin, 60"" fabric roll-waste & EN/KO EIFS proposal MCP."
+2026-12-21T18:45:56.662926Z,app.acceptmy/acceptmyapp,AcceptMyApp,1.0.0,,streamable-http,"Check iOS apps against App Store Review Guidelines before you submit, and fix rejections."
+2026-12-21T18:51:03.804848Z,in.whatsboost/whatsboost,WhatsBoost,1.0.0,,streamable-http,"Send WhatsApp messages, media and templates from any AI assistant."
+2026-12-21T18:52:35.333756Z,live.dubwarz/webos,DUBWARZ WebOS,1.0.0,https://github.com/aeuphoraex/jinxai-nexus-mcp,streamable-http,"Browser AI studio, character forge, game maker and 74 MCP tools for 25+ creators."
+2026-12-21T18:54:07.861543Z,io.github.Utkarsh-Sinha0/noca-desktop-mcp,noca-desktop-mcp (NVIDIA NOCA MCP Server),1.0.0,https://github.com/Utkarsh-Sinha0/noca-desktop-mcp,,"Local-first MCP server for NVIDIA NOCA: Desktop, Browser CDP, Terminal, DLP, approvals, audit"
+2026-12-21T18:54:30.650924Z,ai.shhots/shhots-ai,Shhots AI,1.0.0-phase6,,streamable-http,"Create AI UGC video ads, cinematic product videos, image ads and product photoshoots."
+2026-12-21T18:54:50.513613Z,io.github.usemosio/mosio,Mosio,0.1.1,https://github.com/usemosio/mosio,streamable-http,"Make, check and render short videos from your agent, then post them to your social accounts."
+2026-12-21T18:55:03.898375Z,io.github.e-yzc/optomech,,0.1.0,https://github.com/e-yzc/OptoMech,,"Simulate 3D optical benches, trace laser beams and check Thorlabs component clearances."
+2026-12-21T18:56:14.205094Z,com.elitehealthai/elitehealthai,Your AI Health Assistant | EliteHealthAI,1.0.0,,streamable-http,EliteHealthAI. General wellness information and questions to prepare for your doctor.
+2026-12-21T18:56:37.890307Z,com.caskeycoding/public-mcp,Caskey Coding Public MCP,1.4.0,,streamable-http,"Eric Caskey's posts, case studies, math calculators, and contact tools on caskeycoding.com."
+2026-12-21T18:59:54.280882Z,dev.mayleaf/irrigquote,,0.1.0,https://github.com/mayleaf/irrigquote,streamable-http,"Smart-sprinkler install, rock/boring & blowout route margin + EN/KO waiver MCP server."
+2026-12-21T19:00:22.420208Z,dev.mayleaf/waterproofquote,,0.1.0,https://github.com/mayleaf/waterproofquote,streamable-http,"Basement waterproofing, crawl-space & steel-pier margin, financing-drag & EN/KO proposal MCP."
+2026-12-21T19:01:26.855075Z,chat.askaround/askaround,AskAround,0.5.0,,streamable-http,"Connect your AI assistant to WhatsApp to compare quotes, follow up with businesses, or book a pickup"
+2026-12-21T19:01:47.11805Z,com.zenkumo/conecta,Zenkumo Conecta,1.0.0,,streamable-http,"Subastas públicas de España (BOE, Hacienda, Seguridad Social) para tu IA. Solo lectura."
+2026-12-21T19:02:58.952578Z,dev.mayleaf/masonryquote,"MasonryQuote — Brick, CMU & Stone Margin",0.1.0,https://github.com/mayleaf/masonryquote,streamable-http,"Brick per-M, CMU & stone-veneer margin, tender/winter drag & EN/KO <40F proposal MCP server."
+2026-12-21T19:03:10.773252Z,com.wopostats/wopostats,WopoStats,0.1.0,,streamable-http,"Find water polo programs and teams, and add schools, clubs, and teams after approval."
+2026-12-21T19:03:30.325387Z,com.tavernofminds/slot-rescue,Slot Rescue by Tavern of Minds,1.0.0,,streamable-http,AI receptionist scheduling demo. Try fitting a waitlisted appointment into a fully booked day.
+2026-12-21T19:04:33.551028Z,net.azurewebsites.jobcostpress/uk-trade-tenders,Jobcost Press — UK Trade Tenders,1.0.0,,streamable-http,Find selected UK cleaning and painting tenders with enquiry deadlines and official notice links.
+2026-12-21T19:06:29.572779Z,dev.mayleaf/gatequote,,0.1.0,https://github.com/mayleaf/gatequote,streamable-http,"Automated gate & access-control margin, UL-325 safety, trenching & HOA RMR + EN/KO proposal MCP."
+2026-12-21T19:06:43.814945Z,com.danyvin/music,danyvin Music,1.1.0,,streamable-http,"Find free to use background music for videos by mood, genre, BPM and length, with license terms."
+2026-12-21T19:13:54.38127Z,io.daosearch/daosearch,DaoSearch,1.0.0,,streamable-http,"Search, compare and track Chinese web novels from eleven sites, with rankings and booklists."
+2026-12-21T19:14:26.428552Z,io.github.gbo-studio/brandon,Brandon,0.4.5,https://github.com/gbo-studio/brandon-mcp,,"Design gate & visual critic for coding agents: Chrome launch gates, brand rules & visual QA."
+2026-12-21T19:15:02.650582Z,com.eliteusinc/catalogue,,0.1.0,,streamable-http,Search Eliteus live luxury-home listings and mint tracked links for buyers.
+2026-12-21T19:15:47.500886Z,app.amatya/amatya,Amatya,2.0.0,,streamable-http,"Tasks and Waiting On follow-ups for iPhone & Mac, usable from Claude and ChatGPT."
+2026-12-21T19:16:50.749872Z,ai.hypewave/hypewave,Hypewave,1.0.0,,streamable-http,"Generate images, video, music, speech and 3D with many AI models on one credit balance."
+2026-12-21T19:17:49.08654Z,one.truto/mcp,Truto MCP (per connected account),1.0.0,,streamable-http,"One MCP server per customer's connected account, across 1,500+ apps, for agents you ship."
+2026-12-21T19:18:23.991592Z,com.buildonv/v-deploy,V,0.1.0,,streamable-http,"Hosting for AI agents: deploy apps and static sites, then read logs, set env, roll back."
