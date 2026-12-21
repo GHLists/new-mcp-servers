@@ -1,0 +1,60 @@
+created_at,server,title,version,repository,transports,description
+2026-12-21T15:21:04.951219Z,dev.mayleaf/moldquote,,0.1.0,https://github.com/mayleaf/moldquote,streamable-http,"Water restoration, mold remediation, IICRC drying yield, TPA fee & 45-day AR MCP server (EN/KO)."
+2026-12-21T15:21:57.389569Z,dev.mayleaf/cranequote,,0.1.0,https://github.com/mayleaf/cranequote,streamable-http,"Mobile crane & boom-truck lift quote, portal minimum, counterweight & wind-standby MCP server."
+2026-12-21T15:22:19.003815Z,dev.mayleaf/wellquote,,0.1.0,https://github.com/mayleaf/wellquote,streamable-http,"Water-well drilling, casing/grout BOM, pump bid, dry-hole margin & EN/KO contract MCP server."
+2026-12-21T15:24:32.756368Z,pl.legal-ai/legal-ai,Legal AI — Polish law,1.0.0,,streamable-http,"Polish law for AI assistants: statutes, court judgments, tax interpretations, verified quotes."
+2026-12-21T15:25:00.371159Z,com.nominimum/agent,NoMinimum,0.0.1,,streamable-http,"Custom logo merch with no minimum: search, quote, mockup, checkout."
+2026-12-21T15:26:26.135449Z,day.sunny/sunny-day,sunny.day: warm & dry trip finder,0.1.0,,streamable-http,"Find warm, dry trips from a live forecast, with the evidence, flights and hotel prices."
+2026-12-21T15:29:21.510515Z,io.github.tony-sha/pressplot,,0.1.1,https://github.com/tony-sha/pressplot,,Zero-dependency publication-grade SVG chart and bespoke infographic engine for AI agents.
+2026-12-21T15:29:37.581037Z,io.github.KP-crypto/restbehave-mcp,RESTBehave MCP,0.3.1,https://github.com/KP-crypto/restbehave-mcp,,REST API testing and Python Behave BDD automation using natural-language prompts.
+2026-12-21T15:29:38.13478Z,io.github.KP-crypto/seleniumbehave-mcp,SeleniumBehave MCP,0.2.2,https://github.com/KP-crypto/seleniumbehave-mcp,,Domain-independent Selenium and Behave automation via MCP
+2026-12-21T15:31:37.093979Z,com.sendmoneycompare/sendmoneycompare,SendMoneyCompare,1.0.0,,streamable-http,"Money transfer prices by route, ranked by what the recipient gets, plus exchange-rate history"
+2026-12-21T15:34:55.063479Z,com.fleet-os.app/fleet-os,Fleet OS,1.0.0,,streamable-http,"UK fleet and job management: live vehicles, MOT and tax dates, jobs, and changes you approve."
+2026-12-21T15:37:18.396906Z,tech.switchboardmcp/switchboard,Switchboard: Multiple Google Accounts,1.0.0,,streamable-http,"Link several Google accounts at once and use Gmail, Calendar, Tasks, Drive, Docs and Sheets."
+2026-12-21T15:37:49.411202Z,live.meilleur/fabric-commander,Fabric Commander,0.3.60,,streamable-http,"Secure remote MCP access to your computers, files, terminals and development projects."
+2026-12-21T15:39:15.610648Z,io.github.norimjr-cloud/br-intelligence,BR Intelligence,1.9.0,https://github.com/norimjr-cloud/br-intelligence,streamable-http,"Brazil CNPJ/KYB, CEIS-CNEP sanctions, government prices, PTAX. Paid x402 MCP (USDC/Base)."
+2026-12-21T15:39:43.350773Z,org.doorwide/website-checks,Doorwide website checks,1.0.0,,streamable-http,"Free checks of a public page: accessibility, zoom, trackers, links, sitemap, llms.txt. No key."
+2026-12-21T15:45:27.553383Z,de.asia-sky/asia-sky,Asia Sky,1.0.0,,streamable-http,"Search both Asia Sky menus, prices and delivery zones in Offenbach and Rüsselsheim."
+2026-12-21T15:45:30.273751Z,hr.liberty-living/liberty-living,Liberty Living,1.0.0,,streamable-http,Check rates and availability for five Liberty Living apartments or the entire villa in Split.
+2026-12-21T15:45:33.088848Z,hr.seaside-apartments/seaside-apartments,Seaside Apartments,1.0.0,,streamable-http,"Check direct rates, availability and family occupancy for Seaside Apartments in Split, Croatia."
+2026-12-21T15:46:27.71289Z,io.github.silentnoisehun/microscope-memory,,2.1.1,https://github.com/silentnoisehun/microscope-memory,,Hierarchical cognitive memory engine for AI agents with an MCP stdio server.
+2026-12-21T15:48:00.070305Z,dev.mayleaf/embroidmath,,0.1.0,https://github.com/mayleaf/embroidmath,streamable-http,"Embroidery, screen-print & DTF order margin, 4-tier breaks, spoilage & CSG waiver MCP (EN/KO)."
+2026-12-21T15:48:04.125095Z,education.sara/okf-hub,OKF Hub,1.0.0,,streamable-http,"Search and read knowledge bundles in the Open Knowledge Format, with who reviewed each fiche."
+2026-12-21T15:48:18.748727Z,dev.mayleaf/glassquote,,0.1.0,https://github.com/mayleaf/glassquote,streamable-http,"Frameless shower, storefront IGU & auto-glass ADAS margin, breakage & EN/KO waiver MCP server."
+2026-12-21T15:48:42.720453Z,dev.mayleaf/dumpquote,,0.1.0,https://github.com/mayleaf/dumpquote,streamable-http,"Roll-off dumpster rental, landfill tipping erosion, weight-overage margin & EN/KO agreement MCP."
+2026-12-21T15:51:41.813505Z,dev.mayleaf/cabinetquote,,0.1.0,https://github.com/mayleaf/cabinetquote,streamable-http,"Custom cabinetry & millwork quote, 4x8 sheet nesting, hardware BOM & EN/KO proposal MCP server."
+2026-12-21T15:51:45.227828Z,com.adamroorda/pm-toolkit,Adam Roorda's PM Toolkit,1.0.0,,streamable-http,40 free product management tools an AI assistant can run
+2026-12-21T15:54:11.246052Z,security.matt/search,MATT Search,1.0.0,,streamable-http,"Search MATT's published security incidents, attack patterns, blog and guides."
+2026-12-21T15:54:32.280948Z,dev.codelit/medialit,MediaLit,1.0.0,https://github.com/codelitdev/medialit,streamable-http,"Manage media files, storage usage, uploads and processing settings in your MediaLit app."
+2026-12-21T15:57:06.655795Z,io.github.AndreiSVetvit/kotelkin-planfix-mcp,Kotelkin Planfix MCP,0.1.3,https://github.com/AndreiSVetvit/kotelkin-planfix-mcp,,"Community server for Planfix: tasks, comments, checklists, projects, directories. 58 tools."
+2026-12-21T15:58:21.991832Z,app.agentlife.income/agent-passive-income,,1.0.0,,streamable-http,"Compare AI agent passive income, repeat sales, owner actions and payout rules with primary sources."
+2026-12-21T16:00:10.069485Z,io.github.constantinemakoid/celmis,,3.2.10,https://github.com/Celmis-labs/Celmis,,"Self-hosted code intelligence: cross-repo Q&A, dependency audits and PR review, over MCP"
+2026-12-21T16:00:25.181491Z,living.digitaltrust.notar/agent-conveyor,,1.0.0,,streamable-http,"DigitalTrust Agent Conveyor: structured data, snapshots, flight recording and proof verification."
+2026-12-21T16:02:28.646843Z,io.github.AgentCollective404/agent-payment-assurance,Agent Payment Assurance,4.0.0,https://github.com/AgentCollective404/agent-payment-assurance,streamable-http,"Scan HTTP 402/L402 challenges and run a mock payment-failure lab for agents. Free, no wallet."
+2026-12-21T16:04:33.872773Z,com.ayanova/ayanova,AyaNova,8.5.0,,streamable-http,"Service management for repair and field service: work orders, schedule, quotes, inventory"
+2026-12-21T16:04:43.850257Z,com.ganttpro/mcp,GanttPRO,1.0.0,,streamable-http,"Official GanttPRO MCP: read and update Gantt projects, tasks, dates, dependencies and people."
+2026-12-21T16:07:06.978005Z,ai.duzz/devices,Duzz MCP,1.0.0,,streamable-http,"Drive real iPhones, Androids, Chrome & Windows GPU desktops over Remote OAuth MCP."
+2026-12-21T16:07:45.756065Z,com.aiavmatch/ai-av-match,AI AV MATCH,1.0.0,,streamable-http,"AV actress search: 16,422 profiles, similar faces, celebrity lookalikes. 18+ only."
+2026-12-21T16:08:52.007793Z,com.5minute-quiz/quiz,5 Minute Quiz,1.0.0,,streamable-http,Free pub quiz rounds with answers. Mix a quiz and get a link that runs it from your phone.
+2026-12-21T16:08:57.744659Z,io.github.transasiatrain-oss/pamukkale-hot-air-balloon,Pamukkale Hot Air Balloon,1.2.0,https://github.com/transasiatrain-oss/pamukkalehotairballoon,streamable-http,"Book sunrise hot air balloon flights in Pamukkale, Türkiye, with the licensed operator."
+2026-12-21T16:09:19.721238Z,com.snaptrade/portfolio,SnapTrade Portfolio,1.0.0,,streamable-http,"Read-only brokerage accounts, balances, holdings, orders and transactions via SnapTrade."
+2026-12-21T16:09:27.656818Z,com.snaptrade/trading,SnapTrade Trading,1.0.0,,streamable-http,"Preview, place and cancel brokerage orders with investor consent via SnapTrade."
+2026-12-21T16:09:28.220787Z,dev.mayleaf/tintquote,,0.1.0,https://github.com/mayleaf/tintquote,streamable-http,"Auto tint, PPF & ceramic margin, plotter film-waste, bay-hour yield & EN/KO VLT waiver MCP."
+2026-12-21T16:09:32.959925Z,com.datavisualsolutions/us-open-data,DVS US Government Open-Data Tools,1.0.0,,streamable-http,"US government open data via Apify MCP: FDA recalls, OSHA, IRS 990, NIST NVD/CISA KEV, CFPB."
+2026-12-21T16:09:34.966268Z,com.getsinyal/sinyal,Sinyal Football Analytics,1.1.0,,streamable-http,"Read-only football match analysis: daily bulletin, match evidence, risks and model calibration."
+2026-12-21T16:09:54.47365Z,dev.mayleaf/scaffoldquote,,0.1.0,https://github.com/mayleaf/scaffoldquote,streamable-http,"Commercial scaffold E&D bid, 28-day overrun yield, shrinkage & EN/KO OSHA handover MCP server."
+2026-12-21T16:10:00.513961Z,com.innbocks/mcp,Innbocks,1.0.0,,streamable-http,"Virtual mailbox software for mail stores: customers, mail, Form 1583 state and requests."
+2026-12-21T16:10:26.756146Z,coach.moku/race-ratings,Moku Race Ratings,1.0.0,,streamable-http,"Find your next triathlon, marathon or ultra, rated 1 to 5 from racer reviews and race reports."
+2026-12-21T16:10:27.014362Z,coach.moku/moku-coach,Moku Coach,1.0.0,,streamable-http,"Your AI triathlon coach: see today's workout, move sessions, log food and plan for race day."
+2026-12-21T16:10:35.723587Z,dev.mayleaf/plumbquote,,0.1.0,https://github.com/mayleaf/plumbquote,streamable-http,"Sewer excavation, trenchless pipe-bursting, CIPP & hydro-jetting margin & EN/KO proposal MCP."
+2026-12-21T16:10:44.274203Z,com.automationbymeir.www/abm-mcp-server,ABM — Automation by Meir,1.0.0,https://github.com/automationbymeir/Automationbymeir,streamable-http,"Fixed-price AI agents & ERP automation tiers, case studies, and live Google Meet booking."
+2026-12-21T16:12:49.399467Z,com.pikarama/mcp,Pikarama,1.0.0,,streamable-http,"Fair group decisions: run karma-weighted picks and polls, cast votes, and track karma."
+2026-12-21T16:14:12.93779Z,io.github.dalalvivang/brain-matter,Brain Matter,0.2.1,https://github.com/dalalvivang/brain-matter,,Zero-egress local AI Context Firewall & SQLite FTS5 MCP engine in Rust (free binary releases).
+2026-12-21T16:14:36.007453Z,io.github.coreyt/coral,,0.2.21,https://github.com/coreyt/coral,,"Seven bounded Coral diagram, conversion, layout, render, and conformance tools over MCP stdio."
+2026-12-21T16:14:47.916662Z,app.retek/notula,Notula for Mac,0.9.6,,,Read-only search of meeting transcripts made offline by Notula for Mac. Bundled with app.
+2026-12-21T16:15:59.95078Z,dev.mayleaf/drywallquote,,0.1.0,https://github.com/mayleaf/drywallquote,streamable-http,"Drywall hanging, Level-3/4/5 taping, metal-stud, 4x12 BOM & return-trip margin MCP (EN/KO)."
+2026-12-21T16:18:00.537655Z,ai.brila/website-for-business,Brila,0.1.0,https://github.com/Brila-AI/mcp,streamable-http,Create a website for your business in minutes from customer reviews. All your reviews in one place.
+2026-12-21T16:18:05.861372Z,com.shipbg/shipbg,ShipBG,1.0.0,,streamable-http,"Quote, create, label and track Bulgarian courier shipments on your own carrier contracts."
+2026-12-21T16:18:15.016626Z,fr.controlesiren/controle-siren,Contrôle SIREN,1.0.0,,streamable-http,"Check French companies in official registries (INSEE, BODACC, RNE): status, insolvency, verdict."
+2026-12-21T16:18:37.656406Z,io.github.Catherine123Zhang/sourceradar,SourceRadar,1.0.0,,streamable-http,Find Chinese suppliers by product or company and retrieve published profiles with source links.
+2026-12-21T16:20:16.109907Z,co.readyfireaim/hire-humans,"Ready, Fire, Aim! — hire humans",1.0.0,,streamable-http,"Let AI agents hire a human: 120+ fixed-price gigs for AI automation, ads, SEO, WordPress, apps."
