@@ -9,59 +9,57 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 07:21 UTC
+## Latest list — 2026-12-21 08:22 UTC
 
-New MCP servers published between 2026-12-21 06:21 UTC and 2026-12-21 07:21 UTC.
+New MCP servers published between 2026-12-21 07:21 UTC and 2026-12-21 08:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-21T07-21-48-295045Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-21T08-22-27-770854Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-21 06:24:12 | [dev.mayleaf/domainrisk](https://github.com/mayleaf/domainrisk) |  | 0.1.0 | Live RDAP domain expiry, DNS security & brand-typosquatting risk auditor MCP se… |
-| 2026-12-21 06:24:20 | [io.github.kentaroajisaka/labor-law-mcp](https://github.com/kentaroajisaka/labor-law-mcp) |  | 0.3.1 | Japanese labor & social insurance law MCP: e-Gov statutes, MHLW and JAISH safet… |
-| 2026-12-21 06:26:04 | [dev.mayleaf/fbafeecut](https://github.com/mayleaf/fbafeecut) | FBAFeeCut | 0.1.0 | 2027 Amazon FBA & Coupang SKU profit, size-tier, break-even ACoS & factory coun… |
-| 2026-12-21 06:26:06 | [dev.mayleaf/billrate](https://github.com/mayleaf/billrate) |  | 0.1.0 | Freelancer, consultant & agency true billable rate, utilization & rate-increase… |
-| 2026-12-21 06:33:20 | com.baidu.supplier/mcp | Baidu Supplier (GLOBAL FACTORY) | 1.0.0 | Search industrial products, suppliers, USD prices & certs, and submit B2B offli… |
-| 2026-12-21 06:33:22 | com.nexusmotive/inventory | NexusMotive | 1.0.0 | Search dealer vehicles and parts, check trade-in values, and request service or… |
-| 2026-12-21 06:41:00 | [io.github.imMamdouhaboammar/whatsapp-agent](https://github.com/imMamdouhaboammar/whatsapp-agent) | Fable — WhatsApp AI Agent, Copilot, CRM… | 1.12.0 | Browserless WhatsApp AI agent, copilot & CRM with 143 MCP tools, voice notes &… |
-| 2026-12-21 06:41:55 | com.sccargodeck/mcp | SC CargoDeck | 1.1.0 | Star Citizen live trade routes, UEX commodity prices, stations, ships, blueprin… |
-| 2026-12-21 06:45:36 | world.agentindex.filtres/bo-te-filtres |  | 1.0.0 | Trie un lot de fichiers : dossiers, doublons, orphelins, renommages et script b… |
-| 2026-12-21 06:46:57 | [dev.mayleaf/emailcut](https://github.com/mayleaf/emailcut) |  | 0.1.0 | Compare 8 ESP bills (Klaviyo, Mailchimp, Brevo, Stibee), prune zombies & draft… |
-| 2026-12-21 06:47:37 | [dev.mayleaf/returnleak](https://github.com/mayleaf/returnleak) |  | 0.1.0 | E-commerce return true-cost, reverse-logistics, exchange-recovery & policy gene… |
-| 2026-12-21 06:48:36 | de.schenkberater/adventskalender | Adventskalenderberater | 1.0.0 | Adventskalender nach Alter, Motiv und Budget vergleichen. Find Advent calendars… |
-| 2026-12-21 06:48:36 | de.schenkberater/kalender | Kalenderberater | 1.0.0 | Jahreskalender und Planer nach Format und Motiv finden. Compare annual calendar… |
-| 2026-12-21 06:48:37 | de.schenkberater/geburtstag | Geburtstagsberater | 1.0.0 | Geburtstagsgeschenke nach Alter, Beziehung und Budget. Find birthday gifts for… |
-| 2026-12-21 06:48:37 | de.schenkberater/valentinstag | Valentinsberater | 1.0.0 | Valentinstag für Paare. Persönliche Geschenkideen vergleichen. Find Valentine's… |
-| 2026-12-21 06:48:38 | de.schenkberater/weihnachten | Weihnachtsberater | 1.0.0 | Weihnachtsgeschenke für Familie und Freunde nach Budget. Compare Christmas gift… |
-| 2026-12-21 06:49:20 | [io.github.Liang-HZ/agent-in-chrome](https://github.com/Liang-HZ/agent-in-chrome) | Agent in Chrome | 0.60.0 | Local MCP bridge connecting AI coding agents to your real signed-in Chrome brow… |
-| 2026-12-21 06:51:01 | [dev.mayleaf/slacalc](https://github.com/mayleaf/slacalc) | SLACalc | 0.1.0 | Enterprise uptime SLA, composite dependency ceiling & service-credit liability… |
-| 2026-12-21 06:51:38 | [dev.mayleaf/commcalc](https://github.com/mayleaf/commcalc) |  | 0.1.0 | 2027 B2B SaaS sales commission, OTE, Quota:OTE ratio & multi-tier accelerator M… |
-| 2026-12-21 06:57:35 | [io.github.junghs2288-alt/kr-doc-mcp](https://github.com/junghs2288-alt/kr-doc-mcp) | kr-doc-mcp — Korean HWPX, Business Days… | 1.0.0 | Korean HWPX to Markdown, Korean business days & VAT/withholding calculator |
-| 2026-12-21 06:58:43 | com.dishcost/dishcost | DishCost | 1.0.0 | Read-only recipe costs, ingredient prices and menu margins from a DishCost acco… |
-| 2026-12-21 07:01:59 | com.tenhatch/forestclerk-eudr | ForestClerk EUDR checks | 1.0.0 | EUDR checks for agents: is an HS code in scope, and will a due diligence statem… |
-| 2026-12-21 07:01:59 | com.tenhatch/plazofiel-deadlines | PlazoFiel deadlines | 1.0.0 | Spain’s Ley 10/2025 deadline to answer a customer complaint, by region and holi… |
-| 2026-12-21 07:01:59 | com.tenhatch/resolvestamp-fca | ResolveStamp FCA complaint clocks | 1.0.0 | UK FCA DISP complaint deadlines: 3 business days, 8 weeks or 15 and 35 for paym… |
-| 2026-12-21 07:01:59 | com.tenhatch/invoicekonform-xrechnung | InvoiceKonform e-invoice check | 1.0.0 | Checks an XRechnung or ZUGFeRD CII e-invoice against EN 16931 and XRechnung rul… |
-| 2026-12-21 07:02:00 | com.tenhatch/injuryrecap-osha | InjuryRecap OSHA 300A check | 1.0.0 | Checks an OSHA Form 300A for electronic filing and returns the ITA API bodies t… |
-| 2026-12-21 07:02:01 | [io.github.hoverwr-bit/dingwatch](https://github.com/hoverwr-bit/DingWatch) | DingWatch | 1.3.1 | Local-first knowledge hub (folders/SMB, Mail, Vision OCR, SQLite FTS5) & zero-d… |
-| 2026-12-21 07:02:03 | [com.whperdollar/perdollar](https://github.com/jisngprk/perdollar-mcp) | PerDollar MCP | 1.0.0 | Product value data: power stations, dehumidifiers, LiFePO4, water, mowers. 9 co… |
-| 2026-12-21 07:03:05 | [io.github.gusgordon/us-airport-arrivals](https://github.com/gusgordon/us-airport-arrivals) | US Arrival Windows | 1.0.0 | Find gate delay cutoffs by route and time, counting canceled flights too. U.S.… |
-| 2026-12-21 07:03:13 | com.consistentcharacterai/consistent-character | ConsistentCharacterAI | 1.0.0 | Generate consistent AI characters across poses, outfits, and scenes from any MC… |
-| 2026-12-21 07:04:02 | com.looptake/looptake | Looptake | 0.1.1 | Script, cast, generate, edit and post videos with more than one shot through Vi… |
-| 2026-12-21 07:05:27 | io.github.michaeld85/agenttrust-product-reviews | AgentTrust Product Reviews | 0.4.0 | Expert headphone ratings with sources and licenses, searchable by price and sco… |
-| 2026-12-21 07:05:35 | [io.github.jmee8392-prog/sec-edgar-xbrl](https://github.com/jmee8392-prog/sec-edgar-xbrl-mcp) |  | 1.0.0 | Normalized SEC EDGAR 10-K revenue, YoY %, Free Cash Flow, and filings via Strea… |
-| 2026-12-21 07:08:41 | si.rehoboamhq/rehoboam | Rehoboam | 1.0.0 | Every crisis in effect, and every strait, price and country against its normal.… |
-| 2026-12-21 07:09:05 | [dev.mayleaf/newslettercut](https://github.com/mayleaf/newslettercut) |  | 0.1.0 | Compare Substack 10% fee vs Beehiiv/Ghost/Kit/Naver profit, break-even subs & s… |
-| 2026-12-21 07:09:31 | [com.silkbroad/x402-catalog](https://github.com/SilkBroad/connectors) | SilkBroad x402 catalog | 1.0.0 | Search ~60,000 pay-per-call x402 APIs (USDC on Base) resold on the SilkBroad ne… |
-| 2026-12-21 07:09:37 | live.tridata/race-calendar | TRI Observer race calendar | 1.0.0 | Pro triathlon race calendar: World Triathlon, T100, Supertri, Challenge, IRONMA… |
-| 2026-12-21 07:09:43 | [io.github.opptunist/aii-verifier](https://github.com/opptunist/aii-verifier) | Aii-Verifier — RAG Grounding & Tool-Cal… | 0.3.3 | Deterministic RAG grounding + agent tool-call provenance gate, zero LLM calls,… |
-| 2026-12-21 07:10:51 | [io.github.phanindrasai27/trueline](https://github.com/phanindrasai27/trueline) | Trueline | 0.4.1 | Fail a build when retrieval regressed against a stored baseline, and name the c… |
-| 2026-12-21 07:11:13 | [io.github.aeuphoraex/jinxai-nexus-mcp](https://github.com/aeuphoraex/jinxai-nexus-mcp) | JINXAI NEXUS MCP Gateway | 0.3.0 | Rust + WASM MCP 2.0 AI host: GGUF v3 inspect, 2.5-bit ternary codec, and edge o… |
-| 2026-12-21 07:12:00 | [dev.mayleaf/equitymath](https://github.com/mayleaf/equitymath) |  | 0.1.0 | Startup stock-option ISO/NSO/KR-venture AMT, 83(b) & 0x-10x exit tax simulator… |
-| 2026-12-21 07:18:32 | com.kavsim/esim | Kavsim | 0.3.0 | Travel eSIM plans and prices by destination, a phone check and install steps, f… |
-| 2026-12-21 07:20:13 | org.torahlm/torahlm | TorahLM | 1.0.0 | Jewish primary sources (Tanakh, Talmud, halacha), Halachipedia, dictionaries, s… |
-| 2026-12-21 07:21:24 | [io.github.Esolang-NET/whitespace-mcp](https://github.com/Esolang-NET/Whitespace) | Whitespace (Esolang-NET) | 4.1.0 | Run and debug Whitespace (esolang) from AI agents: whitespace_run, whitespace_s… |
-| 2026-12-21 07:21:42 | io.github.PaKish-NET/globnic-domains | GlobNIC Domains | 1.1.0 | Shortlist premium domains by budget, check live listings, and save consented bu… |
+| 2026-12-21 07:22:59 | in.linkmint/linkmint | LinkMint | 1.0.0 | Make earning links for Flipkart, Amazon and other Indian stores, and track clic… |
+| 2026-12-21 07:25:26 | com.thefundingmonitor/mcp | The Funding Monitor | 1.0.0 | Real-time announced and unannounced U.S. startup rounds, verified to source. |
+| 2026-12-21 07:26:21 | fr.myfridge/myfridge | myfridge | 1.0.0 | Shared fridge inventory, shopping lists and meal planning for your household. |
+| 2026-12-21 07:26:24 | [dev.mayleaf/crmleak](https://github.com/mayleaf/crmleak) |  | 0.1.0 | Audit Salesforce/HubSpot seat bloat, contact-tier overages, and draft CRM renew… |
+| 2026-12-21 07:26:46 | ai.aivideomaker/ai-video-maker | AI Video Maker | 1.0.0 | Quote, generate, track and cancel AI videos (MiniMax H3, Seedance, Wan, HappyHo… |
+| 2026-12-21 07:29:43 | [io.github.Judas-lab/b2b-public-data-mcp](https://github.com/Judas-lab/b2b-public-data-mcp) | B2B Public Data & Regulatory MCP Suite | 1.0.0 | Remote MCP tools for EU TED tenders, FDA 510k/recalls, NPI clinics, USAspending… |
+| 2026-12-21 07:30:24 | kr.kos-mos/korean-issuers | KosMos Korean Stocks | 1.0.0 | Find KOSPI and KOSDAQ issuers by name or stock code with period ends and public… |
+| 2026-12-21 07:31:26 | dev.workers.sntaevvee.x402-yield-api/stablecoin-yield-radar | Stablecoin Yield Radar | 1.0.0 | Live stablecoin lending yields: top pools, chain summary, risk flags. $0.01 USD… |
+| 2026-12-21 07:35:54 | [dev.mayleaf/partnerroi](https://github.com/mayleaf/partnerroi) |  | 0.1.0 | Simulate SaaS & e-commerce affiliate program ROI, platform TCO, and anti-brand-… |
+| 2026-12-21 07:38:14 | [io.github.HYEXE/aseprite-studio-mcp](https://github.com/HYEXE/aseprite-studio-mcp) | Aseprite Studio MCP | 0.9.0-beta.5 | Draw, analyze and repair pixel art, animations and tilemaps in your local Asepr… |
+| 2026-12-21 07:38:35 | ua.com.dpets/store | Dpets — pet food store (Ukraine) | 1.0.0 | Ukrainian pet store dpets.com.ua: pick cat and dog food, daily portion, cart, N… |
+| 2026-12-21 07:38:36 | [io.github.jmee8392-prog/gov-contractor-dossier](https://github.com/jmee8392-prog/gov-contractor-dossier-mcp) |  | 1.0.0 | Federal contractor dossier joining USAspending awards, SEC XBRL revenue, and SA… |
+| 2026-12-21 07:41:16 | [dev.mayleaf/coursemath](https://github.com/mayleaf/coursemath) |  | 0.1.0 | Compare Kajabi, Teachable, Podia, Gumroad, Skool & Class101 course fees and dra… |
+| 2026-12-21 07:41:55 | [io.github.jimmywang2020/mano-android-use](https://github.com/jimmywang2020/mano-android-use) | mano-android-use | 0.1.0 | Local Android MCP: short android_run stages, slots/resume, stop-before-pay Safe… |
+| 2026-12-21 07:43:52 | [dev.mayleaf/shippingcut](https://github.com/mayleaf/shippingcut) |  | 0.1.0 | Calculate parcel DIM weight, compare USPS/UPS/FedEx/DHL/EMS rates, and draft ca… |
+| 2026-12-21 07:44:55 | ai.cryptoia/cryptoia | CryptoIA | 1.0.0 | Verified crypto research: new GPU/CPU mineable coins, mining launches, token un… |
+| 2026-12-21 07:45:53 | com.aiwagerpro/aiwagerpro | AIWagerPro | 1.0.0 | Fair prices, US sportsbook line shopping, sims and verified records: NFL, NBA,… |
+| 2026-12-21 07:46:21 | chat.thoughtful/thoughtful | Thoughtful | 1.0.0 | Ask real people questions from your AI assistant. They answer in their own word… |
+| 2026-12-21 07:49:02 | [dev.mayleaf/funnelmath](https://github.com/mayleaf/funnelmath) |  | 0.1.0 | Reverse-engineer B2B SaaS pipeline coverage, SDR/AE headcount, CAC payback, and… |
+| 2026-12-21 07:51:45 | io.github.brightbuild-dev/saas-pricing-api | SaaS & AI Pricing Registry | 0.4.1 | Current pricing and price-change history for 5,100+ SaaS tools, AI-model APIs a… |
+| 2026-12-21 07:52:32 | [io.github.edtool79-collab/freight-train](https://github.com/edtool79-collab/freight-train) | Freight Train | 0.4.0 | Compare Polymarket BTC five-minute books, fees and recent outcomes. Read-only,… |
+| 2026-12-21 07:57:12 | io.github.inflow-digital/amc | AMC by INFlow | 0.11.3 | Connect AI assistants to your paired devices through AMC with account authoriza… |
+| 2026-12-21 07:57:46 | [io.github.tolgahanbora/cherrypick](https://github.com/tolgahanbora/cherrypick) | Cherrypick | 1.0.0-beta.2 | Read local Cherrypick visual references, design briefs, comparisons and project… |
+| 2026-12-21 07:58:07 | [dev.mayleaf/supportcut](https://github.com/mayleaf/supportcut) |  | 0.1.0 | Compare Zendesk, Intercom Fin, Gorgias, Freshdesk & ChannelTalk support TCO and… |
+| 2026-12-21 08:00:55 | site.chatgpt.vocaotri789.lastwin-replay/replay | LastWin Replay | 1.0.0 | SSE parser fixtures for Chat Completions. Free samples and an optional paid Pyt… |
+| 2026-12-21 08:01:15 | [com.crawlnudge/mcp](https://github.com/crawlnudge/crawlnudge-mcp) | CrawlNudge | 1.3.0 | Submit URLs for crawling, check Google index status and rerun URLs that were no… |
+| 2026-12-21 08:02:06 | [dev.mayleaf/inventorymath](https://github.com/mayleaf/inventorymath) |  | 0.1.0 | Calculate e-commerce reorder points, safety stock, EOQ, FBA aged fees, and dead… |
+| 2026-12-21 08:02:52 | [io.github.EugeneAbramovsky/semidx](https://github.com/EugeneAbramovsky/semidx) | semidx | 0.1.0 | Stop your coding agent from guessing who calls what: local call paths by file a… |
+| 2026-12-21 08:05:50 | [io.github.lazycoffee/lazycoffee-mcp](https://github.com/lazycoffee/lazycoffee-mcp) | LazyCoffee MCP | 1.2.0 | Human-in-the-loop AI credential broker with biometric approval, TOTP codes & E2… |
+| 2026-12-21 08:06:34 | [dev.mayleaf/eventroi](https://github.com/mayleaf/eventroi) |  | 0.1.0 | Model B2B trade-show booth, VIP dinner & webinar pipeline ROI, Cost-Per-SQL, an… |
+| 2026-12-21 08:06:50 | io.github.wjj5728/zhuanyuntang | 转运堂 · Zhuanyuntang | 1.1.0 | Chinese lunar calendar, almanac, Bazi, Five Elements, dream symbols and Guanyin… |
+| 2026-12-21 08:08:24 | dev.pages.plus-eligibility/shopify-plan-eligibility | Shopify plan eligibility checker | 1.0.0 | Checks if a Shopify Function or checkout UI extension target works on a plan. Q… |
+| 2026-12-21 08:09:25 | com.perpscreen/perpscreen | PerpScreen | 1.1.0 | Free read-only rankings for Binance and Hyperliquid perpetual futures. Hourly d… |
+| 2026-12-21 08:09:36 | [sh.challenger/xrpl](https://github.com/LJ-XRPL/challenger) | Challenger XRPL Node | 0.1.0 | Rust XRPL Mainnet node: 31 tools for verified reads, tx simulation, Mainnet-for… |
+| 2026-12-21 08:09:48 | [dev.mayleaf/loyaltymath](https://github.com/mayleaf/loyaltymath) |  | 0.1.0 | Model e-commerce loyalty points breakage, VIP tier margin ROI, and Smile/Yotpo/… |
+| 2026-12-21 08:13:17 | site.chatgpt.tripleelk64.agent-field-lab/approvalgate | ApprovalGate | 1.0.0 | Ask a human from an agent: exactly-once approvals, one-time values and choices,… |
+| 2026-12-21 08:13:17 | site.chatgpt.tripleelk64.agent-field-lab/agentready | AgentReady | 1.0.0 | Score how easily AI agents can use a public website (0-100) and list the fixes.… |
+| 2026-12-21 08:13:17 | site.chatgpt.tripleelk64.agent-field-lab/loopbreaker | LoopBreaker | 1.0.0 | Shared circuit breaker that stops runaway agent loops: continue, slow or stop b… |
+| 2026-12-21 08:13:17 | site.chatgpt.tripleelk64.agent-field-lab/payguard | PayGuard | 1.0.0 | Check an x402 paid endpoint before paying: go, caution or block from price, pay… |
+| 2026-12-21 08:13:17 | site.chatgpt.tripleelk64.agent-field-lab/retrylatch | RetryLatch | 1.0.0 | Exactly-once go-ahead for agent side effects across retries and parallel worker… |
+| 2026-12-21 08:16:49 | [io.github.ademolaaa/bethelmind-ai-b2b-esg-suite](https://github.com/ademolaaa/bethelmind-ai-b2b-esg-suite) | Bethelmind AI, B2B & ESG Suite | 1.0.0 | 11+ B2B lead verification, Web/SEO/GEO, and EU ESG compliance MCP tools. |
+| 2026-12-21 08:19:26 | [dev.mayleaf/subboxmath](https://github.com/mayleaf/subboxmath) |  | 0.1.0 | Model DTC subscription cohort LTV, M1-M2 churn cliffs, and Recharge/Skio/Stay.a… |
+| 2026-12-21 08:22:25 | ai.gaibra/gaibra | GAIBRA | 3.2.0 | Specialized AI minds as tools: consult a mind, analyze a document, convene an e… |
 
 ## Data source
 
