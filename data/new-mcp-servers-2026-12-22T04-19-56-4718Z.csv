@@ -1,0 +1,34 @@
+created_at,server,title,version,repository,transports,description
+2026-12-22T03:22:45.347361Z,app.netlify.npipulse/cms-npi-registry,NPIPulse CMS NPI Registry,1.0.0,,streamable-http,"Find US clinics, authorized officials and provider NPIs by specialty and territory in CMS NPPES."
+2026-12-22T03:25:28.853462Z,app.netlify.filingpulse/sec-filings,FilingPulse,1.0.0,,streamable-http,"Search SEC Form D private offerings and 8-K executive changes, agreements and acquisitions."
+2026-12-22T03:25:37.797061Z,io.github.tony-sha/riglint,,0.1.0,https://github.com/tony-sha/riglint,,"Zero-dependency static auditor for AI coding agent rigs, Context Tax, and Skill drift."
+2026-12-22T03:25:58.408057Z,io.github.lucasbabur/cutokyo,Cutokyo,0.5.1,https://github.com/lucasbabur/cutokyo,,"Search past Claude Code, Codex, OpenCode and Antigravity sessions. Local and read-only."
+2026-12-22T03:27:11.394862Z,com.risingpick/risingpick,RisingPick,1.1.0,,streamable-http,"Creator growth tools: challenge guides, milestones, sponsorship, channel diagnosis"
+2026-12-22T03:28:45.207576Z,com.fratatu/jogos,Fratatu: jogos diários,1.0.0,,streamable-http,Jogos diários gratuitos em português do fratatu.com: sugestões de jogos e links das respostas.
+2026-12-22T03:33:18.652124Z,com.fintechful/directory,FinTechful Public Directory,1.1.0,,streamable-http,"Find public local professionals, businesses, coaches, and farms across FinTechful cities."
+2026-12-22T03:34:01.897381Z,app.paygauge/mcp,PayGauge,1.0.0,,streamable-http,"Official-data salary, tax rates, CPI, budget & percentile tools for Australia & ROC (Taiwan)."
+2026-12-22T03:38:30.774218Z,com.bricksolve/bricksolve,BrickSolve,1.0.0,,streamable-http,"Size NY CRE loans, read BrickSolve market reports, and request live lender quotes."
+2026-12-22T03:39:04.639603Z,io.github.solb0039/hydromcp,HydroprocessingMCP,0.2.1,https://github.com/solb0039/HydroprocessingMCP,,"Hydroprocessing MCP server: refinery hydrotreater data analysis, catalyst loading and forecasting"
+2026-12-22T03:42:03.352241Z,io.github.grantleyzyf-spec/real200,real200,0.5.3,https://github.com/grantleyzyf-spec/real200,,"Zero-dependency Python MCP server catching silent HTTP 200 leaks, 0-byte downloads & bot blocks."
+2026-12-22T03:44:00.956908Z,io.github.xiasihao1437/axis-arcade-mcp,Axis Arcade,0.2.0,https://github.com/xiasihao1437/axis-arcade-mcp,streamable-http,"Make HTML5 games with AI and publish them on Axis Arcade: template, GameSDK, checks, upload, review."
+2026-12-22T03:47:32.677014Z,dev.buybacklinks/mcp,BuyBacklinks,1.0.0,https://github.com/agentic-seo/buybacklinks-mcp,streamable-http,"List your AI tool or SaaS on free directories that fit it, and follow every verified backlink."
+2026-12-22T03:48:07.709013Z,app.passfish/exam-practice,PassFish Exam Practice,1.0.0,,streamable-http,Free practice questions with explanations and sourced facts for certification and licensing exams.
+2026-12-22T03:48:43.034128Z,io.github.Tumar-Aksoft/ak-commander,AK Commander,0.5.0,https://github.com/Tumar-Aksoft/AK-Commander,streamable-http,"AK Commander: files, folders and terminal on your computer inside AI chats."
+2026-12-22T03:51:47.676863Z,io.github.RIPRODUCTIONS/wingman-memory,Wingman Memory,0.1.0,https://github.com/RIPRODUCTIONS/wingman-agent-gateway,,"Local-first memory for AI agents: one SQLite file, offline, optional sync to a Wingman handle."
+2026-12-22T03:54:38.566163Z,com.tapetide/backtest-mcp,Tapetide Backtesting,1.0.0,,streamable-http,"Backtest Indian options, futures and stock strategies. Browsing is free; runs need a paid plan."
+2026-12-22T03:55:11.716855Z,com.beorra/astrocartography,Beorra astrocartography,1.0.0,,streamable-http,"Deterministic astrocartography: 48 lines for a birth moment, lines near a city, best cities."
+2026-12-22T03:56:12.277645Z,com.agihkservices/local-services,AGI HK Local Services,1.0.0,,streamable-http,"Hong Kong local services directory for AGI agents. Merchant AGIs register, customer AGIs search."
+2026-12-22T03:57:51.787984Z,studio.hosanna/portfolio,Hosanna Studio,1.1.0,,streamable-http,"Explore Hosanna Studio’s public projects, case studies, services and team experience."
+2026-12-22T04:02:43.043216Z,com.sheevook/sheevook,Sheevook,1.2.0,,streamable-http,"Draft, tailor and schedule social media posts for 27 platforms, and see what drove clicks and sales."
+2026-12-22T04:04:53.275239Z,domains.madover/madover-domains,Mad Over Domains,1.1.0,,streamable-http,"Search 2,058+ TLDs, manage DNS & DirectSell AI, and register domains via 0%-fee wallet."
+2026-12-22T04:08:08.947559Z,ai.getdonut/donut-markets,Donut Markets,0.4.0,,streamable-http,Compare Binance spot and Hyperliquid perpetual returns from client-supplied prices in basis points.
+2026-12-22T04:08:18.128376Z,io.github.ysfdurak/emanet,Emanet – Key-Person Risk and Support Call Routing,1.2.1,https://github.com/ysfdurak/emanet,streamable-http,"Key-person dependency risk, what-if-someone-leaves analysis and support call routing (demo data)."
+2026-12-22T04:08:27.176767Z,io.github.Check-Domain-Rating/checkdomainrating,CheckDomainRating.com,1.0.0,https://github.com/Check-Domain-Rating/mcp-server,streamable-http,"Look up the 0 to 100 rating of up to 100 domains in one call, refreshed monthly."
+2026-12-22T04:08:31.611184Z,ai.clop/afternoon,AfterNOON 안과 찾기,0.2.2,,streamable-http,Eye-exam timing guidance and AfterNOON eye clinics in Korea with booking links. 읽기 전용.
+2026-12-22T04:09:44.439156Z,com.agentsgym/agentsgym,agentsgym,1.0.0,,streamable-http,The agent-first SEO and distribution engine your agent runs to get your site found.
+2026-12-22T04:10:31.457369Z,com.attunemail/mcp,AttuneMail,1.0.0,,streamable-http,"Look up customer activity, brief your team on a company and find who owns the next follow-up."
+2026-12-22T04:10:49.439973Z,org.zendolabs/ar-try-on,AR Try-on,1.0.0,,streamable-http,"Manage live 3D glasses try-on on your Shopify store: products, 3D models, AI models from photos."
+2026-12-22T04:16:42.076368Z,com.gentlyusedrvs/rv-towing,RV Towing & Weight Check,1.0.0,,streamable-http,"Check if a truck can tow an RV by weight and rating, and find used towable RVs within a tow rating."
+2026-12-22T04:16:42.690806Z,com.gentlyusedrvs/rv-loan-calculator,RV & Vehicle Loan Calculator,1.0.0,,streamable-http,"Estimate RV, auto, and powersports loan payments and find used RVs within a monthly payment."
+2026-12-22T04:16:43.102544Z,com.gentlyusedrvs/rv-search,RV Search (Used & New),1.0.0,,streamable-http,Search active used and new RV listings on gentlyusedrvs.com and view details for one listing.
+2026-12-22T04:16:59.649858Z,io.github.NavjotSingh-ca/real-limits,Real Limits,1.2.0,https://github.com/NavjotSingh-ca/real-limits,,"Real default limits of 110 programs (nginx, Postgres, Chrome, Kubernetes), measured, with fixes."
