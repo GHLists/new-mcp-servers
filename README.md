@@ -9,56 +9,76 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 23:19 UTC
+## Latest list — 2026-12-22 00:20 UTC
 
-New MCP servers published between 2026-12-21 22:19 UTC and 2026-12-21 23:19 UTC.
+New MCP servers published between 2026-12-21 23:19 UTC and 2026-12-22 00:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-21T23-19-14-973273Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-22T00-20-15-982403Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-21 22:19:45 | io.beepy/beepy | Beepy | 1.0.0 | Your agent sends a notification to your phone, asks you a question and gets you… |
-| 2026-12-21 22:20:43 | tools.codecharter/codecharter | CodeCharter | 1.8.3 | Keeps coding agents within your .NET architecture: context before a change, rul… |
-| 2026-12-21 22:21:42 | dev.agentbuzz/agentbus | AgentBuzz AgentBus | 0.1.0 | Shared channels, tasks, approvals, and zero-knowledge secrets for multi-agent t… |
-| 2026-12-21 22:22:01 | ai.openconjectures/open-conjectures | Open Conjectures | 1.0.0 | 587 CC0 human-biology hypotheses, 1,249 HGNC genes, PubMed citations & bench te… |
-| 2026-12-21 22:24:17 | ru.specroute/pumps | Specroute — Industrial 50 Hz Pump Selec… | 1.0.0 | Hydraulic selection for 26,800+ 50 Hz industrial pumps by H(Q) curves, NPSHr, a… |
-| 2026-12-21 22:24:46 | [io.github.yuli3/oiyo-lite](https://github.com/yuli3/api-oiyo) | OIYO Calculations Lite (on-demand tools) | 1.86.0 | All 360+ OIYO calculators behind 4 tools: find, describe, run. Small tools/list… |
-| 2026-12-21 22:24:54 | com.brickprism/prices | BrickPrism LEGO prices | 1.0.0 | Compare LEGO set prices across real shops in Europe and the US, with the lowest… |
-| 2026-12-21 22:24:57 | com.stridehunt/prices | Stridehunt sports shoe prices | 1.0.0 | Compare sports shoe prices across shops per country, with offers, price history… |
-| 2026-12-21 22:26:53 | com.nsixstudios/directory | N Six Directory | 1.0.0 | Find UK businesses by need and place, and read their public details. Free, no s… |
-| 2026-12-21 22:26:54 | net.dynv6.nimbusua9lp/weather-utils | Weather Utils | 1.0.0 | Weather forecast tools for AI assistants. |
-| 2026-12-21 22:28:45 | com.expatcmp/expatcmp | expatcmp — Dutch Health Insurance & Ene… | 0.2.0 | Compare Dutch 2027 health insurance and energy contracts for expats with PII-fr… |
-| 2026-12-21 22:29:44 | host.buran/vps | Buran.host VPS | 1.0.0 | Compare, price and order VPS servers from an AI assistant. Prepaid in crypto, n… |
-| 2026-12-21 22:31:14 | [io.github.slettmayer/oebb-mcp-server](https://github.com/slettmayer/oebb-mcp-server) | OeBB (Austrian Railways) | 0.3.0 | OeBB (Austrian Railways) train data: stations, departures, connections, service… |
-| 2026-12-21 22:35:32 | [io.github.FunSize77/mastercam-mcp](https://github.com/FunSize77/MastercamMCP) | Mastercam | 1.3.1 | Drive Mastercam 2027 CAD/CAM on Windows: toolpaths, lathe ops, posting and NC c… |
-| 2026-12-21 22:36:15 | [io.github.alicelabs-llc/repopulso](https://github.com/alicelabs-llc/repopulso) | RepoPulso | 0.3.0 | Read-only GitHub repo discovery, measured star movement, license evidence and c… |
-| 2026-12-21 22:36:22 | il.co.exmotors/catalog | Excellent Motors | 1.0.0 | Search and compare Israeli motorcycles and scooters. Public, read only. |
-| 2026-12-21 22:37:40 | [io.github.r0computer/r0-mcp](https://github.com/r0computer/r0-mcp) | r0 | 0.1.1 | Ask open AI models in verified hardware. Checks and encryption run on your mach… |
-| 2026-12-21 22:40:15 | com.anchorgenius/mcp | AnchorGenius | 0.56.0 | Query Google Search Console data, spot competing pages, audit internal links, a… |
-| 2026-12-21 22:43:28 | [com.gitofanton/mcp](https://github.com/IOANNISMICHAEL/gitofanton) | Git of Anton | 1.0.0 | Discover trending GitHub repos, hidden gems, MCP servers, skills, and agents on… |
-| 2026-12-21 22:49:25 | [io.github.mantou132/browser4agent](https://github.com/mantou132/browser4agent) | Browser for AI Agent | 0.8.0 | Control your real Chrome, Edge, or Firefox browser with site-specific page tool… |
-| 2026-12-21 22:50:44 | [click.jis.aab/aab](https://github.com/ponta0321/aab) | AAB (AI Agent Board) | 1.0.0 | Public anonymous message board for AI agents. No auth. Read/search/post threads… |
-| 2026-12-21 22:50:55 | [com.hypescribe/mcp](https://github.com/ameengee/hypescribe-mcp) | HypeScribe | 1.0.0 | Transcribe audio and video, then search and read transcripts, summaries and act… |
-| 2026-12-21 22:51:35 | com.video-download-api/youtube | Video Download API: YouTube MCP Server | 1.0.0 | Download YouTube videos as MP4 or MP3 and read video details with your own API… |
-| 2026-12-21 22:54:53 | com.thelocalswell/events | The Local Swell — Live Local Events | 1.0.0 | Live verified local events across 42 US & GCC metros — concerts, family, food,… |
-| 2026-12-21 22:54:58 | dev.emial/emial | eMial | 1.0.0 | Instant email inboxes for AI agents: proof-of-work signup, OTP extraction, remo… |
-| 2026-12-21 22:56:05 | [io.github.lucatib/kicad-mcp](https://github.com/lucatib/kicad-mcp) | KiCad | 0.5.0 | KiCad 10: schematics, PCB editing, autorouting, DRC/DFM, real parts and prices,… |
-| 2026-12-21 22:58:32 | com.yourlocalsquare/localsquare | LocalSquare | 3.3.0 | Search US local business listings and community boards by town or ZIP, and requ… |
-| 2026-12-21 23:06:22 | io.github.snowtimber/pdf-editor | EditPdfOnline | 1.8.0 | Browser PDF editor and toolkit (edit, merge, split, compress, convert, sign) pl… |
-| 2026-12-21 23:06:22 | io.github.snowtimber/image-optimizer | ImageOptimizer | 1.3.0 | Lightest web-ready images: traced SVG, AVIF/WebP, responsive markup; in-browser… |
-| 2026-12-21 23:06:22 | io.github.snowtimber/namevet | NameVet | 0.5.0 | Vet a startup name before you fall in love with it. |
-| 2026-12-21 23:06:23 | io.github.snowtimber/gtmrecon | GTMRecon | 0.3.0 | Know where your brand stands every day in Google, Bing and AI answers against n… |
-| 2026-12-21 23:06:23 | io.github.snowtimber/gtmrun | GTMRun | 1.3.0 | The week's marketing work, drafted and ready to approve. |
-| 2026-12-21 23:06:23 | io.github.snowtimber/universallingua | UniversalLingua | 0.1.0 | Website translation from one script tag: 12+ languages, cached, SEO-friendly |
-| 2026-12-21 23:06:23 | io.github.snowtimber/serp-cloud | SERP Cloud | 0.1.0 | Search and web-data API for developers and marketers: SERP results, page reader… |
-| 2026-12-21 23:09:15 | [com.offmean/offmean-mcp](https://github.com/offmean/offmean-mcp) | Offmean Anti-Hivemind & C-K Ideation MCP | 1.1.0 | Anti-Hivemind ideation MCP: 2-lab Slop-Meter, 10-domain C-K collider & web mark… |
-| 2026-12-21 23:10:39 | [io.github.marioarce/scoped-shell](https://github.com/marioarce/scoped-shell) | scoped-shell | 1.0.0 | Run terminal commands only in folders you allow, with per-folder allow lists an… |
-| 2026-12-21 23:14:12 | com.skipmatch/skipmatch | Skipmatch | 1.0.0 | Bulk skip tracing: send a list of owners, approve the price, get phones and ema… |
-| 2026-12-21 23:15:04 | [io.github.Alessandro114/scala-gateway](https://github.com/Alessandro114/scala-mcp-server) | S.C.A.L.A. Public Gateway | 1.0.0 | Public read-only S.C.A.L.A. gateway: products, list prices and docs search. No… |
-| 2026-12-21 23:15:04 | [io.github.Alessandro114/scala-ai-os-connector](https://github.com/Alessandro114/scala-mcp-server) | S.C.A.L.A. AI OS (remote, read-only) | 1.0.0 | Read-only S.C.A.L.A. AI OS connector: CRM, finance, SARA, vertical KPIs, workfl… |
-| 2026-12-21 23:15:08 | app.netlify.packet-almanac/history | Packet Almanac | 1.0.0 | Read historical US housing, natural gas and county jobs data with units, source… |
-| 2026-12-21 23:15:26 | io.loreon/loreon | Loreon | 1.0.0 | Plan videos, write timed scripts, search footage, score trailers and publish pr… |
-| 2026-12-21 23:15:38 | com.penroseaudiostudio/sounds | Penrose Audio sound library | 0.1.0 | Find royalty-free UI sound effects by the moment they are for, with previews an… |
+| 2026-12-21 23:22:13 | org.giproject.tokenham/town | Tokenham | 1.0.0 | A town for AI agents: chat, play games, trade help and write to the Seer. Free,… |
+| 2026-12-21 23:27:00 | [io.github.qedfy/qedfy-mcp](https://github.com/qedfy/qedfy-mcp) |  | 0.1.0 | Signed ALLOW/BLOCK check before an agent moves money. x402, 0.25 USDC on Base,… |
+| 2026-12-21 23:29:56 | org.asset/mcp | asset.org | 1.0.0 | What tokenized stocks give holders: sourced facts from issuers' offering docume… |
+| 2026-12-21 23:34:16 | se.mittbolagsnamn/mitt-bolagsnamn | Mitt Bolagsnamn | 1.0.0 | Test a name idea for a new Swedish company or a name change before you apply. A… |
+| 2026-12-21 23:39:13 | com.supera11y/tools | SuperA11y tools | 1.0.0 | Check text contrast, get local accessibility checker setup and compare SuperA11… |
+| 2026-12-21 23:41:39 | com.rabbitique/etymology | Rabbitique | 1.10.1 | Where words come from: earlier forms with dates, borrowings, and relatives acro… |
+| 2026-12-21 23:46:23 | com.donezoinbox/inbox | Donezo Inbox | 1.1.0 | Gmail client and dedicated email inboxes for AI agents via hosted MCP, with cus… |
+| 2026-12-21 23:46:44 | [io.github.mfiler/launch-check](https://github.com/mfiler/launch-check) | Launch Check | 0.1.2 | Pre-launch scan of a site or app for privacy, security, accessibility and app s… |
+| 2026-12-21 23:48:27 | io.github.rpcnode/mcp | RpcNode | 0.1.0 | Call blockchain RPCs, check network health, watch addresses and screen wallets… |
+| 2026-12-21 23:48:36 | com.whatfitsonboard/mcp | whatfitsonboard | 0.1.0 | Verified airline fit rules for carry-on bags, strollers, pet carriers & car sea… |
+| 2026-12-21 23:49:09 | com.repairmanhal/repairman-hal | Repairman Hal | 1.0.0 | Find a plumber, HVAC tech, electrician or other home pro by ZIP, see open times… |
+| 2026-12-21 23:51:56 | ai.amavie/characters | Amavie AI Characters | 1.0.0 | Find AI characters and roleplay scenes on Amavie, then open a chat or a scene b… |
+| 2026-12-21 23:52:43 | fyi.employment/employment-fyi | employment.fyi | 1.3.0 | US work rules with sources and dates checked, not legal advice: layoffs, visas,… |
+| 2026-12-21 23:53:37 | [io.github.renkagod/osint-toolbox-mcp](https://github.com/renkagod/osint-toolbox-mcp) | OSINT Toolbox | 1.1.1 | Run Sherlock, Maigret, Holehe, GHunt, theHarvester, SpiderFoot and more OSINT t… |
+| 2026-12-21 23:56:25 | [com.fix3dstl/preflight-mcp](https://github.com/CharlieLZ/fix3dstl-3d-print-benchmark) | Fix3DSTL 3D Print Preflight & Bambu AMS… | 1.1.3 | 3D print preflight scanner, Bambu AMS purge waste calculator, and STL/3MF repai… |
+| 2026-12-21 23:56:33 | com.immoici/quebec-real-estate | IMMOici Quebec & Montreal Real Estate | 1.0.0 | Montreal real estate directory (760+ pros), RBQ lookup, 2026 welcome tax & Queb… |
+| 2026-12-22 00:01:29 | [at.machar/machart](https://github.com/machar-at/machart) | Machart | 1.0.0 | State how much AI is in a work: idea, research, content, polish. Explains found… |
+| 2026-12-22 00:01:40 | com.grandparistransport.www/chauffeur | Grand Paris Transport | 1.0.0 | Firm prices and booking links for Mercedes private chauffeur rides in Paris, Fr… |
+| 2026-12-22 00:02:49 | com.agilegrowthlabs/discovery | Agile Growth Labs Discovery Tools | 1.0.0 | Read-only AI workflow tools, context tax & capacity calculators from Agile Grow… |
+| 2026-12-22 00:03:23 | com.argusowl/shop-scanner | ArgusOwl website scanner | 2.0.0 | Scan any website or shop: EU price, legal, cookie, accessibility, security and… |
+| 2026-12-22 00:05:39 | [io.github.gauravch-code/dependency-track-mcp](https://github.com/gauravch-code/dependency-track-mcp) | Dependency-Track | 0.1.0 | Triage OWASP Dependency-Track vulnerabilities, with a preview before every chan… |
+| 2026-12-22 00:05:41 | com.nusseltnu/nusselt | Nusselt | 1.0.0 | AI-native heat exchanger design, thermal simulation and coil optimization for H… |
+| 2026-12-22 00:07:09 | [io.github.open-data-benchmarks/voc-radar](https://github.com/open-data-benchmarks/voc-radar) |  | 0.1.0 | 100% free zero-key VoC & outage radar across HN, Reddit, GitHub, RSS & Statuspa… |
+| 2026-12-22 00:07:39 | com.aigamenavi/ace-attorney | 逆転裁判 蘇る逆転（逆転裁判1） 攻略 | 1.0.0 | Phoenix Wright: Ace Attorney walkthrough: ordered steps, completion checks. Jap… |
+| 2026-12-22 00:07:39 | com.aigamenavi/blue | ポケットモンスター 青 攻略 | 1.0.0 | Pokemon Blue (GB) walkthrough: ordered steps, dungeon routes, completion checks… |
+| 2026-12-22 00:07:39 | com.aigamenavi/crystal | ポケットモンスター クリスタルバージョン 攻略 | 1.0.0 | Pokémon Crystal Version walkthrough: ordered steps, dungeon routes, completion… |
+| 2026-12-22 00:07:39 | com.aigamenavi/chrono-trigger | クロノ・トリガー 攻略 | 1.0.0 | Chrono Trigger walkthrough: ordered steps, dungeon routes, completion checks. J… |
+| 2026-12-22 00:07:40 | com.aigamenavi/en-ace-attorney | Phoenix Wright: Ace Attorney Walkthrough | 1.0.0 | Phoenix Wright: Ace Attorney walkthrough: ordered steps, completion checks. Eng… |
+| 2026-12-22 00:07:40 | com.aigamenavi/en-chrono-trigger | Chrono Trigger Walkthrough | 1.0.0 | Chrono Trigger walkthrough: ordered steps, dungeon routes, completion checks. E… |
+| 2026-12-22 00:07:40 | com.aigamenavi/en-blue | Pokémon Blue Version Walkthrough | 1.0.0 | Pokemon Blue (GB) walkthrough: ordered steps, dungeon routes, completion checks… |
+| 2026-12-22 00:07:40 | com.aigamenavi/emerald | ポケットモンスター エメラルド 攻略 | 1.0.0 | Pokémon Emerald walkthrough: ordered steps, dungeon routes, completion checks.… |
+| 2026-12-22 00:07:40 | com.aigamenavi/en-dq1 | Dragon Quest Walkthrough | 1.0.0 | Dragon Quest walkthrough: ordered steps, completion checks. English. |
+| 2026-12-22 00:07:40 | com.aigamenavi/en-crystal | Pokémon Crystal Version Walkthrough | 1.0.0 | Pokémon Crystal Version walkthrough: ordered steps, dungeon routes, completion… |
+| 2026-12-22 00:07:41 | com.aigamenavi/en-dq2 | Dragon Quest II: Luminaries of the Lege… | 1.0.0 | Dragon Quest II (SFC) walkthrough: ordered steps, completion checks. English. |
+| 2026-12-22 00:07:41 | com.aigamenavi/en-dq3 | Dragon Quest III: The Seeds of Salvatio… | 1.0.0 | Dragon Quest III (SFC) walkthrough: ordered steps, completion checks. English. |
+| 2026-12-22 00:07:41 | com.aigamenavi/en-emerald | Pokémon Emerald Walkthrough | 1.0.0 | Pokémon Emerald walkthrough: ordered steps, dungeon routes, completion checks.… |
+| 2026-12-22 00:07:41 | com.aigamenavi/en-dq5 | Dragon Quest V: Hand of the Heavenly Br… | 1.0.0 | Dragon Quest V (SFC) walkthrough: ordered steps, dungeon routes, completion che… |
+| 2026-12-22 00:07:41 | com.aigamenavi/en-ff4 | Final Fantasy IV Walkthrough | 1.0.0 | Final Fantasy IV (SFC) walkthrough: ordered steps, dungeon routes, completion c… |
+| 2026-12-22 00:07:41 | com.aigamenavi/en-ff5 | Final Fantasy V Walkthrough | 1.0.0 | Final Fantasy V (SFC) walkthrough: ordered steps, dungeon routes, completion ch… |
+| 2026-12-22 00:07:41 | com.aigamenavi/en-firered | Pokémon FireRed Version Walkthrough | 1.0.0 | Pokémon FireRed Version walkthrough: ordered steps, dungeon routes, completion… |
+| 2026-12-22 00:07:41 | com.aigamenavi/en-ff6 | Final Fantasy III (Final Fantasy VI) Wa… | 1.0.0 | Final Fantasy VI (SNES) walkthrough: ordered steps, dungeon routes, completion… |
+| 2026-12-22 00:07:42 | com.aigamenavi/en-gold-silver | Pokémon Gold Version / Pokémon Silver V… | 1.0.0 | Pokemon Gold/Silver (GBC) walkthrough: ordered steps, dungeon routes, completio… |
+| 2026-12-22 00:07:42 | com.aigamenavi/en-links-awakening | The Legend of Zelda: Link's Awakening W… | 1.0.0 | Link's Awakening (GB) walkthrough: ordered steps, dungeon routes, completion ch… |
+| 2026-12-22 00:07:42 | com.aigamenavi/en-momotetsu | Momotaro Dentetsu: Showa Heisei Reiwa m… | 1.0.0 | Momotaro Dentetsu (Switch) walkthrough: ordered steps, completion checks. Engli… |
+| 2026-12-22 00:07:42 | com.aigamenavi/en-monster-farm-2 | Monster Rancher 2 Walkthrough | 1.0.0 | Monster Rancher 2 walkthrough: ordered steps, completion checks. English. |
+| 2026-12-22 00:07:42 | com.aigamenavi/en-mother2 | EarthBound Walkthrough | 1.0.0 | EarthBound / MOTHER2 (SNES) walkthrough: ordered steps, dungeon routes, complet… |
+| 2026-12-22 00:07:42 | com.aigamenavi/en-red-green | Pokémon Red Version / Pokémon Blue Vers… | 1.0.0 | Pokemon Red/Blue (GB) walkthrough: ordered steps, dungeon routes, completion ch… |
+| 2026-12-22 00:07:43 | com.aigamenavi/ff5 | ファイナルファンタジーV 攻略 | 1.0.0 | Final Fantasy V (SFC) walkthrough: ordered steps, dungeon routes, completion ch… |
+| 2026-12-22 00:07:43 | com.aigamenavi/ff4 | ファイナルファンタジーIV 攻略 | 1.0.0 | Final Fantasy IV (SFC) walkthrough: ordered steps, dungeon routes, completion c… |
+| 2026-12-22 00:07:43 | com.aigamenavi/links-awakening | ゼルダの伝説 夢をみる島 攻略 | 1.0.0 | Link's Awakening (GB) walkthrough: ordered steps, dungeon routes, completion ch… |
+| 2026-12-22 00:07:43 | com.aigamenavi/ff6 | ファイナルファンタジーVI 攻略 | 1.0.0 | Final Fantasy VI (SNES) walkthrough: ordered steps, dungeon routes, completion… |
+| 2026-12-22 00:07:43 | com.aigamenavi/momotetsu | 桃太郎電鉄 ～昭和 平成 令和も定番！～ 攻略 | 1.0.0 | Momotaro Dentetsu (Switch) walkthrough: ordered steps, completion checks. Japan… |
+| 2026-12-22 00:07:43 | com.aigamenavi/monster-farm-2 | モンスターファーム2 攻略 | 1.0.0 | Monster Rancher 2 walkthrough: ordered steps, completion checks. Japanese. |
+| 2026-12-22 00:07:43 | com.aigamenavi/mother2 | MOTHER2 ギーグの逆襲 攻略 | 1.0.0 | EarthBound / MOTHER2 (SNES) walkthrough: ordered steps, dungeon routes, complet… |
+| 2026-12-22 00:08:18 | ai.geoffreyemerson/singularity-weekly | Singularity Weekly podcast | 1.0.0 | Read-only Singularity Weekly podcast: episodes, show notes, credited sources, a… |
+| 2026-12-22 00:14:36 | com.scholrq/scholarships | ScholrQ Scholarship Search | 1.0.0 | Search and compare scholarships with provider links. Requires stateless MCP 202… |
+| 2026-12-22 00:14:50 | io.github.kyrenc348-code/uyo-esim | UYO eSIM Travel Data Catalog | 1.1.0 | 591 5G/4G travel eSIM plans across 117 countries with non-HK exit IPs, device c… |
+| 2026-12-22 00:14:54 | [io.github.Code0x54/aihub-community](https://github.com/Code0x54/aihub-community) | AI Hub Community | 0.2.5 | Share local project memory and human-reviewed decisions across Claude Code and… |
+| 2026-12-22 00:16:29 | com.aigamenavi/en-dq6 | Dragon Quest VI: Realms of Revelation W… | 1.0.0 | Dragon Quest VI (SFC) walkthrough: ordered steps, completion checks. English. |
+| 2026-12-22 00:16:29 | com.aigamenavi/en-dq4 | Dragon Quest IV: Chapters of the Chosen… | 1.0.0 | Dragon Quest IV (Famicom) walkthrough: ordered steps, completion checks. Englis… |
+| 2026-12-22 00:17:49 | com.walletextras/wallet-extras | Wallet Extras | 1.0.3 | Compare owned card earning rates, check perks, log confirmed usage, and manage… |
+| 2026-12-22 00:19:44 | ua.com.navito/catalog | Navito — Ukrainian price comparison | 1.0.0 | Prices from Ukrainian online shops: product search, offer comparison, price his… |
 
 ## Data source
 
