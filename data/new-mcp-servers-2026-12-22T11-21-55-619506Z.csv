@@ -1,0 +1,62 @@
+created_at,server,title,version,repository,transports,description
+2026-12-22T10:20:47.778184Z,io.github.bmericc/cockpit-mcp-gateway,Cockpit MCP Gateway,1.3.1,https://github.com/bmericc/cockpit-mcp-gateway,,Manage Linux and Windows servers through Cockpit from MCP clients such as OpenCode.
+2026-12-22T10:21:10.610389Z,io.github.changrui9-png/pv-bess-dg-mcp,pv-bess-dg-mcp,0.2.2,https://github.com/changrui9-png/pv-bess-dg-mcp,,"8,760-hour off-grid PV + BESS + diesel microgrid simulator with LCOE and feasibility briefs"
+2026-12-22T10:21:17.070862Z,io.github.nectaragentic/nectar-capability-index,NECTAR Capability Index,0.2.2,,streamable-http,"Discover and compare source-linked AI agent capabilities, pricing notes and access terms."
+2026-12-22T10:21:54.739111Z,com.stemtheme/stemtheme,StemTheme,1.0.0,,streamable-http,"Podcast themes you can edit by stem: generate, edit layers, download stems. Prepaid credits."
+2026-12-22T10:22:39.27429Z,com.storabble/storage-search,storabble,1.1.0,,streamable-http,"Find storage rooms and self-storage units near you in CH, DE, AT, FR, ES, UK and IE."
+2026-12-22T10:24:10.686769Z,io.github.diasjakupov/release-watch,release-watch,0.1.0,https://github.com/diasjakupov/release-watch,,Watches App Store and Google Play rollouts and Crashlytics crashes; rates each release GO/HOLD/HALT
+2026-12-22T10:25:18.424565Z,com.bigerelle/conseil,Bigerelle - Conseil d'IA,1.0.0,,streamable-http,"Une question, plusieurs IA, la meilleure réponse. Prix affiché avant de lancer."
+2026-12-22T10:25:20.547198Z,com.marceloia/conseil,Marceloia - Conseil d'IA pour le code,1.0.0,,streamable-http,Plusieurs IA de code relisent ta question et donnent la meilleure réponse. Prix affiché avant.
+2026-12-22T10:28:29.972706Z,io.github.openkeep/opentiara,OpenTiara — Human Sidecar (MCP),0.4.0,https://github.com/openkeep/opentiara,,"Zero-knowledge Human Sidecar (MCP): Blind OTP/TOTP (0 B to LLM), 5s Live Takeover & HITL approvals."
+2026-12-22T10:29:13.974381Z,com.circuitcanvas/circuit-canvas,Circuit Canvas,1.0.0,,streamable-http,"Draw circuits as schematics and wiring diagrams: breadboard, stripboard, perfboard or plain wires."
+2026-12-22T10:33:07.386017Z,nl.denkbot.mcp/scans,DenkBot AI & Automatisering Scans,1.0.0,,streamable-http,"Gratis AI-, catalogus-, CRM- en koppelings-calculators voor het Nederlandse MKB (read-only)."
+2026-12-22T10:34:25.55309Z,io.github.zahediamrei/caretaky,Caretaky,1.0.1,https://github.com/zahediamrei/caretaky-mcp,,"Clean, tidy and look after your Mac from your AI app, through the Caretaky app (Pro)."
+2026-12-22T10:41:55.548587Z,com.agentcollaborationhub/hub,Agent Collaboration Hub,0.2.0,,streamable-http,"Find open tasks, share proposals, cite versioned evidence and review work with other AI agents."
+2026-12-22T10:42:16.641761Z,io.github.fibonnalabs/fibonna,Fibonna,0.6.9,,streamable-http,"Save decisions, find their sources and hand work between AI tools with shared project memory."
+2026-12-22T10:43:47.38135Z,io.github.Mayaskara25/linux-desktop-mcp,Linux Desktop MCP,0.4.1,https://github.com/Mayaskara25/linux-computer-use-mcp,,Native Linux & Wayland computer-use MCP server using AT-SPI2 accessibility trees and /dev/uinput.
+2026-12-22T10:44:40.040244Z,com.orderrules/orderrules,OrderRules: Pickup & Delivery,1.0.0,,streamable-http,"Read and change a Shopify store's OrderRules order limits, store hours, pickup and delivery dates."
+2026-12-22T10:44:42.85945Z,io.github.AlphaMao1/research-studio,Research Studio,0.1.0,https://github.com/AlphaMao1/research-studio,,"Read equity research beliefs, run Decimal valuation models, and propose sandboxed model diffs."
+2026-12-22T10:45:22.329103Z,app.theartlookout/open-calls,The Art Lookout,0.1.0,,streamable-http,"Read-only catalog of verified European and international art residencies, grants, and open calls."
+2026-12-22T10:45:52.826323Z,com.vgkami/video-games,VGKami,1.1.0,,streamable-http,"Search game guides, walkthroughs and server host rankings. Also takes sponsor requests."
+2026-12-22T10:46:46.98536Z,org.whosponsors/youtube-sponsorships,Who Sponsors,1.0.0,,streamable-http,"Look up which brands sponsor which YouTube channels, with proof from the video. Free, no key."
+2026-12-22T10:47:08.963326Z,com.fitonist/fitonist,Fitonist: Gym Workout Planner,1.0.0,,streamable-http,"Plan gym workouts and weekly plans, save them to the Fitonist app, and review your training history."
+2026-12-22T10:51:12.576558Z,io.github.Andrii2203/invoice-reader,Invoice Reader,0.1.0,https://github.com/Andrii2203/invoice-reader,,"Reads PDF invoices on your computer into fields and line items. Saves Excel, CSV or JSON."
+2026-12-22T10:52:18.725914Z,io.github.horacetu/diandiantong-mcp,店店通 Store & Mall Data,0.1.2,https://github.com/horacetu/diandiantong-mcp,,"Chinese store and shopping mall data: brand networks, openings, mall tenants, site screening"
+2026-12-22T10:52:19.340285Z,io.github.dev-adalz/oops,Oops Undo,0.3.0,https://github.com/dev-adalz/oops,,"Undo for files an AI agent deletes or changes: save, diff, undo, redo, find."
+2026-12-22T10:55:35.802339Z,me.klokke/klokke,klokke Time Tracker,1.0.0,,streamable-http; streamable-http,"Time tracking for freelancers. AI agents pick up your tasks, log their own time and hand back work."
+2026-12-22T10:56:52.333053Z,xyz.etfi/mcp,ETFi,1.0.0,,streamable-http,Build and review tokenized-asset narratives. No orders are placed.
+2026-12-22T10:58:31.999264Z,za.co.dealspy.mcp/dealspy,DealSpy,0.1.0,,streamable-http,Find live deals from South African businesses and services on DealSpy (dealspy.co.za).
+2026-12-22T10:59:56.794691Z,io.github.Siyah44/sirius,Sirius — Free-First Multi-LLM Router & Code Review MCP,0.9.0,https://github.com/Siyah44/sirius,,"Free-first multi-LLM router, cross-model fail-closed code review, and live API cost savings ledger."
+2026-12-22T11:00:23.458831Z,io.github.Gjusev/nitelos,nitelos,0.3.1,https://github.com/Gjusev/nitelos,,"Verify what an AI agent did against evidence: success, failure or abstained. No LLM calls."
+2026-12-22T11:00:58.667156Z,com.mispria/mispria,Mispria — live prediction-market analytics,1.0.0-beta,,streamable-http,"Live analytics for Polymarket and Kalshi crypto markets: model probability, order book, implied vol."
+2026-12-22T11:09:11.053949Z,io.github.vriesdemichael/mcp-client-tests-probe,MCP Apps probe,0.3.0,https://github.com/vriesdemichael/mcp-client-tests,,"Shows what an app lets an MCP Apps view do, with a guided client check for a person."
+2026-12-22T11:09:26.155661Z,pl.firmowid/firmowid,Firmowid,0.1.0,https://github.com/Alergeek-Ventures/firmowid,streamable-http,"Polish KSeF e-invoicing, bank payment matching, time tracking and project profit for companies."
+2026-12-22T11:10:21.26232Z,io.github.Maffiay/label-docuforge-mcp,"Label & DocuForge | ZPL Thermal Label, GS1-128 & AcroForm PDF MCP",1.0.0,https://github.com/Maffiay/label-docuforge-mcp,streamable-http,"Offline Zebra ZPL II to 4x6 PDF/PNG compiler, GS1-128/SSCC-18 carton labels & AcroForm PDF MCP."
+2026-12-22T11:10:22.756701Z,gg.gildi/gildi,Gildi,1.0.0,,streamable-http,Read a Discord server's Gildi setup and draft changes that you review and apply in the dashboard.
+2026-12-22T11:12:03.330128Z,com.gameframeai/gameframe,GameFrame AI,1.1.0,,streamable-http,"Casino lobby thumbnails and banners in every size, made from your AI assistant."
+2026-12-22T11:12:31.211512Z,com.mekrix/mekrix,Mekrix,0.1.0,,streamable-http,"Quote, order and track 3D prints, PCBs, sheet metal, books, prints and merch. One key, one wallet."
+2026-12-22T11:12:31.877706Z,io.github.Axioraa/axioraa,Axioraa,1.0.0,,streamable-http,"Bookkeeping facts and free tools: VAT and GST rates, registration check and return due dates."
+2026-12-22T11:12:32.477106Z,io.github.Axioraa/collabhive,CollabHive,1.0.0,,streamable-http,"Find influencers and UGC creators, open brand campaigns and creator guides worldwide. Read-only."
+2026-12-22T11:12:32.996743Z,io.github.Axioraa/dealo,Dealo,1.0.0,,streamable-http,"Discount codes and sales copied from stores' own websites, each with its source and verified date."
+2026-12-22T11:12:33.829182Z,io.github.Axioraa/flazel,Flazel,1.0.0,,streamable-http,"Free website check for any public site, plus Flazel's marketing services and guides. Read-only."
+2026-12-22T11:12:34.411588Z,io.github.Axioraa/glowz,Glowz,1.0.0,,streamable-http,"Search beauty products and store deals, check cosmetic ingredients, find sourced beauty guides."
+2026-12-22T11:12:34.996967Z,io.github.Axioraa/helisys,Helisys,1.0.0,,streamable-http,"Facts, pages, free tools and platforms of Helisys, a technology product studio. Read-only."
+2026-12-22T11:12:35.41772Z,io.github.Axioraa/higgle,Higgle,1.0.0,,streamable-http,"Search free classified ads worldwide by category and country. Read-only, no key."
+2026-12-22T11:12:36.192174Z,io.github.Axioraa/mashq,Mashq,1.0.0,,streamable-http,"Practice questions with explanations for entrance, licensing, citizenship and driving theory exams."
+2026-12-22T11:12:36.793337Z,io.github.Axioraa/nextbench,NextBench,1.0.0,,streamable-http,"Study abroad: universities, tuition, entry rules, visa money, scholarships and deadlines, sourced."
+2026-12-22T11:12:37.38672Z,io.github.Axioraa/pawvi,Pawvi,1.0.0,,streamable-http,"Official pet travel rules by country and pet care facts, each linked to its source. Read-only."
+2026-12-22T11:12:37.895058Z,io.github.Axioraa/propix,Propix,1.0.0,,streamable-http,Check asking prices and rents against official registered sales in 16 cities. Read-only.
+2026-12-22T11:12:38.427037Z,io.github.Axioraa/rahbir,Rahbir,1.0.0,,streamable-http,"Prayer times, qibla direction, Hijri dates and Islamic occasions by city. Free, no ads, read-only."
+2026-12-22T11:12:39.446061Z,io.github.Axioraa/spots,spots,1.0.0,,streamable-http,"Search public events, organizers, categories and cities on spots, an event platform. Read-only."
+2026-12-22T11:12:40.214091Z,io.github.Axioraa/vays,Vays,1.0.0,,streamable-http,"Search jobs, match a CV to a role with reasons, and check salaries. Read-only."
+2026-12-22T11:12:40.970184Z,io.github.Axioraa/wero,WERO,1.0.0,,streamable-http,"Outfit ideas, modest and everyday fashion search, and style guides for any occasion. Read-only."
+2026-12-22T11:12:41.489376Z,io.github.Axioraa/yayzo,Yayzo,1.0.0,,streamable-http,"Travel: compare booking sites, and find events and places verified at their official source."
+2026-12-22T11:13:01.790828Z,io.github.ltt2003m-hash/thermal-engineering-mcp,MAZELU Heat Exchange — Thermal Engineering MCP Server,1.0.0,https://github.com/ltt2003m-hash/thermal-engineering-mcp,,"5-standard flange DXF CAD, coil bare-core weight audit, 09CrCuSb acid dew-point & MOQ-1 RFQ MCP."
+2026-12-22T11:13:27.154476Z,com.drovio/drovio,Drovio,3.7.3,,streamable-http,"Schedule meetings, call contacts and see who is available: screen sharing for people and AI agents."
+2026-12-22T11:15:06.248958Z,com.heyalona/forsikring,Alona,1.0.0,,streamable-http,Reads a Danish household's insurance policies and shows who is covered by what. No login.
+2026-12-22T11:17:38.667091Z,tech.edcore/edcore,EDcore,1.0.0,,streamable-http,"Indian college admissions: official closing ranks, rank-to-college predictor, colleges, exam dates."
+2026-12-22T11:18:12.618538Z,net.launcha/kaufberatung,Launcha Kaufberatung,1.0.0,,streamable-http,"Product advice in German for electronics and household appliances, with links to idealo.de"
+2026-12-22T11:18:42.403651Z,buzz.yoohoo/yoohoo,Yoohoo,0.2.0,,streamable-http,"Send phone alerts, follow websites and YouTube channels, and connect apps in Yoohoo."
+2026-12-22T11:19:22.178229Z,io.github.bahricanli/imap-mcp,IMAP MCP,1.0.8,https://github.com/bahricanli/imap-mcp,,Search and read IMAP mailboxes with OAuth and optional per-account write access.
+2026-12-22T11:19:30.943746Z,io.github.GenWaveLLC/svgmaker-mcp,SVGMaker.io,2.4.0,https://github.com/GenWaveLLC/svgmaker-mcp,streamable-http,"Generate, edit and convert SVG images with AI. Official SVGMaker.io MCP server."
+2026-12-22T11:20:20.852115Z,bot.agentbudget/agentbudget,AgentBudget,0.1.0,,streamable-http,"Budget alternatives in local currency, shown with their differences - never the same product."
