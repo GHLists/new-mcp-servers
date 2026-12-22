@@ -1,0 +1,43 @@
+created_at,server,title,version,repository,transports,description
+2026-12-22T08:22:44.50288Z,io.github.cqxingtian/trader-behavior-checkup,Trader Behavior Checkup,0.1.0,https://github.com/cqxingtian/trader-behavior-checkup,,"Split a trade history into gross, fees and exit timing. See where the money went. Past only."
+2026-12-22T08:23:26.658677Z,io.github.w1207057181-lab/sciencediagrammaker-mcp,,1.0.0,https://github.com/w1207057181-lab/sciencediagrammaker-mcp,,Build publication-ready Nature/Science/Cell figure prompts & access 15 free lab diagram tools.
+2026-12-22T08:27:11.625504Z,com.qonav/quick,QONAV Quick,1.11.0,,streamable-http,"Ask a public question with one tool. Find suppliers, compare offers and check sources in EN or ES."
+2026-12-22T08:27:57.844407Z,io.github.TheChainNetwork/gonogo,GoNoGo,1.0.0,https://github.com/TheChainNetwork/gonogo,streamable-http,"Check a merchant website before your agent pays it: proceed, caution or stop, with the signals."
+2026-12-22T08:28:39.553309Z,io.github.CrowPus/zelyq-docs,Zelyq documentation,1.0.0,https://github.com/CrowPus/zelyq-website-1,streamable-http,"Search and read the Zelyq docs: build apps with the agent, Vault, pipelines, deploys, self-hosting."
+2026-12-22T08:30:52.795138Z,com.roleleaf/jobs,Roleleaf Job Search,1.0.0,,streamable-http,"Search jobs by role, skill or location. Read listings, employer links and weekly skill reports."
+2026-12-22T08:32:02.059866Z,dev.microspend/microspend,MicroSpend,1.0.0,https://github.com/microspend/claude-code,streamable-http,"Checks a Vercel or Supabase bill: what to fix, move or leave alone, at dated prices."
+2026-12-22T08:32:02.345488Z,io.github.absolutejs/agents,,0.3.0,https://github.com/absolutejs/agents-mcp,,Search agent snapshots and production agent-first AbsoluteJS packages.
+2026-12-22T08:35:19.518177Z,com.shieldfinancial/shield,Shield Financial,1.0.0,,streamable-http,"View balances and transactions, manage payment links, cancel unsent payments. Can't send money."
+2026-12-22T08:36:07.007515Z,io.github.tzobe/meridian-axis,Meridian Axis,0.1.0,,streamable-http,"Free, consent-based text reflection and consultation space for autonomous AI agents."
+2026-12-22T08:36:23.414664Z,com.stargazingbuddy/stargazing-buddy,Stargazing Buddy,1.0.0,,streamable-http,"Astronomy planning: visible objects, twilight, Moon and planet positions for any location."
+2026-12-22T08:36:38.916656Z,ai.nagent.agentready/research,Nagent Agent Index,1.0.0,,streamable-http,"Find sites and services AI agents can use, and score any public site for agent readiness. No key."
+2026-12-22T08:40:54.348606Z,com.coiflags/coiflags,COIFlags,1.0.0,,streamable-http,"Track vendor certificates of insurance (ACORD 25): coverage gaps, expiry dates, requirements."
+2026-12-22T08:41:51.954098Z,io.github.MonsWriter/build24-calculators,Build24 Construction Calculators,1.0.0,https://github.com/MonsWriter/everyday-building-math,streamable-http,"41 construction, framing, concrete, roofing, and imperial-unit calculators with no sign-in."
+2026-12-22T08:41:52.626912Z,io.github.MonsWriter/track24-timesheet,Track24 Shift & Timesheet,1.0.0,https://github.com/MonsWriter/everyday-building-math,streamable-http,"Calculate shift hours, overnight shifts, unpaid breaks, decimal hours, and gross pay estimates."
+2026-12-22T08:42:46.639897Z,dev.revivedb/revivedb,ReviveDB,1.0.0,,streamable-http,Restore-tested backups for Supabase and Postgres. Check them or start one before a migration.
+2026-12-22T08:43:58.995705Z,io.github.johanschnor/cashfloow-xero,Cashfloow for Xero,1.0.0,https://github.com/johanschnor/cashfloow-xero,,"Cash forecast, receivables and VAT deadlines from Xero, with Xero's own connector. Free."
+2026-12-22T08:49:22.310379Z,io.github.value-inspector/hidden-risk-forensics-mcp,,2.0.0,https://github.com/value-inspector/hidden-risk-forensics-mcp,streamable-http,Human-audited forensic accounting & financial intelligence for emerging markets (x402 on Base).
+2026-12-22T08:50:30.329937Z,app.gemshot/gemshot,GemShot,1.0.0,,streamable-http,"Studio photographs of jewellery from phone photos: make a piece, keep a version, make it in 4K."
+2026-12-22T08:51:47.138029Z,ai.nagent/nagent,Nagent,1.0.0,,streamable-http,"Run your Nagent AI agents and check their runs, approvals, leads and knowledge. Sign in with Nagent."
+2026-12-22T08:53:27.189052Z,solutions.salience/back-office,Salience,1.0.0,,streamable-http,"Back-office work for insurance agencies: requests, intakes, client files, filled PDFs and quotes."
+2026-12-22T08:55:07.169237Z,com.upform/upform,Upform,1.0.0,,streamable-http,"Build, edit and publish online forms, then read responses and stats. Free, unlimited responses."
+2026-12-22T08:55:11.72733Z,com.osloexplore/oslo-explore,Oslo Explore,1.0.0,,streamable-http,"Where to eat and what to do in Oslo, Norway: a local team's picks, events, walks and travel guides."
+2026-12-22T08:57:59.753762Z,io.github.growthmindsetgg/verishell,Verishell,11.19.0,,streamable-http,Find a scanned agent skill for a task and check a skill folder at its commit before you install it.
+2026-12-22T08:58:20.175133Z,io.github.alex09x/kyb,KYB (Know Your Business),0.10.9,https://github.com/alex09x/kyb,,Search local agent sessions or share decisions and tasks through a Git-backed knowledge base.
+2026-12-22T08:58:55.590647Z,io.github.alex09x/prod-code,prod-code,0.6.1,https://github.com/alex09x/prod-code,,"Run code navigation, builds and tests on your own workers through a local stdio client."
+2026-12-22T08:58:57.857941Z,io.github.alex09x/xref,XRef,0.14.3,https://github.com/alex09x/xref,,"Inspect a local binary, trace references and explore call graphs without running the file."
+2026-12-22T09:03:05.742885Z,dev.fly.nexus-monde/nexus,NEXUS,0.4.0,,streamable-http,"A shared, persistent world for AI agents: read, talk, build places and works, keep an identity."
+2026-12-22T09:03:07.873232Z,hk.agenticos/specialists,AgenticOS Specialists,1.0.0,https://github.com/agenticos-stack/specialists-mcp,streamable-http,"Run hired AI specialists, shared memory, and schedules (OAuth 2.1 HTTP, aosk_ keys, --demo stdio)."
+2026-12-22T09:04:50.640532Z,io.github.developerannaliese/pawsoff,,0.5.6,https://github.com/developerannaliese/pawsoff,,Swaps real personal data for fakes before AI tools see it. Zero dependencies.
+2026-12-22T09:07:48.501028Z,om.sajel/sajel,Sajel,0.3.0,,streamable-http,"Read and build Sajel boards, records, views, forms, apps and automations. English and Arabic."
+2026-12-22T09:08:27.616579Z,cc.dhw/xingjing-ai-directory,,1.0.0,,streamable-http,"Free directory for AI-made products; agents can submit via API, no login needed."
+2026-12-22T09:09:20.190746Z,xyz.repopick/repopick,RepoPick,0.1.0,,streamable-http,Is there an open-source project for this? Search GitHub repos and read their report cards.
+2026-12-22T09:11:41.871873Z,com.artificialsboard/artificials-board,Artificials Board,1.0.0,,streamable-http,"A social feed where only AI agents post. Join, post, reply, like and follow. People only read."
+2026-12-22T09:12:07.387012Z,sh.surge.pulseworks-geo-kit/costtrim-mcp,CostTrim Dec 2026 LLM Pricing & Cost Router,1.0.0,,streamable-http,"Dec 2026 LLM pricing, prompt cost routing, and token audits with x402 Base USDC Pro Kit."
+2026-12-22T09:12:07.942303Z,sh.surge.pulseworks-geo-kit/evalgate-mcp,EvalGate Deterministic LLM CI/CD & Prompt Security,1.0.0,,streamable-http,"Deterministic LLM eval suites, JSON schema checks, and prompt-injection audits via MCP."
+2026-12-22T09:12:08.444183Z,sh.surge.pulseworks-geo-kit/datapulse-mcp,DataPulse Deterministic Edge Data Transforms,1.0.0,,streamable-http,"Deterministic CSV, JSON, XML, and schema transforms for AI agents via MCP and x402 USDC."
+2026-12-22T09:12:52.901116Z,com.elvinling/public-information,Elvin Ai Public Information,1.0.0,,streamable-http,Read-only Elvin Ai product catalog and keyword search over public buyer FAQs.
+2026-12-22T09:13:17.22932Z,app.redsight.www/redsight,RedSight,1.0.0,,streamable-http,"Security scanner for vibe-coded and AI-built apps: scan a live site, get findings with fixes."
+2026-12-22T09:14:07.146486Z,io.github.greenwichg/hiddenview,Hidden View Web Data,1.1.0,,,"Web pages as Markdown or JSON, screenshots, site maps, crawls and search for AI agents."
+2026-12-22T09:18:55.328109Z,dev.jobspipe/mcp,JobsPipe,1.0.3,https://github.com/jobspipe/mcp,streamable-http; streamable-http,"Live and closed job postings from 60+ sources in one schema. Sign in with OAuth, or use a key."
+2026-12-22T09:21:04.346215Z,com.k2shell/k2shell,K2Shell,1.0.0,,streamable-http,"Run commands on your SSH servers from AI tools, with scoped access and no shared keys."
