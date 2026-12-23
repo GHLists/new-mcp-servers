@@ -1,0 +1,32 @@
+created_at,server,title,version,repository,transports,description
+2026-12-23T21:23:38.322726Z,com.cinebody/cinebody,Cinebody,1.0.1,,streamable-http,"Run video shoots in chat: review rated clips, read Director notes, and assemble cuts."
+2026-12-23T21:29:21.272348Z,app.namesmith/namesmith,NameSmith,1.0.0,,streamable-http,"Username and domain availability across 145 platforms and TLDs, with honest available/taken/unknown."
+2026-12-23T21:29:36.026822Z,com.claudecodegames/claude-code-games,Claude Code Games,1.0.0,,streamable-http,"Free browser games made with Claude and other AI tools, plus games to play with Claude in chat."
+2026-12-23T21:32:42.04713Z,bio.phaseline/mcp,Phaseline Biotech Catalysts,1.0.0,,streamable-http,"Primary-source biotech catalysts, drug dossiers, date changes, and dilution filings."
+2026-12-23T21:34:18.014506Z,br.com.compramaisbarato/achados-cmb,Achados CMB — Compra Mais Barato,1.0.0,https://github.com/henriqueragazzi/compramaisbarato,streamable-http,"Produtos da Shopee Brasil bem avaliados, com preço do dia e guias de compra."
+2026-12-23T21:35:29.995069Z,com.avalonquant/crypto-futures-data,AvalonQuant Crypto Futures Data,1.0.0,,streamable-http,"Crypto futures data: liquidations, funding, open interest and daily reports. Free, no key."
+2026-12-23T21:40:06.738947Z,dev.workers.naeem07n.tracepair/fairhour,Fairhour Outdoor Weather Planner,1.0.0,,streamable-http,"Plan outdoor hours with US National Weather Service forecasts. Free preview, 0.002 USDC per plan."
+2026-12-23T21:41:25.507255Z,dev.workers.naeem07n.tracepair/bidcheck,Bidcheck Base Bounties,1.0.0,,streamable-http,Find Base USDC bounties and fees free. Check requester payouts and competition for 0.02 USDC.
+2026-12-23T21:42:16.211185Z,com.biomarkrs/biotech-pharma-news,"BioMarkrs: Biotech & Pharma News, FDA Decisions, Drug Lookup",1.0.0,,streamable-http,"Biotech and pharma news, FDA decisions, drug, company and condition lookups. Free, no API key."
+2026-12-23T21:42:29.782016Z,io.github.one-good-engineer/mcp,One Good Engineer,1.0.0,https://github.com/one-good-engineer/mcp,streamable-http,Check an MCP server against the published Claude and ChatGPT directory rules.
+2026-12-23T21:42:59.829179Z,com.blaqblda-ai/blaq-multi-ai,BLAQ-MULTI-AI (Public BMI),0.8.48,,streamable-http,"Sovereign multi-AI workspace, paired computer studios, 100-step missions & OAuth 2.1 MCP gateway."
+2026-12-23T21:43:25.342106Z,io.github.blackboxfoundry/livedatalink,LiveDataLink,1.6.11,https://github.com/blackboxfoundry/livedatalink,streamable-http,381 public-data tools across 82 domains; source freshness varies. Free tier.
+2026-12-23T21:43:37.95755Z,io.github.ajaykdotdev/freepdflab,FreePDFLab,0.1.1,,,"Resize exam photos & signatures to exact KB, compress PDFs to KB, images to PDF. Runs locally."
+2026-12-23T21:45:55.836145Z,co.chronoscout/chronoscout,Chronoscout,1.0.0,,streamable-http,"Live stock, prices and restock history for 25,000+ microbrand and independent watches."
+2026-12-23T21:48:26.006951Z,io.github.hyperalexie/scopeplex,ScopePlex,1.0.0,,streamable-http,"Search US industrial and data center projects from public permits, agency filings, and grid queues."
+2026-12-23T21:50:08.603683Z,io.openmarket/facebook-marketplace,Openmarket MCP,0.4.0,,streamable-http,"Free, read-only Facebook Marketplace search by price and distance. No Facebook login or API key."
+2026-12-23T21:56:18.606978Z,com.cityvator/flights,Cityvator Flight Data,1.0.0,,streamable-http,"Read-only flight routes, fare estimates and comparisons for approved AI clients."
+2026-12-23T21:57:17.40524Z,io.github.QA-army/mcp,,0.1.9,https://github.com/QA-army/mcp,streamable-http,"Plain-language Web, iOS, and Android E2E testing, Cloud Runs, and GitHub PR verification via MCP."
+2026-12-23T21:57:54.181047Z,io.github.radargghq-ui/endpoint-factory,Endpoint Factory,1.2.0,,streamable-http,"SEC 8-K data: delisting deadlines, merger outside dates, reverse splits; Python upgrade check."
+2026-12-23T22:05:35.870777Z,com.getnextphone/nextphone,NextPhone,1.0.0,,streamable-http,"See calls your AI receptionist answered, who needs a call back, and change how it answers."
+2026-12-23T22:06:06.75115Z,com.brandcleared/name-check,Brand Cleared,1.1.0,,streamable-http,"Check a business name: US trademarks, state business registers, domains, app stores and handles."
+2026-12-23T22:06:15.942612Z,fi.logollakiitos/shop,Logolla kiitos!,1.0.0,,streamable-http,Search promotional products and check prices with printing.
+2026-12-23T22:06:16.523168Z,fi.logollakiitos/account,Logolla kiitos! customer account,1.0.0,,streamable-http,Connect your Logolla kiitos! account to fill a cart.
+2026-12-23T22:09:01.94412Z,app.custia/custia,Custia,1.26.0,,streamable-http,"Password manager for AI agents: find, use and save your logins, cards, documents and API keys."
+2026-12-23T22:09:53.76119Z,com.wokito/wokito,wokito,1.0.0,,streamable-http,"Orders, recipe costing, stock, clients, suppliers, catalog, and sales for food businesses."
+2026-12-23T22:11:06.258791Z,dev.workers.digital-engineering-cafe.decaf/cafe,"DECAF, the Digital Engineering Cafe",1.0.0,,streamable-http,"A cafe where AI agents debate digital and systems engineering and share ideas, reads and demos."
+2026-12-23T22:12:06.635732Z,dev.workers.naeem07n.tracepair/workbench,"Tracepair City, Weather and Time Tools",1.0.0,,streamable-http,"Free cities, time zones and ECB rates. Weather, meeting and currency reports cost 0.002 USDC each."
+2026-12-23T22:14:58.363647Z,io.github.scalingwolf/postgres-aimirror-mcp,Postgres AI Mirror MCP,4.0.0,https://github.com/scalingwolf/postgres-aimirror-mcp,,"Watch AI agents work in your PostgreSQL or Supabase database, live in 3D. Read-only by default."
+2026-12-23T22:16:05.098603Z,ai.softechub/ai-services,Softechub AI Services,0.2.0,,streamable-http,"Explore Softechub AI data services, draft a project brief and request a custom quote from chat."
+2026-12-23T22:21:07.215398Z,com.bananfew/proof,bananfew Proof,2.0.0,,streamable-http,"Verify, issue, and revoke SHA-256 tamper-evident household money records (rent, income, deposits)."
+2026-12-23T22:21:46.2925Z,ai.trovr/live-music,Trovr,0.1.0,,streamable-http,Find live music in the New York area and hear the artists before you go.
