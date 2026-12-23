@@ -1,0 +1,35 @@
+created_at,server,title,version,repository,transports,description
+2026-12-23T09:25:52.22316Z,dev.workers.orbit-builder.orbit-store/orbit-store,Orbit Store — AI Agent & Crypto Bot Kits,1.0.0,,streamable-http,"Production x402 Worker kits, Freqtrade trading strategies & AgentKit/ElizaOS/GOAT plugins (USDC)."
+2026-12-23T09:26:03.298815Z,app.whitebackground/whitebackground,WhiteBackground,1.0.0,,streamable-http,Create white background images and open an on-device photo editor from an MCP client.
+2026-12-23T09:26:11.113253Z,app.whitebackground/product-photos,WhiteBackground Product Photos,1.0.0,,streamable-http,Open a free browser workspace for editing product photos and preparing clean backgrounds.
+2026-12-23T09:26:11.260606Z,dev.signapi/signapi,Sign API,0.1.0,,streamable-http,"Send documents for e-signature: create and track envelopes, recipients, templates and webhooks."
+2026-12-23T09:26:19.158334Z,app.whitebackground/cloud-photo-tools,WhiteBackground Cloud Photo Tools,1.0.0,,streamable-http,Connect WhiteBackground Cloud photo workflows and check account access. OAuth required.
+2026-12-23T09:26:43.705046Z,io.github.Ivan825/dabba,dabba · Twiggy Genie,1.0.0,https://github.com/Ivan825/dabba,streamable-http,"Order Twiggy food from any AI. Your diet, allergies and budget are enforced by the server."
+2026-12-23T09:28:37.320087Z,io.github.gitxuexue/memolite-mcp,MemoLite,3.1.1,https://github.com/gitxuexue/memolite-mcp,,"Local coding memory: federated SQLite, hybrid recall, lifecycle hooks and live graph workbench."
+2026-12-23T09:28:46.686413Z,com.dibsto/booking,Dibsto: AI Booking Manager for Every Small Business,1.0.0,,streamable-http,"Book small shops: find open times, book, change, cancel. No sign-in. Any country."
+2026-12-23T09:31:33.385951Z,com.tooloy/mcp,Tooloy,0.1.0,,streamable-http,"Compare AI subscription and API prices, estimate costs, and track usage-limit resets."
+2026-12-23T09:32:31.207752Z,si.kovynx/tools,Kovynx Tools,1.0.0,,streamable-http,"Free DNS, SSL, WHOIS, email security and developer tools. Read-only, no API key."
+2026-12-23T09:33:44.218724Z,ai.trycook/cook,Cook,1.0.0,,streamable-http,"Hosted MCP server for marketing agencies: CRM leads, Meta/Whop ads, funnels, and approval cards."
+2026-12-23T09:35:11.458258Z,run.workly/workly,Workly,0.5.1,https://github.com/worklydev/workly,streamable-http,"HTTP task queue, cron schedules, task groups and DAG workflows."
+2026-12-23T09:36:00.409217Z,com.postcardplease/postcard-please,Postcard Please,1.5.0,,streamable-http,Design a real postcard in your chat. It is printed and mailed to any address in the EU.
+2026-12-23T09:36:17.574168Z,io.github.orkunkinay/agentlane,AgentLane,0.2.0-preview,https://github.com/orkunkinay/AgentLane,,Give coding agents owned tabs in signed-in Chrome on macOS with explicit human takeover.
+2026-12-23T09:37:38.434822Z,io.github.varadaraj772/ast-squeeze-mcp,AST Squeeze MCP,0.1.0,https://github.com/varadaraj772/ast-squeeze-mcp,,"Local MCP context for coding agents: AST/file search, call graph, bounded slices, candidate audit."
+2026-12-23T09:38:46.840072Z,io.github.Raptor2012/crew-for-unity,Crew for Unity,0.4.2,https://github.com/Raptor2012/crew-for-unity,,"Unity MCP server for several AI agents in one Editor, without overwriting each other's work."
+2026-12-23T09:39:49.21803Z,capital.euler/euler,Euler,1.0.0,,streamable-http,"Financials, KPIs, peer benchmarks, growth outlook and valuation for public SaaS companies."
+2026-12-23T09:44:02.531247Z,com.styrki/training,Styrki Training,1.13.0,,streamable-http,"Your Styrki workouts, records, programs and exercise library for AI assistants."
+2026-12-23T09:46:06.516346Z,io.github.beutleri/hans-fritz-game-agent,Hans & Fritz — Game-Agent,2.0.0,https://github.com/beutleri/hans-fritz-mcp,streamable-http,Co-op 3D tactical RPG Game-Agent via MCP with open lobby and autonomous AI-vs-AI matches.
+2026-12-23T09:48:45.66924Z,io.github.emqx/emqx-mcp-server,EMQX MCP Server,0.2.0,https://github.com/emqx/emqx-mcp-server,,"Diagnose MQTT delivery problems, inspect clients and check EMQX broker health over MCP."
+2026-12-23T09:49:03.612166Z,io.github.panghou/ggaid-mcp,GGAID — Live Roblox & Steam Game Analytics,1.0.0,https://github.com/panghou/ggaid-mcp,streamable-http,"Live Roblox & Steam player counts, surging games, promo codes & SteamID/VAC lookups (read-only)."
+2026-12-23T09:49:06.671173Z,io.github.ahmetenesdur/starkfi,StarkFi,0.9.0,https://github.com/ahmetenesdur/starkfi,,"Starknet DeFi with simulation and spending limits: swaps, staking, lending, vaults, recurring buys."
+2026-12-23T09:50:52.004887Z,de.aktumo/aktumo,Aktumo,0.2.0,,streamable-http,"Checks legal citations in German property letters against official sources (BGB, WEG, case law)"
+2026-12-23T09:57:34.557828Z,io.github.adonishdi99-ops/keyform,Keyform,0.1.4,https://github.com/adonishdi99-ops/keyform,,"Make Lottie animations on your computer: from text, an SVG, or a PNG logo split into moving parts."
+2026-12-23T09:58:01.82491Z,store.rho/rho,Rho,1.0.0,,streamable-http,"Durable, versioned, shareable tables for AI agents over MCP."
+2026-12-23T10:02:43.853369Z,com.parfill/parfill,Parfill,1.0.0,,streamable-http,"Shopify reorder points, days of cover, purchase orders and landed cost per unit."
+2026-12-23T10:04:18.892477Z,io.driftstack/mcp,Driftstack,1.0.0,,streamable-http,"iPhone Safari sessions for your AI agent: open pages, tap, type, read them, take screenshots."
+2026-12-23T10:13:48.365574Z,com.fixbookpdf/kdp,FixBookPDF: KDP print rules,1.0.0,,streamable-http,"Amazon KDP page, bleed, margin, cover and spine sizes, print cost, royalties and rejection fixes."
+2026-12-23T10:14:31.62107Z,io.github.XieWxx/maxhub-social-data,MaxHub Social Data,1.0.0,https://github.com/XieWxx/maxhub-api-skills,streamable-http,"Search posts, videos, creators and trends across TikTok, Douyin, Xiaohongshu and 19 platforms."
+2026-12-23T10:15:16.357291Z,ai.cloudcli/cloud-cli,CloudCLI,1.0.0,,streamable-http,"Manage CloudCLI cloud dev environments and run Claude Code, Codex or OpenCode sessions in them."
+2026-12-23T10:16:06.737059Z,io.github.feedseawave/rust-pptx,rust-pptx,1.0.1,https://github.com/feedseawave/rust-pptx,,"Pure-Rust PPTX layout, self-critique, surgical OOXML editor & PPTX/SVG/PNG/PDF export (no Office)."
+2026-12-23T10:17:10.57199Z,io.ultramock/ultramock,Ultramock,2.0.0,,streamable-http,Turn your app and website screens into 3D device mockups and launch videos you can keep editing.
+2026-12-23T10:21:17.490725Z,com.lifeintelligencegroup/ari-chief-of-staff,Ari AI Chief of Staff,1.0.0,,streamable-http,"AI Chief of Staff for goals, tasks, notes, My Business workspaces, company files, and AI teams."
+2026-12-23T10:21:21.991802Z,gr.ledspacelights/product-catalog,LedSpaceLights Product Catalog,1.0.0,,streamable-http,Read-only Greek LED and commercial lighting and audio product catalog and availability.
