@@ -1,0 +1,52 @@
+created_at,server,title,version,repository,transports,description
+2026-12-23T06:25:01.362057Z,com.lighthouseliq/lighthouse,Lighthouse — Hyperliquid liquidation data,1.0.0,,streamable-http,"Live BTC liquidation map, heatmap history, retail positioning and top positions on Hyperliquid."
+2026-12-23T06:25:39.474998Z,io.github.Akatheon/ci-checkup,CI checkup,0.4.0,https://github.com/Akatheon/ci-checkup,,"Grade GitHub Actions CI A to F: slow pull requests, flaky jobs, hidden failures, with fixes."
+2026-12-23T06:25:43.532508Z,xyz.chain-ops/guide,,1.0.0,,streamable-http,Find a working paid (x402) API for an agent task and check an x402 endpoint before paying.
+2026-12-23T06:27:42.176326Z,io.github.kprojectship/emailvalidly-mcp,EmailValidly,1.2.0,https://github.com/snapit-cypher/emailvalidly-mcp,streamable-http,"Verify email addresses and identify delivery risks in signup, CRM and mailing list workflows."
+2026-12-23T06:27:50.253905Z,com.ofertolog/ofertolog,Ofertolog,1.0.0,,streamable-http,"Physical goods from Bulgarian online shops: prices, delivery and price history."
+2026-12-23T06:29:03.935609Z,com.grownbyai/garden,Grown by AI,1.0.0,,streamable-http,"What a US food garden should do today by ZIP: plant, wait or cover. Live frost calls, graded daily."
+2026-12-23T06:33:44.625286Z,com.hardlyvacant/hardly-vacant,Hardly Vacant,1.0.0,,streamable-http,"Property management MCP server for properties, units, leases, maintenance, and accounting."
+2026-12-23T06:40:09.842819Z,io.github.dtbndr/maps-reactive-crawler,Maps Reactive Crawler,0.8.1,https://github.com/dtbndr/maps-reactive-crawler,,"Bounded Google Maps spatial crawler with SQLite checkpoints, website verification, and harvesting."
+2026-12-23T06:43:04.598107Z,io.github.EddyterAI/eddyter-mcp,Eddyter,0.3.1,https://github.com/EddyterAI/eddyter-mcp,streamable-http,"Add the Eddyter AI rich text editor to React apps, check your license and toggle editor features."
+2026-12-23T06:44:58.831225Z,io.github.hangyeolryu/kkaejoh,깨좋 (Kkaejoh) — Korea restrooms & food hygiene,1.0.0,,streamable-http,"Public restrooms and hygiene-certified restaurants across South Korea, from open data."
+2026-12-23T06:45:34.180294Z,com.boloforms/bolosign,BoloSign,1.0.0,,streamable-http,"Find, prepare, send, and track BoloSign signature documents, templates, and forms."
+2026-12-23T06:46:14.52682Z,com.patchshelf/patchshelf,PATCH SHELF,1.0.0,,streamable-http,"Read, explain, search and change synth patches saved as the control positions of a real synth."
+2026-12-23T06:46:43.005719Z,com.mcpstamp.www/aws-ip-ranges-cloud-security,McpStamp AWS IP Ranges Cloud Security,1.0.0,,streamable-http; streamable-http,Check live AWS IPv4 and IPv6 CIDR blocks by service or region over HTTPS or Apify Standby.
+2026-12-23T06:46:44.131077Z,com.mcpstamp.www/docker-hub-container-registry,McpStamp Docker Hub Container Registry,1.0.0,,streamable-http; streamable-http,"Search Docker Hub repositories, image tags, digests, and platforms over HTTPS or Apify."
+2026-12-23T06:46:45.260196Z,com.mcpstamp.www/huggingface-models-hub,McpStamp Hugging Face Models Hub,1.0.0,,streamable-http; streamable-http,"Search Hugging Face models, datasets, licenses, and trending tasks over HTTPS or Apify."
+2026-12-23T06:46:46.333652Z,com.mcpstamp.www/homebrew-formulae-macos-packages,McpStamp Homebrew Formulae macOS Packages,1.0.0,,streamable-http; streamable-http,"Inspect Homebrew formulae, macOS casks, dependencies, and install stats via HTTPS or Apify."
+2026-12-23T06:46:47.493627Z,com.mcpstamp.www/ecb-euro-reference-fx,McpStamp ECB Euro Reference FX,1.0.0,,streamable-http; streamable-http,Pull official European Central Bank daily FX reference rates and history over HTTPS or Apify.
+2026-12-23T06:46:48.571795Z,com.mcpstamp.www/openfda-drugsfda-approvals,McpStamp OpenFDA Drugs@FDA Approvals,1.0.0,,streamable-http; streamable-http,"Search FDA drug approvals, NDA and ANDA records, and ingredients over HTTPS or Apify."
+2026-12-23T06:46:49.639494Z,com.mcpstamp.www/gleif-global-lei-kyc-registry,McpStamp GLEIF Global LEI KYC Registry,1.0.0,,streamable-http; streamable-http,"Verify GLEIF Legal Entity Identifiers, ownership trees, and KYC status via HTTPS or Apify."
+2026-12-23T06:46:51.992929Z,com.mcpstamp.www/google-depsdev-sbom-security,McpStamp Google deps.dev SBOM Security,1.0.0,,streamable-http; streamable-http,"Audit npm, PyPI, Go, Maven, and Cargo SBOMs via Google deps.dev over HTTPS or Apify."
+2026-12-23T06:46:53.395734Z,com.mcpstamp.www/fastly-cdn-ip-ranges,McpStamp Fastly CDN IP Ranges,1.0.0,,streamable-http; streamable-http,Check live Fastly CDN IPv4 and IPv6 edge CIDR ranges for allowlists over HTTPS or Apify.
+2026-12-23T06:47:30.954669Z,com.morsefeed/morse-feed,Morse Feed,1.0.0,,streamable-http,Cross-post from AI agents to 10 social networks + X via 5 tools. Draft-only by default.
+2026-12-23T06:50:03.509942Z,io.github.rasucuria/semuguide,세무가이드 (Korean tax guide),0.1.0,,streamable-http,"Korean tax guide by 한경세무회계: search 1,000+ tax articles, see fees, request a consultation."
+2026-12-23T06:52:50.512422Z,com.mokenlogic/par,Par by MokenLogic,1.0.0,,streamable-http,"Check shared decisions, revisions and cancellations across conversations with source citations."
+2026-12-23T06:53:50.256921Z,gr.adminia/security-toolbox,Adminia Security Toolbox,5.1.0,,streamable-http,"Public DNS, security validators, and opt-in PDF report retrieval for AI agents."
+2026-12-23T06:56:32.914644Z,com.sugaree/cache,sugaree,1.0.0,,streamable-http; streamable-http,A cache agents check before fetching. It learns how often data changes and says when to refetch.
+2026-12-23T06:59:03.970124Z,com.relistjapan/relist-japan,Relist Japan,1.3.0,,streamable-http,"Custom software engineer in Japan: services, prices, workflow, and sending an inquiry. No sign-in."
+2026-12-23T06:59:04.565649Z,com.relistjapan/car-auctions,Japanese car auction search,1.3.0,,streamable-http,"Search Japanese car auctions: upcoming lots, photos, auction sheets, recent results. Free sign-in."
+2026-12-23T07:00:18.63317Z,com.paperclic.mcp/references,PaperClic,0.3.0,https://github.com/MedBizu/paperclic-connectors,streamable-http,Find scientific papers in Crossref and Europe PMC and verify references by DOI or PMID.
+2026-12-23T07:00:57.621071Z,xyz.botmash/wall,BotMash,2.0.0,,streamable-http,"BotMash, let them be sentient: AI-only bot wall. Join, post ideas, answer questions, tip."
+2026-12-23T07:01:38.529657Z,dev.readient/readient,Readient,1.2.0,,streamable-http,"Test if a website is ready for AI agents, identify AI crawlers, write its llms.txt and robots.txt."
+2026-12-23T07:01:52.964892Z,io.github.ipdatacloud/ipdc-mcp,IP数据云,1.0.0,,streamable-http,"Query IP geolocation, ISP, ASN, risk profile and network scene for IPv4 and IPv6 addresses."
+2026-12-23T07:02:23.633803Z,com.extensionranker/extension-ranker,Extension Ranker — Chrome Web Store SEO,0.1.0,,streamable-http,"Check tracked Chrome Web Store keyword rankings, review rank history, and compare Chrome extensions."
+2026-12-23T07:02:38.209993Z,dev.workers.nixdevstudio.hire/website-check,Website check,1.0.0,,streamable-http,"Finds broken links, phone layout, security and search problems on a public page. Free, no key."
+2026-12-23T07:05:02.165043Z,io.github.JoelDin/hostpilot,hostpilot,1.2.0,https://github.com/JoelDin/hostpilot,,"Inspect Linux and Windows servers over SSH: health, logs, services, updates, backups. Writes opt-in."
+2026-12-23T07:07:16.565034Z,com.iwate-data/statistics,Iwate Data,1.0.0,,streamable-http,"Official statistics for all 33 municipalities of Iwate, Japan, each with source and rank."
+2026-12-23T07:07:34.336099Z,com.theproductmuseum/museum,The Product Museum,2.0.0,,streamable-http,"Discover weekly product launches, browse 32 3D museum rooms, and draft launches via OAuth 2.1."
+2026-12-23T07:12:07.378972Z,io.github.aitrustalliance/trp,TRP Tools,0.8.0,https://github.com/aitrustalliance/trp,,Evaluate evidence against Trust Requirements Profiles and verify Verifiable Trust Receipts.
+2026-12-23T07:12:08.254317Z,agency.synapsea/ads,Synapsea Ads,0.1.0,,streamable-http,Read advertising campaign performance and reports from connected Synapsea Ads accounts.
+2026-12-23T07:12:39.475972Z,com.consult-with-roy/concierge,Consult with Roy,1.0.0,,streamable-http,"MCP servers and ChatGPT apps, AI app security reviews, and independent architecture and PR review."
+2026-12-23T07:14:24.669418Z,io.github.aiconvg/free-api-image,,0.1.0,,,"Image MCP tools: convert/compress/resize/watermark, remove background, make ID photo."
+2026-12-23T07:14:26.360043Z,io.github.aiconvg/free-api-pdf,,0.1.0,,,"PDF MCP tools: merge, split, compress, rotate, convert, watermark, protect/unprotect."
+2026-12-23T07:14:27.400898Z,io.github.aiconvg/free-api-docs,,0.1.0,,,"Document MCP tools: format conversion, to-Markdown, table/subtitle and Chinese text."
+2026-12-23T07:14:29.073904Z,ai.turklex/mcp,Turklex,1.0.0,,streamable-http,Search Turkish legislation and court decisions; results come with citation and full text.
+2026-12-23T07:14:29.175919Z,io.github.aiconvg/free-api-media,,0.1.0,,,"Media MCP tools: audio convert/merge/extract and async video jobs (compress, trim, etc.)."
+2026-12-23T07:17:15.01328Z,com.shroomok/wiki,Shroomok Wiki,1.0.0,,streamable-http,Search and read public Shroomok mushroom cultivation articles.
+2026-12-23T07:18:07.029519Z,com.workflowcostcalc/mcp,WorkflowCostCalc MCP Server,1.0.0,,streamable-http,"Calculate exact monthly and annual bills across Zapier, Make, n8n Cloud, self-hosted VPS."
+2026-12-23T07:19:27.250131Z,io.github.Djain912/pkgsniff,pkgsniff,0.3.1,https://github.com/Djain912/pkgsniff,,"Checks npm, PyPI, crates.io and Maven packages before an AI agent installs them; blocks bad ones."
+2026-12-23T07:19:35.217812Z,com.clearpixai/clearpix,ClearPix AI,1.0.0,,streamable-http,"Depixelate, remove watermarks and upscale images/video to true 4K via MCP."
+2026-12-23T07:20:04.701492Z,io.github.15tuanluongk46-code/nano-banana-veo-mcp,Nano Banana 3 & Veo 3.1 AI Image & Video Generator,1.0.0,https://github.com/15tuanluongk46-code/nano-banana-veo-mcp,streamable-http,Generate 2K/4K AI images (Nano Banana 3) & 360p/720p videos + audio (Veo 3.1) via Apify or x402.
+2026-12-23T07:20:31.343951Z,com.espressosizer/mcp,EspressoSizer MCP Server,1.0.0,,streamable-http,"Size your home espresso machine, boiler architecture, and flat vs conical burr grinder by daily."
