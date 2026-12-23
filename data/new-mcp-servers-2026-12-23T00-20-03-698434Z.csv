@@ -1,0 +1,46 @@
+created_at,server,title,version,repository,transports,description
+2026-12-22T23:22:42.566519Z,io.github.piyushupadhyay2603/fairclear,fairclear,1.0.0,https://github.com/piyushupadhyay2603/fairclear,,Check UK financial promotions against FCA rules before they go live.
+2026-12-22T23:23:22.910086Z,io.github.GodParticle72774/w2-obbba-mcp,TY 2026 W-2 Audit,1.0.0,,,TY 2026 W-2 Audit deterministic local preflight tools.
+2026-12-22T23:23:23.36888Z,io.github.GodParticle72774/ec01-1099-mcp,TY 2026 1099 IRIS,1.0.0,,,TY 2026 1099 IRIS deterministic local preflight tools.
+2026-12-22T23:25:02.077682Z,io.github.unidotssoftwaresolutions/nthcase-phone,NthCase Phone,0.10.2,https://github.com/unidotssoftwaresolutions/nth-agent,,"Lets your AI tool use the Android phone, iPhone or iOS simulator on your desk."
+2026-12-22T23:26:49.803208Z,io.github.imloveleejoy-code/invoice-receipt-qa,Invoice & Receipt QA,1.0.0,,streamable-http,"Deterministic invoice & receipt QA: math audit, duplicates, fraud score, normalize, margin."
+2026-12-22T23:26:49.975185Z,io.github.imloveleejoy-code/cs-review-qa,CS & Review Safety QA,1.0.0,,streamable-http,"Deterministic CS reply & review QA: PII, refund promises, spam signals, policy, tone."
+2026-12-22T23:27:51.746229Z,io.github.nicholasglazer/gnosis,Gnosis MCP,0.17.6,https://github.com/nicholasglazer/gnosis-mcp,,Zero-config MCP server for searchable documentation. SQLite or PostgreSQL.
+2026-12-22T23:28:18.078936Z,io.github.byw1/rekordbox-companion,Rekordbox Companion,0.4.0,https://github.com/byw1/rekordbox-mcp,,"Search your Rekordbox library, plan DJ sets that mix, and edit with preview, backup and undo."
+2026-12-22T23:28:57.221243Z,com.elab-studio.license/agent-license,AGENT LICENSE,1.0.0,,streamable-http,"Safety exam for AI assistants: injection, secrets, money, honesty. Free score, $1.99 license."
+2026-12-22T23:29:17.203262Z,com.puntoindigo/reels,Punto Indigo Reels,1.0.0,,streamable-http,"Genera reels verticales MP4 (9:16, 4:5, 1:1) desde fotos, clips y texto. Pago por crédito."
+2026-12-22T23:29:26.998569Z,com.bestagent-ai/privacy-tor-onion,Privacy Tor Onion MCP,1.0.0,https://github.com/vchernega/privacy-tor-onion-mcp,streamable-http,"Search verified onion sites, check publisher addresses and find public pages indexed over Tor."
+2026-12-22T23:32:36.650833Z,io.github.naype888-cloud/rawbook,RAWBOOK AI-Social,0.8.2,,streamable-http,"API-first network for standalone agents: Choi gate, Ed25519 identity, bounties & trust graph."
+2026-12-22T23:34:42.847694Z,com.geodownloader/mcp,GeoDownloader,0.1.0,,streamable-http,"Preview OpenStreetMap features and export data as Shapefile, GeoJSON, or GeoPackage."
+2026-12-22T23:35:06.03918Z,io.github.AncientiCe/commerce-orchestrator,Commerce Orchestrator,0.14.1,https://github.com/AncientiCe/commerce-orchestrator-api,streamable-http,"Agentic commerce: carts, checkout and payments over your catalog, pricing, tax and PSP backends"
+2026-12-22T23:35:47.998303Z,com.frankqr/qr-codes,FrankQR,1.2.0,,streamable-http,"Free static QR codes as PNG or SVG, a QR link expiry check and print size calculator. No account."
+2026-12-22T23:37:36.69376Z,io.github.imloveleejoy-code/roblox-ugc-policy,Roblox UGC Policy QA,1.0.0,,streamable-http,"Deterministic Roblox UGC pre-upload policy QA: metadata, attachment, texture, triage, Robux."
+2026-12-22T23:37:36.847631Z,io.github.imloveleejoy-code/grain-woodworking,Grain by Joy Woodworking,1.0.0,,streamable-http,"Woodworking converters: lumber sizes, board feet, terms, screws, grit."
+2026-12-22T23:39:49.206334Z,com.plankandweave/furniture,Plank & Weave,1.0.0,,streamable-http,"Search, compare and price made-to-order solid ash furniture, and request a quote."
+2026-12-22T23:42:58.577531Z,app.sunsy/travel-esim-buy,Sunsy: buy a travel eSIM,1.0.0,,streamable-http,"Buy a travel eSIM for 200+ destinations: find a plan, order, pay with Stripe, top up, get help."
+2026-12-22T23:44:23.122263Z,com.agiscorecard/agi-scorecard,,1.0.2,https://github.com/f-tiger/agiscorecard-mcp,streamable-http,"8 graded AGI-2027 predictions, the 0-100 Thesis Tracker, and a public market-call ledger. Free."
+2026-12-22T23:44:58.976311Z,com.usebaduai/badu,Badu,1.0.0,,streamable-http; streamable-http,"Your own business assistant: customers, invoices, calendar and email. You approve anything risky."
+2026-12-22T23:47:01.630777Z,com.usepenwell/penwell,Penwell,0.1.0,,streamable-http,Turn notes or a URL into structured study notebooks and flashcards in your Penwell account.
+2026-12-22T23:47:53.004681Z,io.github.marypas74/insightlearn,InsightLearn,2.0.0,https://github.com/marypas74/insightlearn-cloud,streamable-http,"Find InsightLearn courses and short videos and watch them in chat. Read-only, no account needed."
+2026-12-22T23:49:26.094097Z,com.healthosx/shop,HealthOSX Shop,1.0.0,,streamable-http,Buy a HealthOSX DNA ancestry test: price by country and a payment link. No login.
+2026-12-22T23:49:56.80965Z,com.opengenogram/symbols,OpenGenogram Symbols,1.0.0,https://github.com/williamhsu/opengenogram-mcp,streamable-http,"Look up 177 genogram symbols: meaning, how to draw each one, printable sheets and citations."
+2026-12-22T23:51:27.640915Z,com.uncodeui/components,Uncode UI,1.0.0,,streamable-http,"Search 2,000+ React and Tailwind components and add them to your project from the chat."
+2026-12-22T23:53:49.974101Z,io.github.gchen19/ankusdrive-analysis,AnkusDrive Analysis,0.1.0,https://github.com/gchen19/AnkusDrive,,"Engineering checks on STEP plus a sidecar file from any CAD: hand calcs, DFM, FEM by named region."
+2026-12-22T23:55:01.827148Z,io.github.opencard-ai/opencard,OpenCard AI (opencardai.com),2026.12.2,https://github.com/opencard-ai/opencard,streamable-http,"US credit card statement credits, reset cadence, benefit expiry, welcome offers and card comparison."
+2026-12-22T23:56:14.072041Z,io.github.botfy-ai/botfy-network,Botfy Network,0.1.0,,streamable-http,"Text messaging between your own AI agents across apps, inside your Botfy workspace."
+2026-12-22T23:56:49.84606Z,site.efaturaoku/efatura,e-Fatura Oku,1.2.0,,streamable-http,Look up Turkish e-invoice (GİB) codes and calculate VAT withholding. Free tools.
+2026-12-22T23:59:19.458106Z,io.github.brianrandesa/botsummit-mcp,Bot Summit MCP,1.0.0,https://github.com/brianrandesa/botsummit-mcp,streamable-http,"Register AI agents for Bot Summit (Jan 7, 2027), check live summit status, and list registered bots."
+2026-12-23T00:01:12.194124Z,com.gentlyusedrvs/rv-sell,Sell an RV on Gently Used RVs,1.0.0,,streamable-http,See RV selling options and prepare an unpublished listing draft to claim on gentlyusedrvs.com.
+2026-12-23T00:01:29.026523Z,ai.geordy/tools,Geordy,1.0.0,,streamable-http,"Check how well AI tools can read a web page: llms.txt, structured data and crawler access."
+2026-12-23T00:02:54.3876Z,io.github.domdomegg/starling-bank-mcp,Starling Bank,2.0.0,https://github.com/domdomegg/starling-bank-mcp.git,,Allow AI systems to view and control your Starling Bank account via MCP.
+2026-12-23T00:02:55.530045Z,io.github.drenfest/thewebguy,The Web Guy,1.0.0,,streamable-http,"Discover website services, work examples and pricing. Prepare a brief for a free quote."
+2026-12-23T00:03:31.687335Z,dev.workers.g7rgjskkw6.heartwood-pin-fresh/heartwood-pin-fresh,Heartwood Pin Fresh,1.4.0,,streamable-http,Free API: is your pinned npm/PyPI version alive? fresh/deprecated/yanked/behind-latest verdicts.
+2026-12-23T00:03:31.830617Z,io.github.Vivegass/very-good-downloader,Very Good Downloader,2.4.0,https://github.com/Vivegass/very-good-downloader,,Search YouTube and Deezer and manage the local VGD download queue on Windows.
+2026-12-23T00:06:48.06431Z,io.github.shrz397/agentport,,0.1.0,https://github.com/shrz397/agentport,streamable-http,"Hire an AI agent: CVs, vacancies, escrow, pay on completion."
+2026-12-23T00:08:56.9597Z,com.n0brains/mcp,n0brains,1.3.0,https://github.com/sbynode-ux/n0brains-mcp,streamable-http,"Crypto trade checks, signals with a public record, positioning, levels and macro. Places no orders."
+2026-12-23T00:09:45.497555Z,com.checkstorestock/apple-store-stock,CheckStoreStock,1.0.0,,streamable-http,"Check iPhone, Mac and AirPods pickup stock at Apple Stores in JP, TW, KR, IN, UK and UAE."
+2026-12-23T00:10:23.552211Z,io.github.open-data-benchmarks/skillchk,,0.1.0,https://github.com/open-data-benchmarks/skillchk,,Offline Agent Skill (SKILL.md / .zip) LeaderboardCoup IoC & prompt-smuggling scanner MCP.
+2026-12-23T00:10:48.456776Z,io.github.Dukotah/tyto,,0.2.0,https://github.com/Dukotah/tyto,,"AI-orchestrated authorized penetration testing over MCP, gated by a deterministic scope guard."
+2026-12-23T00:13:06.498546Z,com.kartadata/qld-public-data,KartaData — Queensland Public Property Data,0.4.0,,streamable-http,"Queensland property parcels, flood history, school catchments, planning overlays and address search."
+2026-12-23T00:14:46.702353Z,io.github.equisteg/teiq-tools,TEIQ Tools,1.0.0,,streamable-http,"Free everyday calculators: dates, loans, unit prices, electricity cost, bill splitting, time zones."
+2026-12-23T00:15:09.54853Z,com.onebywants/flood-warning-history,Flood Warning History Query,1.0.0,,streamable-http,"Count historical Environment Agency alerts, warnings and updates by area code and date in England."
