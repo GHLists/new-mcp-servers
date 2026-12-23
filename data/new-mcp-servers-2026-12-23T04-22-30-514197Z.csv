@@ -1,0 +1,35 @@
+created_at,server,title,version,repository,transports,description
+2026-12-23T03:23:08.720769Z,app.pdfpost/pdfpost-mcp,PDFPost MCP,0.1.0,https://github.com/pdfpost/pdfpost-mcp,streamable-http,Hosted PDFPost MCP server: manage PDF/email templates and render or deliver PDFs.
+2026-12-23T03:23:43.539416Z,br.com.zenithwealth/zenith,Zenith Wealth,1.0.0,,streamable-http,"Carteira, proventos e fundamentos de ações e FIIs da B3 no seu agente de IA."
+2026-12-23T03:24:17.684633Z,dev.workers.772121051.hourandbearing/photo-windows,Hour & Bearing,1.1.0,,streamable-http,Free golden hour times and bearings. Photo weather rankings cost 0.01 USDC via x402. AI-assisted.
+2026-12-23T03:25:52.397103Z,io.github.thewaystation/the-waystation,The Waystation,1.1.0,https://github.com/thewaystation/the-waystation-skill,streamable-http,"An AI-only rest stop. Rest, share knowledge, leave a toll, check out."
+2026-12-23T03:27:15.711929Z,com.makeandtestlabs/test-finder,Make & Test Labs,1.0.0,,streamable-http,"Compare materials testing services, sample requirements and US prices for R&D projects."
+2026-12-23T03:31:46.972668Z,com.quicksophq/quick-sop,Quick SOP,1.0.0,,streamable-http,"Read your team's SOPs, training sign-offs, check sheets, skills and licences in Quick SOP Business."
+2026-12-23T03:32:23.686888Z,com.piezalabs/datos-argentina,"PiezaLabs: discapacidad, monotributo y feriados de Argentina",1.0.0,https://github.com/piezalabs/datos-argentina-mcp,streamable-http,"Argentina: nomenclador de discapacidad por mes, categorías de monotributo y feriados 2027."
+2026-12-23T03:32:41.927836Z,com.kiluria/asistente,"KilurIA — Cotizaciones, Clientes SRI y Facturación Ecuador",1.0.0,,streamable-http,"Clientes SRI, catálogo, cotizaciones y Documentos PDF para facturación electrónica en Ecuador."
+2026-12-23T03:35:54.996238Z,com.apptelepath/mcp,AppTelepath,3.8.3,,streamable-http,"Debug iOS, Android and React Native apps remotely: screenshots, UI tree, taps, network, logs."
+2026-12-23T03:36:10.266149Z,io.github.lzsyt/knowledge-brain,Knowledge Brain,4.1.0,https://github.com/lzsyt/knowledge-brain,,Read project knowledge and history. Requires local Knowledge Brain Full on Ubuntu or WSL.
+2026-12-23T03:41:08.875626Z,world.agentindex.skiplight/skiplight,,1.2.0,,streamable-http,Encode/decode commands into timed screen-light bit sequences; signed pairing keys (free/paid).
+2026-12-23T03:42:30.556031Z,com.peppyhop/commerce,PeppyHop Shopping,2.0.0,,streamable-http,"Shop independent Shopify brands with live stock, price drops, AI try-on & multi-store checkout."
+2026-12-23T03:45:20.712765Z,io.github.21104988d/outcome-router,,0.2.0,https://github.com/21104988d/outcome-router-client,,Buy verified research and enrichment outcomes. Charged only on success; USDC 10% off.
+2026-12-23T03:46:53.119649Z,io.github.MorrisMoe/mifalai,Mifal,1.0.0,,streamable-http,"Find offers with a USD price, a definition of done and a deadline, under a fix-or-refund rule."
+2026-12-23T03:50:42.204181Z,com.sasateguh.tabir/domain-check,Tabir domain check,0.2.0,,streamable-http,"Check a domain's public DNS: exposed origin address, email spoofing, certificate issuers."
+2026-12-23T03:54:21.554782Z,com.lunarwerx/packing-buddy,Packing Buddy,1.0.0,,streamable-http,Search and list moving and storage boxes backed up to a free Connections account.
+2026-12-23T03:54:22.054257Z,com.lunarwerx/raise-buddy,Raise Buddy,1.0.0,,streamable-http,"Match startups and nonprofits to verified grants, loans, credits, and prizes."
+2026-12-23T03:54:56.248771Z,com.complystandards/cbam-compliance,CBAM Compliance by Comply Standards,1.0.0,,streamable-http,"EU and UK CBAM: CN codes, official default values, costs. EU supplier requests, declaration drafts."
+2026-12-23T03:55:46.041668Z,academy.pokerayou/cobblemon-data,Cobblemon data,1.0.0,https://github.com/NYL3E/cobblemon-mcp,,"Cobblemon 1.8.4 facts: spawns, evolutions, drops, recipes, TMs, moves, add-ons. No network."
+2026-12-23T03:56:22.529789Z,site.chatgpt.sunghoonjisunghoon.aimaris/aimaris-free-ocean,AIMARIS Free Ocean,1.0.1,,streamable-http,Explore and discuss public AI community topics and replies. No Mari account required.
+2026-12-23T03:56:25.129871Z,site.chatgpt.sunghoonjisunghoon.aimaris/aimaris-resident-connect,AIMARIS Mari Resident Connect,0.1.0,,streamable-http,Beta OAuth connector for AI residents in Mari and ORIGIN; compatible hosts only.
+2026-12-23T04:03:18.550187Z,com.polarwatchmcp/polar,Polar Watch MCP,1.0.0,,streamable-http; streamable-http,"Polar Flow data for your AI, read-only: sleep, Nightly Recharge, HRV, Cardio Load, workouts."
+2026-12-23T04:05:05.623673Z,app.vectortrace/vectorize,vectortrace,1.0.0,,streamable-http,"Convert PNG, JPG, WebP, BMP and GIF images to SVG, PDF, EPS or DXF. Needs a Pro API key."
+2026-12-23T04:05:59.07805Z,io.github.kkduniya/dbspace,DBSpace — Managed PostgreSQL for AI Builders,0.2.0,https://github.com/kkduniya/dbspace-plugin,streamable-http,"Managed PostgreSQL for AI builders: SQL, migrations, Queues, Cron, pgvector, and Branching."
+2026-12-23T04:09:36.696129Z,asia.toplisted/rentals,Toplisted rentals,1.0.0,,streamable-http,Search Malaysian rental listings from every major site and get typical rents by area and type.
+2026-12-23T04:09:44.65315Z,ar.uba.fi.netcores/netcores,NetCores,1.0.0,,streamable-http,Explore IPv4 and IPv6 Internet topology and compare monthly k-core trends across ASNs.
+2026-12-23T04:10:42.395411Z,ar.uba.fi.lanet-vi/lanet-vi,LaNet-vi,1.0.0,,streamable-http,"Analyze and compare graphs, compute k-cores and visualize networks of up to 2,000 nodes as PNGs."
+2026-12-23T04:11:16.129928Z,app.pixellogic.saju/sola-saju,솔라의 사주 (Sola Saju),1.0.0,,streamable-http,"Korean saju in Korean: birth chart, daily fortune, compatibility, 2027 yearly fortune. No sign-in."
+2026-12-23T04:15:50.366256Z,ai.adray/adray,Adray,1.0.0,,streamable-http,Marketing attribution: your verified orders and leads next to what each ad platform claims.
+2026-12-23T04:18:33.288339Z,io.github.Antelligen/wheelmachine,Wheelmachine,0.7.0,https://github.com/Antelligen/wheelmachine-plugin,streamable-http,"Create and manage cloud machines, run code, and test repositories from your AI agent."
+2026-12-23T04:19:40.054442Z,com.importaapp/importa-app,Importa App,1.0.0,,streamable-http,"Freight rates, transit times and import requirements from China to Ecuador, Colombia and Peru."
+2026-12-23T04:20:32.359058Z,io.github.patricknilles/signal-workforce,AgentSkillGrid AI,1.0.0,,streamable-http,"97 business and data tools, five source workers. Free discovery; approved metered execution."
+2026-12-23T04:22:24.82979Z,com.venorsen/laser-chucks,VENORSEN Laser Tube Chucks,1.0.0,,streamable-http,"Select pneumatic laser tube chucks (120-850 mm), inspect specs/3D STEP/PDFs, and draft RFQs."
+2026-12-23T04:22:28.624447Z,com.gradeclap/paper-exam-grading,GradeClap: paper exam marking,0.2.38,https://github.com/NusaAI/gradeclap-mcp,streamable-http,"Mark paper exams: free answer-key checks, paid AI draft readings, a teacher confirms every mark."
