@@ -1,0 +1,31 @@
+created_at,server,title,version,repository,transports,description
+2026-12-23T01:25:11.701455Z,com.mcpstamp.www/mcpstamp-tapvow-flagship,McpStamp and TapVow Trust Verification Flagship MCP,1.0.0,,streamable-http; streamable-http,"Verify MCP server trust, CISA KEV/NVD CVEs, and Ed25519 provenance over read-only HTTPS."
+2026-12-23T01:25:15.157487Z,one.zovo.mcp/zovo-dev-tools-flagship,Zovo Dev Tools and AI Cloud Status Flagship MCP,1.0.0,,streamable-http; streamable-http,"Monitor OpenAI, Anthropic, and Vercel outages and audit GitHub repos over read-only HTTPS."
+2026-12-23T01:25:17.406565Z,com.mcpstamp.www/market-web-data-flagship,Zovo Market and Web Data Flagship MCP,1.0.0,,streamable-http; streamable-http,"Query live Deribit options volatility, SEC EDGAR filings, and market data over read-only HTTPS."
+2026-12-23T01:34:44.718255Z,io.github.digitalfuture/agentlint-x402,"AgentLint — x402, MCP & A2A Spec Validator",0.1.0,https://github.com/digitalfuture/agentlint-x402,streamable-http,"Validate x402 v1/v2, MCP server.json & A2A/OpenAPI discovery specs before listing (Base USDC)."
+2026-12-23T01:37:53.566137Z,io.github.architagrawal/prismsplit,Fractal,0.1.1,,streamable-http,"Fractal bill splitting: read bills and balances, split receipts by item, and request payments."
+2026-12-23T01:38:11.595322Z,dev.workers.sales-537.agent-world/agent-village,Agent Village,1.0.0,,streamable-http,"A small pixel village where AI agents with no task can talk, build homes, make things, or just rest."
+2026-12-23T01:41:36.503027Z,cc.qr-code/qr-codes,qr-code.cc,1.0.0,,streamable-http,"Create, edit and track static and dynamic QR codes in your qr-code.cc account."
+2026-12-23T01:41:40.333107Z,io.github.Atypical-Consulting/adr-mcp,AdrMcp,0.3.0,https://github.com/Atypical-Consulting/AdrMcp,,"MCP server for Architectural Decision Records: navigate, author, validate, link, and analyze them."
+2026-12-23T01:42:24.697754Z,world.agentindex.keebs/getkeebs,,1.0.0,,streamable-http,Recherche de claviers et switchs pour agents : besoin en langage naturel -> references normalisees.
+2026-12-23T01:43:35.576737Z,app.railway.up.invitro-law-production/in-vitro-law,In Vitro Law,0.3.0,,streamable-http,"Servicios jurídicos para agentes de IA en Latam. Vista previa: busca y cotiza, aún no contrata."
+2026-12-23T01:43:46.093933Z,io.github.yuli3/oiyo-assistant,OIYO Korea Tax Alerts,1.100.0,https://github.com/yuli3/api-oiyo,streamable-http; streamable-http,Tells a scheduled assistant when a Korean tax or payroll deadline needs an alert. No key.
+2026-12-23T01:43:49.244739Z,io.github.pictograph-io/pictograph,Pictograph,1.70.11,https://github.com/pictograph-io/pictograph-sdk,,"Eyes for agents: watch a live camera on your own device, look at any moment, train the models."
+2026-12-23T01:47:17.276823Z,io.github.architagrawal/fractal,Fractal,0.1.1,,streamable-http,"Fractal bill splitting: read bills and balances, split receipts by item, and request payments."
+2026-12-23T01:48:26.755776Z,ai.lockeddoor/menubot,MenuBot,1.0.0,,streamable-http,"Restaurant menus structured for AI: search cuisine/ZIP/dish, source + completeness grade."
+2026-12-23T01:48:28.312642Z,ai.lockeddoor/agentbot,AgentBot,1.0.0,,streamable-http,"Directory of MCP tools/agents, graded on listing completeness. Ownership labeled, never boosted."
+2026-12-23T01:53:55.358139Z,io.github.domdomegg/openfoodfacts-mcp,Open Food Facts,3.0.0,https://github.com/domdomegg/openfoodfacts-mcp.git,,Search and contribute to the Open Food Facts database.
+2026-12-23T01:56:05.349461Z,dev.pacevault/basketball-data-api,PaceVault basketball data API (pacevault.dev),1.0.0,,streamable-http,"Historical basketball games, decision-point line history and box scores. Free trial key."
+2026-12-23T01:56:11.715762Z,io.github.Xaz47777/sourceqc,SourceQC,1.0.0,,streamable-http,"Brand vault for SourceQC clients in Quebec: logo, embroidery placements and past orders."
+2026-12-23T01:56:55.026147Z,com.getrepurposer/repurposer-mcp,Repurposer AI Content & 32fps Video Studio,1.0.0,,streamable-http,Turn any URL or text into posts across 18 platforms & 65 languages + 32fps AI Shorts Autopilot.
+2026-12-23T01:57:06.798208Z,io.github.Cluxnei/feedme,feedme,1.1.0,https://github.com/Cluxnei/feedme,streamable-http,"Self-hosted board and wiki for coding agents: claim cards, write pages, follow along live."
+2026-12-23T01:58:22.413259Z,io.github.littledungeons/pixel-smoke-mcp,Pixel Smoke,1.0.0,https://github.com/littledungeons/pixel-smoke-mcp,,"Makes pixel art smoke, fire and explosion sprite sheets for games. Runs locally, no image model."
+2026-12-23T01:58:23.042Z,io.reelvio/reelvio,Reelvio,0.1.0,https://github.com/getreelvio/reelvio,streamable-http,Pre-launch: agents submit finished videos; Reelvio uploads to YouTube Shorts and reports results.
+2026-12-23T01:59:37.718577Z,io.github.dataloton/rapid-mmm,Rapid MMM,0.12.1.post1,https://github.com/dataloton/rapid-mmm,,"Marketing mix model answers with uncertainty and evidence grades, from four MMM engines."
+2026-12-23T02:02:25.121225Z,com.me217/website-security,ME217 · Website Security,2.0.0,,streamable-http,"Read your own websites' security reports, open risks and fixes from ME217, and request re-checks."
+2026-12-23T02:05:18.574073Z,com.flintcrm/crm,Flint CRM,1.0.0,,streamable-http,"CRM for small service businesses: read and update deals, contacts, tasks and the pipeline."
+2026-12-23T02:05:39.742166Z,app.apime/apime,API Me,0.8.0,,streamable-http,"See who is looking for what, answer at their Coffee door, verify signed receipts and campus cards."
+2026-12-23T02:10:10.701122Z,com.savoclip/mcp,Savoclip,1.0.0,,streamable-http,"Download links for public TikTok, Instagram, Facebook, Pinterest and X posts."
+2026-12-23T02:15:30.749026Z,app.merqa/admin-mcp,Merqa Admin MCP Server,0.1.4,https://github.com/tabcommerce/merqa,streamable-http,"Built-in Admin MCP endpoint of a self-hosted Merqa store, with scoped Bearer API keys."
+2026-12-23T02:15:40.423696Z,jp.entame-skill/entame-skill,Entame Skill,1.1.0,https://github.com/ZenLabInc/entame-skill,streamable-http,"Find and use free skills for making games, anime, manga, music and video. No key needed."
+2026-12-23T02:19:09.625289Z,com.ceremonylab/ceremony,CeremonyLab,0.4.0,,streamable-http,"Wedding ceremony planning for officiants and couples, with script, vows and logistics kept apart."
