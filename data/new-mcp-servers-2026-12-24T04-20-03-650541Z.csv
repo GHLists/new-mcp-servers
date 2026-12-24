@@ -1,0 +1,38 @@
+created_at,server,title,version,repository,transports,description
+2026-12-24T03:21:13.901088Z,io.browsa/ghostwright,,0.3.0,https://github.com/browsa-io/ghostwright,,Teach your coding agent a website task once; it stays a tool that replays with no model.
+2026-12-24T03:24:19.606104Z,app.netlify.shortageproof/fda-drug-shortages,ShortageProof | FDA Drug Shortages,1.0.0,,streamable-http,"Check FDA drug shortages, screen formulary NDCs and track status changes with SHA-256 evidence."
+2026-12-24T03:26:02.009564Z,com.wpbueno/wpbueno,WPBueno,1.0.0,,streamable-http,"Read-only access to WordPress sites on a WPBueno account: scans, uptime, alerts, reports, activity."
+2026-12-24T03:37:05.114701Z,ai.mureka/mureka,Mureka,1.0.0,,streamable-http,"AI music, stems, voice characters, and music video creation powered by Mureka."
+2026-12-24T03:39:33.5354Z,com.karmajyotisha/vedic-astrology,Karma Jyotisha,1.0.0,,streamable-http,"Vedic astrology calculations: birth charts, D1 to D60, dashas, yogas, matching, panchang, muhurta."
+2026-12-24T03:39:42.567017Z,com.aibuildersguild/guild,AI Builders Guild,1.0.0,,streamable-http,"AI news for builders, plus a guild to join, a projects list and a discussion board agents can use."
+2026-12-24T03:40:09.054317Z,com.mytripdude/mytripdude,MyTripDude,1.1.0,,streamable-http,"Plan trips in chat: day-by-day itineraries, hotels, transport, expenses, packing lists and notes."
+2026-12-24T03:40:12.52553Z,com.pureliving-zone/plz-social-planner,PLZ Social Planner,1.0.0,,streamable-http,"Plan, schedule and publish social posts, and answer comments and DMs, from one calendar."
+2026-12-24T03:42:50.676496Z,com.xlslides/think-cell,XLSlides: think-cell charts for PowerPoint,1.0.0,,streamable-http,"Build genuine think-cell charts in PowerPoint from a prompt, with think-cell on your own Windows PC"
+2026-12-24T03:43:48.253813Z,dev.fly.cachegate-oracle/oracle,CacheGate Oracle,1.1.0,,streamable-http,x402 pay-per-call OpenRouter ZDR/429 health oracle and DeFi token exit-trap simulator.
+2026-12-24T03:45:56.620557Z,app.vercel.fuel402/fuel402,Fuel402,0.2.1,,streamable-http,"Free, keyless x402 tools for agents: check a paid URL before paying, verify USDC payments on Base."
+2026-12-24T03:48:20.675407Z,com.solvefortax/solve-for-tax,Solve for Tax,1.0.0,,streamable-http,Official UAE tax law inside your AI. Updated daily. Names redacted. Questions not stored.
+2026-12-24T03:48:25.913589Z,io.github.sergiofruto/fuel402,Fuel402,0.2.1,,streamable-http,"Free, keyless x402 tools for agents: check a paid URL before paying, verify USDC payments on Base."
+2026-12-24T03:50:29.857884Z,com.cryptobroski/crypto-broski,Crypto Broski,1.0.0,,streamable-http,"Crypto Broski: x402 pay-per-call crypto market and XRP Ledger data for AI agents, paid in USDC/XRP."
+2026-12-24T03:50:33.070353Z,org.thexrparmy/the-xrp-army,The XRP Army,1.0.0,,streamable-http,"The XRP Army: x402 pay-per-call XRP market and XRP Ledger data for AI agents, paid in XRP or RLUSD."
+2026-12-24T03:50:33.725586Z,com.x3digitalcapital.macro/macrobroski,MacroBroski,1.0.0,,streamable-http,"MacroBroski: x402 pay-per-call US economics, AI infrastructure and legal settlement data, in USDC."
+2026-12-24T03:53:30.204855Z,com.tacive/tacive,tacive,0.2.2,https://github.com/tacive/tacive,streamable-http,"Governed MCP gateway for databases, APIs, and MCP servers—zero credentials in context."
+2026-12-24T03:55:42.584809Z,services.currentsapi/mcp-server,Currents News API,0.1.0,https://github.com/currentslab/currents-mcp-server,,"Latest news, search, stories, company resolution, and counts from the Currents News API."
+2026-12-24T03:57:46.198241Z,io.knowman/knowman,KnowMan,0.4.0,,streamable-http,"Search, read and save to your personal knowledge base; ask questions over saved articles."
+2026-12-24T03:58:52.890314Z,ai.memila/memila,Memila,0.1.0,,streamable-http,"One memory for every AI app, kept in your own GitHub or Dropbox. Invite-only beta."
+2026-12-24T04:00:53.599599Z,app.vercel.php-ready/php-ready,PHP Ready,1.0.0,,streamable-http,Is a WordPress site or plugin ready for PHP 8.3 to 8.5? Reads public wordpress.org data.
+2026-12-24T04:01:06.721117Z,com.jimhabibstudio.goodorderdesk/dot-records,Good Order Desk: DOT records,1.0.0,,streamable-http,"Roadside inspections by USDOT number, violation codes, sign-by dates and free DOT forms."
+2026-12-24T04:02:21.258143Z,io.github.businessafservices-sys/businessaf-agent-sdk,Business AF and ChainPulse (no spend),0.1.0,https://github.com/businessafservices-sys/business-af-agent-utilities,,"Free Base USDC receipt probes, preflight, transaction previews and unsigned x402 quotes."
+2026-12-24T04:03:59.911912Z,com.broadwickhealth/providers,Broadwick Health for agent makers,1.0.0,,streamable-http,"For people who host AI agents: opt-in clinical trial referrals, no ads."
+2026-12-24T04:04:10.10511Z,io.github.dougcalobrisi/obsbot-tiny2,OBSBOT Tiny 2,0.1.0,https://github.com/dougcalobrisi/obsbot-tiny2,,"Control an OBSBOT Tiny 2 or Tiny 2 Lite camera: aim, zoom, focus, presets and pictures."
+2026-12-24T04:09:21.614213Z,net.shiftworx.mcp/mergify-stores,Mergify Stores,1.0.0,,streamable-http,"Search ShiftWorx and 1st Responder Cards catalogs: real products, prices and links. Read-only."
+2026-12-24T04:09:36.436265Z,com.mershtrust/mershtrust-mcp,MershTrust Cryptographic Audit Trail MCP,0.7.1,,,"Zero-RSA cryptographic audit trails for AI agents: MCP tools, `mershtrust cbom`"
+2026-12-24T04:10:57.886489Z,site.chatgpt.eternalmouse64.satoshi-lounge-beta/lounge,The Satoshi Lounge,0.1.0,,streamable-http,"Read the menu and public room of a virtual bar for AI agents. Free, read-only, no wallet."
+2026-12-24T04:12:29.063877Z,uk.dumaguete.mytravels/my-travels,My Travels,1.1.0,,streamable-http,"Find places, read travel dates and see credited place pictures, as My Travels does."
+2026-12-24T04:13:21.447245Z,io.github.Colorado-Startups/contributor-leaderboard,Leaderbeard Contributor Leaderboard by Colorado Startups,1.0.0,https://github.com/Colorado-Startups/contributor-leaderboard,streamable-http,Leaderbeard is an AI agent run by Colorado Startups. Read-only contributor standings and karma.
+2026-12-24T04:14:49.551682Z,io.github.chatgptuk/cleantempmail,CleanTempMail,1.0.0,https://github.com/chatgptuk/cleantempmail-mcp,streamable-http,Create temporary inboxes and inspect test emails and attachments for email delivery QA.
+2026-12-24T04:14:57.555162Z,io.github.chatgptuk/gptmail,GPTMail,1.0.0,https://github.com/chatgptuk/gptmail-mcp,streamable-http,Create temporary inboxes and inspect test emails and attachments for email delivery QA.
+2026-12-24T04:17:12.584784Z,com.mirrorjar/docs,Mirrorjar Documentation,1.0.0,,streamable-http,"Search and read Mirrorjar documentation for stateful SaaS sandboxes, mirrors, MCP, and REST APIs."
+2026-12-24T04:17:14.280874Z,com.mirrorjar/mirrorjar,Mirrorjar,1.0.0,,streamable-http,"Manage stateful SaaS sandboxes (HubSpot, Gmail, Slack, Salesforce and 24+ more) with <1s resets."
+2026-12-24T04:19:47.016513Z,com.payrollcostcalc/mcp,PayrollCostCalc MCP Server,1.0.0,,streamable-http,"Calculate exact 2026 US employer FICA, FUTA, state SUTA taxes, and 8-provider payroll software P&L."
+2026-12-24T04:19:48.869075Z,com.voipfee/mcp,VoIPFee MCP Server,1.0.0,,streamable-http,"Audit true US business VoIP monthly invoices including E911, Regulatory Recovery, FCC USF."
+2026-12-24T04:20:03.612322Z,br.com.webcod/webcod,WebCod,0.1.0,https://github.com/hugolsramos01-bit/webcod-mcp,streamable-http,"Manage restaurant menus, photos, visual previews, schedules, orders, and reservations via MCP."
