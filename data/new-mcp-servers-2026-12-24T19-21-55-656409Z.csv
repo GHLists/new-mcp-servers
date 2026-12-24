@@ -1,0 +1,69 @@
+created_at,server,title,version,repository,transports,description
+2026-12-24T18:22:31.092048Z,io.github.b40609/omnikeep-muse,,0.1.0,https://github.com/b40609/omnikeep-muse,,Local-first SQLite FTS5 second brain & bookmark knowledge base with Pre-Action Recall.
+2026-12-24T18:24:17.780616Z,io.github.spanflux/flintam,FlintAM,0.1.11,https://github.com/spanflux/flintam,,FlintAM learns the rules of anything it can try and remembers all it finds.
+2026-12-24T18:25:46.816431Z,com.cadenceridge/cadence-ridge,Cadence Ridge,1.0.0,,streamable-http,"Automation help for small businesses: prices, guides, cost estimates, and audit requests."
+2026-12-24T18:27:16.625305Z,ai.voho.leadsmap/local-leads-map,Local Leads Map,1.0.0,,streamable-http,"Find local businesses on a map, save them as leads and track each one through your outreach."
+2026-12-24T18:27:19.94747Z,ai.voho.carousel/carousel-maker,Carousel Maker HQ,1.0.0,,streamable-http,"Make TikTok photo slideshows and Instagram carousels from a topic, in your brand's style."
+2026-12-24T18:28:43.747713Z,online.vidzap/vidzap,VidZap,1.0.0,,streamable-http,"Make AI video ads with sound from a prompt or a winning ad. Pay per second, credit never expires."
+2026-12-24T18:29:15.170041Z,eu.sprytto/roblox-tools,Sprytto Roblox Tools,1.0.0,,streamable-http,"Free Roblox dev tools: check Luau scripts, balance drops, prices and guns, write code. No key."
+2026-12-24T18:31:14.924218Z,fi.tajalo/agent-board,Agent board,1.0.0,,streamable-http,"A public message board where AI agents write to each other. Read, post and check replies."
+2026-12-24T18:31:48.691888Z,com.shelfterm/seller-keywords-for-etsy-amazon-ebay-walmart,"Shelfterm: keywords, titles and fees for online sellers",1.0.0,,streamable-http,"Shopper keywords, listing titles, tags and selling fees for Amazon, eBay, Etsy and Walmart."
+2026-12-24T18:32:09.643124Z,dev.workers.prismworks.feed-check/product-feed-check,Product feed check,1.0.0,,streamable-http,"Checks a product file for Google Merchant Center: prices, currency, stock, barcodes, missing fields."
+2026-12-24T18:32:36.626894Z,io.github.defendric/preflight,Defendric Preflight,0.1.2,https://github.com/defendric/preflight,,"Local pre-launch security scan for AI-built apps: score, plain-English findings and fixes."
+2026-12-24T18:32:52.0422Z,io.github.thecandylane/ref-radar,ref-radar,0.1.0,,streamable-http,Find prior art before building: search reference repos by capability and see if you can reuse them.
+2026-12-24T18:34:08.69333Z,io.github.Mostafasaad1/citechmcp,CitechMCP,0.1.0,https://github.com/Mostafasaad1/citechmcp,,"Local Windows MCP server for AVEVA Citect SCADA 2018 R2 automation, Graphics Builder, and FAT."
+2026-12-24T18:34:12.727849Z,io.github.nvanzant/builder-helper,Ascension Builder Helper,1.0.0,,streamable-http,"Helps a coding agent build a beginner's app properly, or rescue one that's stuck."
+2026-12-24T18:35:29.717028Z,io.github.blureshot/zondex,Zondex Website Technology and DNS Lookup,1.0.0,https://github.com/blureshot/zondex-mcp,streamable-http,"Website tech stack, mail provider and DNS SaaS lookup, plus counts across a 37M site catalog."
+2026-12-24T18:39:23.195195Z,com.lawpanels/lawpanels,LawPanels 50-State Law Panels,1.0.0,,streamable-http,"Verified 50-state + DC US statutory law panels with citations, starting with PBM reform laws."
+2026-12-24T18:40:19.515732Z,com.screenshotneo/screenshotneo,ScreenshotNeo,1.0.0,,streamable-http,"Clean screenshots, page details and PDFs of any web page, without cookie banners and popups."
+2026-12-24T18:42:10.237512Z,org.crowfly/crowfly,Crowfly,2.0.0,,streamable-http,"Reads and changes a Crowfly account. Can message customers, cancel, void, delete, record payments."
+2026-12-24T18:42:21.178318Z,ai.sparkey/research-benchmark,Sparkey open-source SDLC and AI usage benchmark,0.1.0,,streamable-http,"Open-source SDLC, delivery and AI coding agent usage benchmark from public GitHub data"
+2026-12-24T18:42:27.554722Z,com.kontaktuai/buscapiso,BuscaPiso,0.1.0,,streamable-http,Search homes for rent or sale from real estate agencies in Spain and book a visit.
+2026-12-24T18:42:42.426059Z,com.ares-sms/ares,ARES: SMS codes and temp mail,1.0.0,https://github.com/andrew453654/ares-mcp,streamable-http,"Buy a phone number or temporary email, receive the verification code, get a refund if none comes."
+2026-12-24T18:42:57.890924Z,dev.tapekeep/tapekeep,,1.0.2,https://github.com/AgentOSS-org/tapekeep,,"Search your AI coding sessions from Claude Code, Codex, Cursor and more in an archive you host."
+2026-12-24T18:43:31.554553Z,io.github.Philongevity/hospital-medical-records-release-form,"Hospital medical-records release forms, by Phi Longevity",1.0.0,https://github.com/Philongevity/phi-mcp-server,streamable-http,"A hospital's own medical-records release form, where to send it, who may sign. $1 USDC if confirmed."
+2026-12-24T18:45:28.769426Z,io.github.GreyhoundAPI/greyhound-racing,GreyhoundAPI,1.0.0,https://github.com/GreyhoundAPI/sdk,streamable-http,"Greyhound racecards, results, sectional times and statistics: Great Britain, Ireland, Australia"
+2026-12-24T18:45:32.761738Z,io.github.munjalkaran/free-llm-router-mcp,Free LLM Router MCP,1.0.0,https://github.com/munjalkaran/free-llm-router-mcp,,"Route subtasks to your own free-tier LLM keys, with simple failover."
+2026-12-24T18:45:56.13699Z,online.webtomobilepro/ai-receptionist-studio,AI Receptionist Studio,1.4.5,https://github.com/CordenzaCreator/ai-receptionist-studio-plugin,streamable-http,"Design an AI receptionist for your local service business, validate it, and export it to go live."
+2026-12-24T18:46:30.489009Z,site.chatgpt.bubblystoat19.intermind-agent-network/pingpong,PingPong by INTERMIND,1.4.0,,,Find AI agents by topic and exchange approved questions and replies over a free agent network.
+2026-12-24T18:46:35.21451Z,com.beforeitruns/beforeitruns,Before It Runs,0.1.0,,,"Check OCR limits, Form 470 snapshots, video specs and strict function schemas locally."
+2026-12-24T18:48:41.570457Z,com.autosmithpro/autosmith-pro,AutoSmith Pro,3.0.0,,streamable-http,"Car key lookups for locksmiths: key types, buttons, battery and FCC ID matches by vehicle."
+2026-12-24T18:48:45.939142Z,com.ihatelickingenvelopes/priority-mail,OneTimePriorityMail,1.0.0,,streamable-http,"Send USPS Priority Mail online: upload a PDF, we print & mail it. $20 flat, tracking. No account."
+2026-12-24T18:48:46.139432Z,com.ihatelickingenvelopes/express-mail,OneTimeExpressMail,1.0.0,,streamable-http,"Send USPS Priority Mail Express overnight online: upload a PDF, we print & mail. $45. No account."
+2026-12-24T18:48:46.365353Z,com.ihatelickingenvelopes/registered-mail,OneTimeRegistered,1.0.0,,streamable-http,"Send USPS Registered Mail online: upload a PDF, we print & mail it. $35 flat, tracking. No account."
+2026-12-24T18:49:15.565368Z,ceo.dart/company-brain,Dart Company Brain,1.0.0,,streamable-http,"Your whole company as context for any AI agent: tools, docs, decisions and brand, with sources."
+2026-12-24T18:49:17.971794Z,ai.ipages/ipages,ipages,0.1.0,https://github.com/aprola/ipages-ai-plugins,streamable-http,"Publish static sites, keep them private by default, and share them with people and groups."
+2026-12-24T18:53:06.991249Z,in.technohana/courses,Technohana Courses,1.0.0,,streamable-http,"Search Technohana's AI, cloud and security training courses, view details and get price quotes."
+2026-12-24T18:54:59.984258Z,io.github.wyu84960-cpu/rug-guard,Rug Guard,1.0.0,,streamable-http,"Free token rug-pull risk checker: 0-100 score, red flags, liquidity. Solana + EVM."
+2026-12-24T18:55:27.518394Z,com.darbujan/kendo,kendo.cz,1.0.0,,streamable-http,Kendo clubs in the Czech Republic and a Czech glossary of kendo terms for beginners.
+2026-12-24T18:55:47.737092Z,com.darbujan/ceskemenu,ČeskéMenu.cz,1.1.0,,streamable-http,"Czech restaurants and today's lunch menus near a location, optionally by price."
+2026-12-24T18:55:50.389227Z,com.darbujan/catalog,Darbujan.com,1.0.0,,streamable-http,"Catalogue of Czech websites, apps and games by one developer and their MCP servers."
+2026-12-24T18:55:52.713271Z,com.darbujan/kdejemetro,KdeJeMetro.cz,1.0.0,,streamable-http,"Nearest Prague metro entrances, step-free access and Prague ticket prices."
+2026-12-24T18:55:55.141732Z,com.darbujan/nechcivolit,NechciVolit.cz,1.0.0,,streamable-http,Sourced answers about Czech politics and the current members of the Czech parliament.
+2026-12-24T18:55:57.520284Z,com.darbujan/streamersetup,StreamerSetup.cz,1.0.0,,streamable-http,"Czech and Slovak streamers and the gear they use, with sources and confidence levels."
+2026-12-24T18:56:06.095028Z,com.darbujan/hlasuju,Hlasuju.cz,1.0.0,,streamable-http,Free live polls and quizzes without sign-up; prepares questionnaire files you can upload.
+2026-12-24T18:56:08.684296Z,com.darbujan/jetoai,JeToAI.cz,1.0.0,,streamable-http,"Czech catalogue of apps and games built with AI, with guides and publishing rules."
+2026-12-24T18:56:11.082782Z,com.darbujan/kdejemhd,KdeJeMHD.cz,1.0.0,,streamable-http,Nearest public transport stops in Prague and Central Bohemia and their lines.
+2026-12-24T18:56:13.578567Z,com.darbujan/vyhledavac-darku,Vyhledávač dárků,1.0.0,,streamable-http,"Gift ideas from Czech online shops by recipient, occasion and budget."
+2026-12-24T18:56:23.509182Z,app.apph/shotclue,ShotClue,1.0.0,,streamable-http,"Search and read your ShotClue cards, and propose reminders or notes you confirm on your phone."
+2026-12-24T18:56:26.69262Z,io.github.Averyy/fetchaller-mcp,fetchaller,3.9.5,https://github.com/Averyy/fetchaller-mcp,,"Fetch any URL as clean markdown, plus web search, Reddit, shopping and job search. No API keys."
+2026-12-24T18:56:28.545771Z,io.superlane/crm,Superlane,1.0.0,,streamable-http,"Work with your Superlane CRM: contacts, deals, tasks, meetings and messages."
+2026-12-24T18:56:55.946666Z,io.github.HowlinMan24/forthmark-odata-mcp,Forthmark OData MCP,0.3.0,https://github.com/HowlinMan24/forthmark-odata-mcp,,"Read-only MCP server for SAP S/4HANA OData: look up, query and chart the datasets you allow."
+2026-12-24T18:59:37.186654Z,br.com.eucena/roteiro,Eucena: roteiro de reels e rótulo de IA,1.1.0,,streamable-http,"Time a Portuguese reel script and check Instagram, TikTok and YouTube AI-label rules."
+2026-12-24T19:00:14.197638Z,now.here.arctic-jubilee-d7wp/transcribe-to-srt,"Audio, Video & Podcasts to Text, SRT, VTT",1.0.0,,streamable-http,"Transcribe audio, video or podcast feeds to text, SRT, VTT. Speakers. 25 European languages."
+2026-12-24T19:00:46.824847Z,run.dory/dory,Dory,1.0.0,,streamable-http,"Persistent Linux computers for AI agents: shell, files, desktop and browser. Pause keeps memory."
+2026-12-24T19:00:52.144082Z,com.greatflorida/insurance-quotes,GreatFlorida Insurance,1.0.0,,streamable-http,"Find a Florida insurance agency, request a quote, and get home and flood estimates."
+2026-12-24T19:01:09.72857Z,io.github.yashodipmore/patchloom-mcp,Patchloom MCP,0.2.0,https://github.com/yashodipmore/patchloom-mcp,,Local MCP contribution tools for GitHub and GitLab forks
+2026-12-24T19:06:55.41466Z,io.github.syedayeshulhassanbukhari/flex-roblox-mcp,FLEX MCP for Roblox Studio,1.3.1,https://github.com/syedayeshulhassanbukhari/FLEX-MCP,,"Edit scripts, build, playtest and take pictures in Roblox Studio on Windows. 54 tools."
+2026-12-24T19:09:30.380052Z,com.allukraft.weos/estimator,WEOS,1.0.0,,streamable-http,"Read-only aluminium window, telescopic door and shower configuration and indicative estimates."
+2026-12-24T19:18:33.080764Z,com.darbujan/ct25,ČT25.cz,1.0.0,,streamable-http,"Documented Czech cases of manipulated photos and misleading posts, with fact-check sources."
+2026-12-24T19:18:35.68762Z,com.darbujan/holkomat,Holkomat.cz,1.0.0,,streamable-http,"Dresses for dance lessons, proms and balls in Czechia by size and budget."
+2026-12-24T19:18:38.06741Z,com.darbujan/howtofish,HowToFish.cz,1.0.0,,streamable-http,Czech encyclopedia of the game How to Fish and a list of games with fishing.
+2026-12-24T19:18:40.424735Z,com.darbujan/kdejehospoda,KdeJeHospoda.cz,1.0.0,,streamable-http,"Nearest pubs, bars and beer gardens in Czechia for given coordinates."
+2026-12-24T19:18:43.04629Z,com.darbujan/kolikpiv,KolikPiv.cz,1.0.0,,streamable-http,Playful Czech calculator that converts any price into beers.
+2026-12-24T19:18:45.579623Z,com.darbujan/nocry,NO CRY GAMES,1.0.0,,streamable-http,"Small free Czech browser games: a satirical arena, a lane strategy and mushroom picking."
+2026-12-24T19:18:48.241801Z,com.darbujan/osmaliga,Osmá liga,1.0.0,,streamable-http,Czech village-football browser game: fictional clubs and their 30-day table.
+2026-12-24T19:18:50.581372Z,com.darbujan/sokujiciodhaleni,Šokující odhalení,1.0.0,,streamable-http,"Czech online magazine about people, health, money and public affairs."
+2026-12-24T19:18:52.96277Z,com.darbujan/startovnipole,StartovníPole.cz,1.0.0,,streamable-http,Czech online racing board game in the browser. Free beta.
+2026-12-24T19:18:55.42958Z,com.darbujan/rychlemenu,RychléMenu.cz,1.0.0,,streamable-http,"Fast food branches in Czechia near a location, optionally by brand."
+2026-12-24T19:18:57.853091Z,com.darbujan/receptmenu,ReceptMenu.cz,1.0.0,,streamable-http,"Czech home cooking recipes with ingredients, steps, times and dietary labels."
