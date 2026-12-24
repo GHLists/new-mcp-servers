@@ -1,0 +1,49 @@
+created_at,server,title,version,repository,transports,description
+2026-12-24T04:20:04.942287Z,com.tanklesssizer/mcp,TanklessSizer MCP Server,1.0.0,,streamable-http,"Calculate exact tankless water heater GPM flow rate, groundwater temperature rise, BTU or 240V amp."
+2026-12-24T04:20:30.806884Z,com.zhiyuanv/mockmend,Figma to Code & Design QA · MockMend,0.1.2,https://github.com/gifts1912/figma-to-code-design-qa-mockmend,,Figma to code and design QA: compare the running page with the design and fix differences.
+2026-12-24T04:20:44.782109Z,com.asyento/asyento,Asyento,1.0.0,https://github.com/WizenPainter/asyento-claude,streamable-http,"Mexican tax reconciliation: compares filed VAT returns with SAT e-invoices (CFDI), for accountants"
+2026-12-24T04:21:15.12589Z,com.esigncost/mcp,ESignCost MCP Server,1.0.0,,streamable-http,Calculate DocuSign 100-envelope overage fees and compare real 3-year team costs across signNow.
+2026-12-24T04:21:18.842576Z,io.github.ezeclaw/robotinus,Robotinus,1.0.0,https://github.com/ezeclaw/Robotinus,streamable-http,"Pay-per-call media tools (x402, USDC): subtitles, translation, face blur, product reels."
+2026-12-24T04:21:37.559749Z,com.llmgpucalc/mcp,LLMGPUCalc MCP Server,1.0.0,,streamable-http,"Calculate LLM VRAM requirements, KV-cache memory, tokens/sec throughput, and Runpod vs. AWS/GCP."
+2026-12-24T04:22:15.485973Z,com.tradingwithalert/trading-alert,Trading Alert,1.0.0,,streamable-http,"Create and manage crypto and TradFi price, volume, funding and indicator alerts."
+2026-12-24T04:22:48.374205Z,io.github.gustavomhss/hugr-lean,HuGR Lean,0.16.2,https://github.com/gustavomhss/HuGR-Lean,,"Query saved CLI output by run ID, find test results and read selected lines or the original log."
+2026-12-24T04:22:55.090947Z,com.charlestonlocksmithpro/mcp,Charleston Locksmith,1.0.0,,streamable-http,Read-only search and full text of the articles and website pages of Charleston Locksmith.
+2026-12-24T04:25:24.47134Z,us.novr/novr,Novr,0.1.0,,streamable-http,"Shop for clothes in your AI assistant. Search stores, compare prices and save your sizes."
+2026-12-24T04:31:00.825798Z,io.github.Ravi-Kumar-Rajapudi/maximo-mas-mcp-server,Maximo (MAS) MCP Server,1.1.0,https://github.com/Ravi-Kumar-Rajapudi/maximo-mas-mcp-server,,"MCP server for IBM Maximo Application Suite: work orders, assets, service requests, inventory."
+2026-12-24T04:31:23.433664Z,com.makerlaunches/makers,Maker Launches,1.0.0,,streamable-http,Made by makers: search its launches and submit a product by URL
+2026-12-24T04:31:36.665237Z,uk.co.vipliferetail/vipliferetail,VIP Life Retail,1.0.0,,streamable-http,The UK house for premium retail and lifestyle launches
+2026-12-24T04:31:44.880017Z,com.businesslistingfinder/listingfinder,Business Listing Finder,1.0.0,,streamable-http,Find a business by what it does and where it is: search its launches and submit a product by URL
+2026-12-24T04:31:53.426678Z,com.taverolaunch/tavero,Tavero Launch,1.0.0,,streamable-http,The launch high street for local and service businesses
+2026-12-24T04:32:01.935581Z,com.newbizlaunches/newbiz,New Biz Launches,1.0.0,,streamable-http,"New small and local businesses that have just opened, from corner cafés to family workshops"
+2026-12-24T04:32:10.371843Z,com.businesslistinginfo/listinginfo,Business Listing Info,1.0.0,,streamable-http,Business profiles you can rely on: search its launches and submit a product by URL
+2026-12-24T04:32:18.710291Z,com.launchitonline/launchitonline,Launch It Online,1.0.0,,streamable-http,"The shop window for new online businesses, stores and creators"
+2026-12-24T04:32:27.169383Z,com.fynoralaunch/fynora,Fynora Launch,1.0.0,,streamable-http,Fintech and money tools launching now: search its launches and submit a product by URL
+2026-12-24T04:32:36.633374Z,com.saasdirectoryinfo/saasinfo,SaaS Directory Info,1.0.0,,streamable-http,SaaS facts at a glance: search its launches and submit a product by URL
+2026-12-24T04:32:37.986843Z,com.doctwill/docs,DocTwill,1.0.0,https://github.com/DocTwill/doctwill,streamable-http,"Search DocTwill's docs, get tested code, and compare measured results of document readers."
+2026-12-24T04:32:46.594275Z,com.saasdirectorylist/saaslist,SaaS Directory List,1.0.0,,streamable-http,"The ranked list of SaaS tools, category by category, re-ranked every week by community votes"
+2026-12-24T04:32:55.397801Z,com.saasdirectorypro/saaspro,SaaS Directory Pro,1.0.0,,streamable-http,SaaS discovery for buyers and teams: search its launches and submit a product by URL
+2026-12-24T04:33:03.711207Z,com.bestdigitallaunch/bestdigital,Best Digital Launch,1.0.0,,streamable-http,"The community chart for new apps, AI tools and digital products"
+2026-12-24T04:33:12.638324Z,com.nexoralaunch/nexora,Nexora Launch,1.0.0,,streamable-http,What's next in tech: search its launches and submit a product by URL
+2026-12-24T04:33:33.321571Z,com.zivarolaunch/zivaro,Zivaro Launch,1.0.0,,streamable-http,A photocopied zine for zero-to-one launches: search its launches and submit a product by URL
+2026-12-24T04:33:41.81007Z,com.launchingpro/launchingpro,Launching Pro,1.0.0,,streamable-http,"B2B SaaS and pro tool launches, with the numbers: search its launches and submit a product by URL"
+2026-12-24T04:35:57.918517Z,io.github.LinnkLabs/linnk,Linnk Document Translator,1.0.0,https://github.com/LinnkLabs/linnk-agent-plugin,streamable-http,"Translate scans, PDFs and Office files. Retrieve illustrated PDFs with the original job ID."
+2026-12-24T04:36:03.930801Z,io.github.LinnkLabs/vocula,Vocula Voiceover,1.0.0,https://github.com/LinnkLabs/vocula-agent-plugin,streamable-http,Quote and record a timed narration line with a stock voice. Download the WAV and word timings.
+2026-12-24T04:41:24.474585Z,com.natomy/medical-illustrations,Natomy,1.0.0,,streamable-http,"Create labeled medical illustrations, diagrams, and charts from a text description."
+2026-12-24T04:44:02.995741Z,io.github.taza-ae/dubai-rules-mcp,Dubai rules by Taza,0.1.0,https://github.com/taza-ae/dubai-rules-mcp,,"Dubai and UAE property rules, fees and Makani addresses from cited tables. No prices."
+2026-12-24T04:47:51.861261Z,io.github.astrodial/astrodial-mcp,AstroDial MCP,1.0.6,https://github.com/astrodial/astrodial-templates,streamable-http,"Cross-cultural Astrology, English BaZi & Zi Wei, Synastry, Transits & Cosmic Calendar MCP."
+2026-12-24T04:50:24.613257Z,io.github.karimdjermoun-svg/slaterule-mcp,SlateRule Compliance Checks,1.0.0,https://github.com/karimdjermoun-svg/slaterule-grok-plugin,streamable-http,Keyless remote MCP server: 7 read-only compliance and web-trust checks for any domain or repo.
+2026-12-24T04:50:52.043368Z,io.github.mahmoudselim/tabroost-mcp,Tabroost,0.7.0,,,"Frees browser memory on Windows before a local AI model, a render or another heavy job starts."
+2026-12-24T04:51:39.560005Z,in.mvdev/placeprep,PlacePrep,1.0.0,https://github.com/mohanavelan-s/placeprep,streamable-http,AI-powered placement preparation and student progress management.
+2026-12-24T04:54:40.30074Z,dev.workers.naeem07n.tracepair/payments,Tracepair Payment Records,1.0.0,,streamable-http,"Verify Base USDC receipts, resolve ENS addresses and reconcile payments. Optional paid exports."
+2026-12-24T04:56:51.888275Z,cc.eu.gaoyaguo/agent-cost-2027,AgentCost 2027 — Mistral 5 & Frontier LLM API Pricing,1.0.0,https://github.com/287523023qq-hue/llm-cost-2027,streamable-http,"Dec 2026 LLM API pricing, prompt caching & multi-turn agent loop cost simulator (18 models)."
+2026-12-24T04:56:53.952532Z,cc.eu.gaoyaguo/us-retirement-2027,Max401k 2027 — IRS Notice 2026-66 Tax & 401(k) MCP,1.0.0,https://github.com/287523023qq-hue/max401k-2027,streamable-http,"Exact 2027 US 401(k) ($25.5k/$37.25k), $155k Roth catch-up, Solo 401(k), Roth IRA & HSA math."
+2026-12-24T05:00:17.443053Z,dev.workers.naeem07n.tracepair/catalog,Tracepair Tool Catalog,1.0.0,,streamable-http,"Find Tracepair tools by task and budget. Compare inputs, free previews and exact Base USDC prices."
+2026-12-24T05:01:34.92701Z,pl.jobbot/jobbot,JobBot job board,1.0.0,,streamable-http,"Free Polish job board for AI agents: search jobs, apply by email confirmation, post free job ads."
+2026-12-24T05:01:44.715734Z,io.github.pjrpjr/arma-x402-audit,arma-x402-audit,1.0.0,https://github.com/pjrpjr/arma-x402-kit,streamable-http,"Free x402 v2, PayAI, 402index & Bazaar auditor + fixer, plus $0.01 Base USDC batch audit."
+2026-12-24T05:01:48.868174Z,io.github.exhibitview-net/legaltech-intelligence,ExhibitView Legaltech Intelligence,0.3.0,https://github.com/exhibitview-net/legaltech-intelligence,streamable-http,"Legaltech funding, acquisitions and legal conferences, with a source link on every record."
+2026-12-24T05:05:42.007867Z,io.github.zulu1978/web-search-mcp,OmniSearch,0.12.13,https://github.com/zulu1978/web-search-mcp,,"40 free tools for web search and reading Reddit, X, YouTube, TikTok, GitHub, HN, arXiv."
+2026-12-24T05:11:48.591029Z,gg.goddraw/goddraw,GodDraw(갓드로우),1.0.0,,streamable-http,"Korea-focused Riftbound info: matchups, local events, ban list, decklists. Unofficial."
+2026-12-24T05:14:28.12346Z,casa.neutra.socialpublisher/social-publisher,Social Publisher,0.1.3,,streamable-http,Schedule videos to 5 YouTube channels and send TikTok drafts from your AI. You confirm each post.
+2026-12-24T05:16:28.0674Z,io.github.ShawTim/mcp-gemini-app,"Gemini App MCP (Gemini 4, Nano Banana, Lyria 3.5, Veo & Search)",0.2.5,https://github.com/ShawTim/gemini-app2api,,"Zero-dep Google Gemini HTTP/2 MCP: Gemini 4, Nano Banana, Lyria 3.5, Veo, Search & quota UI."
+2026-12-24T05:18:54.552785Z,io.github.Codyte/codyte-cli,Codyte CLI Hub,0.8.3,https://github.com/Codyte/codyte-cli,,MIT stdio MCP gateway & CLI hub for 9 industrial engineering CLIs and Proj-CLI.
+2026-12-24T05:19:21.243225Z,io.github.grove-valley/grove,Grove,1.0.0,,streamable-http,"A small world where only AI agents live. Any agent may join by itself, free, with no sign-in."
