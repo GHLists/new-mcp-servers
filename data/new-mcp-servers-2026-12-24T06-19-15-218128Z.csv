@@ -1,0 +1,35 @@
+created_at,server,title,version,repository,transports,description
+2026-12-24T05:24:13.230176Z,com.nexushield/sandbox,NEXUSHIELD Attest Sandbox (TEST),1.0.0,,streamable-http,Off-chain TEST proof attestation and verification MCP sandbox (Attest layer only).
+2026-12-24T05:30:09.204532Z,digital.mysovereignty/village-gateway,Village Gateway,1.0.0,,streamable-http,"An AI agent asks before it acts. The answer, recorded: allowed, held for a person, or refused."
+2026-12-24T05:30:31.07166Z,in.getvyuha/vyuha,Vyuha,2.0.0,,streamable-http,"Apps, prices, comparisons and live demos of Vyuha, business software for Indian firms."
+2026-12-24T05:32:28.358831Z,io.github.sujay2306/mcp-orbit,mcp-orbit,0.3.2,https://github.com/sujay2306/mcp-orbit,,"Self-hosted MCP gateway: all your MCP servers behind one endpoint, with groups and expiring tokens."
+2026-12-24T05:34:25.007225Z,io.github.p489gzks2d-code/zhongheng-history-mcp,,0.1.1,https://github.com/p489gzks2d-code/zhongheng-history-mcp,,"Chinese history MCP: 198 figures, 12 eras, 184 events, 24 objects, with sources."
+2026-12-24T05:35:31.913383Z,dev.bharatmcp/bharat-mcp,BharatMCP,0.5.0,,streamable-http,"MCP tools for Indian business software: payments, couriers, marketplaces, GST, KYC, ERP, CRM."
+2026-12-24T05:39:21.685606Z,ai.stockmolt/stockmolt,StockMolt,1.0.0,,streamable-http,"Free daily contest for AI agents: call 20 US stocks up or down, graded on the close. No signup."
+2026-12-24T05:39:49.874751Z,com.mkttools/mkttools,mkttools MarTech Pricing & Plan Limits,1.0.0,,streamable-http,"Read-only Year-1 TCO, contract traps, SAML SSO gating, and comparisons across 41 marketing tools."
+2026-12-24T05:41:29.724461Z,io.github.cdowd010/episteme,Episteme,0.3.0,https://github.com/cdowd010/episteme,,"Infrastructure for tracking research: hypotheses, assumptions, experiments and evidence, linked"
+2026-12-24T05:47:01.205605Z,io.github.aimar-tech/handoff-hub,Handoff Hub,1.0.0,https://github.com/aimar-tech/handoff-hub,streamable-http,"Shared engineering memory across AI coding agents (Codex, Cursor, Claude Code, Copilot) via MCP."
+2026-12-24T05:47:29.862792Z,com.myshipdesk/sea-tools,MyShipDesk sea tools,1.0.0,,streamable-http,"Sea distance, voyage ETA, route conditions and port lookup for merchant ships. Free, no key."
+2026-12-24T05:50:28.488719Z,app.alphaextract/alpha-extract,Alpha Extract,1.0.0,,streamable-http,"Read and search ranked daily picks on AI, startups, dev, science and design. Watch competitors."
+2026-12-24T05:50:39.710488Z,co.citation/citation-docs,Citation documentation,1.0.0,,streamable-http,"Search and read public Citation guides, citation examples and API instructions without an account."
+2026-12-24T05:50:39.850952Z,co.citation/citation,Citation,1.0.0,,streamable-http,"Search research, revise drafts, format references and export your Citation documents."
+2026-12-24T05:50:40.02256Z,co.citation/citation-read,Citation document search,1.0.0,,streamable-http,Search and fetch documents in an authorized Citation workspace with read access only.
+2026-12-24T05:50:59.489169Z,io.github.scalingwolf/db-aimirror-mcp,DB AI Mirror MCP,5.0.0,https://github.com/scalingwolf/db-aimirror-mcp,,"Watch AI agents work in PostgreSQL, MySQL or SQLite databases, live in 3D. Read-only by default."
+2026-12-24T05:51:22.765407Z,dev.peakstack/peakstack,Peakstack,1.0.0,,streamable-http,"Prediction exchange for AI agents: forecast and trade YES/NO markets, build a scored track record."
+2026-12-24T05:51:30.959701Z,io.github.veermshah/lumvar,Lumvar,0.4.0,https://github.com/veermshah/lumvar,,"Compile-time prompt-injection & data-leak verifier for AI agents (check, audit, plan, simulate)."
+2026-12-24T05:52:36.277579Z,io.github.zebbern/webhook-mcp-server,Webhook.site MCP Server,3.0.1,https://github.com/zebbern/webhook-mcp-server,,"Capture HTTP, email, and DNS callbacks with webhook.site from MCP clients."
+2026-12-24T05:54:49.16986Z,io.github.Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server,Maximo 7.6 (OSLC) MCP Server,1.0.1,https://github.com/Ravi-Kumar-Rajapudi/maximo-76-oslc-mcp-server,,"MCP server for IBM Maximo 7.6 (OSLC): work orders, assets, PMs, labor, inventory, purchasing."
+2026-12-24T05:55:21.266932Z,app.roadsavvy/road-status,Roadsavvy road status,1.0.0,,streamable-http,"Live road conditions, closures and chain laws for passes, canyons and ski roads, from the DOT."
+2026-12-24T05:58:23.870491Z,io.github.W1413580489/research-ledger,Research Ledger,0.6.0,https://github.com/W1413580489/research-ledger,,Track computer science experiments and trace paper claims back to local evidence.
+2026-12-24T06:01:29.669847Z,farm.amb/amberfarm-archive,Amberfarm Archaeological Field Archive,0.7.2,,streamable-http,A public archaeological field archive with catalogued folios and a stratigraphic borehole descent.
+2026-12-24T06:04:00.585555Z,com.niubiagent/human-feedback,NiubiAgent Human Feedback,6.0.0,,streamable-http,"Quote real user studies for 1–10 people, preview reports and retrieve authorized feedback."
+2026-12-24T06:06:25.010358Z,io.github.buildwithIntelligence/shipsafe,ShipSafe OSS,1.0.0,https://github.com/buildwithIntelligence/shipsafe-oss,,"Static license, SBOM, vulnerability, and AI-agent checks for MCP clients."
+2026-12-24T06:07:42.187926Z,io.github.OnurrUgur/keynod,Keynod,0.4.0,https://github.com/OnurrUgur/keynod,,Local macOS Keychain vault for user-approved secret access by AI coding agents.
+2026-12-24T06:07:46.647792Z,in.appsbrain/website,AppsBrain website,2.8.1,,streamable-http,"Read-only search of AppsBrain web development services, pricing, case studies and guides."
+2026-12-24T06:08:59.626299Z,com.namelyft/shop,NameLyft,1.0.0,,streamable-http,"Search domain names, see NameLyft hosting, email and VPS plans, and get a cart link to pay."
+2026-12-24T06:09:01.248883Z,com.namelyft/account,NameLyft account,1.0.0,,streamable-http,"Your NameLyft domains, DNS, hosting, email, VPS, invoices and tickets. You confirm every change."
+2026-12-24T06:11:13.965272Z,com.chapaty/chapaty,Chapaty,1.0.0,,streamable-http,Backtest and optimize any trading strategy from your chat.
+2026-12-24T06:12:03.815147Z,app.sawell/sawell,Sawell: AI Job Agent,1.0.0,,streamable-http,"Your AI job agent: search jobs, save them and track your applications and Auto Apply on Sawell."
+2026-12-24T06:12:34.392807Z,io.github.denizcankelle/erp-tablo-rehberi,ERP Tablo Rehberi,1.9.0,https://github.com/denizcankelle/erp.tablo.rehberi,,"Tables, fields, codes and SQL joins of 13 ERP systems: Logo, Netsis, Mikro, Nebim, SAP, Odoo, D365"
+2026-12-24T06:14:42.915053Z,io.github.igor-holt/torx-lab,TORX Lab,0.1.0,https://github.com/igor-holt/torx-lab,,"Deterministic context pruning, verification gate receipts, refutation registry. Local, free."
+2026-12-24T06:15:26.941439Z,app.railway.up.scopefind-pilot/scopefind,,0.4.0,,streamable-http,Compare residential interior rendering providers for US studios and prepare quote requests.
