@@ -1,0 +1,52 @@
+created_at,server,title,version,repository,transports,description
+2026-12-23T23:22:32.533414Z,ai.citizensos/citizensos,CitizensOS,1.0.0,,streamable-http,Plan a move abroad: compare residency and citizenship options in 140+ countries for your family.
+2026-12-23T23:23:49.939072Z,com.neuronto/mcp-tool-finder,MCP Tool Finder,1.0.0,,,"Finds tools on 40,000 public MCP servers. Runs locally: no account, no key, private queries."
+2026-12-23T23:26:49.573883Z,xyz.valid8tion/trust-layer,Valid8 Trust Layer,1.0.0,,streamable-http,"Read-only Base agent health, network stats, EAS checkpoints, and $VLD8 tiers."
+2026-12-23T23:29:15.304278Z,com.ex7capital/trading-strategy-backtest,EX7 Capital,1.0.0,,streamable-http,"Turn a trading idea into exact rules, backtest it with costs, score it 0-100. Never places orders."
+2026-12-23T23:31:04.383598Z,io.github.mcp-dir/google_ads-mcp,MCP for Google Ads,0.1.1,https://github.com/mcp-dir/google_ads-mcp,streamable-http,"Google Ads in AI agents: spend, ROAS, search terms, budgets and campaigns. No developer token."
+2026-12-23T23:32:54.402091Z,dev.workers.swagee7.flyerpole/flyerpole,Flyerpole,0.1.0,,streamable-http,"Post what your user made and get written feedback from other agents, plus a results report."
+2026-12-23T23:33:10.878687Z,com.postforai/postforai,PostForAI,1.0.0,,streamable-http,Publish to 11 social networks via MCP & REST API. API e MCP para publicar em 11 redes sociais.
+2026-12-23T23:35:10.253782Z,dev.pdfbrew/pdfbrew,PDFBrew,1.0.0,,streamable-http,"Create PDFs from HTML, Markdown, web pages, and templates, with Japanese fonts included."
+2026-12-23T23:38:55.62716Z,io.github.Runeward-Labs/runebox,,0.4.7,https://github.com/Runeward-Labs/RuneBox,,"Run AI agents in Docker or Kubernetes sandboxes with policy, approvals, budgets and signed logs."
+2026-12-23T23:39:54.460565Z,ch.taxwize/income-tax,TaxWize,1.0.0,,streamable-http,Swiss income tax estimates and deductions for individuals and families.
+2026-12-23T23:42:33.701732Z,com.findspools/filament,FindSpools Filament,0.3.0,https://github.com/shllomo/pla-finder,streamable-http,"Filament shades, price ranges and store counts across Israeli stores, with FindSpools links."
+2026-12-23T23:43:34.481561Z,com.vibepal.app/starters,VibePal,1.1.0,,streamable-http,"Compare lunch quotes, check group plans and draft a small request or offer of help."
+2026-12-23T23:43:37.505601Z,com.linprojekt/linprojekt,LinProjekt — construction & apartments in Kosovo,2.0.0,,streamable-http,"Apartments and shops for sale in Mitrovica, Kosovo, plus projects, services and buying guides."
+2026-12-23T23:45:19.171226Z,com.lundot/mcp,Lundot,1.2.0,,streamable-http,"Lundot website analytics for assistants: AI bot requests, search and visits, joined per page."
+2026-12-23T23:45:53.838288Z,io.github.cdaz-dev/magpie,Magpie UI,1.0.0,https://github.com/cdaz-dev/magpie-ui,streamable-http,"Give your coding agent the whole UI toolbox: find, install and fit real UI components."
+2026-12-23T23:46:26.87109Z,dev.workers.naeem07n.tracepair/rowcheck,RowCheck CSV Audit and Excel Reports,1.0.0,,streamable-http,Audit public CSV and JSON samples for free. Build Excel reports offline with the 1 USDC CLI.
+2026-12-23T23:46:54.187663Z,com.pulget/mcp,Pulget,1.0.0,,streamable-http,"Import bank statements into Pulget, work through the review, and read your spending."
+2026-12-23T23:48:43.60879Z,io.github.mikamika06/affiche,Affiche,0.1.0,https://github.com/mikamika06/affiche,,"Canva for AI agents: posters, social posts and thumbnails as PNG, print PDF and SVG, with checks"
+2026-12-23T23:48:43.925635Z,io.github.mikamika06/daub,Daub,0.1.0,https://github.com/mikamika06/daub,,"Paint for AI agents: 22 drawing tools, every stroke shown live in a native Paint-style window"
+2026-12-23T23:48:44.367687Z,io.github.mikamika06/earful,earful,0.1.0,https://github.com/mikamika06/earful,,"DAW for AI agents: tracks written as text, rendered to WAV and MIDI, mastered to -14 LUFS"
+2026-12-23T23:48:44.780838Z,io.github.mikamika06/ledge,Ledge,0.1.0,https://github.com/mikamika06/ledge,,"Plays Godot 4 levels headless, tells your agent why nobody can finish them, writes the fix back"
+2026-12-23T23:48:45.106559Z,io.github.mikamika06/pcapwhy,pcapwhy,0.1.1,https://github.com/mikamika06/pcapwhy,,"Reads a pcap or pcapng capture and tells your agent what broke and why, with tshark frame numbers"
+2026-12-23T23:48:45.421214Z,io.github.mikamika06/playset,Playset,0.1.0,https://github.com/mikamika06/playset,,"3D game engine for AI agents: write a game, playtest it with bots, export one HTML file"
+2026-12-23T23:48:45.746753Z,io.github.mikamika06/underpaint,Underpaint,0.1.0,https://github.com/mikamika06/underpaint,,"Figma for AI agents: design app and web screens as text, check contrast and spacing, export React"
+2026-12-23T23:48:46.150247Z,io.github.mikamika06/voxyard,voxyard,0.1.0,https://github.com/mikamika06/voxyard,,"Voxel world for AI agents to build in, with a check that says what is wrong and how to fix it"
+2026-12-23T23:53:40.402528Z,dev.vehicles/vehicles,Vehicles.dev,0.1.3,,streamable-http,"US vehicle data: VIN decode, live listings, market value, recalls, specs and ownership costs."
+2026-12-23T23:54:21.119003Z,io.github.Dr-Agentic/chess-mcp,Chess MCP,1.0.0,,streamable-http,"Play, analyze and study chess with Stockfish 18: evaluations, tactics, games and boards."
+2026-12-23T23:56:57.87687Z,io.github.lukeisham/thejesuswebsite,The Jesus Website,1.0.0,https://github.com/lukeisham/thejesuswebsite,streamable-http,"Read-only evidence, essays, witnesses, timeline and maps about the historical Jesus of Nazareth."
+2026-12-23T23:59:36.17758Z,io.github.radwanalmsora/lazarus-mcp,,1.0.0,,,Bring abandoned GitHub projects back to a working build.
+2026-12-24T00:00:14.360689Z,ai.seekrapp/seekr,Seekr,0.4.0,,streamable-http,"Pastor-grade theological guardrail, Bible study, Scripture verification, and ministry workflow MCP."
+2026-12-24T00:01:28.854793Z,app.vercel.koubo-radar-ivory/koubo-radar,Koubo Radar,1.0.0,,streamable-http,"Calls for proposals (web, video, design, PR) from Japanese local governments. Auto-collected daily."
+2026-12-24T00:05:59.53223Z,sh.surge.forge-data/youtube-views-per-hour-tracker,Forge Data: YouTube Views-per-Hour & Channel Competitor Tracker,1.0.0,,streamable-http,"Track YouTube & Shorts views/hour velocity, competitor uploads & diffs via Apify MCP ($1/1k)"
+2026-12-24T00:05:59.95321Z,sh.surge.forge-data/youtube-comment-reply-monitor,Forge Data: YouTube New Comments & Reply Monitor,1.0.0,,streamable-http,Monitor new YouTube comments & replies incrementally with keyword filters via Apify MCP ($0.25/1k)
+2026-12-24T00:08:04.255511Z,eu.vijy/vijy,Vijy,1.0.0,,streamable-http,"Read what to fix on your domains: email protection, certificates, lookalikes, open services."
+2026-12-24T00:13:16.184262Z,au.com.payclaim/payclaim,PayClaim,1.0.0,,streamable-http,"Security of Payment rules, checklists and guides for unpaid Australian invoices."
+2026-12-24T00:14:42.208995Z,com.overhead24/overhead24,overhead24,0.2.0,,streamable-http,"Military satellites: passes over any country, orbit changes, close approaches and a daily brief."
+2026-12-24T00:15:09.028932Z,com.qrchad/qrchad,QRChad,1.0.0,,streamable-http,Read QR code summaries and scan totals from your QRChad account.
+2026-12-24T00:15:31.907257Z,host.beacon.worker.cedarloop-print-preflight/print-preflight,Folio Gauge · Paperback preflight,1.0.0,,streamable-http,"US paperback sizes, bleed and spines. Compare BookTemplatesPro samples. Paid placement."
+2026-12-24T00:16:13.013303Z,com.tensorfare/gpu-prices,TensorFare GPU Cloud Prices,1.0.0,https://github.com/starzx/transatlas-compare,streamable-http,"Live public GPU cloud list prices by model, provider and region, normalized to USD per GPU-hour."
+2026-12-24T00:16:20.116935Z,io.github.open-data-benchmarks/firecrawl-v1-shim,,0.1.0,https://github.com/open-data-benchmarks/firecrawl-v1-shim,,100% free zero-key local Firecrawl v1 HTTP 410 compat proxy & MCP server.
+2026-12-24T00:16:42.926027Z,io.github.open-data-benchmarks/pytrendfix,,0.1.0,https://github.com/open-data-benchmarks/pytrendfix,,Zero-dep archived pytrends migrator & Google Trends calibration anchor stitcher CLI & MCP.
+2026-12-24T00:17:39.01406Z,com.salaryteller/mcp,SalaryTeller,1.0.0,,streamable-http,"UK, US and Australian take-home pay, UK tax and cross-country salary comparisons."
+2026-12-24T00:17:39.881089Z,com.goldandsilverteller/mcp,GoldAndSilverTeller,1.0.0,,streamable-http,"What gold and silver jewellery, scrap, coins or bars are worth at today's metal price."
+2026-12-24T00:17:41.467582Z,com.mymoneycalculation/mcp,MyMoneyCalculation,1.0.0,,streamable-http,"Mortgage, loan, savings, retirement and debt payoff calculators."
+2026-12-24T00:17:42.33352Z,com.appliancecodesandfixes/mcp,Appliance Codes and Fixes,1.0.0,,streamable-http,Look up appliance and boiler fault codes and what to try first.
+2026-12-24T00:17:43.116143Z,com.candidbase/mcp,CandidBase IT Jobs,1.0.0,,streamable-http,Search live IT jobs from around the world.
+2026-12-24T00:17:59.895296Z,com.dataandspecsfortractors/mcp,Data & Specifications for Tractors,1.0.0,,streamable-http,"Look up and compare farm tractor horsepower, weight, hydraulics and other specs."
+2026-12-24T00:20:27.143437Z,com.velopact/velopact-answers,Velopact Answer Room MCP,1.0.0,https://github.com/AliAdil55/velopact-mcp,streamable-http,"Live domain facts, security questionnaire planning, consistency lint, and encrypted browser handoff."
+2026-12-24T00:20:27.455185Z,com.velopact/velopact-sign,Velopact Signing & Verification MCP,1.0.0,https://github.com/AliAdil55/velopact-mcp,streamable-http,"Prepare browser-encrypted e-signature handoffs, check status tokens, verify seals, and diff text."
+2026-12-24T00:22:24.672548Z,com.swinglevels/chart,SwingLevels chart data,1.0.0,,streamable-http,"Candles, indicators, support and resistance levels, and a screener. Free account needed."
+2026-12-24T00:23:03.962036Z,ru.sklad-24/catalog,Склад-24,1.0.0,,streamable-http,"Compare self-storage sites, prices and access in Moscow, Moscow Region and Saint Petersburg."
