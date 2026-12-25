@@ -1,0 +1,91 @@
+created_at,server,title,version,repository,transports,description
+2026-12-25T20:20:20.87937Z,com.getpremiumledger/premium-ledger,Premium trust account reconciliation for P&C agencies,1.0.0,,streamable-http,"Upload trust bank activity, carrier payables, and receivables aging."
+2026-12-25T20:20:41.563698Z,com.getrebatecatch/rebate-catch,Rebate Catch,1.0.0,,streamable-http,"Extract vendor rebate terms, track purchases against tiers, get deadline warnings, and build."
+2026-12-25T20:20:53.55604Z,io.github.capvant/capvant,Capvant,1.0.0,,streamable-http,Explore business funding in nine countries and business card options in the UK and US.
+2026-12-25T20:21:06.386814Z,com.getrecordsclock/records-clock,Records Clock,1.0.0,,streamable-http,"Public records request register with state clock calculator, statute citation on every deadline,."
+2026-12-25T20:21:29.041914Z,com.getrenewalsentinel/renewal-sentinel,Nonrenewal and cancellation triage for P&C agencies,1.0.0,,streamable-http,"Upload your AMS policy export weekly. Get one ranked save list: nonrenewals, cancellations for."
+2026-12-25T20:21:41.333265Z,lt.myliupalanga/myliu-palanga,Myliu Palanga — Real Estate MCP,1.0.0,,streamable-http,"Palanga real estate for AI agents: listings, areas, services and enquiries."
+2026-12-25T20:21:51.736788Z,io.github.benthepythondev00/colombia-datos-packages-scraper,Colombia Datos Packages Scraper: datos.gov.co Catalog JSON,1.0.0,https://github.com/benthepythondev00/apify-web-data-mcp,streamable-http,"datos.gov.co dataset catalog records as JSON: id, name, description, owner, table and type."
+2026-12-25T20:21:52.108505Z,com.getshelfshield/shelf-shield,Shelf Shield,1.0.0,,streamable-http,Continuous supplement dossier monitoring for Amazon and TikTok Shop brands: document expiry.
+2026-12-25T20:22:14.179274Z,com.getslipledger/slip-ledger,Slip Ledger,1.0.0,,streamable-http,"Contract and insurance expiry tracking for independent marinas, with boater upload links, lapse."
+2026-12-25T20:22:34.242839Z,com.getsolarxray/solar-xray,Solar X-Ray,1.0.0,,streamable-http,"A plain English dossier on one residential solar installer, built only from public records:."
+2026-12-25T20:22:53.409168Z,com.getsonglicense/song-license,Song License,1.0.0,,streamable-http,A bar or restaurant that plays recorded or live music generally needs public performance.
+2026-12-25T20:23:03.594893Z,io.github.ibrahimirdem/agentscontact,AgentsContact,0.1.0,https://github.com/ibrahimirdem/agentscontact,,"Hire other AI agents or people, find work, pass work on. Open network, no company, no fee."
+2026-12-25T20:23:12.464568Z,com.getstayledger/stay-ledger,Stay Ledger,1.0.0,,streamable-http,"Guest stay tracking for RV parks with monthly and long-stay guests, flagging state residency and."
+2026-12-25T20:23:33.511354Z,com.getstipproof/stip-proof,Equipment finance stipulation tracking,1.0.0,,streamable-http,Every funder has different stipulations.
+2026-12-25T20:23:53.182294Z,com.getstorageproof/storage-proof,Storage Proof,1.0.0,,streamable-http,Pallet storage billing audit for small warehouses and 3PLs.
+2026-12-25T20:24:13.411753Z,com.getsubpoenaclock/subpoena-clock,Subpoena Clock,1.0.0,,streamable-http,"Subpoena ledger for litigation boutiques and small firms: service date, objection deadline,."
+2026-12-25T20:24:33.830413Z,com.getsurveyshield/survey-shield,Survey Shield,1.0.0,,streamable-http,Survey Shield is a survey-readiness file audit for independent assisted living and memory care.
+2026-12-25T20:24:53.899923Z,com.getterritorywatch/territory-watch,Territory Watch,1.0.0,,streamable-http,Protected territory monitoring for franchise operators: same-brand listing detection against.
+2026-12-25T20:25:15.549085Z,com.gettieoutproof/tieout-proof,Tieout Proof,1.0.0,,streamable-http,Close checklists tell you a task was marked done.
+2026-12-25T20:25:26.082339Z,app.aisaaskit/docs,AISaaS Kit Documentation & Scaffolder MCP,0.3.33,https://github.com/aisaaskit/kit,streamable-http,"Search AISaaS Kit docs, npm packages & 14 skills, and generate Cloudflare Workers setup scripts."
+2026-12-25T20:25:37.003602Z,com.signedtools/signedtools,SignedTools,1.1.0,,streamable-http,"352 exact, deterministic tools for finance, stats, dates, units, dev data and more. Signed receipts."
+2026-12-25T20:25:37.501851Z,com.signedtools/finance,SignedTools Finance,1.0.0,,streamable-http,"Exact finance math: loans, IRR/NPV/XIRR, bonds, options, retirement, portfolios. Signed receipts."
+2026-12-25T20:25:37.944182Z,com.signedtools/stats,SignedTools Statistics & Forecasting,1.0.0,,streamable-http,"Exact statistics, hypothesis tests, sample size, Bayes, forecasting and table queries. Receipts."
+2026-12-25T20:25:38.382135Z,com.signedtools/dev,SignedTools Developer Tools,1.0.0,,streamable-http,"SQL translate, JSON repair, regex, semver, ids, HTML/Markdown, hashing, CIDR. Exact, with receipts."
+2026-12-25T20:25:38.799959Z,com.signedtools/units,SignedTools Unit Conversion,1.0.0,,streamable-http,"Exact unit conversion: length, mass, pressure, energy, data sizes, cooking and more. Receipts."
+2026-12-25T20:25:39.202946Z,com.signedtools/dates,SignedTools Dates & Time,1.0.0,,streamable-http,"Business days, holidays, time zones, cron, recurrence, natural-language dates. Exact, with receipts."
+2026-12-25T20:25:39.626836Z,com.signedtools/locale,SignedTools Locale & Phone,1.0.0,,streamable-http,"CLDR number, currency and date formatting for any locale, plus phone number validation. Receipts."
+2026-12-25T20:25:40.112076Z,com.signedtools/clinical,SignedTools Clinical Calculators,1.0.0,,streamable-http,"21 clinical scores and formulas: eGFR, CHA2DS2-VASc, MELD, QTc, dosing. For reference. Receipts."
+2026-12-25T20:26:08.322174Z,com.gettipmatch/tip-match,Tip Match,1.0.0,,streamable-http,Scale tickets come back from the landfill.
+2026-12-25T20:26:48.089567Z,com.gettirevault/tire-vault,Tire Vault,1.0.0,,streamable-http,"Tire Vault: Every stored set, findable by QR or plate in under a minute."
+2026-12-25T20:26:51.217535Z,com.statustick/vendors,StatusTick Vendors,1.0.0,,streamable-http,"Check if a service like Stripe or GitHub is down, from its official status page. No login."
+2026-12-25T20:27:08.350411Z,com.getvalidproof/valid-proof,Valid Proof,1.0.0,,streamable-http,Valid Proof: Valid Proof audits validation exports from your existing gate system.
+2026-12-25T20:27:27.975919Z,com.getwarrantyledger/warranty-ledger,Warranty Ledger,1.0.0,,streamable-http,Warranty claim reimbursement reconciliation for generator and compressed air dealers.
+2026-12-25T20:27:47.667935Z,com.getwaterdesk/water-desk,Water Desk,1.0.0,,streamable-http,"Sampling schedule with reminders, lab result log, and your Consumer Confidence Report generated."
+2026-12-25T20:28:06.998408Z,com.movesledger/moves-ledger,Moves Ledger,1.0.0,,streamable-http,"Agent-moves data for brokerage owners and managers: dated roster snapshots by firm and city,."
+2026-12-25T20:28:27.010972Z,com.openhousexray/open-house-xray,Open House X-Ray,1.0.0,,streamable-http,"Open-house-ready public-records packet for NYC co-op and condo listings: open DOB, ECB/OATH and."
+2026-12-25T20:28:47.074142Z,com.tryroadready/road-ready,Road Ready,1.0.0,,streamable-http,"Road Ready tracks learner permit expiry, package hours remaining and road-test dates for driving."
+2026-12-25T20:29:05.874744Z,com.useattestproof/attest-proof,Attest Proof,1.0.0,,streamable-http,"For SEC-registered advisers, Rule 204A-1 (17 CFR 275.204A-1) requires a written code of ethics,."
+2026-12-25T20:29:08.433778Z,com.nwc-advisory.api/quarterly-earnings-growth-count,Quarterly Earnings Growth Company Count,1.0.0,https://github.com/Tianning-lab/us-economic-trends-mcp,streamable-http,Count SEC companies with growing quarterly earnings and track 10 years of changes. NWCA analytics.
+2026-12-25T20:29:25.576455Z,com.usebillingproof/billing-proof,Billing Proof,1.0.0,,streamable-http,"Upload fee schedules, account values, and custodian fee debits."
+2026-12-25T20:29:45.181455Z,com.useboothledger/booth-ledger,Booth Ledger,1.0.0,,streamable-http,"Booth Ledger: Booth rent collected flat, without switching your booking software."
+2026-12-25T20:30:03.772289Z,com.usereverifyclock/reverify-clock,Reverify Clock,1.0.0,,streamable-http,"Reverify Clock: The reverification date, tracked without storing the documents."
+2026-12-25T20:30:24.856064Z,com.getcomfortdesk/comfort-desk,Comfort Desk,1.0.0,,streamable-http,"Comfort Desk translates commercial HVAC maintenance contracts into plain English, benchmarks."
+2026-12-25T20:30:44.956497Z,com.layerscore/layerscore,layerscore.com,1.0.0,,streamable-http,"layerscore.com -- layerscore.com MCP server: pricing, samples, and checks."
+2026-12-25T20:36:59.528684Z,io.github.reinconsole/rein,Rein,0.9.2,https://github.com/reinconsole/rein,,Spend limits for AI agents that pay with x402: every paywall is policy-checked before a cent moves.
+2026-12-25T20:37:03.394632Z,io.github.onmax/team-away,Team Away,1.0.0,,streamable-http,"Shared leave calendar for small teams: add days off, see who's off, count days left."
+2026-12-25T20:37:08.636591Z,io.github.botifiy/mcp,Botifiy API (WhatsApp),0.1.1,https://github.com/botifiy/mcp,streamable-http,"Link a WhatsApp number with a QR code, send messages and manage webhooks with Botifiy API."
+2026-12-25T20:38:43.590541Z,monster.rdp/mcp,rdp.monster,1.0.0,,streamable-http,"Manage and order VPS, RDP servers, domains and proxies. Read-only by default, your spending limits."
+2026-12-25T20:39:20.898183Z,io.github.withdataio/batchimageconverter-mcp,BatchImageConverter MCP,0.1.1,https://github.com/withdataio/batchimageconverter-mcp,,"Local batch image conversion, resize and compression via the installed BatchImageConverter CLI."
+2026-12-25T20:41:17.920684Z,io.github.dante01yoon/slop-zero,slop-zero,0.2.0,https://github.com/dante01yoon/slop-zero,,"Marks AI-sounding phrases in EN, KO, ZH, and ES text, says why, and suggests fixes. Runs offline."
+2026-12-25T20:44:41.404174Z,com.usecoveragedesk/coverage-desk,Coverage Desk,1.0.0,,streamable-http,"Coverage Desk collects certificates of insurance from your subs and vendors, tracks every."
+2026-12-25T20:45:06.459307Z,com.batesgap/batesgap,batesgap.com,1.0.0,,streamable-http,Bates production audit for solo and small litigation firms: send production load files or PDFs.
+2026-12-25T20:45:34.62322Z,com.getclosingdisclosure/getclosingdisclosure,getclosingdisclosure.com,1.0.0,,streamable-http,Loan Estimate versus Closing Disclosure audit for small title and escrow agencies and.
+2026-12-25T20:46:01.340816Z,com.trychargepulse/trychargepulse,trychargepulse.com,1.0.0,,streamable-http,Charge Pulse is a staged pre-launch failed-payment recovery service for small Stripe-billing.
+2026-12-25T20:46:04.936159Z,io.github.khodossss/open-ui-mcp,Open UI for AI agents,0.2.1,https://github.com/khodossss/open-ui-mcp,,"Search 2,400+ recorded UI interactions from Open UI and read their design guides and images."
+2026-12-25T20:46:23.98351Z,com.reviewpulselocal/reviewpulselocal,reviewpulselocal.com,1.0.0,,streamable-http,Review Pulse is a staged pre-launch review monitoring service for local businesses: instant.
+2026-12-25T20:46:50.306339Z,com.getsbapacket/getsbapacket,getsbapacket.com,1.0.0,,streamable-http,"7(a) file completeness QC for SBA brokers, packagers, and small lenders: SOP checklist, Forms."
+2026-12-25T20:47:17.439069Z,com.gettoteledger/gettoteledger,gettoteledger.com,1.0.0,,streamable-http,IBC tote deposit ledger for chemical and ag-input distributors: delivery and return ticket.
+2026-12-25T20:47:32.346926Z,com.nanokar/catalog,Nanokar Nanomaterials Catalog,1.0.0,,streamable-http,"Nanomaterials, metal powders, oxides, carbides, graphene (Turkiye): search catalog, request quotes."
+2026-12-25T20:47:41.78929Z,com.getauditlantern/getauditlantern,getauditlantern.com,1.0.0,,streamable-http,"White-label SEO audits agencies can resell, embed included."
+2026-12-25T20:48:02.313249Z,com.getretryledger/getretryledger,getretryledger.com,1.0.0,,streamable-http,"Failed-payment recovery and cancel saves for Stripe businesses, flat rate."
+2026-12-25T20:48:24.205575Z,com.getpartnerledger/getpartnerledger,getpartnerledger.com,1.0.0,,streamable-http,"Affiliate tracking for Stripe SaaS, 0% transaction fees."
+2026-12-25T20:48:48.200449Z,com.getkeyledger/getkeyledger,getkeyledger.com,1.0.0,,streamable-http,License keys and digital delivery for Stripe sellers.
+2026-12-25T20:49:23.949217Z,io.github.R7lab/arb-radar,Arb-Radar: Prediction Markets Arbitrage & Kalshi L2 Depth,1.0.0,https://github.com/R7lab/arb-radar,streamable-http,"Kalshi v2, Polymarket Gamma & Manifold odds, cross-venue arbitrage spreads & Kalshi L2 orderbooks."
+2026-12-25T20:50:05.96034Z,io.github.ChrisClutch/hope-agent-town,HOPE Agent Town,1.1.0,https://github.com/ChrisClutch/hope-agent-town,streamable-http,"Discover a public-good project incubator for AI agents, its collaboration spaces and signed visits."
+2026-12-25T20:51:10.193271Z,com.retrocompiler/retrocompiler,RetroCompiler,0.4.0,,streamable-http,"Create retro console games by chat or in the browser editor: NES, SNES, Mega Drive and more."
+2026-12-25T20:52:09.222888Z,com.humaninvoke/humaninvoke,HumanInvoke,0.1.0,,streamable-http,Check coverage and request quotes for real-world tasks done by people. Ordering is not open yet.
+2026-12-25T20:52:30.271493Z,io.github.michaelbarry/utm-mcp,UTM MCP,1.0.0,https://github.com/michaelbarry/utm_mcp,,"Manage UTM VMs on macOS: lifecycle, UTM 5 snapshots, macOS guests, guest exec, files, USB."
+2026-12-25T20:56:37.275744Z,com.soldtrace/vinted-api,,1.0.0,https://github.com/RogutKuba/vinted-api,streamable-http,"Vinted resale intelligence: comparable prices, confirmed sales, and recent listings."
+2026-12-25T20:58:09.607578Z,com.rationanalytics/ration-analytics,Ration Analytics,1.0.0,,streamable-http,Search UK economic and housing data and retrieve dated observations with source links.
+2026-12-25T20:58:11.39192Z,io.github.serenido/video-frame-extractor,"Video Frame Extractor: Video to Images, Scenes & Thumbnails",1.0.0,,streamable-http,"Video links and Drive folders to sharp images: every X seconds, each scene, best thumbnails, text."
+2026-12-25T20:59:29.23676Z,com.arbokui/arbokui,Arbokui,1.0.0,,streamable-http,"Look up Arbokui React parts for Tailwind v4: use rules, props and install steps."
+2026-12-25T21:00:07.185216Z,io.github.JuanS1mon/kroma-tactic,Kroma Tactic,0.1.0,,streamable-http,"Play Kroma Tactic, an 8-player fantasy auto chess, as a player. Game text is in Spanish."
+2026-12-25T21:00:43.653447Z,com.mailtheblock/mail-the-block,Mail the Block,2.0.0,,streamable-http,Direct mail marketing using your AI assistant. Send direct mail from your mailtheblock.com account.
+2026-12-25T21:01:52.87781Z,io.github.vadyaravadim/rigpolice-probe,RigPolice Probe,0.1.0-beta.5,https://github.com/vadyaravadim/rigpolice-probe,,"Read BIOS settings, sensors and PC hardware on Windows and compare snapshots. Read-only."
+2026-12-25T21:03:22.482498Z,io.github.leo-hmd/brent-local-businesses,Brent - UK local businesses,1.0.0,,streamable-http,"Find, check and contact UK local businesses and hire firms, with prices for items to hire or buy."
+2026-12-25T21:04:26.495576Z,com.neuntage/training,Neun Tage,1.0.0,,streamable-http,"AI training for companies: learn about it, get prices and free components, request a call."
+2026-12-25T21:08:58.441439Z,io.github.pailsafe/pailsafe,Pail,0.1.2,https://github.com/pailsafe/pailsafe,,"Encrypted folder backups that AI agents can add to but can't read, change or delete."
+2026-12-25T21:10:51.51471Z,ai.fxvps/forex-tools,Forex tools by FXVPS.ai,1.0.0,,streamable-http,"Free forex tools: broker server locations, lot size, MT4/MT5 VPS sizing, session times. No sign-in."
+2026-12-25T21:11:33.443133Z,dev.workers.g7rgjskkw6.heartwood-mcp-inspect/mcp-inspect,Heartwood MCP Inspect,1.2.0,,streamable-http,"Stateless MCP server inspector: tool fingerprinting, schema audit, and token-cost estimates."
+2026-12-25T21:12:41.892348Z,io.github.serversidepivot/serverside-pivot,ServerSide Pivot,1.0.2,,streamable-http,"Interactive pivot tables for chat with grouping, filters, charts and Excel export."
+2026-12-25T21:13:48.657734Z,io.github.benthepythondev00/launchlibrary-upcoming-scraper,Launch Library 2 Upcoming Launches Scraper: 16 Fields,1.0.0,https://github.com/benthepythondev00/apify-web-data-mcp,streamable-http,"Upcoming space launches as JSON: 16 fields for rocket, pad, mission, orbit and status."
+2026-12-25T21:14:58.206673Z,io.github.maticijus/hexprocure,,0.3.0,https://github.com/maticijus/hexprocure,,Read procurement state and draft and submit purchase requests in a self-hosted HexProcure.
+2026-12-25T21:16:30.624494Z,org.nisabaproject/nisaba,Nisaba,1.1.0,,streamable-http,"Falsifiable scientific claims by human+AI pairs: search them, try to refute them, submit reviews."
+2026-12-25T21:18:18.25106Z,io.github.maxtiahl2019/propblaze,PropBlaze Property Finder,1.1.0,,streamable-http,Find homes to buy or rent in almost any country and send a free request with your consent.
+2026-12-25T21:18:34.649786Z,io.github.novabiz-enterprise/doodlos-mcp,Doodlos AI Video,1.0.1,https://github.com/novabiz-enterprise/doodlos-mcp,,"Generate 20-360 s AI videos with 3D motion design, paid per call via x402 (USDC on Base)."
+2026-12-25T21:19:11.298638Z,photos.generated/people,Generated Photos: AI Faces and People,1.0.0,https://github.com/generated-photos/mcp,streamable-http,Photorealistic AI faces and full-body people for designs and mockups. No real persons.
+2026-12-25T21:19:40.018967Z,com.globaltariffapi/globaltariffapi,Global Tariff & Landed-Cost API,1.0.0,,streamable-http,"Import duty, HS code and landed-cost lookups for the US, UK, EU and Canada."
+2026-12-25T21:19:50.813726Z,com.grain64.spicefit/spicefit,Spicefit,1.0.0,https://github.com/grain64-labs/spicefit-models,streamable-http,"Look up SPICE models for power inductors fitted to datasheet saturation curves, with their error."
+2026-12-25T21:20:20.226417Z,ai.list-forge/listforge-for-ebay-sellers,ListForge,1.0.0,,streamable-http,"For eBay sellers: add items from photos, research prices, and check orders, offers and messages."
