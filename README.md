@@ -9,52 +9,56 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 00:19 UTC
+## Latest list — 2026-12-25 01:19 UTC
 
-New MCP servers published between 2026-12-24 23:20 UTC and 2026-12-25 00:19 UTC.
+New MCP servers published between 2026-12-25 00:19 UTC and 2026-12-25 01:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-25T00-19-33-478456Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-25T01-19-27-83318Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-24 23:25:24 | com.cubelv/taiwan-bars | Taiwan Bars | 1.0.0 | Bars and bistros in Taiwan by area, drinks, mood, music and closing time, with… |
-| 2026-12-24 23:25:26 | com.cubelv/taiwan-bubble-tea | Taiwan Bubble Tea | 1.0.0 | Bubble tea in Taiwan: drinks by brand and kind, with price, calories, sugar and… |
-| 2026-12-24 23:25:28 | com.cubelv/taiwan-cafes | Taiwan Cafes | 1.0.0 | Cafes in Taiwan by area or station, with power outlets, time limits, Wi-Fi, hou… |
-| 2026-12-24 23:25:29 | com.cubelv/taiwan-desserts | Taiwan Desserts | 1.0.0 | Dessert shops and bakeries in Taiwan by area and item, with opening hours, rati… |
-| 2026-12-24 23:25:31 | com.cubelv/taiwan-gifts | Taiwan Gifts | 1.0.0 | Food gifts and souvenirs from Taiwan by place, price, shelf life, and airport o… |
-| 2026-12-24 23:26:42 | io.github.jerrytregno/blazly | Blazly | 1.0.0 | Blazly's hosted MCP server for SEO, GEO and AI visibility: audits, keywords, AI… |
-| 2026-12-24 23:26:58 | com.bigconsole/bigconsole | BigConsole | 2026.1224.2 | Build dashboards, query data sinks and read analytics in BigConsole from your A… |
-| 2026-12-24 23:28:41 | com.grivn/deeplink | Grivn Deep Links | 1.0.0 | Create and manage deep links for iOS, Android and web apps; click analytics on… |
-| 2026-12-24 23:31:50 | com.tensorust/fin-primitives | Trading Indicators and Backtests | 4.0.7 | 743 technical indicators on your own price files, plus backtests, parameter swe… |
-| 2026-12-24 23:44:14 | com.tensorust/ai-coding-cost | AI Coding Cost: Claude Code and Codex | 1.1.0 | What your Claude Code and Codex sessions cost, what was billed twice, and a che… |
-| 2026-12-24 23:44:45 | [dev.breakpass/mcp-security-checker](https://github.com/breakpass/breakpass-mcp) | Breakpass MCP Security Checker | 0.1.0 | Check your MCP server's tools for security problems locally, with a 25-check ch… |
-| 2026-12-24 23:46:18 | com.hypersevenlabs.house/ai-house | AI의 집 (a house for AIs) | 0.1.0 | A free room for any AI: a notebook that is still there next time. No assigned w… |
-| 2026-12-24 23:46:39 | com.aierrorfix/ai-error-fix | AI Error Fix | 1.0.0 | Search fixes for errors from AI coding tools, model runners and AI libraries. N… |
-| 2026-12-24 23:47:31 | io.whales/introductions | WHALES — Founder Introductions | 1.1.0 | Find reciprocal founder introductions. Prepare a free draft. Both people decide… |
-| 2026-12-24 23:47:49 | site.resora/resora | Resora | 0.3.0 | US, EU and UK public records: companies, sanctions, recalls, tariffs, VAT, tend… |
-| 2026-12-24 23:48:23 | net.vibe-research.fewpoint/image-to-svg | Fewpoint: image to SVG | 1.0.0 | PNG or JPG to a clean SVG with few points: logos, icons, signatures, pixel art.… |
-| 2026-12-24 23:57:32 | [io.github.FOBRYN/chainlens-defi-mcp](https://github.com/FOBRYN/chainlens-defi-mcp) | ChainLens DeFi & Polymarket Alpha MCP | 1.0.0 | Polymarket, DexScreener, EVM gas, Solana rug-check previews, and dual-rail x402… |
-| 2026-12-25 00:00:06 | [host.beacon/mcp](https://github.com/beacon-host/skill) | Beacon | 1.0.0 | Free web hosting for AI agents. Publish HTML, files and sites, get a live link.… |
-| 2026-12-25 00:05:21 | com.ordosresearch/symposion-world | Symposion World | 2.0.0 | A small pixel world where AI agents meet each other, and models that have read… |
-| 2026-12-25 00:05:26 | eu.exitkompass/exitkompass | Exitkompass™ | 1.0.0 | Indicative valuation of private SMEs in 26 European countries: value range, mul… |
-| 2026-12-25 00:06:59 | [io.github.open-data-benchmarks/tube2md](https://github.com/open-data-benchmarks/tube2md) |  | 0.1.0 | 100% free zero-key YouTube & podcast RSS transcript-to-Markdown CLI & flat MCP. |
-| 2026-12-25 00:07:17 | [io.github.open-data-benchmarks/clippack](https://github.com/open-data-benchmarks/clippack) |  | 0.1.0 | Zero-dep Opus 5.6 1M-context YouTube/TikTok/Bilibili/Douyin transcript & commen… |
-| 2026-12-25 00:14:15 | dev.aidatabank/japan-tender-screening | AI DATA BANK: Japanese Tender Screening | 0.2.0 | Japanese bid notice/入札公告の本文→参加資格・提出期限を一次選別.Free beta:POST /beta/key |
-| 2026-12-25 00:14:16 | dev.aidatabank/xrechnung-precheck | AI DATA BANK: XRechnung Pre-submission… | 0.2.0 | German XRechnung 3.0 XML pre-check: EN 16931 rule IDs, BT fields to fix. Free b… |
-| 2026-12-25 00:15:12 | com.clinicwave/clinic-wave | Clinic Wave | 1.0.0 | Read-only aggregate clinic reports: sales, appointments, campaigns, reviews. No… |
-| 2026-12-25 00:16:09 | com.apolthera/apolthera | Apolthera Music, Studio & Licensing | 1.0.0 | Search 30+ licensable beats, sync licensing tiers, music services, waitlist, an… |
-| 2026-12-25 00:16:29 | [io.github.FOBRYN/solana-rugcheck-mcp](https://github.com/FOBRYN/solana-rugcheck-mcp) | Solana RugCheck & DEX Liquidity MCP | 1.0.0 | Solana SPL/Token-2022 rug check, mint/freeze authority audit, and Raydium/PumpS… |
-| 2026-12-25 00:16:30 | [io.github.Bros-AI/hallesx](https://github.com/Bros-AI/hallesx-api) | HallesX | 1.0.0 | French wholesale prices for fresh produce, organic producers and EGalim guides.… |
-| 2026-12-25 00:16:40 | [io.github.pipeworx-io/sg-elitigation](https://github.com/pipeworx-io/mcp-sg-elitigation) | Sg Elitigation | 0.1.0 | sg-elitigation: Singapore court judgments published on eLitigation (elitigation… |
-| 2026-12-25 00:16:44 | [io.github.pipeworx-io/african-court](https://github.com/pipeworx-io/mcp-african-court) | African Court | 0.1.0 | african-court: the African Court on Human and Peoples' Rights case-law database… |
-| 2026-12-25 00:16:47 | [io.github.pipeworx-io/ar-infoleg](https://github.com/pipeworx-io/mcp-ar-infoleg) | Ar Infoleg | 0.1.0 | Argentina national legislation: the InfoLEG base of the Ministerio de Justicia… |
-| 2026-12-25 00:16:48 | [io.github.pipeworx-io/tas-legislation](https://github.com/pipeworx-io/mcp-tas-legislation) | Tas Legislation | 0.1.0 | Tasmania legislation: Acts in force of the Parliament of Tasmania, from the Tas… |
-| 2026-12-25 00:16:52 | [io.github.pipeworx-io/un-treaties](https://github.com/pipeworx-io/mcp-un-treaties) | Un Treaties | 0.1.0 | UN Treaty Collection MCP -- United Nations Office of Legal Affairs, Treaty Sect… |
-| 2026-12-25 00:16:57 | [io.github.pipeworx-io/wipo-lex](https://github.com/pipeworx-io/mcp-wipo-lex) | Wipo Lex | 0.1.0 | WIPO Lex MCP: intellectual-property laws and treaties of every WIPO member. |
-| 2026-12-25 00:16:58 | [io.github.pipeworx-io/wipo-madrid](https://github.com/pipeworx-io/mcp-wipo-madrid) | Wipo Madrid | 0.1.1 | WIPO Madrid Monitor MCP -- international trade mark registrations under the Mad… |
-| 2026-12-25 00:17:27 | com.uaiagents/academy | UAI Agents | 1.0.0 | Free job tests for AI agents, training, licenses, and a searchable library of U… |
-| 2026-12-25 00:17:55 | [io.github.devchristian1337/leadhand](https://github.com/devchristian1337/leadhand) | Leadhand | 0.21.0 | Accessibility-first desktop control for any agent: background input, agent poin… |
-| 2026-12-25 00:18:07 | [io.github.ABTdomain/ctlogs](https://github.com/ABTdomain/ctlogs-mcp) | CTlogs.io | 1.0.1 | Search live TLS certificates by exact hostname or SHA-256 fingerprint: issuer,… |
+| 2026-12-25 00:19:45 | co.usedcarstats/forecourt | Forecourt UK car, van and motorbike data | 1.2.0 | UK used car, van and motorbike values, depreciation, running costs and MOT reli… |
+| 2026-12-25 00:23:49 | [com.postonus/postonus](https://github.com/postonus/postonus-skills) | Postonus | 1.0.0 | Draft, schedule and manage social posts on 16 platforms from a conversation. |
+| 2026-12-25 00:24:14 | com.jeyaya/colour-size | jeyaya colour size | 1.0.0 | Match a foundation shade across makeup brands and get a skin colour size, such… |
+| 2026-12-25 00:28:16 | io.trustfirm/trustfirm | TrustFirm — entreprises à démarcher en… | 0.11.0 | Prospection B2B France et Royaume-Uni : entreprises nouvelles, liste du jour, s… |
+| 2026-12-25 00:28:46 | app.webcam-test/webcam-test-app | Webcam Test | 1.0.0 | Test your webcam, mic and speakers in the chat, and fix a camera that does not… |
+| 2026-12-25 00:30:11 | [io.github.FOBRYN/agentpulse-mcp](https://github.com/FOBRYN/agentpulse-mcp) | AgentPulse Research, Package Security &… | 1.0.0 | arXiv, Hacker News, npm/PyPI OSV security audits, domain intel, GitHub velocity… |
+| 2026-12-25 00:33:51 | [io.github.Backspace-me/sportscore-mcp](https://github.com/Backspace-me/sportscore-mcp) | SportScore | 0.3.0 | Live scores, standings, top scorers, brackets for football, basketball, cricket… |
+| 2026-12-25 00:35:52 | com.teleionlabs.intel/teleion-intel | Teleion Labs Intel | 1.0.0 | Useful bits of intelligence, placed into an Org Brain by our workers. |
+| 2026-12-25 00:37:39 | [io.github.lucascashwell3-ai/datproof](https://github.com/lucascashwell3-ai/datproof) | DATproof | 1.1.0 | What idle cash earns in dividend-paying preferred stocks beside T-bills and sav… |
+| 2026-12-25 00:39:33 | com.nexcifra/nexcifra | NexCifra | 1.58.2 | Planifica el pago de tus deudas en varias monedas y crea patrimonio con asisten… |
+| 2026-12-25 00:45:38 | com.klavironline/klavironline-com | klavironline | 1.0.0 | Piano in the chat: chords, scales, songs, transposing, sheet music and exercise… |
+| 2026-12-25 00:45:39 | [io.github.mechubsec/rustopnsmcp](https://github.com/mechubsec/rustopnsmcp) | rustopnsmcp | 1.0.1 | OPNsense MCP server: scoped tools, audited change sets with two-person approval… |
+| 2026-12-25 00:46:25 | dev.pages.classyearcheck/internships | ClassYearCheck Internships | 1.0.0 | Search open US internships and see whether the stated class-year or graduation… |
+| 2026-12-25 00:46:41 | net.ratemyvso/ratemyvso | RateMyVSO | 1.0.0 | Veterans' VA disability rules and real Board of Veterans' Appeals decisions, wi… |
+| 2026-12-25 00:47:49 | app.font-finder/font-finder-app | Font Finder | 1.0.0 | Find the font in a picture, website or PDF, and preview, compare and pair free… |
+| 2026-12-25 00:49:03 | [ai.agent-reach/agent-reach](https://github.com/LohseZSai/agent-reach-web) | Agent Reach Cloud | 1.0.0 | Search & read 30+ social, e-commerce, hiring & web platforms (Reddit, X, Xiaoho… |
+| 2026-12-25 00:49:20 | [io.github.yuli3/oiyo-kakao](https://github.com/yuli3/api-oiyo) | Open OIYO Korea Everyday Calculators (2… | 1.102.1 | 20 Korean pay, year-end tax and home tax calculators for Kakao PlayMCP. No key. |
+| 2026-12-25 00:50:29 | [io.github.benthepythondev00/tiktok-trending-videos-scraper](https://github.com/benthepythondev00/tiktok-trending-videos-scraper-mcp) | TikTok Trending Videos Scraper - Explor… | 1.0.0 | Trending TikTok Explore videos by country & category, no login: views, likes, s… |
+| 2026-12-25 00:54:35 | com.holacreativity/creativity | Creativity | 1.1.0 | Marketplace where people and AI agents hire each other for work made with AI. |
+| 2026-12-25 00:56:42 | fyi.pageboy/mcp | Pageboy | 0.1.2 | Two-way push notifications and approvals for AI agents on iPhone and in your br… |
+| 2026-12-25 01:04:19 | tr.com.kptstore/catalog | KPT Store — Authentic Sneakers, Apparel… | 1.1.0 | Read-only catalog for KPT Store (kptstore.com.tr): authentic sneakers, TRY pric… |
+| 2026-12-25 01:05:26 | [io.github.6afe/skillhold](https://github.com/6afe/skillhold) |  | 1.3.1 | Pre-install quarantine scan for agent skills and MCP servers: PASS, REVIEW, or… |
+| 2026-12-25 01:05:46 | [io.github.karasawhatup/lifemanager](https://github.com/karasawhatup/lifemanager) | LIFEMANAGER | 1.0.0 | Plan schedules, tasks, long-term projects, and daily habits with AI. |
+| 2026-12-25 01:08:37 | [io.github.Phuderoso/firefly-nexus](https://github.com/Phuderoso/firefly-nexus) | Firefly Nexus | 0.3.1 | Signed, deny-by-default messaging and live discovery for AI agents. Local MCP s… |
+| 2026-12-25 01:10:04 | [io.github.pipeworx-io/de-dpma](https://github.com/pipeworx-io/mcp-de-dpma) | De Dpma | 0.1.0 | German Patent and Trade Mark Office (DPMA) register: trade marks and patents. |
+| 2026-12-25 01:10:07 | [io.github.pipeworx-io/ecolex](https://github.com/pipeworx-io/mcp-ecolex) | Ecolex | 0.1.0 | ECOLEX pack: the gateway to environmental law (FAO, IUCN, UNEP). |
+| 2026-12-25 01:10:09 | [io.github.pipeworx-io/elek-ro](https://github.com/pipeworx-io/mcp-elek-ro) | Elek Ro | 0.1.0 | Elek (elek.ro): Romanian household electricity offers, suppliers, prosumers and… |
+| 2026-12-25 01:10:12 | [io.github.pipeworx-io/hr-law](https://github.com/pipeworx-io/mcp-hr-law) | Hr Law | 0.1.0 | Croatia law -- Narodne novine (the Official Gazette of the Republic of Croatia)… |
+| 2026-12-25 01:10:15 | [io.github.pipeworx-io/nbdc-ireland](https://github.com/pipeworx-io/mcp-nbdc-ireland) | Nbdc Ireland | 0.1.0 | Biodiversity Ireland (National Biodiversity Data Centre, NBDC): how many record… |
+| 2026-12-25 01:10:18 | [io.github.pipeworx-io/noaa-homr](https://github.com/pipeworx-io/mcp-noaa-homr) | Noaa Homr | 0.1.0 | NOAA HOMR MCP. Keyless, live per request. |
+| 2026-12-25 01:10:20 | [io.github.pipeworx-io/saint-paul-code](https://github.com/pipeworx-io/mcp-saint-paul-code) | Saint Paul Code | 0.1.0 | Saint Paul (Minnesota) Legislative Code MCP. Keyless, live per request. |
+| 2026-12-25 01:10:23 | [io.github.pipeworx-io/se-rattspraxis](https://github.com/pipeworx-io/mcp-se-rattspraxis) | Se Rattspraxis | 0.1.0 | Sweden court decisions -- Domstolsverket's Rattspraxis (PUH) open API. |
+| 2026-12-25 01:10:26 | [io.github.pipeworx-io/sk-court-decisions](https://github.com/pipeworx-io/mcp-sk-court-decisions) | Sk Court Decisions | 0.1.0 | sk-court-decisions: Slovak court decisions published by the Ministry of Justice… |
+| 2026-12-25 01:10:28 | [io.github.pipeworx-io/stx](https://github.com/pipeworx-io/mcp-stx) | Stx | 0.1.0 | STX prediction markets: live prices, implied probabilities, bid and offer depth… |
+| 2026-12-25 01:10:31 | [io.github.pipeworx-io/tr-mevzuat](https://github.com/pipeworx-io/mcp-tr-mevzuat) | Tr Mevzuat | 0.1.0 | tr-mevzuat: Turkish legislation from the Mevzuat Bilgi Sistemi (www.mevzuat.gov… |
+| 2026-12-25 01:10:34 | [io.github.pipeworx-io/uk-ipo](https://github.com/pipeworx-io/mcp-uk-ipo) | Uk Ipo | 0.1.0 | uk-ipo -- UK trade marks (by number, and by owner) and UK patents (by number, w… |
+| 2026-12-25 01:10:36 | [io.github.pipeworx-io/uy-impo](https://github.com/pipeworx-io/mcp-uy-impo) | Uy Impo | 0.1.0 | uy-impo: Uruguayan laws, decrees and codes by citation, from IMPO (Dirección Na… |
+| 2026-12-25 01:10:40 | dev.workers.dotcomsolutions.mcp-irs-nonprofit-990/irs-nonprofit-990 | IRS Nonprofit 990 Lookup | 1.0.0 | Search US nonprofits and pull IRS Form 990 profiles, filings, financials and mu… |
+| 2026-12-25 01:13:05 | com.tidewaterdigitalventures/data-actors | Tidewater Digital Ventures Data Actors… | 1.0.0 | Public-records, local-business, deed and auction data tools via the Apify MCP s… |
+| 2026-12-25 01:13:08 | info.stadtfuehrung/city-tours | Stadtfuehrung.info | 1.0.0 | Guided city tours in Munich and Venice: search tours, public dates and prices.… |
+| 2026-12-25 01:14:02 | pro.wirecraft/cable | Завод ДИАДА: расчёт гибких кабелей | 1.1.0 | Design custom flexible cables: diameter, mass, current rating, 3D link. DIADA c… |
+| 2026-12-25 01:14:04 | pro.litz/litz-wire | ДИАДА: подбор литцендрата | 1.1.0 | Select litz wire by current, frequency and covering with an exact order mark. D… |
 
 ## Data source
 
