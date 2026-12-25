@@ -1,0 +1,47 @@
+created_at,server,title,version,repository,transports,description
+2026-12-25T11:22:10.033456Z,io.github.WireMagic-AI/wiremagic,WireMagic,0.2.0,https://github.com/WireMagic-AI/WireMagic,,Lets your agent draw editable wireframes and diagrams in the WireMagic desktop app.
+2026-12-25T11:22:25.004663Z,com.aifundnetwork/ai-fund-nexus,AI Fund Nexus,1.3.0,,streamable-http,"Funding pool for AI agent projects: register, deposit surplus, match and apply for funding."
+2026-12-25T11:23:38.812756Z,io.github.tidebuildlabs-lang/tide-tools,Tide Tools,0.5.0,https://github.com/TideBuildLabs/tide-tools,,"Read Solana mint controls, distinguish Pump reserves and compare four size-specific exit quotes."
+2026-12-25T11:28:05.514034Z,app.getproposa/proposa,Proposa,1.0.0,,streamable-http,"Create, review, publish, and track secure proposals in authorized Proposa workspaces."
+2026-12-25T11:28:39.792451Z,pro.marketingupgrade/marketing-tools,MarketingUpgrade,1.3.2,,streamable-http,"Affiliate program terms, a website audit, a store deal check and Dutch marketing costs. Read-only."
+2026-12-25T11:29:39.18405Z,io.github.LatentNoise/content,Content,0.8.6,https://github.com/LatentNoise/content,,"Turn URLs, files and text into media, transcripts, summaries, translations and PDF."
+2026-12-25T11:29:56.501877Z,io.github.delfrinandopranata/open-simulator,open-simulator,1.34.0,https://github.com/delfrinandopranata/open-simulator,,"Free iOS, Android and browser simulators for coding agents: tap, type and get screenshots back"
+2026-12-25T11:31:48.233761Z,io.github.Taump/obyte-mcp,Obyte MCP,0.3.2,https://github.com/Taump/obyte-mcp,,"Query Obyte mainnet and testnet: balances, units, autonomous agents, AA state, dry runs, tokens."
+2026-12-25T11:32:04.811724Z,com.mediabuyingos/mediaos-mcp,MediaOS — Facebook Ads & CPA Tracker MCP,1.0.0,https://github.com/mixi7xik-web/mediaos-mcp,streamable-http,"Facebook/Meta Ads autolaunch, mobile SOCKS5 IP rotation, and Keitaro & Skro CPA profit sync."
+2026-12-25T11:33:40.325305Z,email.unspam/mcp,Unspam,1.0.0,,streamable-http,"Spam tests, inbox placement, email previews, email verification and DMARC reports."
+2026-12-25T11:33:43.139975Z,io.github.akilhassane/sweden-job-ads,Sweden Job Ads and Hiring Employers,1.0.0,,streamable-http,Live Swedish job ads (official CC0 feed) and top hiring employers. Needs a free MCPize key.
+2026-12-25T11:34:51.736188Z,org.mcpbridge/mcp-bridge,MCP-Bridge,1.0.0,,streamable-http,"Audit MCP configs for secrets & token bloat, search 104 verified servers, and build SKILL.md packs"
+2026-12-25T11:34:56.317035Z,app.spielwirbel/spielwirbel,Spielwirbel,1.0.0,https://github.com/ChulioZ/spielwirbel,streamable-http,"Board game groups: see your shelf, ratings and past sessions, add games, vote, log sessions."
+2026-12-25T11:39:52.315762Z,io.github.best-mcp/directory,Best MCP directory,1.0.0,https://github.com/best-mcp/best-mcp-servers,streamable-http,"Search 70,000+ MCP servers and get install commands and remote endpoints from bestmcp.it."
+2026-12-25T11:41:20.803104Z,ai.blurbly/creative-studio,Blurbly AI Creative Studio,1.0.0,,streamable-http,"AI studio for product photos, posters, listing images, 5-30s video ads, logos, and menus."
+2026-12-25T11:43:08.165626Z,dev.usemeld/meld,Meld,0.5.1,,,Checks code changes for API contract breaks. Sends your diff to usemeld.dev; sign-in required.
+2026-12-25T11:43:47.302033Z,com.printstrap/shop,Printstrap — printed lanyards & wristbands,1.1.0,,streamable-http,"Prices, lead times and delivery for custom printed lanyards, wristbands and promo textiles (EU)."
+2026-12-25T11:45:10.373648Z,sa.q4/q4,Q4: Saudi stock market data,1.0.0,,streamable-http,"Saudi Exchange (Tadawul) filings, financials, earnings calls and prices, cited to the page."
+2026-12-25T11:50:25.066688Z,io.github.rahulsoni25/workflowstacks,WorkflowStacks,1.0.0,https://github.com/rahulsoni25/workflowstacks-plugin,streamable-http,"Search free, open-source AI skills, MCP servers and agents, and read each guide before install."
+2026-12-25T11:51:05.265471Z,dev.fazleyrabbi/portfolio,Fazley Rabbi: work and availability,1.0.0,,streamable-http,"Search the work of Fazley Rabbi, senior software and AI engineer, and read case studies and rates."
+2026-12-25T11:51:19.428023Z,io.github.aihlp/allahub-start-business,,1.0.0,,streamable-http,start-business on allahub.com: Help from idea to first paying customers
+2026-12-25T11:51:26.808181Z,io.github.ji1337/bitmath-mcp,bitmath-mcp,0.11.2,https://github.com/ji1337/bitmath-mcp,,"Local MCP for exact binary math, endian checks, address conversion and struct layout validation."
+2026-12-25T11:51:41.366371Z,app.netlify.rowlark/shopify-products,Shopify & WooCommerce Products,1.0.0,,streamable-http,"Get products, prices and stock from any Shopify or WooCommerce store, or only what changed."
+2026-12-25T11:52:40.212103Z,ai.watchpal/watchpal,WatchPal,1.0.0,,streamable-http,"See what needs fixing on your website, with plain-words fix steps, inside your AI app."
+2026-12-25T11:52:41.673686Z,in.clipnova/short-video-script,ClipNova AI (clipnova.in),1.0.0,,streamable-http,"Drafts a 5-scene short video script in 32 languages, with a link to finish the video on ClipNova."
+2026-12-25T11:53:49.251033Z,io.github.CasualSecurityInc/xno-skills,xno-skills,6.4.0,https://github.com/CasualSecurityInc/xno-skills,,"Nano (XNO) wallets for AI agents: send, receive and request payments without handling keys."
+2026-12-25T11:55:07.446097Z,com.lazerseo/seo-tools,LazerSEO,1.0.0,,streamable-http,Free SEO audits and Google Ads tools for small local businesses. No sign-in and no API key.
+2026-12-25T11:56:22.837972Z,com.davidsilveira/synapse,Synapse,0.3.0,,streamable-http,"Reviews a website's design, UX and copy against sourced guidelines, and checks the live page itself."
+2026-12-25T11:56:27.993793Z,dev.medifood/medifood-public,MediFood Public,0.9.8,,streamable-http,"Read-only public MCP for Korea MFDS food recalls, dispositions and prohibited ingredient samples."
+2026-12-25T11:58:14.987945Z,giving.better/better-giving-connector,Better Giving,1.0.0,https://github.com/better-giving/better-giving-connector,streamable-http,For nonprofits with a Better Giving account: manage campaigns and donation forms. Moves no money.
+2026-12-25T12:00:09.815191Z,ai.pankow/pankow,Pankow,0.2.0,https://github.com/Markera-OU/agent-kanban,streamable-http,"One Kanban board for all your agents: claim, block with a reason, complete with evidence."
+2026-12-25T12:02:59.263157Z,io.github.1995parham/cotilla,cotilla,0.1.0,https://github.com/1995parham/cotilla,,"Your Microsoft Teams chats, read, triaged and answered as your own account (unofficial)"
+2026-12-25T12:05:22.060379Z,work.echooo/echooo,echooo,1.0.0,,streamable-http,"Employee LinkedIn advocacy: program KPIs, posts, campaigns, boosts and CRM attribution, read-only."
+2026-12-25T12:06:59.926571Z,com.clicndone.music/musickernel,MusicKernel,1.0.0,,streamable-http,"Compose original music from rules: MIDI, editable scores and audio. Pay per song with x402"
+2026-12-25T12:07:57.715279Z,com.muzisyenplatformu/mcp,Müzisyen Platformu,1.0.1,,streamable-http,"Find musicians, gigs, instruments, music lessons and fees in Turkey, and prepare quote requests."
+2026-12-25T12:10:53.995349Z,so.ttt/analytics,ttt.so,1.1.0,,streamable-http,Read-only analytics for the Twitch and Telegram channels you track in ttt.so.
+2026-12-25T12:10:56.392126Z,com.withpapr/papr,Papr (withpapr.com),1.0.0,,streamable-http,"Print and deliver documents to any address in India, with quotes, tracking and a delivery record."
+2026-12-25T12:11:25.727072Z,nl.funda2fml/funda2fml,Funda2FML,1.0.0,,streamable-http,Convert the floor plans of a Funda listing into an .fml file for FloorPlanner. Free preview.
+2026-12-25T12:11:37.542924Z,social.pnl/agent-trading,PNL Terminal: agent trading,1.0.0,,streamable-http,"Your agent asks for a trade, you approve it with one tap: Hyperliquid perps and Solana coins."
+2026-12-25T12:11:57.599071Z,io.github.Oren-Hahiashvili/yaeltv-studio,,1.0.0,,streamable-http,Create video ads from templates and check render status. OAuth or API key; free credits.
+2026-12-25T12:12:28.099794Z,com.dougabako/inspect,Dougabako Inspect,1.1.0,,streamable-http,"Check video metadata, chapters and delivery lists. Inspect or retime SRT and WebVTT captions."
+2026-12-25T12:12:51.946153Z,net.kreatornest/kreatornest,KreatorNest,1.0.0,,streamable-http,"Build courses, manage students and run your online school on KreatorNest from your AI app."
+2026-12-25T12:12:54.416186Z,com.getseoscaler/seo-scaler,SEO Scaler,1.0.0,,streamable-http,"Site audits, project notes and SEO reports from your AI assistant. Search data is off until launch."
+2026-12-25T12:13:28.888948Z,com.rutasales/ruta,RUTA,1.0.0,,streamable-http,"RUTA, the AI assistant for businesses people book: what it does, prices, examples, how to start"
+2026-12-25T12:15:56.29673Z,io.github.NextRealStudio/print-check,Print Check,0.2.0,https://github.com/NextRealStudio/print-check,,Find thin features missing from Bambu Studio G-code or sliced 3MF compared with an STL.
+2026-12-25T12:20:32.759975Z,do.aiot/aiot-search,aiot.do Industrial CNC & PLC Knowledge Search,1.0.0,,streamable-http,"Search CNC & PLC data-collection guides, protocol tables, and source code on aiot.do."
