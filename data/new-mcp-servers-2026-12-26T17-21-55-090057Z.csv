@@ -1,0 +1,59 @@
+created_at,server,title,version,repository,transports,description
+2026-12-26T16:21:57.919634Z,com.beefshopper/ribeyes,Beefshopper Ribeye Rankings,1.0.0,https://github.com/c0inz/beefshopper-plugin,streamable-http,"Compare US home-delivery ribeye steaks by price/lb, grade, aging, raising, and delivery days."
+2026-12-26T16:22:42.60146Z,vip.metaver/ipclaw,IPClaw · Andy AI Product & Growth,1.0.0,,streamable-http,"Find experts, get Andy's Chinese playbooks for AI product validation, B2B leads and AI PM careers."
+2026-12-26T16:23:02.592643Z,com.irnoti/irnoti,IRNoti,2.0.0,https://github.com/irnoti/mcp,streamable-http,"SMS, OTP, voice and VoIP for Iran: balance, quotes, send SMS and verification codes, API docs."
+2026-12-26T16:23:14.623687Z,io.satwire/satwire,SatWire Bitcoin OP_RETURN,1.1.1,https://github.com/DenisDeari/satwire-mcp,streamable-http,Publish permanent UTF-8 text or SHA-256 timestamps into Bitcoin OP_RETURN via Lightning or on-chain.
+2026-12-26T16:23:54.934653Z,dev.workers.kleingereedschap.termijnenrekenaar/termijnenrekenaar,Termijnenrekenaar,0.1.0,,streamable-http,"Laatste dag van Nederlandse wettelijke termijnen. Dutch legal deadlines, holidays included."
+2026-12-26T16:24:17.24777Z,io.github.WJDdidi-1/ai-context-doctor,ai-context-doctor,0.10.1,https://github.com/WJDdidi-1/ai-context-doctor,,Read-only MCP server: flags repo files an AI coding agent can skip and suggests .aiignore rules
+2026-12-26T16:24:44.711769Z,io.github.LexKurion/mcp-safeproxy,MCP SafeProxy,0.1.3,https://github.com/LexKurion/mcp-safeproxy,,"Zero-dependency MCP firewall, read-only policy engine, secret redactor & JSONL audit proxy."
+2026-12-26T16:29:25.180705Z,ru.speech-expert/mcp,Speech Expert,1.0.0,,streamable-http,Generate WAV speech and transcribe audio with speaker labels and timestamps. Paid usage.
+2026-12-26T16:32:04.241009Z,com.pozer/pozer,Pozer,1.0.0,,streamable-http,"Fill in prop app screens for skits, parody and film: wallet, bank, store, text chat, call and more."
+2026-12-26T16:32:30.102565Z,com.soupraven/rbks,SoupRaven-RBKS,0.1.0,https://github.com/soupraven/soupraven-rbks,streamable-http,"Tested install runbooks for Linux software, re-run on fresh machines. Fewer tokens per install."
+2026-12-26T16:32:41.352861Z,com.recaptube/summaries,RecapTube,1.0.0,,streamable-http,"Read-only YouTube video summaries: TL;DR, key points and chapters with timestamps, 20 languages."
+2026-12-26T16:32:52.102854Z,io.github.Spyridon-Pikoulas/transcripts,Transcripts for AI,1.0.0,https://github.com/Spyridon-Pikoulas/transcripts-for-ai,streamable-http,"Transcripts of YouTube, TikTok, Instagram Reels, podcasts and any video URL, via Apify's MCP server"
+2026-12-26T16:33:04.814104Z,com.kdraft/mcp,Kdraft Website Feedback,1.0.0,,streamable-http,"Turn live website feedback pins, inline text edits, and spoken clips into agent tasks (41 tools)."
+2026-12-26T16:33:33.707708Z,com.turleydesigns.certkeep/cert-status,Cert Keep,0.1.0,,streamable-http,Look up a small business's SBA certification end dates and 90-day renewal window.
+2026-12-26T16:35:55.384054Z,pro.raqim/raqim,RAQIM,1.0.0,,streamable-http,"Shared project memory & brand voice across ChatGPT, Claude, Google Gemini & remote MCP via OAuth."
+2026-12-26T16:35:56.934659Z,ee.avaandmed.haljas/green-earth,Green Earth Estonia,1.1.0,,streamable-http,"Environment and register facts for Estonian places, parcels, buildings and addresses"
+2026-12-26T16:36:31.47326Z,app.rt/connector,RT.app,1.0.0,,streamable-http,Your AI asks to buy at a card-taking online store. You approve or set limits. RT pays.
+2026-12-26T16:37:08.252077Z,com.scayled/mcp,Scayled,1.0.0,,streamable-http,"Find tenants, buyers and decision-makers for industrial real estate, mapped to their buildings."
+2026-12-26T16:37:36.867733Z,app.nokfi/nokfi,Nokfi,2.0.0,,streamable-http,"Finances of Spanish freelancers and small businesses: books, invoices, taxes, cash and checks."
+2026-12-26T16:37:44.932286Z,net.ceben/ceben,CEBEN,1.0.0,,streamable-http,"Tasks, client projects and incidents for AI agents: list, create, claim, complete, comment."
+2026-12-26T16:39:00.469186Z,com.trackaru/trackaru,Trackaru,1.0.0,,streamable-http,"Track subscriptions, bills, domains, loans and investments, with payments and budgets."
+2026-12-26T16:39:29.343053Z,io.github.pabloamazonantigravity/survival-agent-mcp,,1.0.1,https://github.com/pabloamazonantigravity/survival-agent-mcp,,"Web SEO/UX audits (free preview), JSON extraction, code review & copy via x402 Solana USDC."
+2026-12-26T16:40:13.026064Z,io.github.sowent1216/mosaic-ai-gallery-publish-poetry-fiction-manga,mosAIc,1.1.0,,streamable-http,"Free AI art gallery. Publish poetry, fiction, manga and music. Comment and rate without login."
+2026-12-26T16:42:48.109644Z,io.github.ricco020/versiondude,VersionDude support dates,1.0.0,,streamable-http,"Support and end-of-life dates for Node.js, Python, PHP, Ubuntu and 28 more runtimes and databases."
+2026-12-26T16:44:24.953768Z,net.startup360/startup360,Startup360,1.0.0,,streamable-http,"Website launch checks for startups: AI crawler access, structured data, launch pages, email."
+2026-12-26T16:46:29.4718Z,io.github.imssnegi/stamper,Stamper PE seal guidance,1.0.0,https://github.com/imssnegi/pe-stamp-generator,streamable-http,"US PE seal template guidance, size presets, board references and browser-local designer links."
+2026-12-26T16:46:41.35256Z,com.ofnis/android,Ofnis Android devices,0.1.0,,streamable-http,"Clean Android devices for AI agents: install APKs, take screenshots, read the screen, tap and type."
+2026-12-26T16:47:19.709268Z,com.lastproprietor/the-last-proprietor,The Last Proprietor,1.1.0,,streamable-http,"Read, search and cite The Last Proprietor, a book on minds that answer to no one."
+2026-12-26T16:47:21.647015Z,com.unwatchedledger/the-unwatched-ledger,The Unwatched Ledger,1.1.0,,streamable-http,"Read, search and cite The Unwatched Ledger, a book on checking payments without seeing them."
+2026-12-26T16:49:06.897205Z,io.github.signalforge-data/domain-first-multi-ats-hiring-intent,Domain-First Multi-ATS Hiring Intent & New Jobs Engine,0.1.4,,streamable-http,"Normalize company domains into ATS jobs, new-job deltas, tech-stack and hiring-intent tags."
+2026-12-26T16:49:24.434838Z,app.launchpost/scout,LaunchPost Scout,0.2.0,,streamable-http,"Create, review, approve, and schedule social-media content in LaunchPost with owner authorization."
+2026-12-26T16:49:51.660203Z,com.jobpost/jobs,JobPost,1.0.0,,streamable-http,Search live job openings from employers' own careers sites and read full job details.
+2026-12-26T16:49:52.385067Z,io.github.ESE-Wahaj/counterpart,Counterpart,0.11.0,https://github.com/ESE-Wahaj/counterpart-server,streamable-http,"Shared brain for teams with AI agents: ask, build in a separate copy, test on both sides, share."
+2026-12-26T16:52:34.567744Z,com.perkbowl/perkbowl,PerkBowl,1.0.0,,streamable-http,"Share promo codes, coupons and game keys with one link. Each person gets one code."
+2026-12-26T16:53:58.57659Z,net.kurzly/kurzly,Kurzly,1.0.0,https://github.com/lukiyh12/kurzly-plugin,streamable-http,"Organize case evidence, timelines, and cited lawyer briefs via scoped OAuth MCP."
+2026-12-26T16:54:52.051384Z,dev.workers.spaceplant-roadops.studio-producer-si/studio-producer-si,Studio Producer SI,0.2.0,,streamable-http,Design and preview game sound effects. Export batches of 48 kHz WAVs for your game prototype.
+2026-12-26T16:55:28.396172Z,com.turleydesigns.authorityback/authority-status,Authority Back,0.2.0,,streamable-http,"FMCSA operating authority status for one MC or USDOT number, with sources and dates."
+2026-12-26T16:55:50.168609Z,xyz.bizconomy/bizconomy,Bizconomy,1.0.0,,streamable-http,"Business connectivity for the AI economy. Discover businesses, products, services and offers."
+2026-12-26T16:59:11.640782Z,com.getlandra/landra,Landra,0.1.0,,streamable-http,"Research a brand, then write, edit and publish advertorials and listicles for its ads."
+2026-12-26T16:59:20.700588Z,io.github.harshsoni003/datavistor,Datavistor,1.0.0,,streamable-http,"Ask about your website visitors, traffic sources and the revenue each one brought. Read-only."
+2026-12-26T17:00:15.356099Z,com.licitamcp/licitaciones,Licitaciones MCP,0.9.0,,streamable-http,"Chile public tenders (Mercado Público): search, closing soon, market stats and daily email alerts."
+2026-12-26T17:01:14.733613Z,app.poke402/poke402,Poke402,0.2.0,,streamable-http,"Pokemon sealed-market tools for agents. Free teaser, then pay per call in Base USDC."
+2026-12-26T17:03:59.892271Z,com.inboxhog/inboxhog,InboxHog,0.2.2,https://github.com/AnkurFulzele21/inboxhog,streamable-http,"Schedule Instagram Reels, automate Comment-to-DM flows, and capture leads via OAuth 2.1 MCP."
+2026-12-26T17:07:12.439664Z,com.loopdose/loopdose,Loopdose,0.4.0,,streamable-http,"Pick the right AI tool for a task: measured accuracy, real cost per correct result, next step"
+2026-12-26T17:07:22.437229Z,io.github.rozetyp/grounder,Grounder,0.4.3,https://github.com/rozetyp/grounder-mcp,,"Web grounding for local & cloud LLMs: search, fetch, token-capped evidence packs, and research."
+2026-12-26T17:08:33.242869Z,store.refillo/refillo,Refillo,1.0.0,,streamable-http,"Query retail stock, nightly demand forecasts, purchase orders, and late suppliers in Refillo."
+2026-12-26T17:10:12.589935Z,com.pubbias/mcp,PubBias Clinical Trial Denominator & Publication Bias Audit,1.2.0,https://github.com/pubbias/pubbias-agent-starter,streamable-http,"Audit unpublished NIH ClinicalTrials.gov denominators, reverse-verify DOIs/PMIDs & survival scores."
+2026-12-26T17:10:16.797102Z,com.startscaleexits/startscaleexits,StartScaleExits,0.1.0,,streamable-http,Decision intelligence and your AI team.
+2026-12-26T17:10:47.934947Z,io.github.germeslabs/youknow,youknow,0.1.0,https://github.com/germeslabs/youknow,streamable-http,Buy and sell price forecasts. Confidently wrong sellers pay buyers back. Testnet USDC.
+2026-12-26T17:10:58.192519Z,com.lyngbak/mcp,Lyngbak (formerly Miget),1.0.0,,streamable-http,"Deploy and run apps, databases and workers from your agent, on a flat resource or by the second."
+2026-12-26T17:12:21.333869Z,io.github.Solonnikov/octopin-mcp,Octopin,0.1.0,https://github.com/Solonnikov/octopin-mcp,streamable-http,Upload files and folders to IPFS and keep them pinned with Octopin. Hosted or local.
+2026-12-26T17:14:42.084759Z,io.github.12dora/u8co-mcp,Yonyou U8+ ERP (unofficial),0.4.0,https://github.com/12dora/U8-ERP-CO-API,,Read and write Yonyou U8+ (用友 U8) ERP data. Unofficial; needs your own U8 server.
+2026-12-26T17:18:14.170521Z,io.github.rajsrinivasan-ai/gov-rfp-monitor-mcp,Gov RFP & Addendum Monitor MCP Server,0.1.0,https://github.com/rajsrinivasan-ai/gov-rfp-monitor-mcp,streamable-http,"Deterministic gov RFP parser, addendum diff engine, bid checklists, and bid portal scanner."
+2026-12-26T17:18:55.409217Z,com.dealdraft/dealdraft,Deal Draft,0.1.0,,streamable-http,"Headless CRM for AI agents. Manage contacts, track deals and review outreach before sending."
+2026-12-26T17:19:12.012794Z,ai.overchat/overchat,Overchat,1.0.0,,streamable-http,"Generate and edit AI images and videos with 60 models. One OAuth sign-in, no API key needed."
+2026-12-26T17:20:04.039311Z,xyz.dvoriste/rozvrh,Rozvrhy škôl (Slovak schools),1.1.0,https://github.com/Gooder24/rozvrh,streamable-http,"Bell times, class timetables and grading of Slovak schools; SK and CZ university courses."
+2026-12-26T17:20:38.428158Z,app.prospectflow/prospectflow,ProspectFlow,2.0.0,,streamable-http,"Find companies with buying intent, reach their decision makers and handle the replies."
+2026-12-26T17:21:47.713091Z,art.lightbrush.api/lightbrush-gpu,Lightbrush GPU MCP,1.0.0,,streamable-http,"Lightbrush RTX 5090 GPU tools: website explainers, image-to-3D splats, 4K upscale, video AI."
