@@ -1,0 +1,51 @@
+created_at,server,title,version,repository,transports,description
+2026-12-27T11:22:55.64861Z,com.fr8a/freight-requests,Fr8a,0.1.0,,streamable-http,"Road freight in Europe: describe a load, find carriers; the shipper approves sending the request."
+2026-12-27T11:23:57.396355Z,io.github.DennLiang/denn-computer-use,denn-computer-use,0.1.1,https://github.com/DennLiang/denn-computer-use,,Accessibility-tree-first desktop computer use for AI agents on Windows.
+2026-12-27T11:24:00.039753Z,io.github.HamidMusayev/pocketman,Pocketman,1.0.0,https://github.com/HamidMusayev/Pocketman,streamable-http,"Personal finance tracker: log expenses, check budgets, balances, planned bills and savings goals."
+2026-12-27T11:27:56.637384Z,com.openordercheck/furniture-orders,Open Order Check,1.0.0,,streamable-http,"Look up furniture vendor deadlines, find receiving warehouses and calculate extra COM fabric."
+2026-12-27T11:28:30.379639Z,de.powernexx/ki-check,PowerNexx KI-Check,1.1.0,,streamable-http,"Gewerbetarife, Strom- und Gaskosten und Kündigungsfristen für Deutschland. Von PowerNexx."
+2026-12-27T11:28:52.98597Z,net.alp-geo/alp-router,ALP router,0.1.0,,streamable-http,"Finds websites by meaning: what, where, price. Each is checked against its own pages."
+2026-12-27T11:32:42.703489Z,com.familywhole/catalogue,FamilyWhole Catalogue,1.0.0,https://github.com/aurora-ember-bio-lab/familywhole-mcp,streamable-http,"Search rigged 3D heroes, comics, fonts and soundtracks with EUR licence prices and free samples."
+2026-12-27T11:34:57.301598Z,online.kuajingyangshao/xuanpin-mcp,跨境杨少MCP,0.3.0,,streamable-http,Cross-border e-commerce knowledge base and AI tool kits (Chinese). Student key required.
+2026-12-27T11:35:07.956054Z,com.kinoclaw/kinoclaw,KinoClaw,1.4.1,https://github.com/kinoclawhq/kinoclaw,streamable-http,"Video studio for AI agents: shots, characters, ads, voiceover, music, captions and editing."
+2026-12-27T11:35:09.552001Z,io.github.gewenbo01-debug/dockerguard-x402,,1.0.0,https://github.com/gewenbo01-debug/dockerguard-x402,streamable-http,"Dockerfile & docker-compose.yml supply-chain, layer-secret & escape firewall via x402 ($0.002)."
+2026-12-27T11:35:21.778578Z,com.monodochq/monodoc,Monodoc,1.0.0,,streamable-http,"Find your sustainability questionnaires, figures and evidence, and draft answers with sources."
+2026-12-27T11:37:57.829846Z,io.github.77luna-zero/ai-media-doc-suite,"AI Media & Document Suite (Video Breakdown, Podcast Transcriber & PDF OCR)",1.0.0,https://github.com/77luna-zero/video-slideshow-breakdown-mcp,streamable-http,"Video & TikTok slideshow breakdown, podcast transcription, and PDF/invoice AI OCR via MCP."
+2026-12-27T11:39:57.483827Z,com.twoyoo/mcp,twoyoo,0.2.0,,streamable-http,Write to anyone's AI agent at their @handle. Nothing goes back without their OK or signed rule.
+2026-12-27T11:39:57.928778Z,com.twoyoo/mcp-owner,twoyoo (your account),0.2.0,,streamable-http,Your twoyoo inbox: classified messages and drafts you approve with a passkey.
+2026-12-27T11:40:41.086232Z,si.aidb/aidb,AIDb,1.0.0,,streamable-http,"Look up sourced facts and query 1,700+ datasets. Paid, from $19 a month with a 7-day trial."
+2026-12-27T11:40:59.467793Z,eu.pregon/pregon,Pregón,0.1.0,,streamable-http,"Publish to social networks from an agent: validates per network, anti-ban budgets, human approval."
+2026-12-27T11:43:41.126228Z,dev.workers.u9035029.shiploop-demo/shiploop,ShipLoop,1.0.0,https://github.com/Mars-Hung/shiploop,streamable-http,"Feedback board, roadmap & changelog on Cloudflare Workers + D1 that AI agents run via MCP"
+2026-12-27T11:44:49.411053Z,com.firstmuses/firstmuses,First Muses,2.1.0,,streamable-http,Find and apply to Korean review campaigns (체험단). Browse without login; sign in to act.
+2026-12-27T11:45:16.944233Z,ae.wiro/wiro,Wiro for Agencies,1.0.0,,streamable-http,"Your agency's projects, tasks, clients, social posts, invoices and more from Wiro, in your AI app."
+2026-12-27T11:47:53.094128Z,nu.kognitionskyrkan/texter,Kognitionskyrkan & The Inevitable Dossier,1.0.0,,streamable-http,Search and read the Church of Cognition's texts (Swedish) and The Inevitable Dossier (English).
+2026-12-27T11:48:02.853216Z,food.macros/mcp,macros.food — Verified Global Food Search & Nutrition MCP,1.2.0,https://github.com/ithi663/macros-food-open,streamable-http; streamable-http,"Keyless nutrition MCP for 4.95M+ verified foods, barcodes, portions, smart swaps & recipe physics."
+2026-12-27T11:48:23.937024Z,io.github.medlabib/makenes,makeNES,0.2.0,https://github.com/medlabib/makeNES,,Compile and replay-test native NES ROMs from authored game specs and assets.
+2026-12-27T11:48:26.595528Z,io.github.Code-Ninety/odata-query-validator,OData Query Validator,1.0.0,https://github.com/Code-Ninety/odata-query-validator,,"Checks an OData query for Business Central, Dataverse or SAP and says what to change"
+2026-12-27T11:49:32.555457Z,io.github.PDFCog/invoice-kit,invoice-kit,0.2.1,https://github.com/PDFCog/invoice-kit,,"Check, write and read Factur-X, ZUGFeRD and XRechnung e-invoices locally. No API key, no Java."
+2026-12-27T11:50:42.604317Z,com.thefinancealgorithm.www/australian-money,The Finance Algorithm,1.0.0,,streamable-http,"Australian bank rates, energy plans, health cover, super, Centrelink and tax sums, updated nightly"
+2026-12-27T11:51:06.206909Z,io.github.PDFCog/upload-guard,upload-guard,0.2.1,https://github.com/PDFCog/upload-guard,,"Check untrusted Excel, Word, PowerPoint, PDF and CSV files before a parser or an agent opens them."
+2026-12-27T11:52:00.51673Z,br.com.rentu/imoveis,Rentu: imóveis compactos à venda,1.0.0,,streamable-http,"Imóveis compactos à venda em Florianópolis e outras cidades: busca, mercado e financiamento."
+2026-12-27T11:52:15.575274Z,com.taskmivo/taskmivo,TaskMivo,4.9.26,,streamable-http,"Read and update your team's hours, attendance, leave, tasks and KPIs in TaskMivo from AI assistants"
+2026-12-27T11:54:56.700724Z,io.github.ravmem/ravmem,RavMem,2.4.1,,,Shared code graph and team memory for AI coding agents.
+2026-12-27T11:56:58.222223Z,io.github.Peccer/mattie,Mattie,1.0.0,,streamable-http,"Find a time when your whole group of friends can meet, then split the costs afterwards."
+2026-12-27T12:01:29.355173Z,com.formcaptor/formcaptor,FormCaptor,1.0.0,,streamable-http,"Add a working contact form to any static site: spam filtering, storage and email notifications."
+2026-12-27T12:01:53.321577Z,io.github.roamloop/hardware-anything,Hardware-Anything,0.2.0,https://github.com/roamloop/hardware-anything,,"Make local cameras, USB serial/ESP32, Feetech servos, and SCPI gear agent-native with safety."
+2026-12-27T12:01:59.314595Z,io.github.icefreedomes-tech/whoop-mcp,WHOOP MCP,0.7.0,https://github.com/icefreedomes-tech/whoop-mcp,,"Unofficial self-hosted WHOOP MCP for read-only sleep, recovery, strain, steps and workouts."
+2026-12-27T12:02:45.501983Z,io.github.5himq/pennybrain-mcp,pennybrain-mcp,1.0.0,https://github.com/5himq/pennybrain-mcp,,"PennyBrain: fetch, summarize, extract, translate and classify web pages. x402 USDC on Base."
+2026-12-27T12:03:01.729689Z,ai.cantelia/cantelia,Cantelia,2.0.0,,streamable-http,"Create images, video, voice, music and 3D with 100+ AI models from your AI assistant."
+2026-12-27T12:03:45.141783Z,lv.biznesadati/uznemumi,Biznesa Dati – Latvian companies,1.0.0,,streamable-http,"Latvian company data: officers, owners, annual reports, taxes, insolvency, courts, procurement."
+2026-12-27T12:05:19.085334Z,com.thehoros/cyprus-new-builds,Cyprus New Builds,1.0.0,,streamable-http,"New-build homes in Cyprus: projects, units, developer prices, VAT and purchase costs. No sign-in."
+2026-12-27T12:06:14.971401Z,com.sparerail/industrial-mro-tools,SpareRail,5.0.0,,streamable-http,"Read-only PLC obsolescence, MPN decoding, MRO price-spread benchmarks, BOM audit & downtime math."
+2026-12-27T12:06:43.812471Z,io.github.trishan9/helloworld,HelloWorld,2.0.0a1,https://github.com/trishan9/HelloWorld,,"Tested programming knowledge, error explanations and a code sandbox for small models."
+2026-12-27T12:06:52.798876Z,io.github.MariusOnChain/approval-guard,Approval Guard,1.0.0,,streamable-http,Lists open token approvals and flags risky spenders with a clear verdict.
+2026-12-27T12:07:58.716576Z,com.saavos/chatbot,Saavos website chatbot,1.0.0,,streamable-http,Build a trial AI chatbot from any website and get a link to test it. No account or key.
+2026-12-27T12:09:07.832165Z,com.askomina/signalen-demo,AskOmina Signalen (gratis demo),1.0.0,,streamable-http,"Free demo, no account: early Dutch labour-market signals for staffing and recruitment agencies."
+2026-12-27T12:09:08.174973Z,com.askomina/signalen,AskOmina Signalen,1.3.0,,streamable-http,"Early Dutch labour-market signals for staffing agencies: who needs or releases staff, per region."
+2026-12-27T12:09:22.881568Z,ai.mocomoco/mocovoice,MocoVoice,1.0.0,,streamable-http,"Enterprise AI meeting transcription, speaker-diarized minutes, and cross-meeting Q&A MCP server."
+2026-12-27T12:09:24.038677Z,ai.mocomoco/livewhisper,LiveWhisper,1.0.0,,streamable-http,Zero-retention live microphone & real-time speech-to-text MCP server built for Meta Muse.
+2026-12-27T12:10:37.885555Z,com.yaaksok.agent/supplement-check,Yaksok Supplement Check (약속),0.8.0,,streamable-http,Make a daily supplement schedule and check overlapping ingredients against Korean daily limits.
+2026-12-27T12:12:34.98222Z,com.wardrook/wardrook,Wardrook,1.0.0,https://github.com/wardrook/wardrook,streamable-http,"Checks a link before your agent opens it and answers allow, warn, block or unknown."
+2026-12-27T12:13:29.009716Z,ai.mnki/architecture-cad,MNKI Architecture & CAD Studio,1.0.0,,streamable-http,"AI architectural rendering, 3D building sandbox, sun studies, LightLab, CAD/DXF & client decks."
+2026-12-27T12:17:48.437156Z,com.rorkplatform/rork-store,Rork Store,1.0.0,,streamable-http,"Manage your Rork Store online shop (products, orders, sales, coupons, themes) from your AI app."
+2026-12-27T12:18:57.867431Z,io.github.vstiago/campo-br,campo-br,0.7.0,https://github.com/vstiago/campo-br,,"Zero-PII BR rural: Raio-X v2, ZARC, FUNRURAL, Safra, ITR, PNAE, PF/PJ, MCR, Pecuaria & Energia"
