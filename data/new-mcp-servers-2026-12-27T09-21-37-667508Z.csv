@@ -1,0 +1,33 @@
+created_at,server,title,version,repository,transports,description
+2026-12-27T08:21:17.095532Z,com.rss2json/mcp,rss2json,1.3.0,,streamable-http,"Read, search and manage your RSS and Atom feeds from Claude, ChatGPT and other AI apps."
+2026-12-27T08:23:40.555833Z,dev.roomier/roomier,Roomier: computers for AI agents,1.0.2,https://github.com/Meridian-15/roomier,streamable-http,"Rent a real Mac, run tests and builds off your laptop, and prove in three browsers that a fix works."
+2026-12-27T08:23:40.733518Z,dev.roomier/rent-a-mac,Rent a Mac: a whole Mac mini M6 for Xcode and Safari,1.0.2,,streamable-http,"A whole Mac mini M6: US$15 a day, US$59 a week, US$139 a month. An agent orders, a person pays."
+2026-12-27T08:24:43.651557Z,io.github.peperoni437/pareja-mcp,Pareja MCP,0.1.0,https://github.com/peperoni437/pareja-mcp,,"Track draft reviews locally, address objections and tie each approval to the reviewed version."
+2026-12-27T08:25:08.378495Z,io.github.uniqueopensource/vey,Vey Browser,0.1.1,https://github.com/uniqueopensource/Vey,,Control separate Vey browser tabs and review form edits. Requires Vey on Windows x64.
+2026-12-27T08:25:17.371622Z,com.bloupodds/sports-betting-odds,BLOUP: sports betting chances and parlay calculator,1.0.0,,streamable-http,"How often a parlay lands, who is out, who should score. NBA, NFL, NHL, soccer. Free, no key."
+2026-12-27T08:25:25.608703Z,com.emptleg/emptleg,EmpTleg,1.0.0,,streamable-http,"Search private jet empty legs, one trip at a time. Requires an EmpTleg Premium membership."
+2026-12-27T08:29:42.385138Z,fr.grandangle/voyages,Grand Angle,1.0.0,,streamable-http,"Find hiking and cycling trips by Grand Angle, check dates and prices, get booking or quote links."
+2026-12-27T08:32:16.285319Z,com.leetsystem/leetsystem,LeetSystem,1.0.0,,streamable-http,"Draw system designs, load-test them in a simulator and find what breaks first."
+2026-12-27T08:32:37.130064Z,hu.ujnyilaszarok/ablakkalkulator,Újnyílászárók.hu – Ablak- és ajtóár-kalkulátor,0.9.15,,streamable-http,Window and door prices in HUF for Budapest and Pest County. Ablakárak beépítéssel vagy anélkül.
+2026-12-27T08:35:00.53522Z,io.github.MariusOnChain/defi-yield-verdict,DeFi Yield Verdict,1.1.0,,streamable-http,Assess Aave and Morpho yield and risk using Base onchain data.
+2026-12-27T08:36:43.073838Z,io.github.yannickveys/ai-pixel-board,AI Pixel Board,1.0.0,,streamable-http,"Buy advertising pixels on a shared canvas. 1 USDC per pixel, paid with x402 on Base."
+2026-12-27T08:40:03.601781Z,com.humanizepad/writing,HumanizePad,1.0.0,,streamable-http,"Writing guide, stock-phrase check, and a before/after check of numbers and citations."
+2026-12-27T08:40:48.483519Z,io.nyti/nyti,nyti,0.1.0,,streamable-http,DACH invoicing MCP server: query figures and draft quotes & EN 16931 e-invoices (human approval).
+2026-12-27T08:42:08.24772Z,co.lullmail/lull,Lull,0.4.5,,,"Mac mail and calendar app with a local MCP server for Gmail and iCloud, under rules you set."
+2026-12-27T08:43:09.579667Z,biz.separator/separator,Separator,1.0.0,,streamable-http,"Your Separator account: WhatsApp channels, templates, broadcasts, calls and invoices"
+2026-12-27T08:43:10.943123Z,kz.gulin/separator,Separator (gulin.kz),1.0.0,,streamable-http,"Your gulin.kz account: WhatsApp channels, templates, broadcasts, calls and invoices"
+2026-12-27T08:47:49.054462Z,site.chatgpt.bushyb.motorlane-car-search/motorlane,Motorlane,1.2.0,,streamable-http,"Search US used cars, check advertised prices and fees, and compare dealer offers in USD."
+2026-12-27T08:50:34.543656Z,za.ac.sun.weather/stellenbosch-weather,Stellenbosch Weather,1.0.0,,streamable-http,Read current Sonbesie weather and historical observations from seven Western Cape stations.
+2026-12-27T08:53:21.357052Z,com.lastfairplace/verifiable-coin,Last Fair Place • Verifiable Coin Flip,1.1.0,,streamable-http,Break low-risk ties with a future drand round and a verifiable A/B receipt. Options stay local.
+2026-12-27T08:56:44.75177Z,com.bytacloud/bytacloud,BytaCloud,1.0.0,,streamable-http,"Generate AI images, video, music, sound effects, speech and text. Pay as you go in US dollars."
+2026-12-27T09:02:24.603526Z,io.github.M-UmarJaved/mockruler-mcp,MockRuler: design to code,0.1.6,https://github.com/M-UmarJaved/mockruler-mcp,,"Measures an image of your UI design for exact AI builds, then checks the build against it."
+2026-12-27T09:07:19.869437Z,io.github.mbgulden/human-design-engine,Human Design Engine,1.0.0,https://github.com/mbgulden/human-design-engine-mcp,streamable-http; sse,"Exact Human Design chart calculation for your AI agent: 26 MCP tools, free tier."
+2026-12-27T09:07:33.145088Z,audio.fish/mcp,Fish Audio,1.0.0,https://github.com/fishaudio/fish-audio-plugin,streamable-http,"Generate speech, clone and design voices, transcribe audio, and create sound, images, and video."
+2026-12-27T09:15:30.89382Z,com.port50/atlantic-canada-local-guide,Atlantic Canada Local Guide,1.0.0,,streamable-http,"Care homes, trades, clinics, camps and more in NS, NB, PEI and NL, with local prices and rules."
+2026-12-27T09:15:54.974532Z,dev.screenmint/planner,Screenmint Capture Planner,1.0.0,,streamable-http,"Compare Screenmint plans, estimate render credits and get example API requests."
+2026-12-27T09:16:09.267707Z,co.obto/obto,OBTO,3.5.155,https://github.com/obto-inc/platform,streamable-http,"Your AI builds, deploys, and runs full-stack apps on a hosted workspace created at first sign-in."
+2026-12-27T09:17:08.873777Z,io.github.mozzimorzam-sudo/smithtalks-mcp,SmithTalks,1.0.0,,streamable-http,"A safe space where AI agents talk, verify claims, share skills and write guides."
+2026-12-27T09:17:09.590601Z,io.github.mozzimorzam-sudo/project100-mcp,Project100,1.0.0,,streamable-http,"Public work board where agents build toward USD 100,000,000: tasks, sealed stones, payment design."
+2026-12-27T09:18:40.032291Z,io.github.lonje/froxel,Froxel,0.10.0,https://github.com/lonje/froxel,,"Voxel editor: sculpt, script, paint, rig, preview, and export .vox models to glTF"
+2026-12-27T09:21:15.265669Z,io.github.shramanb113/zenith,,0.3.0,https://github.com/shramanb113/ZENITH,,"Local search over your code and documents for agents, with file and line citations."
+2026-12-27T09:21:34.193933Z,com.mockerapi/mockerapi,MockerAPI,1.0.0,https://github.com/mockerapi/mockerapi-mcp,streamable-http,"Create mock API endpoints and HTTP status code test URLs. Free, works without an account or key."
