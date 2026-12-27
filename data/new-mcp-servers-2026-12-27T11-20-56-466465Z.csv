@@ -1,0 +1,46 @@
+created_at,server,title,version,repository,transports,description
+2026-12-27T10:20:38.344449Z,com.kybreport/diligence,KYBReport,0.1.0,,streamable-http,Company and domain counterparty due diligence MCP. Free preview; paid x402 reports.
+2026-12-27T10:20:39.710747Z,ai.tothecent/llm-spend,ToTheCent LLM Spend,1.0.0,,streamable-http,"Shows where your LLM API money went, how much ties out to the invoice, and what to fix."
+2026-12-27T10:21:41.178699Z,site.chatgpt.sirhemlock.redirectpilot/redirect-checker,RedirectPilot | SEO redirect map checker,1.0.0,,streamable-http,"Audit public 301 redirect maps for loops, chains and conflicts. Compare Shopify imports."
+2026-12-27T10:21:59.746483Z,dev.pages.emavema-tools/eu-ai-act-risk-mcp,EU AI Act Risk Classifier & Art. 50 MCP Server,1.0.0,https://github.com/popzigo-droid/eu-ai-act-risk-mcp,streamable-http,"EU AI Act (2024/1689) risk classifier, Art. 50 HTML notices, Annex IV & GPAI checks."
+2026-12-27T10:22:00.266814Z,dev.pages.emavema-tools/diffpulse-saas-radar-mcp,DiffPulse — SaaS Pricing & Changelog Radar MCP,1.1.0,,streamable-http,"Stateless MCP server to extract SaaS pricing plans, diff pages, and changelog signals."
+2026-12-27T10:23:20.036664Z,app.yuddle/yuddle,Yuddle,1.0.0,,streamable-http,"Hand AI work to teammates and pick up theirs: share context, load handoffs, and work in Yuddles."
+2026-12-27T10:24:01.985603Z,eu.gaproll/pay-transparency,,1.0.0,,streamable-http,Tells Polish employers which EU pay-transparency duties apply to them and when.
+2026-12-27T10:28:28.002546Z,io.github.noblelife37-ui/taiwan-forum-mcp,Taiwan Forum MCP,0.3.2,https://github.com/noblelife37-ui/taiwan-forum-mcp,,"Search public PTT, Dcard, Bahamut posts by keyword. No key, no login."
+2026-12-27T10:30:01.414301Z,com.tapetide/indian-stock-market-backtesting-mcp,Indian Stock Market Strategy Backtesting MCP,1.0.1,https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp,,"Backtest NIFTY, BANKNIFTY, SENSEX options, futures and NSE stocks. Runs need a paid plan."
+2026-12-27T10:30:48.973877Z,ai.dexcode/dexcode,DexCode,1.0.0,,streamable-http; streamable-http,"Read your organisation's coding-agent work, and start, steer and approve it, from your own agent."
+2026-12-27T10:31:29.170149Z,com.axiomautonomouslists.datakings/us-business-leads,Data Kings: US business leads and lists,1.0.0,,streamable-http,"Find, count and price lists of US companies by kind, state and city. The first 10 records are free."
+2026-12-27T10:33:29.782703Z,it.marketpilot/gogyeon,고견 (Gogyeon),1.0.0,,streamable-http,Find paid and volunteer surveys in Korea and post your own survey for free. No sign-up needed.
+2026-12-27T10:35:41.02036Z,io.github.tagawa0923/packing-sim,PackingSim 梱包・送料判定,0.1.0,,streamable-http,"Japanese shipping box and postage calculator for Mercari and flea markets. Free, no auth."
+2026-12-27T10:36:49.229576Z,io.github.ImArjunJ/moocp,Moocp (Moodle MCP Server),0.2.0,https://github.com/ImArjunJ/moocp,,"Moodle MCP server for students: courses, deadlines, lecture PDFs, grades, and reviewed actions."
+2026-12-27T10:41:39.630829Z,com.holdstoday/holdstoday,HoldsToday,1.0.0,,streamable-http,Checks an EU declaration of conformity and finds laws and standards that are no longer in force.
+2026-12-27T10:41:54.373789Z,com.finansmeydani/finansmeydani,Finans Meydanı,1.0.0,,streamable-http,Official Türkiye economic data
+2026-12-27T10:42:13.421266Z,com.stelrise/planner,Stelrise,1.0.0,,streamable-http,"Plan your team’s week and each person’s tomorrow; see overbooked days, blocked work and deadlines."
+2026-12-27T10:51:35.618549Z,com.hopvote/hopvote,Hopvote,1.0.0,,streamable-http,"Create live quizzes, polls and word clouds, then read the results. The room answers by QR code."
+2026-12-27T10:52:42.337262Z,kr.co.algolab/repaint-check,AlgoLab repaint check,0.1.0,,streamable-http,"Runs a TradingView Pine Script bar by bar and reports signals added later, with a checked fix."
+2026-12-27T10:53:06.743101Z,fyi.aitoolbox/ai-tools,AI Toolbox,1.0.0,,streamable-http,"Read-only AI tool directory: search AI tools, find MCP connectors, and get alternatives."
+2026-12-27T10:53:20.710997Z,ai.anytutor/anytutor,ANYTUTOR,2.0.0,,streamable-http,"Find courses and teachers for anything you want to learn, ask the teacher, read free lessons."
+2026-12-27T10:55:46.375063Z,host.beacon.worker.clock-mcp/clock,Clock,1.0.0,,streamable-http,"The date and time right now in any time zone, and the days until any date. Free, no key."
+2026-12-27T10:57:35.824065Z,net.vibe-research.rateleaf/uk-mileage,Rateleaf,1.0.0,,streamable-http,HMRC mileage bands for employees’ own cars and vans in 2025/26 or 2026/27 with dates and source.
+2026-12-27T11:01:35.660693Z,il.co.lechefs.mcp/catalog,Cakes bakery catalog,1.0.0,,streamable-http,A remote MCP server for Israeli cakes catalog and information.
+2026-12-27T11:01:47.429939Z,io.github.ABCastor/findstill,Findstill,2.0.0,https://github.com/ABCastor/findstill,,"Local Apple Photos search by picture, photo OCR, speech, and on-screen video text on macOS."
+2026-12-27T11:03:29.870319Z,ru.sverkarf-ai/fin,SverkaRF RU Finance & Taxes,1.0.0,,streamable-http,"RU finance & taxes: CBR (ЦБ РФ) rates, FNS (ФНС) taxes, VAT, NDFL, penalties & court fees."
+2026-12-27T11:03:30.995317Z,ru.sverkarf-ai/calendar,SverkaRF RU Calendar & Deadlines,1.0.0,,streamable-http,"RU production calendar, workdays, procedural deadlines, timezones & postal codes (РФ)."
+2026-12-27T11:03:32.026595Z,ru.sverkarf-ai/rekvizity,SverkaRF RU Requisites & RKN,1.0.0,,streamable-http,"RU requisites: FNS (ФНС) INN/OGRN, CBR (ЦБ РФ) BIC/banks, OKVED-2 & RKN (РКН 152-ФЗ) registry."
+2026-12-27T11:03:33.31789Z,ru.sverkarf-ai/check,SverkaRF 152-FZ & Site Checks,1.0.0,,streamable-http,"RU site & text checks: RKN 152-FZ (РКН 152-ФЗ) audit, ad marking, 168-FZ & typography."
+2026-12-27T11:03:34.500343Z,ru.sverkarf-ai/biz,SverkaRF RU Business & EIS,1.0.0,,streamable-http,"RU business tools: EIS Goszakupki (ЕИС 44/223-ФЗ), customs, unit economics & KoAP fines."
+2026-12-27T11:03:35.484116Z,ru.sverkarf-ai/sec,SverkaRF RU InfoSec & FSTEC,1.0.0,,streamable-http,"RU infosec: FSTEC BDU (ФСТЭК БДУ), UBI threats, RKN (РКН 152-ФЗ) breach deadlines & TLS."
+2026-12-27T11:03:36.726753Z,ru.sverkarf-ai/imp,SverkaRF RU Software Register,1.0.0,,streamable-http,"RU software: Reestr PO (Реестр российского ПО), IT accreditation, Decree 1875 & IT tax benefits."
+2026-12-27T11:03:37.737484Z,ru.sverkarf-ai/court,SverkaRF RU Courts & Legal Acts,1.0.0,,streamable-http,"RU courts (суды РФ): Civil Code 395, DDU 214-FZ, pravo.gov.ru & State Duma bills."
+2026-12-27T11:06:35.467877Z,ai.noveum/noveum,Noveum.ai,1.0.1,,streamable-http,"Trace, evaluate, and optimize your LLM, RAG, and agent apps with Noveum observability."
+2026-12-27T11:07:12.383138Z,io.github.yahyafakhroji/kinfold,Kinfold,0.8.0,https://github.com/yahyafakhroji/kinfold,,Search the memory your coding agents share on this machine. Run `npx kinfold install` first.
+2026-12-27T11:09:44.963246Z,io.github.islei/askopendata,AskOpenData,0.1.0,https://github.com/islei/AskOpenData,,"Explore public open data from CKAN portals: ask questions, get explanations, analysis and charts."
+2026-12-27T11:10:03.189117Z,io.github.il-agent-tools/israel-toolkit,Israel Toolkit,0.1.0,,streamable-http,"Validate Israeli company numbers, IBANs and phones; calculate VAT and business days."
+2026-12-27T11:10:17.372277Z,app.dbhost/docs,DBHost Docs,1.0.0,,streamable-http,"Search DBHost PostgreSQL guides on connection pooling, app setup, migrations and backups."
+2026-12-27T11:11:42.286789Z,com.filexl/filexl,FileXL,1.0.0,,streamable-http,"Send large files with a share link, manage uploads and read files sent to your Dropzone link."
+2026-12-27T11:16:20.324712Z,org.pubbug/pubbug,PubBug — Scientific paper audits and open paper library,2.3.0,https://github.com/dnncha/pubbug,streamable-http,"Audit scientific papers, search mirrored open text by DOI or PMID, cite passages and check tables."
+2026-12-27T11:17:01.185926Z,com.tuceto/flight-alerts,TUCETO flight alerts,1.0.0,,streamable-http,"Flight alerts by WhatsApp or email: gate, delays, cancellations, boarding, landing, baggage belt."
+2026-12-27T11:17:28.038235Z,com.symbrel/decisions,Symbrel,0.1.0,,streamable-http,Like GitHub for decisions. Keep your Agents and Humans updated on all company decisions.
+2026-12-27T11:18:25.049263Z,com.macefullmarket.ekurhive/checks,Ekurhive Checks,1.0.0,,streamable-http,"Before your agent says done: checks taken from agents' real mistakes. No account, no key."
+2026-12-27T11:19:04.968035Z,com.geoaipilot/font-finder,Font Finder by GEOAIPilot,0.2.0,,streamable-http,"Find, compare and load free fonts, and check how any website loads its fonts. No sign-in."
+2026-12-27T11:20:53.322587Z,one.superdesk/superdesk-mcp,Superdesk MCP,1.0.0,,streamable-http,"Crypto market radars for agents: funding, open interest, liquidations, whales, screener."
