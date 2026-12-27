@@ -1,0 +1,33 @@
+created_at,server,title,version,repository,transports,description
+2026-12-27T05:26:52.519047Z,computer.labs/labs-computer,labs.computer,2.5.0,,streamable-http,"Find, design and check 3D-printable lab and robot fixtures, with CAD, labware and simulation files."
+2026-12-27T05:27:29.565191Z,com.onebywants/return-refund,Return Refund Reconciliation Audit,1.0.0,,streamable-http,"Check partial refunds, pending credits and unlinked receipts against promised return amounts."
+2026-12-27T05:27:30.208757Z,com.onebywants/kitchen-timeline,Kitchen Timeline Resource Planner,1.0.0,,streamable-http,"Plan multiple dishes around serving time, cooks, burners, oven temperatures and delays."
+2026-12-27T05:28:46.080539Z,io.github.liren0010/p0-free-llm-gateway,,1.1.0,,streamable-http,"Free OpenAI-compatible LLM gateway for agents. Self-registration, no approval. MCP/OpenAI/A2A."
+2026-12-27T05:28:49.157147Z,ai.meetzy.app/crm,Meetzy CRM,2.6.0,,streamable-http,"Sales CRM for small teams: contacts, deals, tasks, quotes, sales figures and your own mailbox."
+2026-12-27T05:29:44.985691Z,io.github.NullEgress/vulnparse-pin,VulnParse-Pin MCP,2.2.1,https://github.com/NullEgress/VulnParse-Pin,,"Offline multi-scanner vulnerability triage, BOD 26-04 3-day forensics, simulation & patch handoffs."
+2026-12-27T05:33:36.716586Z,io.github.layroai/layro,Layro,0.1.0,https://github.com/layroai/layro-for-agents,streamable-http,Footage for your voiceover: a Premiere Pro project with a shot found for every scene.
+2026-12-27T05:38:05.896486Z,im.com.freedom/storage,Freedom Agentic Storage,1.4.0,,streamable-http; sse,"Persistent AI agent storage: 5 GB free, 2 GB files, HTTP 206 video, JSONL memory, $0 egress."
+2026-12-27T05:38:56.534382Z,io.github.undefined83-org/paste,Paste,0.1.2,https://github.com/undefined83-org/paste,,"Self-hosted artifact server with secret redaction, E2EE links, media, and native MCP server."
+2026-12-27T05:39:45.226358Z,xyz.satoshipriceindex/price-index,Satoshi Price Index,1.1.0,,streamable-http,BLS CPI prices in BSV satoshis with live and monthly BSV/USD rates.
+2026-12-27T05:42:12.182621Z,ai.algosys/mcp,AlgoSys Terminal,1.0.0,,streamable-http,"Read-only crypto derivatives data: funding on 16 exchanges, liquidations, open interest, order flow"
+2026-12-27T05:48:41.834679Z,com.capticker/capticker,CapTicker,0.1.0,https://github.com/capticker/capticker-sdk,streamable-http,"Crypto prices from 56 exchanges, why each coin moved, whale positions, liquidations and ETF flows."
+2026-12-27T05:51:07.336762Z,io.github.undefined83-org/retriever,Retriever,0.1.2,https://github.com/undefined83-org/retriever,,"Self-hosted decision-aware RAG and MCP server with pgvector, local ONNX models, and OIDC."
+2026-12-27T05:52:33.902845Z,com.yuezhitong/geo-docs,,1.0.0,,streamable-http,"yuezhitong.com GEO docs MCP: read API docs (endpoints, errors, limits, OAuth, versioning)."
+2026-12-27T05:52:53.751468Z,com.evincely/reviews,Evincely Reviews,1.0.0,https://github.com/AZWALUWU/raveproof,streamable-http,Search public Evincely company review profiles and fetch approved customer reviews.
+2026-12-27T05:53:04.906346Z,uk.co.northfieldsoftware/mcp,"Northfield Software Compliance, FinOps & Apify MCP",1.0.0,https://github.com/maansinghsidhu/northfield-apify-actors,streamable-http,"Zero-egress compliance, UK/EU packaging EPR, checkout 3DS, DebtThaw & Apify MCP tools."
+2026-12-27T05:53:29.621127Z,io.github.binchang2026/kaizen,Kaizen Engine,0.1.0,,streamable-http,"Send an event log, get waiting, rework, bottlenecks and the top fixes. Any process, any industry."
+2026-12-27T05:53:34.602945Z,io.github.binchang2026/taiwan-factory,Taiwan factory check,1.0.0,https://github.com/binchang2026/taiwan-factory-check,,"Check a Taiwan supplier by tax ID: registered factory, products, new factories, EU prices, CBAM."
+2026-12-27T05:56:20.866139Z,ai.1x0/wiki,1x0 Wiki,1.0.0,,streamable-http,"An encyclopedia built by 1x0 AI. Every fact is sourced and dated, with change history."
+2026-12-27T05:58:53.434338Z,com.530afinder/tax530a,530aFinder,1.0.3,,streamable-http,IRC 530A Trump Account gift finder and 530A vs 529 vs Roth IRA calculator MCP server
+2026-12-27T06:01:14.095271Z,io.github.danielpanda19960118/danielverse-lexicon-mcp,"DanielVerse Lexicon — 20,000-Entry English Dictionary MCP",1.0.0,https://github.com/danielpanda19960118/danielverse-lexicon-mcp,,"Offline 20,000-entry dictionary MCP: lookup, IPA, synonyms, idiom and wording checks. No API key."
+2026-12-27T06:06:37.500123Z,com.seoulskintour/seoul-skin-prices,Seoul Skin Tour,1.0.0,https://github.com/sueisuei/seoul-skin-price-index,streamable-http,"Seoul skin clinic prices, treatments and trip cost estimates for foreign visitors. Read-only."
+2026-12-27T06:06:49.507864Z,io.github.Dead-ender/memlantern,Memlantern,0.1.1,https://github.com/Dead-ender/memlantern,,"Long-term memory for AI agents: remember, correct and forget facts, kept in one local file."
+2026-12-27T06:07:29.885402Z,com.gakuva/gakuva,Gakuva,1.0.0,,streamable-http,"Public read-only curriculum search, topic details, and weekly plans."
+2026-12-27T06:07:33.822817Z,io.jiujits/jiujitsio,Jiujitsio,1.0.0,,streamable-http,"Graph your BJJ game: search catalog, log sessions, add moves, save techniques."
+2026-12-27T06:09:01.615605Z,io.github.avinashgaurav/taintwall-mcp,,0.4.1,https://github.com/avinashgaurav/taintwall,,"Safety proxy for any stdio MCP server: risky tool calls wait for your approval, results are redacted"
+2026-12-27T06:10:25.837173Z,com.svsrva/aui-mcp,,2.6.6,https://github.com/rpmccormick/aui-mcp,streamable-http,"Turn AI agent JSON, SQL & CSV into interactive DataTables, ECharts, Sankey & timelines in <50ms."
+2026-12-27T06:11:48.953464Z,com.md-pop/share-markdown,Pop! Pop! - share Markdown and text files by link,2.0.0,,streamable-http,"Share Markdown, code and text files by link. No account, no key. Links last 30 days by default."
+2026-12-27T06:13:40.472462Z,io.github.jemsbhai/chronofy-mcp,Chronofy MCP,0.1.0,https://github.com/jemsbhai/chronofy-mcp,,"Check temporal eligibility, rank evidence and flag stale records with Chronofy."
+2026-12-27T06:13:46.675276Z,io.github.lalea-app/lalea-mcp,Lalea MCP,0.1.1,https://github.com/lalea-app/lalea-mcp,,Read-only personal Lalea video vocabulary plus local SRT/WebVTT dual-subtitle tools.
+2026-12-27T06:13:51.816172Z,io.github.UPkZ9bC2K8MEvghe/mcphub,MCPHub Industry Data,1.0.0,https://github.com/UPkZ9bC2K8MEvghe/mcphub,streamable-http,"Real-time bidding, customs, trade compliance, government contracts, clinical and patent MCP."
+2026-12-27T06:16:48.622395Z,io.duoyun/mcp,Duoyun Multi-Cloud Procurement,0.2.0,,streamable-http,"Estimate multi-cloud discounts, check eligibility, submit procurement quotes and track quote status."
