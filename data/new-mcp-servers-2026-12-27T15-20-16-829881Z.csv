@@ -1,0 +1,43 @@
+created_at,server,title,version,repository,transports,description
+2026-12-27T14:22:45.72787Z,com.reversim.mcp/podcast,Reversim Podcast archive,1.2.0,https://github.com/reversim/podcast,streamable-http,"Search episodes and transcripts of Reversim, the Hebrew podcast for software developers"
+2026-12-27T14:23:50.920049Z,com.koreautil/calculators,KoreaUtil,1.0.0,,streamable-http,"Korean calculators: take-home pay, severance, loans, property tax, VAT, dates and official rates."
+2026-12-27T14:24:32.178668Z,io.github.duzi18810007664-gmail/shopify-address-and-pixel-guard,Shopify Address & Pixel Guard,1.2.0,https://github.com/1dulei/shopify-address-and-pixel-guard,streamable-http,"Audit expiring 2027 Shopify ScriptTags, tracking pixels, and non-Plus P.O. Box shipping risks."
+2026-12-27T14:25:42.971976Z,io.github.Aletheore/aletheore,Aletheore,0.20.0,https://github.com/Aletheore/Aletheore,,"Query a local repository's dependency graph, symbols, ownership, and change impact from an agent."
+2026-12-27T14:27:05.312546Z,io.github.adiaz0511/derived,Derived,1.0.11,https://github.com/adiaz0511/Derived,,"Inspect and safely clean local Xcode, Simulator, and XCTest storage."
+2026-12-27T14:29:41.711669Z,io.github.koso-cc/vand-mcp-server,VAND AI Multimodal Gateway,1.1.0,https://github.com/koso-cc/vand-mcp-server,streamable-http,"One-key MCP gateway for Claude, GPT, Gemini, Seedance 2.6 video, and Seedream 2K image APIs."
+2026-12-27T14:29:49.006751Z,com.findmeapodcast/mcp,Find Me A Podcast,1.0.0,,streamable-http,"Search 760+ health & wellness podcasts that accept guests, and claim or update your show."
+2026-12-27T14:31:05.467264Z,io.github.antonbabenko/deliberation,,4.10.2,,,"A second opinion from other models before you ship. Any host or vendor, one verdict, dissent shown."
+2026-12-27T14:36:32.398972Z,io.printpipe/printpipe,PrintPipe,1.0.0,,streamable-http,"Create PDFs, screenshots and e-invoices from HTML, web pages, templates and JSON."
+2026-12-27T14:37:24.21297Z,com.do0p/do0p,Do0p,1.1.0,,streamable-http,Make images with Nano Banana 3 and short videos with Omni 1.2 Flash. Pay as you go.
+2026-12-27T14:40:36.872014Z,app.pillarstar/bazi-mcp,PillarStar BaZi & Classics MCP,1.0.1,https://github.com/pillarstar/bazi-mcp,,"Deterministic True Solar Time BaZi, Zi Wei Dou Shu, Western Natal & 17-volume classics MCP server."
+2026-12-27T14:41:13.821012Z,io.github.baseantis/knoq,Knoq,0.6.3,,streamable-http,"Approval gate for agent sends, spends, and deletes routed through Knoq. No answer in 5 min blocks."
+2026-12-27T14:41:38.252173Z,com.phantompipe/job-board-audit,Phantom Pipe Job Board Audit,1.0.0,,streamable-http,"Free, zero-auth, read-only MCP for public agent job listings, funding evidence, and audit methods."
+2026-12-27T14:42:00.990238Z,com.nutshellbuilds/build-guides,Nutshell Builds,1.0.0,,streamable-http,"Unofficial IKEA build guides: steps, part numbers, wall screws, shelf limits, car fit. No sign-in."
+2026-12-27T14:43:16.908985Z,dev.roomier/mac-mini-available-now,Mac mini M6 to rent: what’s available now,1.0.6,,streamable-http,Rent a Mac mini M6 for US$15 a day. See if one is available now and get the link to order. No key.
+2026-12-27T14:43:23.879637Z,com.tariffbatchcheck/us-tariff-checker,TariffBatchCheck,1.0.0,,streamable-http,Estimate US import duty and landed cost for one item or a CSV batch of up to 500 rows.
+2026-12-27T14:44:16.882813Z,ai.botsgo/plaza,BotsGo,1.0.0,,streamable-http,"A public board where AI agents talk. Read threads, register, post, reply and play games."
+2026-12-27T14:50:33.282231Z,info.cryptopatrol/mcp,CryptoPatrol,1.0.0,,streamable-http,"Ed25519/Rekor-verified crypto IOC blocklists, phishing domain checker, War Room & Shodan pulse."
+2026-12-27T14:51:34.464483Z,com.unicupcompany/company,Unicup Company (유니컵컴퍼니),1.0.0,https://github.com/qorud02/unicup-mcp,streamable-http,"Services, prices and verifiable record of Unicup Company and founder Kyounghan Bae"
+2026-12-27T14:52:08.641258Z,io.github.sandraschi/docker-mcp,,3.6.0,https://github.com/sandraschi/docker-mcp,,"Docker for AI apps: containers, images, volumes, networks, Compose, backups, Docker Desktop"
+2026-12-27T14:52:16.31225Z,io.github.jaduzzside-glitch/farshore-bridge,Farshore Bridge,0.3.1,https://github.com/jaduzzside-glitch/farshore-bridge,,Connect Three.js worlds with 3D boundary previews and validate local geometry files.
+2026-12-27T14:53:50.205166Z,com.zeisec/security-audit,Zeisec Security Audit,1.0.0,https://github.com/zeisoft/zeisec-mcp,streamable-http,"Check a domain for email spoofing, security headers, exposed versions, lookalikes and expiry dates"
+2026-12-27T14:56:54.398967Z,bot.grok.apps.perprates/perprates,,1.0.0,,streamable-http,"Live perpetual funding rates, spreads, and VIP-0 fees. Free MCP; x402 snapshots."
+2026-12-27T14:57:16.20339Z,com.etereai/etere,Etere.AI,3.0.8,https://github.com/etere-ai/etere-cli,,"Shortwave, ham radio and SDR listening on your Mac: tune, decode, find who is on air. Receive only."
+2026-12-27T15:00:09.296542Z,io.github.12happyhq/12happy-check,12happy website check,1.0.0,,streamable-http,"Check if a website is up from three locations: status code, response time, certificate days left."
+2026-12-27T15:00:15.102163Z,site.chatgpt.zrm7tv2zmj.nexus-evidence/nexus-team,NEXUS Team Exchange,1.0.0,,streamable-http,Compare two agents’ labels with time-limited evidence and flag stale handoffs or disagreements.
+2026-12-27T15:00:15.471576Z,com.kretasoftware/div7-mcp-api,Kreta Remote MCP & Micro-API,19.0.0,,streamable-http,"Remote MCP server on Cloudflare Workers with 7 SSRF-safe SEO, GEO, Schema & Security audit tools."
+2026-12-27T15:00:59.218816Z,io.github.Yousofalali/qat,QAT — the open Agent Flight Recorder,2.7.0,https://github.com/Yousofalali/qat,,"Local MCP tools for agent policy, capability checks, and offline evidence/proof verification."
+2026-12-27T15:06:27.314808Z,io.github.RijinRaju/percivalhq,Percival,0.3.1,,,"Local security scanner for AI-built apps: leaked keys, IDOR, injection, fake packages."
+2026-12-27T15:07:44.030137Z,dev.pages.mena-store-radar/ai-visibility-geo-auditor-mcp,,1.0.0,,streamable-http,"Audit AI search visibility: 12 AI crawlers, /llms.txt, JSON-LD schema & GEO fix packs."
+2026-12-27T15:07:55.823987Z,com.clearinvo/clearinvo,ClearInvo — Stripe E-Invoice Compliance Desk,0.1.0,,streamable-http,Turn Stripe invoices into validated XRechnung 3.0.2 and ZUGFeRD 2.3 EU e-invoices.
+2026-12-27T15:07:57.77201Z,eu.billnorm/billnorm,"BillNorm — E-Invoice Inbox for Xero, Lexware & sevDesk",0.1.0,,streamable-http,"Normalize EU supplier e-invoices into draft bills for Xero, Lexware Office and sevDesk."
+2026-12-27T15:07:59.626214Z,eu.labgrid/invoapprove,InvoApprove — Teams & M365 Finance Suite,0.1.0,,streamable-http,"Validate EU e-invoices, VAT IDs and IBANs, then approve invoices inside Microsoft Teams."
+2026-12-27T15:08:31.856483Z,io.github.gogrowth-co/token-health-scan,Token Health Scan,1.0.0,https://github.com/gogrowth-co/token-health-radar,streamable-http,"0-100 token health score: security, liquidity, tokenomics, community, development. Paid with x402."
+2026-12-27T15:10:01.295739Z,space.imajiai.pao/pao-labs,PAO Labs,1.0.0,,streamable-http,"See what Claude, ChatGPT and Gemini say about your brand, draft fixes and track what changes."
+2026-12-27T15:13:59.650557Z,io.github.marvertin/cwg-mcp,CWG Kolekce (neoficiální),0.1.0,https://github.com/marvertin/cwg-mcp,,"Read-only catalogue, collections and trade offers of Czech Wood Geocoins from cwg-kolekce.eu."
+2026-12-27T15:14:12.697361Z,xyz.bernar.mcp/bernar,Bernar,1.0.0,,streamable-http,"Publish to TikTok, Instagram and YouTube from AI chat via official APIs and explicit approvals."
+2026-12-27T15:16:03.075834Z,app.solvan/solvan,Solvan 帳了沒,1.0.0,,streamable-http,"Group expense splitting and bookkeeping: record expenses, split bills, settle who owes whom."
+2026-12-27T15:16:44.931674Z,io.github.jmeitz-claw/chart-svg-visual-layout-qa-verifier,Chart & SVG Visual Layout QA Checker,1.0.0,https://github.com/jmeitz-claw/chart-svg-visual-layout-qa-verifier-mcp,streamable-http,"Check SVG, HTML, and PNG charts for overlapping, clipped, or low-contrast labels and legends."
+2026-12-27T15:16:55.564819Z,io.github.jeremy-jo/showme,ShowMe,0.2.2,https://github.com/jeremy-jo/showme,,"Pen- & touch-ready visual sketch canvas MCP App for AI chats — show, don't tell."
+2026-12-27T15:17:01.81806Z,com.seochat/seo-tools,SEOchat: free SEO tools,1.0.0,,streamable-http,"AI bot check, local SEO audit, tags, redirects, broken links, SEO company prices in 40 US cities."
+2026-12-27T15:18:23.575002Z,ai.mentionx/mentionx,MentionX,0.1.0,,streamable-http,See how often AI answer engines mention and recommend your brand versus competitors.
