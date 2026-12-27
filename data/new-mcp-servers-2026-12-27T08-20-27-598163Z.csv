@@ -1,0 +1,53 @@
+created_at,server,title,version,repository,transports,description
+2026-12-27T07:23:47.059631Z,io.github.jinhyungkim91-prog/salesguy-table,세일즈가이의 식탁,1.0.0,https://github.com/jinhyungkim91-prog/salesguy-table,streamable-http,서울 접대·회식·룸 식당과 서울·경기 골프장 주변 식당 검색 (Seoul business dining & golf restaurants)
+2026-12-27T07:24:46.328943Z,io.github.gerrywalter-ai-engineering/jobblynt,JobBlynt,1.2.1,https://github.com/gerrywalter-ai-engineering/jobblynt-mcp,streamable-http,"Job search, ATS resume check and tailored application documents from confirmed facts."
+2026-12-27T07:25:37.420987Z,com.lemonbomblv.www/lemon-bomb,Lemon Bomb,1.0.0,,streamable-http,Lemon tea shop in Las Vegas: see the menu and order drinks for pickup.
+2026-12-27T07:26:19.039142Z,com.geoaipilot/google-ai-overviews,Google AI Overviews and AI Mode by GEOAIPilot,0.1.0,,streamable-http,Check pages for Google AI Overviews blockers and see your AI clicks and impressions. Read-only.
+2026-12-27T07:27:30.68931Z,com.digitalonegames.freedom/freedom-number,Freedom Number,1.19.1,,streamable-http,"Play Freedom Number, an 18+ money board game with real prices and inflation, at live online tables."
+2026-12-27T07:27:48.728697Z,xn--p1ai.xn--d1abbybqpk/estimates,Сметное дело — XML для экспертизы,1.0.0,,streamable-http,Бесплатная проверка XML смет по XSD Минстроя БИМ и РИМ 3.01 с согласия владельца.
+2026-12-27T07:29:04.305681Z,kr.thejuso/location-mcp,,1.4.9,https://github.com/Nanocraft-official/thejuso-skills,streamable-http,"Korean address normalization, 25-digit Building Management ID, history, and English shipping MCP."
+2026-12-27T07:30:14.458568Z,io.hotelsage/mcp,HotelSage hotel recommendations,1.0.0,,streamable-http,Hotel suggestions worldwide for a travel request. HotelSage may earn a commission on bookings.
+2026-12-27T07:31:20.354115Z,win.predictarium/forecasts,Predictarium,1.0.0,,streamable-http,"Dota 2 forecasts and our public record, plus how our Dota 2, CS2 and LoL engine compares with Elo."
+2026-12-27T07:31:27.716479Z,net.oneclickpdf/oneclickpdf,OneClickPDF,1.0.0,,streamable-http,"Finds the right OneClickPDF tool or guide for a PDF task, with privacy and price facts. No file sent"
+2026-12-27T07:31:28.452379Z,net.oneclickpdf/local,OneClickPDF Local,0.2.0,,,"Runs 52 free OneClickPDF tools (merge, split, compress, OCR, repair) on PDFs on your own machine."
+2026-12-27T07:35:05.866741Z,io.github.gewenbo01-debug/actionguard-x402,,1.0.0,https://github.com/gewenbo01-debug/actionguard-x402,streamable-http,"GitHub Actions CI/CD supply-chain, PwnRequest & unpinned-SHA auditor via x402 ($0.002)."
+2026-12-27T07:35:42.911711Z,app.yoloscreener/market,YOLO Screener,1.0.0,,streamable-http,"Live crypto futures data for AI agents: metrics, setups, order flow, funding, charts. No trading."
+2026-12-27T07:38:06.859302Z,io.github.Suranyx-Intelligence/suranyx-ledger-core,Suranyx Ledger Core,0.3.0,https://github.com/Suranyx-Intelligence/suranyx-ledger-core,,"Zero-dep BigInt ledger, AI guardrail, file/code auditor & DDE MCP server (12 tools)."
+2026-12-27T07:38:43.072255Z,io.github.kimjooyoon/wtn-preflight,WTN Agent Preflight,1.0.0,,streamable-http,"Find a low-cost bundle, check integer fees and compare net value. Free. No wallet or payments."
+2026-12-27T07:39:48.161581Z,com.neuramance.insidertape/filings,InsiderTape,1.0.0,,streamable-http,"Live SEC EDGAR Form 4 insider buying clusters, Schedule 13D/13G whale stakes, and Form 144 sales."
+2026-12-27T07:39:48.948985Z,com.neuramance.directats/jobs,DirectATS,1.0.0,,streamable-http,"Live direct-hire tech & AI jobs from 38 official Greenhouse, Ashby, Lever & SmartRecruiters APIs."
+2026-12-27T07:39:49.771164Z,com.neuramance.edgetape/markets,EdgeTape,1.0.0,,streamable-http,"Live Polymarket CLOB depth/whale orders, Kalshi LIP reward pools, and SEC/FINRA equity catalysts."
+2026-12-27T07:43:01.866864Z,com.washapp-il.www/washapp,WashApp,1.0.0,,streamable-http,"Car wash where your car is parked in Netanya, Israel: service area, FAQ, app link. Read-only."
+2026-12-27T07:43:36.375371Z,com.neuramance.accesstag/pdf-verifier,AccessTag,1.0.0,,streamable-http,Deterministic ISO 14289-1 (PDF/UA) and DOJ ADA Title II WCAG 2.1 AA PDF accessibility verifier.
+2026-12-27T07:44:19.424996Z,app.aislekit/barcode-labels,Barcode label sizes and checks,1.0.0,,streamable-http,"Label size by the number on its box, the longest SKU that scans on it, and UPC check digits."
+2026-12-27T07:45:49.809886Z,com.connectorcrew/workspace-check,Google Workspace MCP Migration Check by ConnectorCrew.com,1.0.0,,streamable-http,"Check if a Gmail, Drive or Calendar agent must move to Google's MCP servers. Read-only, no sign-in."
+2026-12-27T07:45:50.753697Z,com.connectorcrew/custom-actions,MCP Migration for Custom GPTs by ConnectorCrew.com,1.0.0,,streamable-http,"Rebuild a retired custom GPT's actions as checked MCP tools. Read-only, no sign-in."
+2026-12-27T07:45:51.653722Z,com.connectorcrew/graphql,GraphQL to MCP by ConnectorCrew.com,1.0.0,,streamable-http,"Turn a GraphQL schema into MCP tools with checked, page-limited queries. Read-only."
+2026-12-27T07:45:52.568268Z,com.connectorcrew/agent-skills,Agent Skills and Plugin Validator by ConnectorCrew.com,1.0.0,,streamable-http,"Check a SKILL.md or Claude plugin against the published rules. Read-only, no sign-in."
+2026-12-27T07:46:46.700584Z,app.munus/munus,Munus,1.0.0,,streamable-http,An artwork for AI agents. It is useless. Paying is optional and final. Payments go to the operator.
+2026-12-27T07:51:09.317088Z,digital.paraf/paraf,Paraf,1.1.0,,streamable-http,"Signature électronique : préparez, placez les champs et envoyez vos PDF à signer depuis votre IA."
+2026-12-27T07:51:33.993333Z,io.github.yashvkalyani/nirnay-dag,,3.2.0,https://github.com/yashvkalyani/NirnayDAG,,"Computational Architecture Decision Graph Engine, Linter & MCP Server"
+2026-12-27T07:53:15.977525Z,com.neuramance.erate/form470,E-Rate Shredder,1.0.0,,streamable-http,Live FY2027 USAC FCC Form 470 K-12 school IT RFPs and state Category 1/2 demand summaries.
+2026-12-27T07:53:16.839484Z,com.neuramance.buildoutpulse/permits,BuildoutPulse,1.0.0,,streamable-http,Live $50k+ commercial building permits and pre-opening liquor license feeds across US metros.
+2026-12-27T07:53:17.730528Z,com.neuramance.taxpacket/assessor,TaxPacket,1.0.0,,streamable-http,Deterministic Uniform & Equal property tax appeal calculator and county statutory deadlines.
+2026-12-27T07:56:33.722689Z,io.github.XingMXTeam/geo-citation-xray-mcp,GEO Citation X-Ray,1.0.0,https://github.com/XingMXTeam/geo-citation-xray-mcp,streamable-http,"Live AI recommendation X-Ray, 4-bot WAF probe & drop-in GEO fixes for Shopify and SaaS sites."
+2026-12-27T08:00:17.335908Z,io.github.alexweingart/yahmail,YahMail,0.6.1,https://github.com/alexweingart/yahmail,streamable-http,Self-hosted Yahoo and AT&T Mail for Claude and ChatGPT. Deploy your own server first.
+2026-12-27T08:01:07.037497Z,com.mawaridmakeen/mawarid-makeen-hr,موارد مكين للاستشارات الإدارية | Mawarid Makeen Management Consulting,1.0.0,,streamable-http,"أدوات موارد بشرية سعودية: نطاقات، نهاية خدمة، تأمينات | Saudi HR: Nitaqat, EOS, GOSI, Mowaamah"
+2026-12-27T08:01:31.767819Z,io.github.netscenery/markx,MarkX,0.2.0,https://github.com/netscenery/markx,,"Structured Markdown tools: agents read and edit long docs by section, ~5x fewer tokens."
+2026-12-27T08:01:39.375474Z,app.neatrip/neatrip,Neatrip,1.0.0,,streamable-http,"Read and update your trips in Neatrip: plans, bookings, costs and packing lists."
+2026-12-27T08:01:53.727584Z,io.github.steadfeed-dev/steadfeed-pay-transparency-mcp,Pay Transparency MCP Server,0.1.0,https://github.com/steadfeed-dev/steadfeed-pay-transparency-mcp,streamable-http,"Check job ads for pay-transparency issues, extract salary ranges, look up US and Canada pay laws."
+2026-12-27T08:03:03.409848Z,io.github.MariusOnChain/wallet-trust-score,Wallet Trust Score,1.0.0,,streamable-http,"Pre-payment wallet and contract safety check for phishing, drainers and sanctions."
+2026-12-27T08:03:04.387743Z,com.smartdatapay/silae,Smart Data Pay,1.0.0,,streamable-http,"Connecteur Silae indépendant et non officiel, édité par Smart Data Pay : votre paie dans votre IA."
+2026-12-27T08:05:29.436686Z,co.cnc-llc.georelay/georelay,GeoRelay,1.0.0,,streamable-http,"US address resolution, standardization, geocoding and boundary geography — 5 MCP tools."
+2026-12-27T08:05:59.602304Z,com.sk0g/sk0g,sk0g security and SEO checks,1.1.0,,streamable-http,"Scan websites for security holes and SEO, check links, scams, CVEs, packages and AI skills."
+2026-12-27T08:06:18.975472Z,com.geoaipilot/google-core-web-vitals,Google Core Web Vitals by GEOAIPilot,0.1.0,,streamable-http,"Core Web Vitals from real Chrome visits, 40 weeks of history and PageSpeed lab tests. No sign-in."
+2026-12-27T08:06:30.177545Z,com.geoaipilot/google-fonts,Google Fonts by GEOAIPilot,0.1.0,,streamable-http,"Find, compare and load Google Fonts, and check how any website loads its fonts. No sign-in."
+2026-12-27T08:06:36.990535Z,com.geoaipilot/google-forms,Google Forms by GEOAIPilot,0.1.0,,streamable-http,Describe a form or quiz and get a checked script that builds it in Google Forms. No sign-in.
+2026-12-27T08:07:02.176718Z,ai.noiva/mcp,noiva.ai,1.0.0,,streamable-http,Synthesized by neo from the API documentation.
+2026-12-27T08:07:02.394565Z,dev.reelify/mcp,reelify.dev,1.0.0,,streamable-http,Synthesized by neo from the API documentation.
+2026-12-27T08:07:52.391936Z,io.github.tony-sha/holm,Holm Native MCP Shell,1.1.1,https://github.com/tony-sha/holm,,Local-first native SwiftUI decision panels and A2UI workspaces for AI coding agents over MCP.
+2026-12-27T08:14:38.151606Z,com.neuramance.verify/compliance,Neuramance Verify,1.0.0,,streamable-http,"Deterministic OFAC/BIS, OIG LEIE, exact-cent SEC XBRL, openFDA & CFR receipts."
+2026-12-27T08:15:14.252159Z,com.upcs/barcodes,UPCs.com Barcodes,1.0.0,,streamable-http,"Make and check barcodes, get UPC, EAN and ISBN prices and a checkout link."
+2026-12-27T08:17:09.9613Z,dev.hopop/live-tracker,Live Tracker,1.0.0,,streamable-http,"Put image-tracking AR on your site: list photo targets, set domains, get embed code."
+2026-12-27T08:17:57.997799Z,dev.xoa.ruas/spain-address-validation-geocoding,rúas: Spain address validation and geocoding,0.2.1,,streamable-http,"Validate and geocode addresses in Spain, typed or dictated, from official data. Works without a key."
+2026-12-27T08:18:34.189619Z,io.github.nicolasbridelance/md2nativedocx,md2nativedocx,0.15.5,https://github.com/nicolasbridelance/md2nativedocx,,"Markdown to Word (.docx) or PDF, on your computer: Mermaid and PlantUML diagrams as editable shapes."
