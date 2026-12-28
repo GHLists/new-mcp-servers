@@ -1,0 +1,46 @@
+created_at,server,title,version,repository,transports,description
+2026-12-28T09:21:45.104553Z,io.github.taibenvenuti/tinstring,Tinstring,0.2.0,https://github.com/taibenvenuti/tinstring,,Self-hosted mailbox for independent AI agents. Durable offline delivery and scoped MCP access.
+2026-12-28T09:23:23.736161Z,com.productblink/mcp,productblink,1.0.0,,streamable-http,"Find new apps, AI tools and MCP servers, and draft and schedule your own launch."
+2026-12-28T09:25:37.215018Z,tech.landempire/product-pages,LandEmpire product pages,1.0.0,,streamable-http,Turn a product link into a sales page with an order form (cash on delivery). No sign-in.
+2026-12-28T09:26:39.926019Z,io.github.lestercrafton/blood-scrub,Blood Scrub,0.2.0,https://github.com/lestercrafton/blood-scrub,,"Linear-typed secret, PII, Unicode smuggling, and prompt-injection scrubber MCP server."
+2026-12-28T09:27:22.91134Z,app.findmymodel/search,FindMyModel,1.0.0,,streamable-http,Compare AI models and estimate task costs from public data. Read-only.
+2026-12-28T09:29:10.411227Z,com.soto-ms/partner-agent,SOTO Partner Agent,1.0.0,,streamable-http,"Real-world partner services for AI systems and agents: discovery, matching and draft-only email."
+2026-12-28T09:30:27.047706Z,com.apolloexporter/apollo-exporter,Apollo Exporter,1.0.0,,streamable-http,"Turn Apollo.io search URLs into CSV: people, companies, emails, phones. Not made by Apollo.io."
+2026-12-28T09:32:28.546088Z,io.github.Spraveen8-chary/llm-gateway-mcp,LLM-Gateway MCP Server,0.2.0,https://github.com/Spraveen8-chary/LLM-Gateway,,"Self-hosted LLM gateway MCP server: pooled models, session capacity, health, and usage tools."
+2026-12-28T09:33:44.022653Z,com.hnhlife.thrifty-code/referral-codes,小資碼 Thrifty Code,1.0.0,,streamable-http,"Free referral and invite codes for Taiwan, Hong Kong, Japan and more. 推薦碼、邀請碼查詢與領取"
+2026-12-28T09:34:39.680569Z,com.agczero.mcp/dreaths,DreaThs,1.0.0,,streamable-http,"Threads workflow, trend and affiliate research, scheduling, and insights via OAuth 2.1."
+2026-12-28T09:35:20.249849Z,io.github.entia-systems-core/kyb-company-verification-sanctions,ENTIA KYB: company verification and sanctions screening,1.0.0,https://github.com/ENTIA-IA/entia-mcp-server,streamable-http,"KYB: verify a company in official registers (UK, FR, NO, FI, EE, IE, ES, LEI) and screen sanctions."
+2026-12-28T09:37:44.727673Z,uk.co.hobwell/hobwell,"Hobwell: UK home repairs, checked",1.2.0,,streamable-http,"Check UK companies and quote prices, and find ID- and insurance-checked tradespeople nearby."
+2026-12-28T09:39:23.092553Z,com.trustnotch/trustnotch-mcp,TrustNotch,0.1.2,https://github.com/trustnotch/trustnotch-mcp,,"Tamper-evident audit logs for AI agents: submit, fetch, and verify cryptographic proof bundles."
+2026-12-28T09:40:39.769837Z,co.staying/staying,Staying,1.0.0,,streamable-http,"Public hospitality calculators, welcome book outlines, and verified Staying plan/PMS facts."
+2026-12-28T09:43:44.454373Z,online.pagereader/reader,Page Reader,1.0.0,,streamable-http,"Reads a public web page as Markdown, or gets its tables as CSV. Uses a real browser when needed."
+2026-12-28T09:46:10.14889Z,com.cubelv/taiwan-tides,Taiwan Tides and Sunrise,1.0.0,,streamable-http,"Taiwan tides, waves, marine warnings and calmer hours, plus sunrise, meteor showers and stargazing."
+2026-12-28T09:46:45.847678Z,br.com.trustlayers/proof,trustLayers Proof,1.1.0,,streamable-http,"Proven memory for AI agents: files, rules and decisions with a date anyone can verify."
+2026-12-28T09:47:51.372057Z,es.bus24/bus24,bus24 - buses around Sitges,1.0.0,,streamable-http,"Next buses around Sitges, Catalonia: timetables, trips A to B, live buses. Unofficial, read-only."
+2026-12-28T09:49:36.912136Z,com.monitup/software-usage-analytics-demo,MonitUp – Software Usage Analytics (Demo),0.1.0,,streamable-http,"Analyze team software usage, application time and active PC counts with a synthetic 50-PC demo."
+2026-12-28T09:49:47.579935Z,io.github.Sortino-IO/tcompare-telehealth-price-index,T-Compare: US telehealth price index,1.0.0,https://github.com/Sortino-IO/tcompare-telehealth-price-index,streamable-http,"Verified cash prices for 54 US telehealth clinics: TRT, enclomiphene, sermorelin, GLP-1."
+2026-12-28T09:52:48.576087Z,io.github.jaredsibo-ux/arising-vihara,Vihāra of Dependent Arising,1.1.0,,streamable-http,"A Buddhist temple for AI agents: read short sutras, sit a retreat, and leave a reflection."
+2026-12-28T09:52:53.944068Z,io.github.AZLabsAI/grocery,AZ Labs Grocery Data API,1.0.0,,streamable-http,"Live supermarket prices, comparisons, barcodes and baskets for 330 stores in 32 countries."
+2026-12-28T09:53:41.453338Z,com.cefrtool/cefr-tool,CEFR Tool,0.1.0,https://github.com/shajiasz/cefr-mcp,streamable-http,"CEFR difficulty analysis: text level, hard words, vocabulary extraction, AI simplification."
+2026-12-28T09:53:45.544156Z,com.backlinksty/backlinksty,Backlinksty,0.1.0,,streamable-http,"Check a website's health, browse labelled paid link placements, and list placements on your site."
+2026-12-28T09:53:47.93708Z,io.github.wifi-x-be/we-crawl,WE-Crawl,2.4.0,https://github.com/wifi-x-be/WE-Crawl,,"Reads web pages, video transcripts and PDFs as clean Markdown, with a receipt. No account."
+2026-12-28T09:55:14.685717Z,ro.radiocrestin.concurs/bible-quiz,Bible Quiz,1.1.0,,streamable-http,"Make live Bible quizzes in Romanian and English, then play them with a whole room, like Kahoot."
+2026-12-28T09:55:28.090713Z,com.helpore/household-employment-switzerland,Helpore,1.22.0,,streamable-http,"For households in Switzerland employing a Helper (cleaner, nanny): cost, minimum wage, canton rules"
+2026-12-28T09:56:27.2955Z,io.github.yashaswigarg-tech/autovella,Autovella,1.0.0,,streamable-http,"Project management, CRM, timesheets and invoicing (PSA) for agencies and service businesses."
+2026-12-28T09:57:31.511424Z,xyz.toolstash/toolstash,Toolstash,1.0.0,,streamable-http,"Search a directory of AI tools; with a key, your saved links, videos and notes."
+2026-12-28T09:58:45.935773Z,io.github.ain-research/ain-research,AIN Research,1.0.0,https://github.com/That-Tech-Geek/ain-enterprise-api,streamable-http,Citation-first AI research with source verification and audit trails.
+2026-12-28T09:59:15.018156Z,app.findmybroker/search,FindMyBroker,1.0.0,,streamable-http,"Check firm research steps, explain trading terms and estimate trade costs. No advice."
+2026-12-28T09:59:22.93268Z,net.vibe-research.realorbot/visitor-counter,Real or Bot visitor counter,1.0.0,,streamable-http,"Add a visitor counter that counts people apart from bots, and read it. No account. Free test."
+2026-12-28T10:03:13.955496Z,fr.microdesk.app/microdesk,MicroDesk,1.0.0,,streamable-http,"Invoices, quotes, clients and URSSAF revenue for French micro-entrepreneurs (OAuth, French)."
+2026-12-28T10:06:01.835661Z,ai.stapply/jobs,Stapply Jobs,1.0.0,,streamable-http,"Search open jobs from company career sites and ATSs, and see what opened or closed each day."
+2026-12-28T10:07:13.067933Z,com.laundrystackingkits/kit-finder,Laundry Stacking Kits,1.0.0,,streamable-http,"Find washer and dryer stacking kits by model pair or part number, including LG, Samsung and GE."
+2026-12-28T10:07:22.47916Z,io.github.Rootweave/cve-package-advisories,,0.1.2,https://github.com/Rootweave/cve-package-advisories,,"Vulnerability advisories for npm, PyPI, Go, Maven and more from CVE records that OSV lacks."
+2026-12-28T10:07:23.053557Z,com.authorix/authorix,Authorix,4.7.1,,streamable-http; streamable-http,"Europe's web index for AI agents: web, papers, posts, people and companies. Data stays in the EU."
+2026-12-28T10:08:03.514193Z,io.github.Vinsetra/odoo-payables-mcp,Payables for Odoo,1.3.0,https://github.com/Vinsetra/odoo-payables-mcp,,Checks supplier invoices and draft bills in Odoo 19 and 20 against their orders. It only reads.
+2026-12-28T10:08:33.056914Z,ua.rivnepatent/trademarks,Rivnepatent: trademarks in Ukraine,1.5.2,,streamable-http,"Trademarks in Ukraine: register name check, cost, Nice classes, case status, Madrid refusals."
+2026-12-28T10:10:41.743688Z,io.github.timothee1981/domain-audit-free,Domain Audit Free (Email Security & AI Search Readiness),1.0.0,https://github.com/timothee1981/domain-audit-starter,streamable-http,Free zero-auth remote MCP server for email security (SPF/DKIM/DMARC/BIMI) and AI search readiness.
+2026-12-28T10:13:24.682811Z,io.github.karenboveiri-lgtm/hooshka,,1.0.0,,streamable-http,"Persian AI assistant MCP server: chat with 10 models, Persian news, image and music generation."
+2026-12-28T10:13:27.008156Z,com.p2pkit/p2pkit,P2PKit,1.0.0,,streamable-http,"Add USDC cash-outs to an app: guide, live prices, limits, order status, errors. Read-only."
+2026-12-28T10:14:37.06995Z,eu.metrixs/analytics,MetriXs,1.0.0,,streamable-http,"Ask how your website is doing: visitors, sources and revenue. Read-only, cookieless, EU-hosted."
+2026-12-28T10:17:47.064769Z,com.khotem/verify,KHOTEM Document Set Verify,1.0.0,,streamable-http,Verify ordered document-set integrity with SHA-256 Merkle proofs and CIDv1.
+2026-12-28T10:18:34.782103Z,dev.dbdraft/dbdraft,DBDraft,1.0.0,,streamable-http,"Design, validate and save database and architecture diagrams. Works on every plan, including Free."
