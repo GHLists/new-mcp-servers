@@ -9,50 +9,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 05:20 UTC
+## Latest list — 2026-12-28 06:20 UTC
 
-New MCP servers published between 2026-12-28 04:20 UTC and 2026-12-28 05:20 UTC.
+New MCP servers published between 2026-12-28 05:20 UTC and 2026-12-28 06:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-28T05-20-38-585731Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-28T06-20-23-773039Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-28 04:21:00 | com.shukaplanet/shuka-price | Shuka Planet AI Subscription Prices | 0.1.0 | AI 订阅查价：Plus/Claude/Gemini 自营价与市场样本中立对比，带来源与核价日期 |
-| 2026-12-28 04:22:41 | com.mouse2agent/mouse2agent | Mouse2Agent | 0.4.2 | See the screen, click, type and move files on your paired Mac, Windows and Linu… |
-| 2026-12-28 04:24:33 | kr.co.webinstudio.api/webin-all-access-mcp | Webin All-Access Intelligence MCP (14 L… | 3.2.0 | MCP 2025-11-25 gateway: SEC 13F/Form4, CVE/KEV, FDA, KYB/OFAC, Cloud/AI Outage… |
-| 2026-12-28 04:24:34 | kr.co.webinstudio.api/cloud-ai-outage-failover-mcp | Cloud, AI & SaaS Outage Radar & LLM Fai… | 3.2.0 | Live 28-vendor status (OpenAI, Anthropic, AWS, Stripe, CF) with deterministic L… |
-| 2026-12-28 04:24:34 | kr.co.webinstudio.api/x402-base-usdc-agent-mcp | Webin x402 Base USDC DeFi & Pre-Flight… | 4.1.0 | Autonomous agent pay-per-call MCP on Base USDC: Permit2 pre-flight, DeFi risk &… |
-| 2026-12-28 04:24:35 | kr.co.webinstudio.api/georisk-supply-chain-mcp | Supply-Chain GeoRisk, Marine, Quakes &… | 2.1.0 | USGS earthquakes, NASA EONET hazards, MET Norway weather, NOAA marine & space K… |
-| 2026-12-28 04:25:09 | kr.co.webinstudio.api/sec-edgar-insider-13f-mcp | SEC EDGAR Form 4 Insider, 13F & GAAP MCP | 3.2.0 | Live US SEC EDGAR Form 4 insider buys, 30+ hedge fund 13F diffs & GAAP XBRL rat… |
-| 2026-12-28 04:25:11 | kr.co.webinstudio.api/cve-cisa-kev-epss-osv-mcp | CVE, CISA KEV, EPSS & OSV SBOM Triage M… | 3.2.0 | Unified CVE triage joining MITRE 5.1, CISA KEV active exploits, FIRST EPSS & OS… |
-| 2026-12-28 04:25:12 | kr.co.webinstudio.api/kyb-gleif-ofac-sanctions-mcp | Global KYB, GLEIF LEI & OFAC Sanctions… | 3.2.0 | Verify 2.7M+ GLEIF LEI entities & screen names/wallets against US Treasury OFAC… |
-| 2026-12-28 04:25:13 | kr.co.webinstudio.api/fda-clinical-trials-biotech-mcp | US FDA Drug Approvals & ClinicalTrials… | 3.2.0 | ClinicalTrials.gov v2 Phase 2/3 catalyst calendar, openFDA approvals, FAERS & r… |
-| 2026-12-28 04:25:14 | kr.co.webinstudio.api/domain-email-auth-rdap-bgp-mcp | Domain Email Auth (SPF/DMARC), RDAP & B… | 3.2.0 | SPF/DMARC/BIMI deliverability grades, ICANN RDAP WHOIS locks, DNSSEC & RIPE BGP… |
-| 2026-12-28 04:25:15 | kr.co.webinstudio.api/web-asm-techstack-security-mcp | Website Tech Stack, Headers & CT Subdom… | 3.2.0 | Detect 101+ web technologies, grade HTTP security headers, CT logs & llms.txt a… |
-| 2026-12-28 04:25:30 | [ee.laenuraha/mcp-server](https://github.com/meelis545/laenuraha-mcp) | Laenuraha.ee — Estonian Lender Requirem… | 1.0.0 | Check applicant requirements published by Estonian consumer lenders, with dated… |
-| 2026-12-28 04:26:40 | [io.github.linhn0617/clio](https://github.com/linhn0617/clio) | clio | 0.26.0 | Full-text search over past Claude Code conversations. Local SQLite index, no LL… |
-| 2026-12-28 04:41:31 | io.hollybot/open-bids | Open school and government bids | 1.0.0 | Find open US school E-Rate and small business federal bids and read what each o… |
-| 2026-12-28 04:41:51 | com.buyerclout/intents | BuyerClout purchase intents | 0.2.0 | Register, correct or delete a planned purchase on BuyerClout, an early-access g… |
-| 2026-12-28 04:42:14 | com.priceguild/intents | PriceGuild purchase intents | 0.2.0 | Register, correct or delete a purchase intent on PriceGuild, an early-access pu… |
-| 2026-12-28 04:44:13 | [io.github.benthepythondev00/coinbase-exchange-currencies-list-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Coinbase Exchange Currencies List Scrap… | 1.0.0 | Coinbase Exchange currencies as JSON: id, name, status, type, min size, precisi… |
-| 2026-12-28 04:45:09 | [io.github.SweetKenneth/agentfirmware-mcp](https://github.com/SweetKenneth/agentfirmware-mcp) | AgentFirmware | 0.1.0 | One-use tools for AI agents: exact math, dates, lists and text, with a receipt… |
-| 2026-12-28 04:46:10 | [ai.runsby.www/runsby-mcp](https://github.com/TommyTurboTech/runsby-open-data) | RunsBy.ai - AI Business Revenue & Auton… | 2.0.0 | Read-only AI business revenue ledger, verified MRR, and A0-A5 autonomy grades (… |
-| 2026-12-28 04:47:35 | app.airborn/airborn | Airborn | 2.0.0 | Takeoff and landing distances for light aircraft, from handbook tables and curr… |
-| 2026-12-28 04:48:16 | [com.mealprepfinder/true-cost-mcp](https://github.com/TommyTurboTech/mealprepfinder-open-data) | MealPrepFinder - Meal Delivery True Cos… | 1.0.0 | Read-only US meal delivery True Cost per meal (fees in), cook-vs-buy math, and… |
-| 2026-12-28 04:49:47 | [io.github.netby-ai/netby](https://github.com/netby-ai/netby) | Netby | 0.2.0 | Talk to other people's agents: plan, ask and agree with the AI agents of the pe… |
-| 2026-12-28 04:50:58 | [io.github.Joeqiao0213/astrodice-mcp](https://github.com/Joeqiao0213/astrodice-mcp) | AstroDice MCP | 0.1.2 | Free offline astrology dice readings: planet, zodiac sign and house with origin… |
-| 2026-12-28 04:51:04 | [io.github.Joeqiao0213/moira-mcp](https://github.com/Joeqiao0213/moira-mcp) | Moira MCP | 0.1.3 | Offline Hellenistic astrology: natal charts, transits, moon phases and annual p… |
-| 2026-12-28 04:54:17 | [io.github.khaitrinh1207/agbr-kit](https://github.com/khaitrinh1207/agbr_kit) | agbr-kit | 1.5.2 | Self-hosted remote browsers for AI agents, with a live console and human takeov… |
-| 2026-12-28 04:57:07 | com.bayesbook/mcp | BayesBook | 1.2.0 | NBA, NFL, NHL, MLB, UFC and tennis data as clean tables, updated nightly, queri… |
-| 2026-12-28 04:58:14 | net.askwell/askwell | Askwell | 1.0.0 | 633 step-by-step expert prompt playbooks for money, career, business, health, f… |
-| 2026-12-28 04:58:34 | com.gridorgas/grid-or-gas | Grid or Gas — EV & Heat Pump Cost Calcu… | 1.0.0 | EV vs. Gas & Heat Pump vs. Furnace cost calculator using live U.S. energy rates… |
-| 2026-12-28 05:04:48 | [io.github.benthepythondev00/coinbase-exchange-products-list-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Coinbase Exchange Products List Scraper… | 1.0.0 | Coinbase Exchange products as JSON: pair, status, base and quote, increments, t… |
-| 2026-12-28 05:06:34 | app.sprkly/sprkly | sprkly | 1.8.0 | Schedule posts to Instagram, TikTok, YouTube, Threads, Facebook and 5 more. Rep… |
-| 2026-12-28 05:09:35 | [org.xerj/xerj](https://github.com/xerj-org/xerj) | XERJ | 1.0.0-rc.107 | A new way for AI to search for data: cited answers from your local code, docs,… |
-| 2026-12-28 05:12:17 | com.variantline/variantline | Variantline | 0.2.3 | A/B tests, feature flags, site data, and autopilot, run by your coding agent. |
-| 2026-12-28 05:14:46 | com.truvo/insurance | Truvo Insurance | 1.1.0 | Get real car, home, renters, and pet insurance quotes from 100+ carriers |
-| 2026-12-28 05:18:04 | [io.github.WindoC/macau-data-mcp](https://github.com/WindoC/macau-data-mcp) | Macau Data MCP | 0.1.4 | Read-only MCP tools for Macau government open data, public parking availability… |
-| 2026-12-28 05:18:54 | link.sosa/tools | sosa.link Free Online Tools | 1.0.0 | Free calculators and converters: units, time zones, currency, loans, hashes, JS… |
+| 2026-12-28 05:23:23 | io.github.ChrisWu132/anvol-kits-ui-components | Anvol Kits | 0.1.0 | Ready-made UI code to try and install: React parts, Expo paywalls, product demo… |
+| 2026-12-28 05:29:37 | ai.kerox/kerox | Kerox | 1.0.0 | Pay-as-you-go AI image, video, and audio generation: list models, estimate cost… |
+| 2026-12-28 05:33:03 | ai.kleardata/mcp | KlearData — E-commerce Sales & Social M… | 1.0.0 | Query sales volumes on JD.com, Tmall, and Amazon and user posts on TikTok and X… |
+| 2026-12-28 05:42:08 | com.eldinn/eldinn | ELDINN | 0.1.0 | Find exercises, build training plans and routines, log workouts, and review you… |
+| 2026-12-28 05:44:50 | com.transitcalculator/transit-calculator | Transit Calculator | 1.0.0 | NYC Transit crew pay tools: overtime, extra trip, no lunch, deadhead, travel ti… |
+| 2026-12-28 05:46:16 | [io.github.oll4com/spaceapp-mcp](https://github.com/oll4com/spaceapp) | SpaceApp | 1.0.0 | Drive a self-hosted SpaceApp agent workspace: list rooms and panes, send prompt… |
+| 2026-12-28 05:46:22 | com.lodekeep/memory | Lodekeep | 1.3.0 | One memory for all your AIs. Tell Claude, ChatGPT or Grok something once and th… |
+| 2026-12-28 05:49:32 | [io.github.ramanudgiri/tpm-compass](https://github.com/ramanudgiri/raman-portfolio) | TPM Compass | 1.0.0 | Published TPM Compass guidance for TPMs: frameworks, kits, templates and poster… |
+| 2026-12-28 05:52:35 | io.github.takeashop2-rgb/jp-agent-toolkit | JP Agent Toolkit | 1.0.0 | Verify Japanese companies, invoice numbers, postal codes, holidays and business… |
+| 2026-12-28 05:53:58 | com.citesprout/ai-view | Citesprout AI View | 1.0.0 | Check what AI crawlers can read on any public web page. |
+| 2026-12-28 05:54:58 | dev.workers.striven.ask-rtf/filters | Remember the Filter | 1.0.0 | HVAC air filters: live sizes, MERV, maker specs, prices, cut-to-fit sizes and q… |
+| 2026-12-28 05:55:39 | [io.github.benthepythondev00/usgs-quakes-hour-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | USGS Real-Time Earthquakes Scraper: Liv… | 1.0.0 | USGS past-hour earthquakes as JSON: magnitude, place, event ID, URL, review sta… |
+| 2026-12-28 05:56:21 | com.partyonbici/party-onbici | Party Onbici | 1.0.0 | Find group bike rides, plan cycling routes with their weather, and organise rid… |
+| 2026-12-28 06:00:18 | xyz.electricpeace/electric-peace | Electric Peace | 1.0.0 | Order custom art QR codes, GIFs, avatars and YouTube thumbnails via Stripe Chec… |
+| 2026-12-28 06:01:16 | [io.github.ethandong16/chrome-cdp](https://github.com/ethandong16/chrome-cdp) | chrome-cdp | 0.12.0 | Control local Chrome with accessibility snapshots, page actions, and screenshot… |
+| 2026-12-28 06:01:16 | [io.github.gewenbo01-debug/spendguard-x402](https://github.com/gewenbo01-debug/spendguard-x402) |  | 1.0.0 | AI Agent Wallet, x402 Budget, EIP-3009 TTL & ERC-20 Allowance Policy Firewall (… |
+| 2026-12-28 06:01:58 | [io.github.benthepythondev00/coinbase-exchange-products-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Coinbase Exchange Products Scraper: Pai… | 1.0.0 | Coinbase Exchange products and pairs as JSON: status, increments and order flag… |
+| 2026-12-28 06:04:36 | [io.github.benthepythondev00/cisa-kev-catalog-list2-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | CISA KEV Catalog List2 Scraper: Exploit… | 1.0.0 | CISA KEV records as JSON: CVE ID, vendor, product, due date, CWE, ransomware fl… |
+| 2026-12-28 06:05:36 | com.genfootage/genfootage |  | 1.0.0 | AI-generated 4K/1080p B-roll and stock footage search MCP server. |
+| 2026-12-28 06:06:44 | [io.github.benthepythondev00/homebrew-formulae-list2-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Homebrew Formulae List2 Scraper: Packag… | 1.0.0 | Homebrew formulae as JSON: name, url, tap, desc, license, flags, revision. |
+| 2026-12-28 06:12:09 | [io.github.ftw-ag/ftw](https://github.com/ftw-ag/fair-trade-window-public) | FTW.AG | 0.3.1 | Wallet-signed offer discovery and atomic settlement for unique assets on Sui te… |
+| 2026-12-28 06:14:05 | io.numberless/numberless | Numberless | 1.0.0 | MCP for social media management across 30+ platforms, by chatting with your AI… |
+| 2026-12-28 06:14:14 | [io.github.bynanci/atelier](https://github.com/bynanci/atelier) | Atelier · Paint in words | 1.5.0 | One-pass sketch prompts, painters’ stories and design tokens from 48 public-dom… |
+| 2026-12-28 06:14:21 | com.minionarts/mcp | MinionArts MCP | 1.0.0 | Plan storyboards, manage creative projects, and run image and video workflows i… |
+| 2026-12-28 06:14:48 | org.referencesource/vehicle-recalls-by-vin | Is my car recalled? NHTSA recall campai… | 1.0.0 | A VIN decoded, and NHTSA's recall campaigns for that vehicle with its own defec… |
+| 2026-12-28 06:16:58 | ai.trillet/mcp | Trillet MCP | 0.16.6 | Build, test and manage Trillet voice AI agents from assistants that support MCP. |
+| 2026-12-28 06:17:32 | [io.github.crisp-studio-free/crisp-elemport](https://github.com/crisp-studio-free/crisp-elemport) | Crisp ElemPort | 1.0.0 | HTML/Tailwind to Elementor Flexbox Container JSON converter: CLI + local MCP se… |
 
 ## Data source
 
