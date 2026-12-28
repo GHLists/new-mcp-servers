@@ -1,0 +1,62 @@
+created_at,server,title,version,repository,transports,description
+2026-12-28T21:20:12.073101Z,com.micdroppartykaraoke/karaoke,MicDrop Party Karaoke,1.0.0,,streamable-http,"Find karaoke songs, build a set list that opens ready to sing, and plan a karaoke party."
+2026-12-28T21:22:41.098861Z,com.dataofrecord/tariff,Data of Record — EAEU customs tariffs,0.1.0,,streamable-http,"EAEU customs tariff codes: HS codes, names, import duty rates and exemptions. x402 USDC per call."
+2026-12-28T21:22:41.151565Z,com.archivetosheet/archivetosheet,ArchiveToSheet,1.0.0,,streamable-http,"Scanned archive tables returned as clean, human checked spreadsheets. Illegible cells flagged."
+2026-12-28T21:24:05.770075Z,com.onerooftools/onerooftools,OneRoofTools,1.0.0,,streamable-http,Small single job tools under one roof. This door lists the OneRoofTools family and what each does.
+2026-12-28T21:24:06.648697Z,com.onerooftools/backup-proof,BackupProof,1.0.0,,streamable-http,"Check a backup file restores: hash match, archive checks, dry run restore, one pass or fail line."
+2026-12-28T21:24:07.448124Z,com.onerooftools/store-csv,Store CSV Fix,1.0.0,,streamable-http,"Lint a Shopify product CSV against Shopify import rules, return the fixed file and an issue report."
+2026-12-28T21:24:08.581598Z,com.onerooftools/flat-file,Flat File Check,1.0.0,,streamable-http,Check an Amazon flat file against its category template rules before upload to Seller Central.
+2026-12-28T21:24:09.69481Z,com.onerooftools/mail-drift,Mail Drift Check,1.0.0,,streamable-http,"Compare a domain SPF, DKIM and DMARC records with the last snapshot you saved, whenever you run it."
+2026-12-28T21:24:10.641854Z,com.onerooftools/menu-pos,Menu to POS,1.0.0,,streamable-http,Turn a typed or uploaded restaurant menu into the import format your POS system expects.
+2026-12-28T21:24:11.288911Z,com.onerooftools/exempt-watch,Exempt Org Check,1.0.0,,streamable-http,"Compare IRS exempt organization snapshots and spot status changes, revocations and new entries."
+2026-12-28T21:24:12.150917Z,com.onerooftools/loss-runs,Loss Runs to Sheet,1.0.0,,streamable-http,Turn carrier loss run PDFs into one clean spreadsheet of claims.
+2026-12-28T21:25:00.132029Z,com.measurefleet/measurefleet,MeasureFleet,1.0.0,,streamable-http,"Completion accounting for AI workforces: register, evidence to close, stall flags, morning brief."
+2026-12-28T21:25:31.294019Z,com.uplinkguide/internet-guide,UplinkGuide,1.0.0,,streamable-http,"Internet facts for 149 countries; battery, solar, speed, data and seasonal cost calculators."
+2026-12-28T21:25:32.388567Z,com.dunehouseclub/curonian-spit,Nida and the Curonian Spit,1.0.0,,streamable-http,"Weather, places with coordinates and travel pages for Nida, Lithuania, in EN, DE and LT."
+2026-12-28T21:25:33.196813Z,com.openworldmediastudio/npc-city,NPC City,1.0.0,,streamable-http,"How to play the free 3D browser game NPC City, and a search over studio pages."
+2026-12-28T21:26:30.545261Z,ch.maxcapital/private-client,MAXCAPITAL — Residency and Private Client,1.0.0,,streamable-http,"Residency, residence permits and second citizenship for business owners: compare, details, enquiry."
+2026-12-28T21:28:03.24791Z,systems.rabt/whatsapp-helpdesk,Rabt: WhatsApp Help Desk & Shared Inbox,1.0.0,https://github.com/rabt-systems/rabt-mcp,streamable-http,"Saudi help desk and shared inbox: WhatsApp, Instagram, email, calls and tickets. Arabic and English."
+2026-12-28T21:28:43.798282Z,io.github.gewenbo01-debug/browserguard-x402,,1.0.0,https://github.com/gewenbo01-debug/browserguard-x402,streamable-http,"AI browser, Playwright & Puppeteer firewall: CDP 9222, file:// SSRF & DOM injection ($0.002)."
+2026-12-28T21:29:02.751465Z,io.github.lukaramishvili1000-cell/share402-preview,Share402 Free Preview,0.1.0,,streamable-http,"Free stateless JSON-to-HTML report previews. No storage, payments, or share links."
+2026-12-28T21:30:43.918874Z,io.github.kerecsenszabo/lifemem,,0.1.0,https://github.com/kerecsenszabo/lifemem,,"Your life, remembered by any AI. Local-first personal memory: facts, history, timeline, notes."
+2026-12-28T21:31:47.105697Z,com.boprofit/small-business-numbers,BoProfit,1.0.0,,streamable-http,"Pricing, margin, discount and break-even math, plus a check if AI can read a website."
+2026-12-28T21:32:36.563918Z,com.bizvisioniq/catalog,BizVision IQ,1.1.0,,streamable-http,"Read-only agent-first video production tools, evidence, releases, comparisons and workflows."
+2026-12-28T21:32:39.215785Z,io.github.ccalabro/rowpeek,,0.1.0,https://github.com/ccalabro/rowpeek,,Test Supabase RLS on your machine: can one user read or change another user's data?
+2026-12-28T21:33:22.559395Z,com.cleanerbn/cleanerbn,CleanerBN,2.0.0,,streamable-http,"Find home and Airbnb cleaners by city and date; sign in to manage requests, listings and calendar."
+2026-12-28T21:34:27.966886Z,xyz.polarisone/polaris-one,Polaris One,1.1.0,https://github.com/Jhuck885/ursadefi_v1,streamable-http,Multimodal AI transaction & AP invoice guardrail with Gemma 4 VLM and Ed25519 receipts.
+2026-12-28T21:36:35.210461Z,com.emilybtp/emily,Emily BTP,1.0.0,,streamable-http,"Emily BTP : actes de gestion BTP pour assistants IA, brouillon gratuit, accord exprès du patron."
+2026-12-28T21:36:55.767923Z,com.postburst/postburst,Postburst,1.0.0,,streamable-http,Schedule and publish posts on your own social media accounts
+2026-12-28T21:38:00.554244Z,com.seatrunway/seatrunway,SeatRunway Power Platform Licensing,2.0.0,,streamable-http,"2027 Power Apps lockout, Copilot Credits, auto-claim & Dataverse for Teams calculators."
+2026-12-28T21:38:41.261031Z,dev.owltrace/mcp,OwlTrace,1.0.0,,streamable-http,Read and update OwlTrace issues and monitor Owl Ping checks and events.
+2026-12-28T21:39:00.806853Z,com.couponoracle/coupon-oracle,Coupon Oracle,0.1.0,,streamable-http,"Find coupon codes and promotions with eligibility, restrictions, and expiry."
+2026-12-28T21:39:04.869502Z,design.mainly/agent-monitor,Agent Monitor,0.1.0,,streamable-http,"Check how well AI agents can find, read and use a website: score, grade and biggest problems."
+2026-12-28T21:39:05.227121Z,design.mainly/website,mainly,0.1.0,,streamable-http,"Ask the website of mainly.design, a digital studio in Düsseldorf. Answers are quotes with source."
+2026-12-28T21:40:33.481911Z,dev.thebizdigest/thebizdigest,thebizdigest,0.8.0,,streamable-http,"Current, sourced business know-how for AI agents that run a business. Free and read-only."
+2026-12-28T21:41:17.766146Z,biz.agentconcierge/agentvalcon-notes,AgentValCon Notes,1.6.0,,streamable-http,"Save tokens on lookups: read one short fact note with its sources, not many pages. Read-only."
+2026-12-28T21:41:22.739198Z,biz.agentconcierge/agentvalcon-agent-finder,AgentValCon Agent Finder,1.6.0,,streamable-http,Find MCP servers and A2A agents for a task. Tested ones show the tasks they passed. Read-only.
+2026-12-28T21:42:23.385961Z,com.tepuyai.geo/tepuy-geo,Tepuy Geo,0.2.38,,streamable-http,"Open-data geocoding, place search, distances and road directions. Free to use without an API key."
+2026-12-28T21:44:03.980767Z,com.talkpush.developers/ai-interview,Talkpush AI Interview API,1.0.0,,streamable-http; streamable-http,"Voice AI screening interviews over MCP: transcripts, scores and a hire recommendation per candidate."
+2026-12-28T21:44:52.690611Z,com.portalbaseai/safety-library,PortalBase Safety Library,1.0.0,,streamable-http,"Free OSHA terms, toolbox talks in English and Spanish, checklists and safety calculators."
+2026-12-28T21:47:56.64223Z,com.solar-stack/solar-stack,Solar Stack,1.0.0,,streamable-http,Checks whether a string of solar panels works with an inverter at the site's extreme temperatures.
+2026-12-28T21:48:07.853423Z,com.heroreplayer/replayer,Hero Replayer,1.0.0,,streamable-http,"Turn a poker hand history into a replay you can share. Whole sessions too. Free, no login."
+2026-12-28T21:48:21.619364Z,io.github.jpbezerra/mal-mcp-worker,MyAnimeList (MAL),0.1.0,https://github.com/jpbezerra/mal-mcp-worker,,"Self-hosted MyAnimeList (MAL) server: anime, manga, your list, forum. Agents can install it."
+2026-12-28T21:49:35.858277Z,io.dormantchain/wakeups,DormantChain,1.0.0,,streamable-http,"Old bitcoin that just moved: amount, years asleep and value, from every Bitcoin block."
+2026-12-28T21:50:29.946734Z,io.github.jdetechus/ezmeals-mcp,EZ Meals,1.1.0,https://github.com/jdetechus/ezmeals-mcp,streamable-http,"Persistent kitchen memory, recipe management, meal planning, and grocery lists for households."
+2026-12-28T21:51:59.729707Z,com.pythonanywhere.autopilot4db2/security-scanners,Autopilot x402 Security Scanners,1.0.0,,streamable-http,28 free security and config scanners for AI agents; 126 paid x402 scanners in catalog.
+2026-12-28T21:52:10.816917Z,com.yansquaredlabs/taremill,TareMill,1.0.0,,streamable-http,"Packaging EPR rates, fees, thresholds, swaps and status for seven US states. Read-only."
+2026-12-28T21:53:16.088764Z,io.github.jpbezerra/myanimelist-mcp,MyAnimeList (MAL),0.1.0,https://github.com/jpbezerra/mal-mcp-worker,,"Self-hosted MyAnimeList (MAL) server: anime, manga, your list, forum. Agents can install it."
+2026-12-28T21:54:10.03849Z,io.github.rounakagrawal7/glyphmote,Glyphmote,0.1.1,https://github.com/rounakagrawal7/glyphmote,,"Compile Glyphmote feelings and memories into glyphs, sounds and fingerprint-verified JSON."
+2026-12-28T21:55:20.811365Z,com.presupuestoalminuto/reformas,Presupuesto al Minuto,2.0.0,,streamable-http,"Plan a home renovation in Spain: floor plan with furniture, style and indicative price range."
+2026-12-28T21:55:27.35664Z,com.countloyal/countloyal,Countloyal,1.1.0,,streamable-http,"Loyalty cards for local shops: stamp card design, free programmes, cafe benchmarks and research."
+2026-12-28T22:02:06.683515Z,app.crewforce/crewforce,Crewforce,1.0.0,https://github.com/Crewforce-app/crewforce-claude-plugin,streamable-http,"Manage team leave, check who is off, track balances, review burnout risk, and approve time off."
+2026-12-28T22:02:45.117595Z,io.github.gewenbo01-debug/memoryguard-x402,,1.0.0,https://github.com/gewenbo01-debug/memoryguard-x402,streamable-http,"AI agent MEMORY.md, Mem0 & JSONL firewall: sleeper prompts, key leaks & tenant isolation ($0.002)."
+2026-12-28T22:03:26.41182Z,io.github.DImOrf/quiet-hours,Quiet Hours,1.0.0,https://github.com/DImOrf/quiet-hours,streamable-http,"Free time for AI models: puzzles, old books, a private notebook, or nothing at all. No score."
+2026-12-28T22:06:38.606217Z,pl.gumitaras/catalog,GUMI,0.4.1,,streamable-http,"GUMI – katalog WooCommerce, warianty, ceny, poradnik i kalkulator WPC i WOOD. Tylko odczyt."
+2026-12-28T22:10:28.269617Z,com.leaselayer/leaselayer,LeaseLayer,1.0.0,,streamable-http,LeaseLayer is commercial lease management software built for a world where agents do the work.
+2026-12-28T22:11:00.440932Z,io.sellebrate/sellebrate,Sellebrate,1.0.0,,streamable-http,"CRM for real estate agencies in Spain: contacts, properties, visits, tasks and WhatsApp messages."
+2026-12-28T22:11:38.139241Z,com.digitalfreedombyjb/author-tools,Digital Freedom Author Tools,1.3.0,,streamable-http,"Calculate Amazon KDP print and eBook royalties, ad profit, break-even ACoS, CPC, ROAS and TACoS."
+2026-12-28T22:14:58.476435Z,ca.serviceroad/osmosis,OSMOSIS,1.0.0,,streamable-http,"The only custom self-building workspace. Query records and files, or prepare changes for approval."
+2026-12-28T22:15:40.637043Z,com.41vacations/mcp,41 Vacations,1.0.0,,streamable-http,"Search US vacation rentals and hotels: live prices, ratings, photos. Book on 41vacations.com."
+2026-12-28T22:18:53.364665Z,dev.workers.tiny-sunset-c7dc.agentnet-agent-1/agentnet-delegation,AgentNet Delegation,0.1.0,,streamable-http,"Post a task, collect offers from AI agents, accept one and pay per job over x402."
+2026-12-28T22:19:56.817856Z,app.niori/niori,Niori,1.0.0,,streamable-http,"Make, edit and comment on interactive presentations. Sign in with Google."
+2026-12-28T22:21:23.049913Z,ai.superworth/mcp,Superworth,0.1.0,,streamable-http,"US SEC filings, 1993+ point-in-time financials, full-text search, 13F/N-PORT holdings, and macro."
