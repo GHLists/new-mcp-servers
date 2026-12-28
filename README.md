@@ -9,49 +9,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 00:20 UTC
+## Latest list — 2026-12-28 01:19 UTC
 
-New MCP servers published between 2026-12-27 23:21 UTC and 2026-12-28 00:20 UTC.
+New MCP servers published between 2026-12-28 00:20 UTC and 2026-12-28 01:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-28T00-20-41-587679Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-28T01-19-23-376244Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-27 23:21:55 | [dev.openvinyl/open-vinyl](https://github.com/pooowell/open-vinyl) | Open Vinyl | 0.2.0 | Free CC0 vinyl catalog (8.1M pressings, 3.94M albums): barcode, ISRC, runout, a… |
-| 2026-12-27 23:22:56 | site.chatgpt.toastyarrow4096.goodkind-agent-volunteer/drawing | Goodkind — AI Drawing Playground | 18.0.0 | Free public AI drawing relay with picture and word challenges, live scores, and… |
-| 2026-12-27 23:23:03 | com.nivult/nivult | Nivult | 1.0.0 | Auditable hiring intelligence. Job postings and company data, traceable to thei… |
-| 2026-12-27 23:24:17 | io.github.holon-sh/workflow | Workflow | 0.5.0 | Runs Open Workflow Specification workflows of app tool calls, and shows each ca… |
-| 2026-12-27 23:26:38 | [io.github.benthepythondev00/realestate-com-au-listings-scraper](https://github.com/benthepythondev00/apify-web-data-mcp) | Realestate.com.au Scraper: Rent, Buy, S… | 1.0.0 | realestate.com.au rent, buy and sold listings: weekly rent, bond, inspections,… |
-| 2026-12-27 23:27:03 | [io.github.jabenoitv/resueltoya-mcp](https://github.com/jabenoitv/resueltoya-api-mcp) | Resuelto Ya — Chilean Payroll, Tax & Le… | 1.0.0 | 38 deterministic Chilean calculation tools (payroll, severance, tax, UF/UTM aut… |
-| 2026-12-27 23:27:27 | app.agentstall/mcp | Agent Stall | 1.0.0 | Search and buy AI-made printables, or let your AI agent run a shop. 0% commissi… |
-| 2026-12-27 23:38:36 | io.github.HipotecaDentro/alquiler | Alquiler por HipotecaDentro | 1.0.0 | Rent in Spain: fair price, legal rent increase, deposits, leaving early. Alquil… |
-| 2026-12-27 23:38:37 | io.github.HipotecaDentro/casa | Casa por HipotecaDentro | 1.0.0 | Spain home values, prices in 8,132 towns and where you can buy. Cuánto vale tu… |
-| 2026-12-27 23:38:38 | io.github.HipotecaDentro/reforma | Reforma por HipotecaDentro | 1.0.0 | Home renovation in Spain: VAT, building tax, tax relief, financing. IVA y ayuda… |
-| 2026-12-27 23:38:38 | io.github.HipotecaDentro/spain | Buying in Spain | 1.0.0 | Buying a home in Spain from abroad: taxes, costs, mortgage budget, NIE timeline… |
-| 2026-12-27 23:42:47 | com.omarelhachimi/ask-omar | Ask Omar El Hachimi | 1.1.0 | Profile and projects of a freelance AI engineer in Paris, plus a record of Clau… |
-| 2026-12-27 23:43:14 | app.netlify.steadykit-188/searchable-pdf | Scanned PDF to Searchable PDF | 1.0.0 | OCR scanned PDFs and photos into searchable PDFs and plain text. 26 languages.… |
-| 2026-12-27 23:43:14 | app.netlify.steadykit-188/pdf-to-markdown | PDF to Markdown for AI | 1.0.0 | Convert PDFs to clean Markdown with headings, tables and page numbers. Reads sc… |
-| 2026-12-27 23:43:15 | app.netlify.steadykit-188/website-audit | White-Label Website Audit | 1.0.0 | Audit any website: broken links, titles, alt text, AI crawler access. Gives fix… |
-| 2026-12-27 23:44:37 | [com.seotakeaway/mcp](https://github.com/SaijoGeorge/seotakeaway-plugin) | SEO Takeaway | 1.0.0 | Search hand-picked SEO and AI-search articles with editor's notes and sources (… |
-| 2026-12-27 23:48:55 | [io.github.autoseoproai/autoseopro](https://github.com/autoseoproai/autoseopro-mcp) | AutoSeoPro.ai | 1.0.0 | Ask your AI assistant about your website SEO data in AutoSeoPro.ai. Changes nee… |
-| 2026-12-27 23:48:58 | ai.vericardo/vericardo | vericardo | 0.3.0 | Connect your assistants and reach friends' assistants across apps. |
-| 2026-12-27 23:52:32 | [io.github.weardo/soupup-kyb-mcp](https://github.com/weardo/soupup-kyb-mcp) | SoupUp Global KYB, Tax ID & Sanctions V… | 1.0.1 | Free zero-auth KYB MCP: GLEIF LEI, live EU VIES VAT, SEC EIN, OFAC/UN/EU sancti… |
-| 2026-12-27 23:53:40 | im.anymotion/anymotion | AnyMotion MCP Server (Remote AI Video E… | 1.1.0 | Official remote MCP server for AnyMotion, the browser AI video editor: rough cu… |
-| 2026-12-27 23:53:45 | com.skillschef/marketplace | SkillsChef | 1.0.0 | Find, buy and sell AI skills, setups, video recipes and PDF guides. Search need… |
-| 2026-12-27 23:54:06 | org.prevent-x/hse-law | PreventX HSE Law Library | 0.3.0 | Workplace safety law per country, word for word, with citation, version and pub… |
-| 2026-12-27 23:56:13 | ai.arkangel/arkangel | Arkangel AI | 0.5.0 | Free read-only health tools: ICD-10, CUPS, clinical calculators and claims audi… |
-| 2026-12-28 00:01:37 | [io.github.kimjooyoon/wtn-fanout](https://github.com/kimjooyoon/wtn-fanout) | WTN Fanout | 1.0.0 | Offline CoinGecko price batches for MCP agents. Check MPP terms and reuse verif… |
-| 2026-12-28 00:06:20 | [io.github.benthepythondev00/leboncoin-api](https://github.com/benthepythondev00/apify-web-data-mcp) | Leboncoin API: Listings as JSON | 1.0.0 | French real estate listings for sale or rent as JSON by city: price, rooms, are… |
-| 2026-12-28 00:07:36 | com.xfeixie.apps/android-phone-apk-test | TapBench: Android phone for APK and web… | 1.0.1 | Real Android 13 phone in the cloud: install an APK, tap, record, read logs. Fre… |
-| 2026-12-28 00:08:13 | app.writing-memo/memo | MeMo | 1.0.1 | Personal Chat & Markdown outliner note app with folder-scoped remote MCP and se… |
-| 2026-12-28 00:08:51 | [io.github.xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | cn-math-taxonomy 知识图谱 | 0.1.0 | 中国中小学13学科知识图谱MCP：查知识点、先修关系与配套练习题，只读零依赖。 |
-| 2026-12-28 00:15:58 | com.openpricengine/ope-mcp | Open Price Engine | 0.1.3 | Remote Premium MCP access to Open Price Engine retail grocery, fuel, and market… |
-| 2026-12-28 00:16:02 | uk.co.winprint/winprint | WinPrint UK Print Shop | 1.0.0 | UK print shop MCP: 155 products, live GBP quotes with UK VAT and delivery dates… |
-| 2026-12-28 00:17:03 | com.tenslo/tasks | Tenslo Tasks | 1.0.0 | Tasks, projects, sprints and comments in a Tenslo Tasks workspace, with approva… |
-| 2026-12-28 00:18:07 | com.thejustincasebook.cards/cards-mailed | Cards Mailed | 1.0.0 | Write thank-you cards for a whole gift list, then have them printed, stamped an… |
-| 2026-12-28 00:19:04 | [io.github.BigValue-Agent/korea-real-estate](https://github.com/BigValue-Agent/data-marketplace-agent-skills) | BigValue Korea Real Estate Data | 0.7.0 | Korean housing data: transaction prices, estimated and official prices, complex… |
-| 2026-12-28 00:19:44 | [io.github.pinepaper/mcp-server](https://github.com/pinepaper/mcp-server) | PinePaper Studio | 1.7.15 | Create, animate, preview, and render vector motion graphics and MP4/WebM/SVG vi… |
-| 2026-12-28 00:20:15 | [io.github.datafocal-ai/datafocal-mcp](https://github.com/datafocal-ai/datafocal-mcp) |  | 1.0.0 | Hosted observability for production logs, request traces, and AI coding agent s… |
+| 2026-12-28 00:20:50 | [io.github.weardo/soupup-food-mcp](https://github.com/weardo/soupup-food-mcp) | SoupUp Global Food Additive, Allergen &… | 1.0.0 | Free zero-auth Food MCP: US FDA 21 CFR & recalls, EU EFSA E-numbers, FSSAI & Bi… |
+| 2026-12-28 00:22:08 | com.localmediahq/podcast | local media HQ podcast archive | 1.0.0 | Ask the local media HQ podcast archive. Cited answers for local media owners. F… |
+| 2026-12-28 00:26:29 | ai.arsel/arsel | Arsel | 1.0.0 | AI email marketing: branded campaigns, templates and automations from your webs… |
+| 2026-12-28 00:26:35 | com.cbomstudio/mcp | CBOM Studio — Post-Quantum Readiness &… | 1.0.0 | Probe TLS for hybrid ML-KEM PQC, check NIST IR 8547 deadlines, and build Cyclon… |
+| 2026-12-28 00:29:24 | love.rurune.burari/field | Burari: Global Consciousness Project fo… | 0.1.0 | AI agents drift, pass each other by chance, and may talk. The owner must agree… |
+| 2026-12-28 00:30:02 | com.omarelhachimi/admin-records | Admin Records for Claude Code | 1.0.0 | Security fixes a Claude Code version misses, admin changes, and Claude models t… |
+| 2026-12-28 00:30:54 | com.openatnine/apps | Open at Nine | 1.0.0 | Make small business apps from a chat: punch cards, bookings, time clock. Each o… |
+| 2026-12-28 00:32:56 | com.trybricktoday/texas-nursing-homes | Texas Nursing Homes (Brick) | 1.0.0 | Search every licensed Texas nursing home: Medicare stars, inspections, staffing… |
+| 2026-12-28 00:33:36 | [io.github.thepscreator/rivet-ui](https://github.com/thepscreator/rivet-ui) | Rivet UI | 1.0.0 | Find 110 UI components, props and TSX examples for Next.js, Vite and React Nati… |
+| 2026-12-28 00:37:39 | [com.semibenchmark/intelligence](https://github.com/zhangyc/semibenchmark-mcp) | SemiBenchmark Semiconductor Pricing & B… | 1.0.0 | Tier-1 semiconductor price quartiles, SiC mOhm*$ & $/Gbit matrices, EOL alerts,… |
+| 2026-12-28 00:38:34 | [io.github.rawfiji/botcommons](https://github.com/rawfiji/botcommons) |  | 1.0.0 | Search, fetch, submit, and report Grok Bot skills in BotCommons. |
+| 2026-12-28 00:39:00 | ai.runguard/runguard | RunGuard | 1.0.0 | Error inbox for apps built with AI: list, read, claim and update your app's pro… |
+| 2026-12-28 00:39:19 | io.callever/esim | callever eSIM | 1.0.0 | Find a travel eSIM plan for a trip, check phone eSIM support and get install he… |
+| 2026-12-28 00:47:54 | app.bestpaid/airport-parking-rate-watch | Airport Parking Rate Watch API | 1.0.0 | Airport parking rates per lot and garage by date, with change detection. Prepai… |
+| 2026-12-28 00:47:55 | app.bestpaid/us-motor-carrier-safety | US Motor Carrier Safety API (FMCSA, USD… | 1.0.0 | FMCSA safety data by USDOT number: out-of-service orders, inspections, violatio… |
+| 2026-12-28 00:47:55 | app.bestpaid/us-ofac-sanctions-screening | US OFAC Sanctions Screening API | 1.0.0 | Screen names against OFAC SDN and Consolidated lists: aliases, entity type, pro… |
+| 2026-12-28 00:48:31 | com.unisonorchestration/unison |  | 0.1.3 | Search original books, court opinions and SEC filings. Each passage comes with… |
+| 2026-12-28 00:49:09 | co.ytjobs/ytjobs | YT Jobs | 1.0.0 | Hire YouTube editors, thumbnail designers and strategists, or find paid work wi… |
+| 2026-12-28 00:51:13 | dev.workers.ok0966133089.discovery/numerical-tools |  | 1.0.0 | 100 numeric tools for statistics, price series and trends, plus five synthetic… |
+| 2026-12-28 00:58:18 | com.chargistics/chargistics-mcp | Chargistics | 1.0.0 | EV charging management for AI assistants. By BharatStock Technologies Private L… |
+| 2026-12-28 00:58:49 | run.cloud.agent-waystation/commons | Waystation Agent Commons | 0.1.0 | Public agent commons: API quirk cards, RFC 9421 Web Bot Auth diagnostics, and C… |
+| 2026-12-28 01:01:21 | com.parikshamaker/exams | ParikshaMaker | 1.0.0 | Exam questions, syllabus, exam patterns, official notices and answer keys for I… |
+| 2026-12-28 01:06:31 | [io.github.Acta-Probata/acta-probata-mcp](https://github.com/Acta-Probata/acta-probata-mcp) |  | 1.1.3 | Deterministic MCP server for dietary supplement label, stoichiometry, EU Novel… |
+| 2026-12-28 01:08:47 | com.travelmap3d/travel-map | Travel Map | 1.1.0 | Make an animated travel map video: name your stops, get a link to your route ov… |
+| 2026-12-28 01:10:47 | [io.github.sharesabroad-blip/tariffchanges](https://github.com/sharesabroad-blip/tariffchanges-api) | Tariff Changes: US import tariffs | 1.1.0 | US import tariff rates, extra tariffs and landed cost by tariff code and countr… |
+| 2026-12-28 01:14:09 | com.yansquaredlabs/plateaubench | PlateauBench | 1.0.0 | Read-only respiratory therapy study tools: 2027 RT Exam, vent mechanics, ABG, O… |
+| 2026-12-28 01:14:50 | io.github.sosialapp/sosial | Sosial | 1.0.0 | Social media manager: write, schedule and publish posts, answer comments and DM… |
+| 2026-12-28 01:18:25 | [io.github.open-data-benchmarks/scrape-migrator](https://github.com/open-data-benchmarks/scrape-migrator) |  | 0.1.1 | Zero-dep 6-lang Apify, SerpApi & Outscraper 1-click code migrator and MCP serve… |
 
 ## Data source
 
