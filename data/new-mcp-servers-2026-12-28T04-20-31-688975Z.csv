@@ -1,0 +1,43 @@
+created_at,server,title,version,repository,transports,description
+2026-12-28T03:22:15.507656Z,dev.agentparts/catalog,Agent Parts,1.0.0,,streamable-http,"Search agent tools, APIs and MCP servers by interface and read dated profiles with source links."
+2026-12-28T03:27:39.825418Z,io.github.liongpu/rook,Rook,1.0.0,https://github.com/liongpu/rook,,"OS-sandboxed Rust headless browser with V8, prompt-injection filter, and 32 MCP tools."
+2026-12-28T03:28:27.188237Z,rip.inference/inference-rip,Inference.rip · AI model memorial,1.0.0,,streamable-http,"Explore AI model histories, API deprecations and visitor memories. Light a candle with consent."
+2026-12-28T03:29:26.042678Z,com.mailaletter/mail-a-letter,Mail A Letter,2.2.0,,streamable-http,Prepare postal letters you review and send at mailaletter.com; check balance and letter status.
+2026-12-28T03:31:56.500346Z,io.github.opengov-data/public-data,"OpenGov Data: tenders, companies, providers and jobs",1.0.0,,streamable-http,"Brazil tenders and companies, SAM.gov, US NPI and job boards. Paid Actors via Apify's MCP server."
+2026-12-28T03:31:58.312539Z,ai.celesty/celesty,Celesty,1.0.0,,streamable-http,"Mobile bug reports people circle on their phone, with the evidence your coding agent needs to fix"
+2026-12-28T03:34:11.927887Z,ai.dreach.hiring/whos-hiring,Who's Hiring,1.0.0,,streamable-http,"Find US companies hiring for a role or in a state, and how long each job has been open. Free."
+2026-12-28T03:36:22.98406Z,com.richteg/trips,"RICHTEG Trips (sights: open or closed, what to see, day trips)",0.5.2,,streamable-http; streamable-http,"Is a museum or castle open that day, what to see nearby, Czech day trips. x402 on Base."
+2026-12-28T03:38:36.62629Z,com.emerato.agentfront/local-services,AgentFront: local service prices,1.0.0,,streamable-http,"What US local services charge, counted from their own websites. Checks any business site. No key."
+2026-12-28T03:41:08.743539Z,com.patientbillcheck/medical-bill-check,Patient Bill Check,1.0.0,,streamable-http,"Check 2027 Medicare rates, denial codes, and nonprofit hospital charity care policies."
+2026-12-28T03:42:06.060233Z,com.freeurlindexer/free-url-indexer,Free URL Indexer,1.0.0,,streamable-http,"Read-only MCP server for Free URL Indexer guides, comparisons, offers, and indexing observations."
+2026-12-28T03:42:27.165652Z,com.joinloden/loden,Loden,0.5.0,,streamable-http,"Finds the right AI skill for a job, asks what matters first, then checks the work. 1,869 skills."
+2026-12-28T03:44:04.77857Z,ai.vibefather/vibefather,VibeFather,0.4.0,https://github.com/liyupi/vibefather,streamable-http,"1,100+ live-demo website templates, UI components, 60fps motion effects & 80 DESIGN.md hubs."
+2026-12-28T03:44:12.94352Z,page.pygmalion.ferry/ferry,Ferry Cloud,1.0.0,,streamable-http,"One address that gives ChatGPT, Claude and Gemini the same memory, skills, PC and Android phone."
+2026-12-28T03:45:32.026336Z,ai.scan2junk/public-services,Scan2Junk AI,0.1.0,,streamable-http,"Find removal items, check Greater Boston service eligibility and windows, and read disposal guides."
+2026-12-28T03:45:34.735014Z,io.github.1PedroGabriel/midas,Midas: visual UI design editor,0.4.0,https://github.com/1PedroGabriel/midas,,Visual UI design editor for web apps: point at an element and your coding agent edits the code.
+2026-12-28T03:45:52.971296Z,com.clipalytics/studio,ClipAlytics,1.0.0,,streamable-http,"Sales insights, shoot planning and catalogue management for adult clip creators."
+2026-12-28T03:46:35.61779Z,com.remmap/remmap,RemMap,0.4.3,https://github.com/remmapai/remmap,,"Local MCP server to audit AI agents, MCP configs, skills, models, infra, and Snowflake."
+2026-12-28T03:46:56.573858Z,io.github.askie/foratopo,Foratopo,1.0.1,https://github.com/askie/foratopo-agents,,Compare mushroom fruiting forecasts and show forest patches on a paired phone’s 3D map.
+2026-12-28T03:47:45.664666Z,app.myhomescore/home-planner,HomeScore Home Planner,1.0.0,,streamable-http,"Estimate home project costs, prioritize findings and plan maintenance and savings."
+2026-12-28T03:50:56.044462Z,io.github.JoeProAI/grokdisk,GrokDisk,0.2.0,https://github.com/JoeProAI/grokdisk-plugin,streamable-http,"Share memories, files and timestamped video across AI agents with owner controls."
+2026-12-28T03:51:10.549526Z,ai.portablecontext/pcd,PCD (Portable Context Deck),1.0.0,https://github.com/d3lanight/pcd,streamable-http,Your portable context layer — load it into any AI.
+2026-12-28T03:52:04.903367Z,com.typelaps/projects,TypeLaps,1.1.0,,streamable-http,"Find real project stacks, compare architecture maps and check setup guides with source links."
+2026-12-28T03:55:15.01316Z,io.github.kimjooyoon/wtn-entry,WTN Entry,1.2.0,https://github.com/kimjooyoon/wtn-agent-plugins,,"Check GitHub bounty payment evidence, prize pool costs and Taskmarket entry limits offline."
+2026-12-28T03:55:46.627657Z,com.sparrowplugins/fmla-leave-log,Sparrow FMLA Leave Log,1.0.0,,streamable-http,"See how much FMLA leave each employee has left, including under the rolling 12-month method."
+2026-12-28T03:55:46.937116Z,com.sparrowplugins/cobra-notice-dates,Sparrow COBRA Notice Dates,1.0.0,,streamable-http,"See when each COBRA notice, election and first payment is due after someone loses coverage."
+2026-12-28T03:55:47.240688Z,com.sparrowplugins/i-9-dates,Sparrow I-9 Dates,1.0.0,,streamable-http,"See when each Form I-9 is due, needs reverification, or no longer has to be kept."
+2026-12-28T03:55:47.535045Z,com.sparrowplugins/hazardous-waste-dates,Sparrow Hazardous Waste Dates,1.0.0,,streamable-http,See which hazardous waste containers have to ship and which manifests are not back.
+2026-12-28T03:55:47.857654Z,com.sparrowplugins/grant-report-dates,Sparrow Grant Report Dates,1.0.0,,streamable-http,See which grant report is due next and compare money spent with time gone.
+2026-12-28T03:55:50.221803Z,io.github.DattaDhebe/dashdom,DashDOM,0.1.0,https://github.com/DattaDhebe/dashdom,,"Browse pages, fill multilingual forms and extract JavaScript results with a local headless browser."
+2026-12-28T03:58:12.744902Z,io.github.SUPERHUANG2/citecheck,CiteCheck AI Search Visibility Auditor,1.1.0,https://github.com/SUPERHUANG2/citecheck,streamable-http,"Audit websites for AI Search crawler access, WAF blocks, and raw SSR HTML quotability."
+2026-12-28T03:59:16.729348Z,io.github.git-ljp/interviewfit-mcp,InterviewFit MCP,0.1.0,,streamable-http,"JD-resume gap analysis, interview follow-ups, and STAR bullet rewriting for backend engineers."
+2026-12-28T03:59:22.726588Z,io.github.getrodinia/rodinia,Rodinia,1.0.0,https://github.com/getrodinia/rodinia-cursor-plugin,streamable-http,"One MCP for Meta Ads, Google Ads, Shopify, Klaviyo, QuickBooks, GA4 and more, with approved writes."
+2026-12-28T04:01:33.255162Z,com.thin9/mcp,THIN9,1.0.0,https://github.com/head77x/thin9-mcp,streamable-http,Free ngrok alternative for AI agents: internal IP HTTPS and passcode-protected static shares.
+2026-12-28T04:01:36.088474Z,com.geoaipilot/robots-llms-checker,robots.txt and llms.txt Checker by GEOAIPilot,0.1.0,,streamable-http,"Check, test and draft robots.txt and llms.txt, and see which AI crawlers your rules allow."
+2026-12-28T04:01:51.337635Z,ru.incamp/incamp,incamp — детские лагеря,0.5.6,,streamable-http,"Детские лагеря и смены. Find kids’ camps in Russia by age, dates, price and availability."
+2026-12-28T04:03:59.265124Z,io.github.Anbongu/nagne-mcp,Nagne B2B & Pan-Asia Market Alpha MCP,3.0.0,https://github.com/Anbongu/nagne-mcp,streamable-http; streamable-http; streamable-http; streamable-http; streamable-http; streamable-http,"Pure-HTTP MCP for 7-ATS B2B buying signals, jobs, Pan-Asia crypto arbitrage, K-Beauty & K-Pop."
+2026-12-28T04:06:54.564385Z,com.rivtar/rivtar,Rivtar,1.0.0,,streamable-http; streamable-http; streamable-http,"Sales, stock, orders and receivables of your Rivtar business, plus writes if you allow them."
+2026-12-28T04:07:40.983677Z,com.getgaldo/galdo,Galdo,1.0.0,,streamable-http,Ask how your team handles a case. Answers come from steps Galdo learned automatically.
+2026-12-28T04:08:51.589502Z,io.github.JackDale7479/sellercopilot-audit-lite,SellerCopilot Audit Lite,0.1.0,https://github.com/JackDale7479/sellercopilot-audit-lite,,Free local MCP tool scoring eBay/Etsy/Amazon/Shopify listings 0-100 with concrete fixes.
+2026-12-28T04:09:32.908313Z,io.github.veilmerexyz/veilmere,Veilmere,0.1.0,https://github.com/veilmerexyz/veilmere,streamable-http,See what a Robinhood Chain wallet exposes and make one-time receiving addresses.
+2026-12-28T04:13:16.926686Z,com.bistrobuddy/food-network,BISTRO BUDDY,1.0.0,,streamable-http,"Find restaurants, events and vendor calls. Draft profiles, menus, jobs, specials and truck stops."
