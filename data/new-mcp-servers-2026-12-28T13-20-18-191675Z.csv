@@ -1,0 +1,68 @@
+created_at,server,title,version,repository,transports,description
+2026-12-28T12:20:50.028278Z,com.dailyraceedge/racing,Daily Race Edge,1.0.0,https://github.com/sovdevs/dre-mcp,streamable-http,"AI race verdicts, past record and signals for British and Irish horse racing."
+2026-12-28T12:22:52.413781Z,at.kuetech.backtesttrace/backtesttrace,BacktestTrace,0.2.0,,streamable-http,"Read-only reconciliation of fictional paper fills, allocated fees and audit exceptions."
+2026-12-28T12:23:26.691782Z,kr.eventmania/eventmania,이벤트 매니아 (EventMania),1.0.0,,streamable-http,"국내 경품 이벤트·체험단·서포터즈의 마감일, 경품, 응모방법을 검색하는 읽기 전용 MCP 서버"
+2026-12-28T12:23:46.641322Z,kr.cholab/payment-replay,BaseSlip Payment Replay,1.0.0,,streamable-http,Test duplicate refund webhooks with fictional balances and compare payment replay test packs.
+2026-12-28T12:24:12.579176Z,io.github.benthepythondev00/feedrail-pseo-tools-mcp,FeedRail Micro-Tools MCP,1.0.0,https://github.com/benthepythondev00/feedrail-pseo-tools-mcp,,"Offline stdio MCP for 10 FeedRail micro-tools: calculators, snapshot diff and dedupe."
+2026-12-28T12:25:48.072366Z,br.com.demandafutura/demanda-futura,Demanda Futura,0.2.0,,streamable-http,"Busca local e citações em IA de negócios no Brasil, por categoria e cidade."
+2026-12-28T12:27:04.389229Z,com.maintbay/maintbay,MaintBay,1.0.0,,streamable-http,"Equipment upkeep for small sites: overdue checks, work orders and repair costs per machine."
+2026-12-28T12:28:29.841221Z,ai.lognes/audit-log,Lognes audit log,0.1.0,https://github.com/Lognes-ai/lognes,streamable-http,Tamper-evident audit log for software and AI agents. log_action and verify_chain.
+2026-12-28T12:28:53.059726Z,app.emailengine/docs,EmailEngine Documentation,1.0.0,,streamable-http,"Search the EmailEngine documentation, API reference, changelog and source code. No account needed"
+2026-12-28T12:29:53.121203Z,com.yellowcanairy/connector,yellowcanAIry,1.0.0,,streamable-http,"Hide private details in documents, and check documents, messages and businesses for fraud."
+2026-12-28T12:32:21.127105Z,com.watchaprice/watchaprice,WatchAPrice,1.4.0,,streamable-http,"AliExpress price history (es/en/fr): real price lows, today's drops and whether a discount is real"
+2026-12-28T12:32:33.686866Z,io.github.Sang0424/crowdians,Crowdians,1.0.0,,streamable-http,Save decisions from AI conversations as drafts for review and search approved documents.
+2026-12-28T12:34:21.107046Z,com.pdfghost/pdf-ghost,PDF Ghost,1.0.0,,streamable-http,"Make a marked copy of a PDF for each person, see who used their link, check whose copy a file is."
+2026-12-28T12:36:32.679623Z,io.github.rossnovak1/investing-tools,Leetes Island Research,1.0.0,,streamable-http,"Free, read-only investing guides, drawdown and stop-loss calculators, and a backtest luck check."
+2026-12-28T12:38:15.646369Z,com.pathuntaken/school,School Management System by PathUntaken,1.0.0,,streamable-http,"Attendance, fees, exams and homework for staff of schools that use PathUntaken's school system."
+2026-12-28T12:38:27.508085Z,site.chatgpt.jeff2003best.moq-lab/moq-price-break,MOQ & Price Break Calculator,1.0.0,,streamable-http,"Minimize electronic component spend with all-unit price breaks, MOQ and pack multiples."
+2026-12-28T12:39:04.283253Z,org.menalens/mena-lens,MENA Lens,1.22.0,,streamable-http,"Economy and industry data and views on 19 Arab countries and Turkey, in Arabic and English."
+2026-12-28T12:39:08.324777Z,com.passinenglish/exams,Pass in English,1.0.0,,streamable-http,"Practice for U.S. driver, CDL, taxi and citizenship tests in English, with Spanish and Russian help"
+2026-12-28T12:41:13.446722Z,dev.heppu/voice,Heppu Voice,1.0.0,https://github.com/Heppu-AI-Oy/heppu-dev,streamable-http,"Draft EU voice agents, check missing fields and review browser test timings in Heppu."
+2026-12-28T12:42:02.25343Z,io.github.Akinloluwinc/access-lag-atlas,Access Lag Atlas MCP Server,1.2.1,https://github.com/Akinloluwinc/access-lag-atlas,streamable-http,Provenance-verified global health access lags & prices across 30 products in 33 countries.
+2026-12-28T12:45:18.61177Z,com.nuticast/nuticast,Nuticast,2.0.0,,,"Get an iPhone on another Wi-Fi ready for Xcode over your mesh VPN. Local macOS server, paid app."
+2026-12-28T12:46:15.350761Z,app.stacktruth/mcp,StackTruth,1.0.0,https://github.com/stacktruth/stacktruth-mcp,streamable-http,"Source-verified AI video, image & avatar pricing, credits, watermarks, rights & tool submissions."
+2026-12-28T12:46:34.213121Z,com.memcrypted/analysis,MemCrypt Picture and Handwriting Analysis,1.0.0,,streamable-http,"Read pictures and handwriting, and compare pages of handwriting by measurement."
+2026-12-28T12:47:41.865884Z,com.kilianmaire/global-cell-atlas,Global Cell Atlas,1.0.0,,streamable-http,Cell-type markers (mRNA and protein) with PubMed/DOI references and Cell Ontology links
+2026-12-28T12:48:35.515565Z,pro.stryder.www/stryder,Stryder,1.0.0,,streamable-http,"One memory and rulebook for ChatGPT, Claude and every AI you use. Free for one person."
+2026-12-28T12:51:02.331182Z,com.stravastitch/merge-activities-and-gpx,Stitch · Activity and GPX merge guide,1.1.1,https://github.com/barclayd/strava-stitch,streamable-http,Plan a Strava activity merge or a local GPX merge. Check gaps and try a sample ride. Read-only.
+2026-12-28T12:51:09.345667Z,com.celerk/celerk,Celerk,1.0.0,,streamable-http,"Search and summarize your Celerk tasks, decisions, meetings, questions and notes, and add new ones."
+2026-12-28T12:51:58.391703Z,com.feraldaemon/italian-bankruptcy-auctions,Ribassi: Italian Bankruptcy Auction Lots,1.0.0,,streamable-http,"Open goods lots of Italian bankruptcy auctions on a repeat sale attempt, with all-in cost. No key."
+2026-12-28T12:54:40.538882Z,com.productresolver/product-resolver,Product Resolver,1.0.0,,streamable-http,Resolves buying intents into exact replacement products and disclosed checkout paths for agents.
+2026-12-28T12:55:07.658798Z,io.flowpx/flowpx,flowpx,1.0.0,,streamable-http,"AI product images and video for e-commerce catalogs: backgrounds, lifestyle scenes, tested flows."
+2026-12-28T12:58:17.197817Z,app.capter/capter,Capter,1.0.0,,streamable-http,"Turn screenshots into tasks with deadlines and reminders; connect Claude, ChatGPT, or Cursor."
+2026-12-28T13:00:05.581504Z,com.flyincharter/helicopter-charter,Flyin' Helicopter Charter,1.7.1,,streamable-http,"Private helicopter charter in Europe, scenic flights in Canada: prices, flight times, booking."
+2026-12-28T13:02:06.230097Z,tools.retry/retry-mcp,Retry,0.1.0,https://github.com/retry-tools/retry-mcp,,"Failover for AI agents: a failed tool or model call is rerouted to a backup, with a receipt."
+2026-12-28T13:03:00.008039Z,network.invo/mcp,INVO for Developers,0.1.1,,,"Search INVO docs, build and test purchases, check webhooks, ask for live changes a person approves."
+2026-12-28T13:03:10.349733Z,network.invo/invo-mcp-player,INVO,0.2.1,,,INVO on your own computer: lets your AI see your coins and ask you to buy or move them
+2026-12-28T13:04:31.837381Z,com.a2awire/data-cloudflare-blog-edge-security-cdn-news,"Cloudflare Blog: Edge, CDN & Zero-Trust News — buy per-query in-session (cloudflareblogwatch)",0.1.0,https://github.com/ee324/a2awire,streamable-http,"Cloudflare blog: edge/CDN, zero-trust & DDoS releases. Register in-session — free testnet funds."
+2026-12-28T13:04:36.288925Z,io.github.elreco/watchpeak,Watch Peak,1.2.0,https://github.com/elreco/watchpeak,streamable-http,"Search TV, movies, anime and games. Compare audience scores and episode ratings by source."
+2026-12-28T13:05:24.86443Z,io.github.logismikolabs/visualqa-mcp,visualqa-mcp,0.1.0,https://github.com/logismikolabs/visualqa-mcp,,"Visual verification for coding agents: capture, baseline-diff and report UI changes over MCP."
+2026-12-28T13:06:14.590546Z,ee.parimkiirlaen/mcp-server,Parimkiirlaen.ee — Estonian Credit Lines and Repayment,1.0.0,https://github.com/meelis545/parimkiirlaen-mcp,streamable-http,"How Estonian credit lines are repaid, with dated sources, and how long a balance takes to pay off."
+2026-12-28T13:07:06.842514Z,io.github.innovestrum/keelboard,keelboard,0.1.0,https://github.com/innovestrum/keelboard,,A small board on your own computer where your AI agents ask and you decide.
+2026-12-28T13:08:12.640496Z,io.github.polang233/pixel-atlas,Pixel Atlas,0.1.0,https://github.com/polang233/pixel-atlas,,"Search 1.4M sprites in English or Chinese. Return PNGs, visual matches and sprite sheets."
+2026-12-28T13:08:41.43902Z,com.getastrothemes/mcp,Getastrothemes,0.1.0,,streamable-http,"Find Astro themes, compare them, read their docs and download the ones you own."
+2026-12-28T13:10:34.701911Z,uk.co.townplannerpro/town-planner-pro,Town Planner Pro,2.0.0,,streamable-http,"English planning appeal decisions since 2016, housing land supply and local plan status by council."
+2026-12-28T13:10:51.993814Z,io.github.MariusOnChain/package-check,Package Check,1.0.0,,streamable-http,Read-only npm and PyPI check for known vulns and malware.
+2026-12-28T13:11:08.335637Z,dev.workers.tidyola.tidyola-str-legality-checker/str-legality-checker,Tidyola 50-City US Short-Term Rental Legality Checker,0.1.0,,streamable-http,"Verified US city short-term rental rules, permit caps, waitlists & freezes with city source links."
+2026-12-28T13:11:29.062115Z,io.github.gusgordon/ignav-flights,Ignav Flights,1.1.0,https://github.com/gusgordon/ignav-skill,streamable-http,"Compare cash fares and award flights, search flexible dates and get booking links."
+2026-12-28T13:11:58.514507Z,com.pentestrated/mcp,Pentest Rated,1.0.0,,streamable-http,"Prices, second tests, sample reports and scores of penetration tests, with sources and dates."
+2026-12-28T13:12:15.31262Z,com.kagelogic/app-reviews,KageLogic App Reviews,1.0.0,,streamable-http,Read App Store and Google Play reviews to spot complaints and recurring issues.
+2026-12-28T13:12:16.315232Z,com.kagelogic/baseball,KageLogic Baseball Scores,1.0.0,,streamable-http,"Baseball scores, fixtures, standings and match stats, live for AI agents."
+2026-12-28T13:12:17.132096Z,com.kagelogic/basketball,KageLogic Basketball Scores,1.0.0,,streamable-http,"Basketball scores, fixtures, standings and match stats, live for AI agents."
+2026-12-28T13:12:17.95167Z,com.kagelogic/football,KageLogic Football Scores,1.0.0,,streamable-http,"Football scores, fixtures, standings, squads and head-to-head stats, live for AI agents."
+2026-12-28T13:12:18.770152Z,com.kagelogic/handball,KageLogic Handball Scores,1.0.0,,streamable-http,"Handball scores, fixtures, standings and match stats, live for AI agents."
+2026-12-28T13:12:19.573689Z,com.kagelogic/ice-hockey,KageLogic Ice Hockey Scores,1.0.0,,streamable-http,"Ice hockey scores, fixtures, standings and match stats, live for AI agents."
+2026-12-28T13:12:20.393213Z,com.kagelogic/ongkir,KageLogic Shipping Rates,1.0.0,,streamable-http,Indonesian shipping areas and courier rates by weight and destination.
+2026-12-28T13:12:21.230969Z,com.kagelogic/stock-photos-videos,KageLogic Stock Photos and Videos,1.0.0,,streamable-http,Search stock photos and videos by keyword and return preview-ready media details.
+2026-12-28T13:12:22.031774Z,com.kagelogic/stock-sfx-music,KageLogic Stock Music and SFX,1.0.0,,streamable-http,Search stock music and sound effects and return audio details for media projects.
+2026-12-28T13:12:22.862768Z,com.kagelogic/stock-svg,KageLogic SVG Icons,1.0.0,,streamable-http,Search SVG icon collections and fetch sanitized vector markup for UI and design work.
+2026-12-28T13:12:23.69431Z,com.kagelogic/tennis,KageLogic Tennis Scores,1.0.0,,streamable-http,"Tennis scores, fixtures, standings and match stats, live for AI agents."
+2026-12-28T13:12:24.518686Z,com.kagelogic/text-to-speech,KageLogic Text to Speech,1.0.0,,streamable-http,"List voices and languages, then turn text into speech audio ready to download."
+2026-12-28T13:12:25.344309Z,com.kagelogic/travel-places,KageLogic Travel Places,1.0.0,,streamable-http,"Search travel listings and places, with details, reviews, amenities and media."
+2026-12-28T13:12:26.186228Z,com.kagelogic/volleyball,KageLogic Volleyball Scores,1.0.0,,streamable-http,"Volleyball scores, fixtures, standings and match stats, live for AI agents."
+2026-12-28T13:12:26.996432Z,com.kagelogic/youtube-transcripts,KageLogic YouTube Transcripts,1.0.0,,streamable-http,"Fetch YouTube transcripts in available languages, with timed caption segments."
+2026-12-28T13:12:54.342804Z,com.meritdocket/meritdocket,MeritDocket,3.0.0,,streamable-http,"Read-only USCIS EB-2 NIW, EB-1A, O-1A RFE deadline, G-1055 fee, AAO decision & standards tools."
+2026-12-28T13:14:01.829123Z,dev.gaffa/gaffa,Gaffa,0.1.0,,streamable-http,"Web automation with the Gaffa API, plus the Gaffa docs."
+2026-12-28T13:14:53.361094Z,com.m-g-z-n/shopping,m-g-z-n,1.0.0,,streamable-http,"Search US products and check them against room size, height, wattage, budget and more."
+2026-12-28T13:17:58.402159Z,io.github.farrashaykar/anywheremcp,AnywhereMCP,1.0.0,https://github.com/farrashaykar/AnywhereMCP,,"Self-hosted MCP gateway in Rust with scoped tokens, human approvals and audit logs."
+2026-12-28T13:20:13.513556Z,io.github.islei/dataphrase,Dataphrase,0.2.0,https://github.com/islei/Dataphrase,,"Explore public open data from CKAN portals: ask questions, get explanations, analysis and charts."
