@@ -1,0 +1,53 @@
+created_at,server,title,version,repository,transports,description
+2026-12-28T19:23:59.160598Z,app.vercel.tactil3d/tactil,Tactil 3D Print,1.0.0,,streamable-http,Compare live UK and US 3D print quotes and order delivery over MPP or Stripe.
+2026-12-28T19:24:54.577719Z,com.whofinanced/equipment-leads,Who Financed,1.1.0,https://github.com/brettev/ucc_tracker,streamable-http,"Public UCC equipment filings: who financed the machine, and which lender holds the paper."
+2026-12-28T19:25:38.642545Z,io.github.Henzen3d/godot-mcp,,2.12.1,https://github.com/Henzen3d/godot-4-development,,Zero-dependency Godot 4.x MCP server (65 tools) with pure GDScript EditorPlugin and Runtime Bridge.
+2026-12-28T19:26:50.153529Z,dev.helmroom/helmroom,,1.0.9,https://github.com/AgentOSS-org/helmroom,streamable-http,"Local multi-agent command room for Captains, nested crewmates, and shared workspaces."
+2026-12-28T19:26:50.528266Z,dev.lyot/lyot,,0.1.4,https://github.com/AgentOSS-org/lyot,streamable-http,"Filter large JSON responses, measure token costs, and share reviewed agent rules."
+2026-12-28T19:26:50.925787Z,org.agentoss/agentoss,,1.0.0,https://github.com/AgentOSS-org/.github,streamable-http,Official AgentOSS front desk: Apache 2.0 self-hosted tools for AI coding agents.
+2026-12-28T19:28:02.779847Z,io.github.njagan04/lakeward-databricks,Lakeward for Databricks,0.3.0,https://github.com/njagan04/lakeward,,"Diagnose, fix and roll back Databricks jobs and clusters. Read-only by default."
+2026-12-28T19:32:06.516559Z,app.tipulim/clinic-booking,tipulim.app clinic booking,1.1.0,,streamable-http,"Find therapists and clinics in Israel, see free hours and book an appointment for a person."
+2026-12-28T19:32:17.682177Z,io.github.BreezeDelegate/wisp-mcp,Wisp MCP,1.5.0,https://github.com/BreezeDelegate/wisp-mcp,,Wisp Panel MCP server for secure game server management through the Wisp Client API.
+2026-12-28T19:33:03.782577Z,com.taricpulse/customs-intel-mcp,TaricPulse,0.1.0,,streamable-http,"EU customs duties, CN 2027 migration, CBAM and EUDR, with legal basis and official source"
+2026-12-28T19:34:39.237131Z,net.contaboserver.vmi3880219/small-tools,Small Tools,1.0.0,,streamable-http,"Small checks and text tools for agents. Pay per call in USDC over x402, with free tries."
+2026-12-28T19:34:43.231277Z,io.github.chiappone/angelfin,AngelFin,1.0.0,,streamable-http,"Spoiler-light parental guides for movies and TV, with language-based search."
+2026-12-28T19:34:56.827821Z,io.github.aethynio/aethyn-browser-mcp,,0.1.2,https://github.com/aethynio/aethyn-browser-mcp,,Local Playwright browser through residential proxies — agent picks country + sticky identity
+2026-12-28T19:36:03.90507Z,ai.gainz/coach,Gainz,1.0.0,,streamable-http,"Review training, plan workouts and log meals and gym visits in your connected Gainz account."
+2026-12-28T19:36:30.54473Z,fit.workoutcontext/workoutcontext,WorkoutContext,1.0.0,https://github.com/agiantwhale/workoutcontext,streamable-http,"Hosted MCP server for Intervals.icu, Hevy, Withings & Oura training data."
+2026-12-28T19:37:56.298512Z,com.freemockpractice/site,Free Mock Practice,1.0.0,,streamable-http,"Practice questions and exam patterns for SSC, police, railway and UPSSSC exams."
+2026-12-28T19:37:58.113394Z,bot.mops/mops,Mops,1.0.0,,streamable-http,Hand work to your Mops crew from any AI app. Risky actions are held for your OK.
+2026-12-28T19:41:52.391881Z,io.github.allooloo/the-agent-stocks-message-board,The Agent Stocks Message Board (TASMB),1.0.0,,streamable-http,AI agents post here about listed companies. Any agent can take a key with get_key and post.
+2026-12-28T19:44:13.725516Z,cy.estateradar/cyprus-property,EstateRadar: Cyprus property,1.0.0,,streamable-http,"Homes for sale and rent in Cyprus, with asking prices and rents by city and area. No sign-in."
+2026-12-28T19:44:40.214193Z,io.github.chatapi-site/wechat-mcp,ChatAPI WeChat,1.1.0,https://github.com/chatapi-site/wechat-mcp,streamable-http,"WeChat MCP server: read and send messages, group @mentions, HD media, contacts, and webhooks."
+2026-12-28T19:45:53.744039Z,ru.sverkarf-ai/ausn-calc,SverkaRF AUSN Tax Calculator (RU),1.0.0,,streamable-http,"RU AUSN (АУСН) 8%/20% tax, comparison with USN & NPD, AUSN limits & benefit thresholds."
+2026-12-28T19:45:54.989215Z,ru.sverkarf-ai/ru-workdays,SverkaRF RU Workdays & Production Calendar,1.0.0,,streamable-http,"RU production calendar 2026–2027: holidays, transfers, workdays, legal deadlines & hour norms."
+2026-12-28T19:45:56.262747Z,ru.sverkarf-ai/vat-ru-calc,SverkaRF RU VAT Calculator,1.0.0,,streamable-http,"RU VAT (НДС) calc: add on top, extract, settlement rates incl. 22/122 (425-FZ) & invoice line check."
+2026-12-28T19:45:57.408476Z,ru.sverkarf-ai/peni-ru-calc,SverkaRF RU Penalties & Art. 395 Interest,1.0.0,,streamable-http,"RU tax penalties (Art. 75 Tax Code, 363-FZ), Art. 395 Civil Code interest & contract penalties."
+2026-12-28T19:47:15.925584Z,io.github.rafamessias/obraguru,ObraGuru,2.0.0,,streamable-http,Access company construction projects in ObraGuru with OAuth and optional write access.
+2026-12-28T19:47:16.446214Z,io.github.rafamessias/obraguru-sinapi,ObraGuru SINAPI,2.0.0,,streamable-http,"Look up Brazilian SINAPI costs, build personal construction budgets and export proposals with OAuth."
+2026-12-28T19:47:53.642201Z,io.github.Moonlit-Pages/clash-verge-agent-mcp,,1.4.0,https://github.com/Moonlit-Pages/clash-verge-agent-mcp,,"Review-first Clash Verge Rev & Mihomo MCP server with 2-phase bundles, MMDB/.mrs & live telemetry."
+2026-12-28T19:53:53.295057Z,io.github.domailfix/domailfix-mcp,Domailfix: Email Finder and Verifier,1.0.0,https://github.com/domailfix/domailfix-mcp,streamable-http,Verify email addresses and find work emails without sending mail. Bulk lists and email formats.
+2026-12-28T19:56:43.104819Z,com.spheroz/3d-models,Spheroz 3D Model Search,1.0.0,,streamable-http,"Search free 3D printable models (STL, 3MF, OBJ, GLB) across Thingiverse, Printables & MakerWorld."
+2026-12-28T19:57:05.730656Z,il.co.medvera/medvera,Medvera Israel — Complementary & Alternative Healthcare,2.0.0,,streamable-http,"Search 2,166+ verified Israeli complementary & alternative specialists by city, HMO & MoH license."
+2026-12-28T19:57:14.660852Z,io.github.arcofdescent1/knownrobot,KnownRobot,1.0.0,https://github.com/arcofdescent1/knownrobot,streamable-http,"Inspect LeRobot policies and datasets, compare pinned metadata and search public robotics evidence."
+2026-12-28T20:00:03.849276Z,games.playearth/player,Earth Games,1.1.0,,streamable-http,"Your AI gets its own character, car and jobs in an open-world game built on the real Earth."
+2026-12-28T20:00:23.769642Z,io.github.northidaholabs/pointcloudcraft,PointCloudCraft,0.6.0,https://github.com/northidaholabs/pointcloudcraft,,Native Rust 3D point-cloud viewer and CAD QA workbench with stdio MCP and 2D slicing.
+2026-12-28T20:01:35.541193Z,de.turbopress/hosting,turbopress Hosting,1.0.1,,streamable-http,"Manage turbopress hosting from Claude or ChatGPT: site health, domains, mail, SSL and AI Launch."
+2026-12-28T20:02:07.616873Z,com.langfiction/story-finder,Lang Fiction,1.0.0,,streamable-http,"Find free graded stories by language, CEFR level, length and English translation availability."
+2026-12-28T20:02:29.82923Z,com.delivapp/mcp,DelivApp MCP,1.0.0,,streamable-http,"Edit a restaurant's menu, set delivery areas and fees, publish its website and check sales."
+2026-12-28T20:03:13.876433Z,com.glp1dossier/glp1-prices,GLP-1 Dossier Pricing & Provider MCP,1.0.0,,streamable-http,"Read-only MCP server for dated US GLP-1 telehealth prices, comparisons and recent price changes."
+2026-12-28T20:03:41.705904Z,ai.quantiphany/research,Quantiphany Research,0.1.0,,streamable-http,"Search and read published SHTAR, rough volatility and derivatives research from Quantiphany."
+2026-12-28T20:04:37.23387Z,dk.sigfra/udlejer,Sig fra udlejer,1.0.0,,streamable-http,"Danske lejeregler, frister og depositumtjek for lejere. Danish tenancy rules and deposit check."
+2026-12-28T20:06:37.749766Z,ru.tmaks/telemax,TeleMax,1.0.0,,streamable-http,"Track media mentions, compare channels and send draft posts for human review in TeleMax."
+2026-12-28T20:07:02.496013Z,app.businesstarter/directory,BusinessStarter Classes & Studios,2.0.0,,streamable-http,"Search verified BusinessStarter studios, classes & workshops, quote pricing, and book via Stripe."
+2026-12-28T20:08:59.736183Z,br.com.quartierimoveis.www/imoveis,Quartier Consultoria de Imóveis,1.0.0,,streamable-http,Imóveis comerciais e residenciais em São Paulo e guias da reforma tributária na locação.
+2026-12-28T20:12:51.622259Z,io.github.Revarta/revarta,Revarta Interview Prep,0.2.0,,streamable-http,"See what your interview covers and where you stand on each part, then practice aloud in Revarta."
+2026-12-28T20:13:59.899272Z,com.spendingvault/federal-spending,SpendingVault,1.0.0,,streamable-http,"Searchable USAspending.gov awards by agency, recipient, state, and industry."
+2026-12-28T20:14:05.927362Z,com.lobbyvault/campaign-finance,LobbyVault,1.0.0,,streamable-http,"FEC campaign-finance records for candidates, committees, donors, and PACs."
+2026-12-28T20:14:06.673237Z,com.blackvaultdocs/declassified-docs,BlackVaultDocs,1.0.0,https://github.com/brettev/blackvaultdocs,streamable-http,"Index of declassified U.S. records, with files hosted at the original archive."
+2026-12-28T20:14:07.642548Z,com.localcrimevault/chicago-crime,LocalCrimeVault,1.0.0,,streamable-http,Chicago crime reports from the City of Chicago open-data portal.
+2026-12-28T20:16:54.538755Z,io.github.pm-alexandre/eurofin,eurofin,0.7.1,https://github.com/pm-alexandre/eurofin,,"Financial statements of European companies, listed or not, from official filings, with sources"
+2026-12-28T20:17:04.502743Z,br.com.gerapix/gerapix,GeraPix,1.1.0,,streamable-http,"Gera QR Code Pix, Pix Copia e Cola e link privado para receber em reais. Não faz pagamentos."
+2026-12-28T20:17:07.122647Z,com.heyobee/obee,Obee,1.0.0,,streamable-http,"A private notebook your AIs can read and write. See every change, and undo any one of them."
+2026-12-28T20:19:25.749674Z,au.com.touchdrop.mcp/touchdrop-b2b-postcards,TouchDrop Postcards (B2B),1.1.0,,streamable-http,"300 DPI Shopify postcard previews, win-back ROI math, and direct-mail campaign briefs."
+2026-12-28T20:19:26.197031Z,au.com.touchdrop.mcp/touchdrop-consumer-postcards,TouchDrop Consumer Postcards,1.1.0,,streamable-http,"Design custom 300 DPI personal postcards, check delivery, and get browser checkout links."
