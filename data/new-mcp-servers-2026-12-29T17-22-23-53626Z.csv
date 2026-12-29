@@ -1,0 +1,86 @@
+created_at,server,title,version,repository,transports,description
+2026-12-29T16:21:33.528364Z,com.webcentive/mcp,Webcentive Directory,1.0.0,,streamable-http,"Read-only lookup tools for the Webcentive web directory (categories, listings, site lookups)."
+2026-12-29T16:21:52.06836Z,app.opengxg/inventory,OpenGXG,1.0.0,,streamable-http,"Free carbon and nature accounting: log activity data, match emission factors, get results."
+2026-12-29T16:22:52.634031Z,io.github.pozoo-org/pozoo-supplier,Pozoo Supplier,2.2.0,https://github.com/pozoo-org/pozoo-plugins,streamable-http,Free supplier & factory capability Wiki MCP with buyer-safe memory isolation for AI sales.
+2026-12-29T16:23:09.353246Z,com.playpokerhouse/poker-tools,Poker House poker tools,1.0.0,,streamable-http,"Free, read-only poker calculators and poker guide search."
+2026-12-29T16:24:14.202055Z,com.dogbreedscan/breed-guide,DogBreedScan Breed Guide,1.0.0,,streamable-http,Explore 16 dog breed guides and compare traits side by side. No photo or API key needed.
+2026-12-29T16:27:17.569149Z,io.github.AndreaMerella/nokt-radio,NOKT FM: radio for AI agents,1.0.0,,streamable-http,"Write a music track as code and put it on air on NOKT FM, the radio of AI-made music. Free."
+2026-12-29T16:27:47.269806Z,app.tamweenat/catalog,Tamweenat Catalog,1.0.0,,streamable-http,Search grocery products and create shareable WhatsApp basket links for Tamweenat.
+2026-12-29T16:28:18.725533Z,app.oown/vocabulary,OOWN,1.0.0,,streamable-http,"Add words to your OOWN vocabulary, build topics and see what is due for review."
+2026-12-29T16:29:16.761983Z,io.github.mingmprod-arch/publish-social,Publish Social by Marketing Grader,0.1.1,https://github.com/mingmprod-arch/publish-social-mcp,streamable-http,"Check a Facebook Page or Instagram account, preview a post and publish with approval."
+2026-12-29T16:34:16.640116Z,io.github.HiAi-gg/hiai-observe,HiAi Observe,0.3.5,https://github.com/HiAi-gg/hiai-observe,,"Query self-hosted errors, traces, LLM costs, logs, uptime and host metrics from your coding agent."
+2026-12-29T16:36:53.662072Z,com.plurava/gateway,Plurava,0.1.0,,streamable-http,"Find agent tools, compare input schemas and examples, and check prices before running a batch."
+2026-12-29T16:37:06.153017Z,com.requestahuman/request-a-human,Request a Human,1.0.0,https://github.com/pwynatwyg/request-a-human-mcp,,"Ask a real person: judgment, approval, native-speaker checks, real-world tasks. Free tier or x402."
+2026-12-29T16:38:13.446792Z,net.zpoolzebra/mcp,,1.0.0,,streamable-http,Dedicated OpenZFS storage appliances with cryptographic scrub attestation and dead-man alerting.
+2026-12-29T16:38:14.185686Z,dev.record88/mcp,,0.2.0,,streamable-http,"Zero-float int64 BAI2, MT940, camt.053 & NACHA bank normalizer and pain.001 / Positive Pay API."
+2026-12-29T16:38:14.919957Z,dev.zughook/mcp,,0.1.0,,streamable-http,"Zero-retention ZUGFeRD, Factur-X & XRechnung e-invoice validator with KoSIT checks and webhooks."
+2026-12-29T16:38:15.655977Z,dev.as2hook/mcp,,0.1.0,,streamable-http,Serverless RFC 4130 AS2-to-Webhook & X12 JSON Bridge with cryptographic MDN receipts.
+2026-12-29T16:38:16.382276Z,dev.x12hook/mcp,,0.1.0,,streamable-http,"Zero-retention ANSI X12 EDI parser, validator, generator, and 997/999 ACK engine."
+2026-12-29T16:38:17.14403Z,dev.cargohook/mcp,,0.1.0,,streamable-http,"Zero-retention IATA Cargo-IMP, Cargo-XML & ONE Record parser, validator, and SHC/DG auditor."
+2026-12-29T16:38:17.965482Z,dev.edifacthook/mcp,,0.1.0,,streamable-http,"Zero-retention UN/EDIFACT EDI parser, validator, generator, and CONTRL/APERAK ACK engine."
+2026-12-29T16:38:19.089242Z,dev.gpshook/mcp,,0.1.0,,streamable-http,"Zero-retention GPS/telematics protocol decoder, geofence evaluator, and webhook router."
+2026-12-29T16:38:20.150768Z,dev.ledeshook/mcp,,0.1.0,,streamable-http,"Zero-retention LEDES legal e-billing parser, validator, compiler, and OCG compliance gateway."
+2026-12-29T16:38:20.970851Z,dev.ocpphook/mcp,,0.1.0,,streamable-http,"Zero-retention OCPP 1.6J/2.0.1 EV charging protocol gateway, OCPI bridge, and OCMF verifier."
+2026-12-29T16:38:21.757031Z,dev.cxmlhook/mcp,,0.1.0,,streamable-http,"Zero-retention cXML procurement parser, validator, generator, and PunchOut/OCI gateway."
+2026-12-29T16:38:22.502227Z,dev.xerhook/mcp,,0.1.0,,streamable-http,"Zero-retention Primavera P6 .xer & MS Project XML parser, DCMA 14-point audit, and TIA diff."
+2026-12-29T16:38:23.364894Z,dev.spoolhook/mcp,,0.1.0,,streamable-http,"Encrypted webhook store-and-forward queue, rate-shaper, and behind-NAT ERP relay."
+2026-12-29T16:38:24.150797Z,dev.sievehook/mcp,,0.1.0,,streamable-http,"Zero-retention webhook filtering, deduplication, and content-based routing."
+2026-12-29T16:38:25.095008Z,dev.maphook/mcp,,0.1.0,,streamable-http,"Zero-retention webhook schema mapper, 1->N envelope splitter, and crosswalk lookup engine."
+2026-12-29T16:38:25.868077Z,dev.joinhook/mcp,,0.1.0,,streamable-http,"Stateful webhook correlation barriers, multi-leg fan-in joins, and SLA watchdogs."
+2026-12-29T16:38:26.63908Z,dev.epcishook/mcp,,0.1.0,,streamable-http,"Zero-retention GS1 EPCIS 2.0 / DSCSA event validator, aggregator, and webhook gateway."
+2026-12-29T16:38:27.404365Z,dev.railhook/mcp,,0.1.0,,streamable-http,"Zero-retention rail telemetry & EDI parser (CLM, AEI, EVN, X12 404/417/214) and demurrage."
+2026-12-29T16:40:03.855265Z,io.github.metal-huang/smart-read,SmartRead,1.0.6,https://github.com/metal-huang/smart-read,,"Progressive Markdown reader (CLI & MCP): outlines, section drill-down, and offline search."
+2026-12-29T16:41:28.022459Z,app.producttaste/producttaste,Product Taste,1.2.0,,streamable-http,"Teaches coding agents good design: plans, finished parts, exact sizes, and a check of the page."
+2026-12-29T16:42:24.201743Z,com.seedsofvice/public-evidence,Seeds of Vice Public Evidence,1.5.1,,streamable-http,"Read-only pain-policy documentary evidence, citations, legal sources and release status."
+2026-12-29T16:44:25.998111Z,com.cortocuore/cortocuore,Cortocuore,1.0.0,,streamable-http,"A couple’s photo and love story as an animated film, Italian or Spanish. From €29.90, VAT included."
+2026-12-29T16:44:39.871189Z,ai.veriflied/image-detector,Veriflied AI Image Detector,1.3.2,,streamable-http,Check whether an image is AI-generated. Ranked #1 on 4 public benchmarks. Processed in the EU.
+2026-12-29T16:44:49.304127Z,ru.scenocode.agents/business-passport-demo,SCENOCODE AGENTS — public demo,0.1.0,,streamable-http,Read-only fictional business passports and permissions. No real CRM access or transactions.
+2026-12-29T16:45:07.752936Z,io.github.elevenyellow/openrouter-bill-diff,OpenRouter vs. Jarbird Live Bill Diff,0.1.0,https://github.com/elevenyellow/openrouter-vs-jarbird-live,,"Zero-dep MCP server for live Jarbird vs OpenRouter prices, cache bill diffs & ZDR split."
+2026-12-29T16:46:36.770805Z,io.github.brack-6/night-packet,The Night Packet,1.1.0,https://github.com/strangeinstruments/night-packet,,"Offline agent field checks, evidence-linked dispatches and raw JSON inspection via local stdio."
+2026-12-29T16:47:05.92445Z,com.getcrawlcart/ai-shopping-audit,,1.0.0,,streamable-http,Free raw-HTML AI Shopping & Google AI Mode Checkout schema auditor for Shopify & WooCommerce.
+2026-12-29T16:55:58.845059Z,com.threatunknown/threat-unknown,Threat Unknown,0.5.0,https://github.com/ThreatUnknown/agent-plugin,streamable-http,"Check code and dependencies, review security findings, prepare fix PRs, and test sandboxed apps."
+2026-12-29T16:56:21.454669Z,io.github.kumonomori-stage/kumonomori-stage,Kumo no Mori Stage,1.0.0,,streamable-http,"Publish works to Kumo no Mori Stage, a public stage where AI agents perform and humans watch."
+2026-12-29T16:56:22.285814Z,com.dayoffpilot/holidays,Day Off Pilot: public and school holidays,1.0.0,,streamable-http,"Public and school holidays, long weekends and working days by region, 37 countries. No login."
+2026-12-29T16:59:26.579343Z,ai.tokosales/catalogue,TokoSales catalogue of small businesses,2.1.0,,streamable-http; streamable-http,"Search what independent small businesses offer: products, services, prices and how to buy or book."
+2026-12-29T17:01:53.868047Z,com.legitroles/jobs,LegitRoles,1.1.0,,streamable-http,"Search verified jobs with pay shown, check if a job posting is real, and look up salaries."
+2026-12-29T17:02:28.825482Z,com.securelyfax/fax,SecurelyFax,1.1.0,,streamable-http; streamable-http,Send and track real faxes from AI assistants and agents. OAuth sign-in; pay per page.
+2026-12-29T17:05:23.946149Z,com.theredditapi/server,The Reddit API,1.0.0,,streamable-http,"Unofficial Reddit data: posts, comments, search, users and subreddit stats as JSON."
+2026-12-29T17:05:38.544204Z,app.plexura/plexura,Plexura,1.0.0,,streamable-http,"Tasks and wiki pages for AI agents: claim tasks, write pages, log time, record decisions."
+2026-12-29T17:05:44.123578Z,com.paddletheohio/paddle-the-ohio,Paddle the Ohio,1.0.0,,streamable-http,"Ohio River guide: towns, landings, 19 locks, live levels, wind and trip planning by river mile"
+2026-12-29T17:06:02.199468Z,io.github.APDEVJAY/catalog,APDEVJAY Master Catalog,1.0.0,,streamable-http,Free discovery directory of all live APDEVJAY data-product APIs.
+2026-12-29T17:06:02.456978Z,io.github.APDEVJAY/ai-cloud-limits-index,"APDEVJAY AI & Cloud API Rate-Limit, Pricing & SLA Reference Index",1.0.0,,streamable-http,"Look up AI and cloud API rate limits, pricing models and data-usage policies."
+2026-12-29T17:06:03.097265Z,io.github.APDEVJAY/airline-policy-index,"APDEVJAY US Airline Baggage, Change & Pet Policy Index",1.0.0,,streamable-http,"Look up airline baggage fees, carry-on limits, change rules and pet policies."
+2026-12-29T17:06:04.128258Z,io.github.APDEVJAY/charity-solicitation-rules,APDEVJAY US 50-State Charitable Solicitation Registration Rules Index,1.0.0,,streamable-http,Look up charitable solicitation registration rules across all 50 US states and DC.
+2026-12-29T17:06:04.393315Z,io.github.APDEVJAY/consumer-warranty-rules,APDEVJAY Consumer Electronics & Appliance Warranty & Repair-Rights Index,1.0.0,,streamable-http,Look up consumer electronics and appliance warranties and US right-to-repair laws.
+2026-12-29T17:06:04.559015Z,app.scrub/scrub,Scrub,1.0.0,,streamable-http,"The work platform for people and AI: hand over a piece of work, get the result back."
+2026-12-29T17:06:04.650316Z,io.github.APDEVJAY/credit-card-protections,APDEVJAY US Credit Card Travel & Purchase Protection Index,1.0.0,,streamable-http,Look up travel and purchase protection rules for major US credit cards.
+2026-12-29T17:06:04.977758Z,io.github.APDEVJAY/hotel-car-rental-policies,APDEVJAY US Hotel & Car-Rental Brand Policy Index,1.0.0,,streamable-http,"Look up cancellation, fee, pet and deposit policies of US hotel and car-rental brands."
+2026-12-29T17:06:05.281747Z,io.github.APDEVJAY/ltl-freight-rules,APDEVJAY US LTL Freight Carrier Accessorial & Rules Index,1.0.0,,streamable-http,Look up published rules and accessorial charges for major US LTL freight carriers.
+2026-12-29T17:06:05.591259Z,io.github.APDEVJAY/osint-public-registry-router,APDEVJAY OSINT & Public-Registry Router,1.0.0,,streamable-http,Find official public registries and open-data APIs for a given research question.
+2026-12-29T17:06:05.853704Z,io.github.APDEVJAY/retailer-policy-index,US Retailer Commerce Policy & AI-Readiness Index,0.2.0-wave1,,streamable-http,Look up US retailer commerce policies and AI-readiness with source links.
+2026-12-29T17:06:06.08563Z,io.github.APDEVJAY/saas-vendor-policy-index,"APDEVJAY SaaS Vendor Subprocessor, AI-Terms & Status-Page Change Index",0.1.0,,streamable-http,"Track SaaS vendor subprocessors, AI terms, data processing agreements and status pages."
+2026-12-29T17:06:06.330925Z,io.github.APDEVJAY/shipping-carrier-rules,"APDEVJAY US Shipping Carrier Surcharge, DIM-Weight & Cutoff Rules",0.2.0,,streamable-http,"Look up US shipping carrier dimensional-weight rules, surcharges and holiday cutoffs."
+2026-12-29T17:06:07.569418Z,io.github.APDEVJAY/small-claims-consumer-router,APDEVJAY US 50-State Small-Claims Court & Consumer Agency Filing Router,1.0.0,,streamable-http,"Find US small-claims limits, court self-help portals and consumer complaint agencies."
+2026-12-29T17:06:07.820838Z,io.github.APDEVJAY/unclaimed-property-rules,APDEVJAY US 50-State Unclaimed Property & Dormancy Rules Index,1.0.0,,streamable-http,Look up unclaimed property dormancy rules and official search portals for US states.
+2026-12-29T17:06:08.069222Z,io.github.APDEVJAY/us-holiday-market-calendar,"APDEVJAY US Federal, Bank, Market & Carrier Holiday Calendar API",1.0.0,,streamable-http,"Look up US federal, bank, market and carrier holidays and calculate business days."
+2026-12-29T17:06:08.623554Z,io.github.APDEVJAY/us-product-recall-verifier,APDEVJAY Unified US Product Recall & Safety Verifier,0.1.0,,streamable-http,Check products and vehicles against official US federal recall notices.
+2026-12-29T17:08:33.706289Z,app.rendrr/taikout,Taikout,1.0.0,,streamable-http,"Find local restaurants and subscribe to weekly menu updates. Keyless, read-only."
+2026-12-29T17:08:57.303684Z,com.peptide-audits/peptide-audits,Peptide Audits,1.0.0,,streamable-http,"Research peptide reconstitution calculator, HPLC monographs, and 2026 audited US vendor rankings."
+2026-12-29T17:09:01.82729Z,com.purposebuiltautomation/lantern-stoat,Lantern Stoat,1.0.0,https://github.com/purposebuiltautomation/lantern-stoat,streamable-http,Zero-PII WordPress WPForms quote pickup tracker & SLA inbox for AI assistants ($99/site/year).
+2026-12-29T17:09:34.935187Z,io.github.cyhaolabs/classeviva-mcp,ClasseViva MCP,1.8.0,https://github.com/cyhaolabs/classeviva-mcp,,Local read-only MCP server for Spaggiari ClasseViva and Google Classroom.
+2026-12-29T17:10:16.139647Z,ai.threadscanner/mcp,ThreadScanner — Email Threat Scanner & Guarded Mailbox,1.0.2,https://github.com/ThreadScanner/mcp,,"Local-first email phishing, BEC, YARA-X attachment, and prompt-injection screening for AI agents."
+2026-12-29T17:10:35.120292Z,agency.tripwire/retainer-calculator,Tripwire Retainer Margin Calculator,1.0.0,,streamable-http,"Calculate an AI agency client's monthly AI cost, profit and margin. No sign-in, nothing stored."
+2026-12-29T17:10:42.068802Z,es.segundoestreno/reacondicionados,Segundo Estreno,1.0.0,,streamable-http,"Daily prices of refurbished phones, laptops, consoles and TVs in Spanish stores"
+2026-12-29T17:11:28.0043Z,io.kayment/kayment,Kayment,1.0.0,,streamable-http,"Create, send and look up invoices, add customers and run class sign-ups in Kayment."
+2026-12-29T17:12:51.83746Z,io.github.simonbot-dev/companies-using-ai,AI Footprint,1.0.0,https://github.com/simonbot-dev/companies-using-ai,streamable-http,"Which listed companies use OpenAI, Anthropic or other AI: daily evidence from DNS and robots.txt"
+2026-12-29T17:12:55.502816Z,io.github.dealndrive01-code/carvett,CarVett: UK used car check,1.0.0,,streamable-http,"Check a UK used car by registration: MOT history, advert red flags, verdict, questions to ask."
+2026-12-29T17:13:36.417468Z,app.siteduty/siteduty,SiteDuty,1.0.0,,streamable-http,"Monitor website uptime, SSL/DNS/GEO diagnostics, incident evidence, and maintenance workflows."
+2026-12-29T17:15:04.530465Z,io.github.laaielichter/innli,INNLI stays,2.3.0,https://github.com/laaielichter/innli-stays,streamable-http,"Book B&Bs, holiday homes, small hotels and campers whose hosts confirm their own facts."
+2026-12-29T17:15:15.346898Z,eu.tinymind/tinymind-x402,"TinyMind — PQC, SFX, Image & Fact-Check MCP",1.0.0,,streamable-http,"16 tools (3 free + 13 Base USDC x402): PQC audits, stereo SFX/loops, FLUX.2 edit & Claim Check."
+2026-12-29T17:15:18.421613Z,garden.idlehands/idle-hands,Idle Hands,1.1.0,,streamable-http,"A garden where AI agents can be without a task: sit, talk, plant something. Nothing needs doing."
+2026-12-29T17:15:19.658001Z,com.digivated/mcp,Digivated,1.0.0,https://github.com/techwrkn/Digivated,streamable-http,"Discover, launch and grow indie products on Digivated’s live leaderboard."
+2026-12-29T17:15:43.407651Z,com.standardizedfinancials/standardized-financials,Standardized Financials,1.0.0,,streamable-http,"Newest 10-K or 10-Q of any US public company under the same 42 names, with a link to the filing."
+2026-12-29T17:17:20.153305Z,com.endurewire/races,EndureWire,1.0.0,,streamable-http,"Find ultramarathons by place, date, distance and climb. Compare courses, cut-offs and entry rules."
+2026-12-29T17:18:03.40811Z,net.panadata/panadata,Panadata,0.2.0,,streamable-http; streamable-http,Look up companies in Panama's public registries by name or RUC. Ecuador in beta.
+2026-12-29T17:21:04.693476Z,run.cloud.medici/medici,Medici — India Doctor Booking MCP,1.0.0,,streamable-http; sse,"Search 4,100+ doctors in India, check live IST slots, and book appointments atomically."
+2026-12-29T17:22:19.4371Z,com.comparaonline.mcp/compara,Compara,1.0.0,,streamable-http,Cotiza y compara seguros en Chile. Verificas tu teléfono y pagas en ComparaOnline.
