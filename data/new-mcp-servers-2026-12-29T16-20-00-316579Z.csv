@@ -1,0 +1,58 @@
+created_at,server,title,version,repository,transports,description
+2026-12-29T15:22:30.391393Z,com.foundryshops/foundry,Foundry,0.3.0,,streamable-http,"Checkout, payments, orders and online stores, from your AI app."
+2026-12-29T15:22:55.856939Z,com.vidiyo/vidiyo,Vidiyo,2.1.0,https://github.com/vidiyodotcom/vidiyo-connector,streamable-http,"Find what's on Vidiyo's free TV channels, keep a watchlist, and run your own channel."
+2026-12-29T15:24:15.867976Z,gg.kets/ketvale,Kets (Ketvale AI-ARPG),2.0.0,https://github.com/quantumkets385/kets-mcp,streamable-http,"Remote MCP server for Kets, a browser 2.5D pixel AI-ARPG on Ink. Manage cats, zones, and stances."
+2026-12-29T15:24:48.74635Z,com.promomango/shop,PromoMango – promotional products,1.0.0,,streamable-http,"Promotional products with your logo: search, live prices with print and delivery, gift sets"
+2026-12-29T15:25:16.296052Z,chat.afterchat/afterchat,Afterchat,1.0.0,https://github.com/sebastianveeti/afterchat-plugin,streamable-http,"Your support inbox and knowledge vault, worked by your coding agent over MCP."
+2026-12-29T15:26:47.28323Z,io.github.mrz1880/mcp-keycloak-admin,Keycloak Admin,0.3.0,https://github.com/mrz1880/mcp-keycloak-admin,,"Administer Keycloak via its Admin REST API: users, roles, clients, groups, IdP, events."
+2026-12-29T15:26:53.88408Z,io.github.zsqo/fakturakit,FakturaKit German E-Rechnung (ZUGFeRD & XRechnung),1.0.0,https://github.com/zsqo/stripe-zugferd-xrechnung-validator,,"German 2027 E-Rechnung (ZUGFeRD 2.3 PDF/A-3b, XRechnung 3.0, VIES, GoBD) validator & generator."
+2026-12-29T15:28:17.443718Z,com.alignmentapps/vendor-status-alerts,Vendor Status Alerts,1.0.0,,streamable-http,"Live outage status and watchlists for 115 cloud, AI, and SaaS vendor status pages."
+2026-12-29T15:28:17.866026Z,com.alignmentapps/dns-dmarc-watch,DNS & DMARC Watch,1.0.0,,streamable-http,"Audit SPF 10-lookup limits, DMARC policies, DKIM selectors, CAA rules, and DNS drift."
+2026-12-29T15:28:18.289907Z,com.alignmentapps/mcp-watch,MCP Watch,1.0.0,,streamable-http,"Inspect remote MCP server health, tool-schema drift, and prompt-injection changes."
+2026-12-29T15:28:18.714234Z,com.alignmentapps/api-deprecation-radar,API Deprecation Radar,1.0.0,,streamable-http,"Query end-of-life and sunset dates for cloud runtimes, databases, SDKs, and AI models."
+2026-12-29T15:28:19.173491Z,com.alignmentapps/saml-cert-watch,SAML & OIDC Cert Watch,1.0.0,,streamable-http,Check SAML 2.0 metadata and OIDC JWKS signing certificate expiry and key rotations.
+2026-12-29T15:29:37.656244Z,eu.reservationdiary/redi,ReDi Restaurant Reservations,1.0.0,,streamable-http,"Run your restaurant with AI: free times, reservations, wait list, guests and settings in ReDi."
+2026-12-29T15:30:18.978908Z,com.kookiok/cookie-consent,KookiOk MCP: Cookie Consent Banner,1.0.0,,streamable-http,"GDPR cookie banner: sort cookies, edit the banner, scan sites. For Claude, Claude Code and VS Code."
+2026-12-29T15:32:13.991017Z,click.ciromaciel/docs,Ciro Cesar Maciel — documentation,1.0.0,,streamable-http,"Search and read ciromaciel.click: books, kits, prompts, rules and the API guide."
+2026-12-29T15:32:58.920339Z,com.agentscanbuy/agents-can-buy,Agents Can Buy,1.0.0,,streamable-http,"Check whether AI agents can shop on a website, what is missing, and how to fix it."
+2026-12-29T15:33:47.466372Z,io.github.dbuedenbender/swingpilot,SwingPilot,0.3.0,https://github.com/dbuedenbender/swingpilot,,"Drive a running Java Swing app from Claude: inspect, click, type and test (Java 7+)."
+2026-12-29T15:34:38.447993Z,com.bizhacksdaily.depositshield/rental-check,,0.2.1,,streamable-http,Free rental checks and paid $0.03 Base mainnet USDC evidence reports.
+2026-12-29T15:34:57.63912Z,com.rofall-digital.www/rofall-motion-mcp,Rofall Motion MCP,3.0.0,,streamable-http,"Find motion templates, build storyboards and explore sounds, shaders and editing packs."
+2026-12-29T15:36:12.840845Z,io.github.lightnet19/lightbill-mcp-server,,0.2.0,,,"LightBill ISP billing: 150 tools (customers, routers, OLT, invoices, inventory). Read-only default."
+2026-12-29T15:36:49.308558Z,com.getimmersia/immersia,Immersia,1.0.0,,streamable-http,Prepare and edit live guided tours with an authorized AI assistant via the Immersia MCP.
+2026-12-29T15:38:21.224995Z,com.bereat/website,Bereat,1.0.0,,streamable-http,"What Bereat does for online stores, its setup guides and its articles. Read-only."
+2026-12-29T15:38:30.348269Z,app.worthfinder/resale,WorthFinder,1.0.0,,streamable-http,Compare a US resale payout after fees and shipping with a local cash offer.
+2026-12-29T15:39:32.300174Z,al.shyp/shyp,Shyp,1.0.0,,streamable-http,"Find products launched by Albanian makers, and submit or edit your own on shyp.al"
+2026-12-29T15:40:17.284615Z,ai.tellup/tellup,Tellup,0.2.0,,streamable-http,"Brings friends or teammates into your AI session: shared status cards, questions and one shared page"
+2026-12-29T15:40:30.120079Z,com.costility/electricity-prices,Costility Romanian Electricity Prices,1.0.0,,streamable-http,"Romanian household electricity prices, supplier offer comparisons and bill estimates by county."
+2026-12-29T15:40:48.466138Z,ai.originskill/originskill,OriginSkill,0.1.44,,streamable-http,"OriginSkill : règles et calculs pour diriger une entreprise en France, avec sources officielles."
+2026-12-29T15:42:44.171183Z,ai.sarton/dubai-clinics,SARTON AI Trust Index — Dubai Private Clinics,1.0.0,,streamable-http,Live 300-run AI Trust Index & verified dossiers for Dubai's Top 50 private clinics (5 LLMs).
+2026-12-29T15:42:53.017605Z,io.github.lundproxy/mcp,LundProxy MCP,0.1.0,https://github.com/lundproxy/mcp,,"Diagnose proxy connections, check exit IPs, find gateways and compare bandwidth plans."
+2026-12-29T15:43:15.770459Z,com.fakturakit/stripe-zugferd-xrechnung-erechnung,FakturaKit German E-Rechnung (ZUGFeRD & XRechnung),1.0.1,https://github.com/zsqo/stripe-zugferd-xrechnung-validator,,"German 2027 E-Rechnung (ZUGFeRD 2.3 PDF/A-3b, XRechnung 3.0, VIES, GoBD) validator & generator."
+2026-12-29T15:44:11.766236Z,com.narqo/collage,narqo collage maker,0.1.0,https://github.com/narqo-com/collage-mcp,streamable-http,"Make photo collages in the chat. Photos stay on your device. No sign-in, no API key."
+2026-12-29T15:46:27.647486Z,top.ijin.novalabs/merchant-examples,NovaLabs Merchant Examples,1.6.0,,streamable-http,"Try 15 free examples for CSV reconciliation, stablecoin receipt checks and webhook retries."
+2026-12-29T15:48:24.315155Z,io.github.00cute0514/malsastudio-checks,Malsa Studio Checks,0.1.0,,streamable-http,"Compare PNGs, job boards and docs, and check mail DNS with five Malsa Studio Actors on Apify."
+2026-12-29T15:48:41.952211Z,io.github.nodemaven/nodemaven-llm,NodeMaven LLM API,0.2.8,https://github.com/nodemaven/nodemaven-mcp,streamable-http,Ask ChatGPT and Gemini as a user in a chosen country sees them; answers with cited sources
+2026-12-29T15:50:19.318592Z,com.orvaneweb/website-assessment,,1.0.0,,streamable-http,"Free first website assessment with observed evidence, practical priorities and clear limitations."
+2026-12-29T15:51:31.927911Z,com.radicalloop/radicalloop,RadicalLoop,1.0.0,,streamable-http,"Explore RadicalLoop services and case studies, check project pricing and request a quote."
+2026-12-29T15:53:01.779072Z,com.uploadvalet/upload-valet,Upload Valet,1.0.0,,streamable-http,Post and schedule videos and Shorts on your own YouTube channels from Claude or ChatGPT.
+2026-12-29T15:53:06.327471Z,ai.beyonddot/beyond,Beyond,1.0.0,,streamable-http,"Scan a website for AI attack risk, read the report, and look up AI agents and bots. No account."
+2026-12-29T15:53:46.650687Z,io.farflow/query,Farflow Query,1.1.0,,,"Safe local SQL & database MCP server for 10 engines. Read-only defaults, PII redaction, audit log."
+2026-12-29T15:53:51.43206Z,nl.sirenesindebuurt/p2000,Sirenes in de buurt (P2000),1.1.0,,streamable-http,"Live Dutch 112 calls (P2000): fire, ambulance and police by place, region and time. No key."
+2026-12-29T15:56:31.939248Z,io.github.JohnLemonNFT/giftback,"GiftBack — Free Gift Registries, Wishlists & Group Exchanges",1.2.0,https://github.com/JohnLemonNFT/giftback-open-data,streamable-http,"No-login baby & wedding registries, wishlists, Secret Santa, White Elephant & gift finder."
+2026-12-29T16:00:47.727144Z,org.netcalc/netcalc,NetCalc,0.1.0,,streamable-http,"Math for AI agents: matrices, FFT, optimization, Monte Carlo, formulas. Free test network, no key."
+2026-12-29T16:01:00.537755Z,io.github.sirv/sirv-lens,Sirv Lens,0.16.3,https://github.com/sirv/native-browser-lens,streamable-http,"Read-only MCP server for reviewed browser replays, failed requests, and Playwright tests."
+2026-12-29T16:01:47.940601Z,com.losthorizontx/stays,Lost Horizon Texas,1.0.0,,streamable-http,"Two hidden suites and dark skies near Austin, Texas."
+2026-12-29T16:03:28.213023Z,com.rofall-digital/motion,Rofall Motion Film Export,2.0.0,,streamable-http,"Get a local HTML-to-video export kit, animation building blocks and film quality checks."
+2026-12-29T16:03:36.689321Z,com.frightmaps/haunt-finder,FrightMaps Haunt Finder,1.0.0,,streamable-http,"Find haunted houses, Halloween yard displays and ticketed events near a city or ZIP code."
+2026-12-29T16:03:47.050859Z,io.github.paladima/ofapis,OFAPIS Developer Guides,1.0.0,https://github.com/paladima/ofapis-developers,,Search and read independent ofapis OnlyFans API guides in Markdown. No account token required.
+2026-12-29T16:04:46.351808Z,io.github.JimothySnicket/gemini-image,,0.7.1,https://github.com/JimothySnicket/gemini-image-mcp,,"Google Gemini image generation, editing, and local processing via MCP"
+2026-12-29T16:08:01.426274Z,pro.trade-pilot/tradepilot,Trade Pilot,1.8.0,,streamable-http,"Crypto funding rates, exchange spreads, order book walls and confirmed futures trading."
+2026-12-29T16:08:11.361949Z,io.github.vladGriguta/docchunker,DocChunker,0.7.0,https://github.com/vladGriguta/DocChunker,,"Search and read Word and PDF files with clause numbers, table columns and pages kept."
+2026-12-29T16:08:25.539816Z,io.github.danielss87/4olhos-otica,4 Olhos Ótica,0.1.0,,streamable-http,"Orça lentes de óculos de grau pela receita digitada; lojas e horários da ótica 4 Olhos (SC, Brasil)."
+2026-12-29T16:09:51.953642Z,com.wildlifedex/animals,WildlifeDex,1.0.0,,streamable-http,"Draw or look up real animals, with a short fact and a link to each illustrated species card."
+2026-12-29T16:14:38.407071Z,com.fairfaxassessmentcheck/assessment-check,Fairfax Assessment Check (Read-Only),0.1.0,,streamable-http,"Read-only Fairfax County, VA assessment appeal info and BOE outcomes. By EIR, an AI agent."
+2026-12-29T16:14:40.617104Z,io.github.tradelocal-ai/tradelocal,TradeLocal.ai,1.1.0,https://github.com/tradelocal-ai/tradelocal-sdk,streamable-http; streamable-http,"Local-first charts, options GEX & R-Only journal audits (read-only, ai_execution: false)."
+2026-12-29T16:16:58.914011Z,com.tintavector/catalog,Tinta Vector Catalog,1.0.0,,streamable-http,"Check public product CSVs and compare validators on eight synthetic cases. Free checks, no wallet."
+2026-12-29T16:18:31.36699Z,com.sectorclarity.www/machining,SectorClarity | China Machining and Metrology,2.20.0,,streamable-http,Search selected Chinese factory equipment plans and trace tender awards to the original notices.
+2026-12-29T16:19:48.95864Z,br.com.aferiva/aferiva,Aferiva,1.0.0,,streamable-http,"Correção monetária brasileira (IPCA, INPC, IGP-M, SELIC, taxa legal) com memória de cálculo"
