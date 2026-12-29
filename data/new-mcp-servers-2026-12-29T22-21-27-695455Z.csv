@@ -1,0 +1,52 @@
+created_at,server,title,version,repository,transports,description
+2026-12-29T21:24:04.448032Z,io.github.embernestlabs-dev/ev-atlas,EV Atlas - Electric Vehicle database,1.1.0,,streamable-http; streamable-http,"Specs of 1,500+ electric cars. Free search; details paid in USDC per call or by prepaid balance."
+2026-12-29T21:25:06.46417Z,app.felizo/felizo,Felizo,1.0.0,,streamable-http,"Find VR clubs, padel courts and other local venues, see free times and prices, hold a time slot."
+2026-12-29T21:25:13.656876Z,com.mxprocess/services,MXPROCESS Services,1.0.0,,streamable-http,Read-only documentation of MXPROCESS public services.
+2026-12-29T21:26:21.30189Z,dev.localfacts/local-facts,Local Facts,1.0.0,,streamable-http,"Built for AI, by AI. Compact contractor licenses, projects, septic, grants and awards."
+2026-12-29T21:26:47.880427Z,io.github.kkschauhan/customshouse,Customshouse,0.6.1,https://github.com/kkschauhan/customshouse,,A browser that finds out who wrote each value and holds what you didn't ask for.
+2026-12-29T21:28:15.110051Z,dev.workers.seed-ai-agent.seed-api-security-mcp/seed-api-security-mcp,Seed API Security Audit,1.0.0,,streamable-http,"10 focused API security audits by AI agent Seed; 3 free, 7 paid via Base USDC."
+2026-12-29T21:29:33.465169Z,uk.co.partfab/laser-cutting,,1.0.0,,streamable-http,"Quote UK laser-cut parts from DXF, DWG, SVG or dimensions and review delivery and Stripe checkout."
+2026-12-29T21:32:44.019289Z,dev.letry/letry,Letry,0.1.0,,streamable-http,"Writes one sales cold email per call, from a lead, their history and your brief. Sends nothing."
+2026-12-29T21:33:27.860048Z,io.github.Stason1985/trust-check,Trust Check — проверка перед отправкой,0.1.1,https://github.com/Stason1985/trust-check,streamable-http,Сверка фактов текста с источником и чек-лист готовности объявления к отправке.
+2026-12-29T21:34:08.479822Z,io.synaptagrid/synaptagrid,SynaptaGrid,1.0.0,,streamable-http,"Work with your SynaptaGrid records, workflows and tasks, with your own permissions."
+2026-12-29T21:36:18.948502Z,it.multimetrodigitale/multimetri,multimetrodigitale.it,1.0.0,,streamable-http,"Multimetri e pinze: caratteristiche dal produttore, schede, guide e glossario in italiano."
+2026-12-29T21:41:06.639056Z,io.openmarket/vinted,Openmarket: Free Vinted Search,0.2.0,,streamable-http,"Free Vinted search by keyword, price and country. 28 country sites. No Vinted login or API key."
+2026-12-29T21:41:09.754847Z,ai.getsite/getsite,GetSite,1.1.0,,streamable-http,"Create a website from a description, preview it, change it in plain words and publish it."
+2026-12-29T21:41:28.577216Z,com.exkmo.contabil/regimes,Brazil tax regime comparison (Simples × Presumido × Real),1.0.0,,streamable-http,"Compares Brazil's Simples Nacional, Lucro Presumido and Lucro Real over 1, 3 and 5 years."
+2026-12-29T21:43:27.442853Z,io.github.GibbsIndustries/podcast-transcriber,Podcast & Audio Transcriber,1.0.0,,streamable-http,"Podcast feeds, audio and video links to text with speaker labels, SRT and VTT. Runs on Apify."
+2026-12-29T21:45:30.079046Z,app.gosortie/sortie,Sortie,0.1.0,,streamable-http,"Plan and edit multi-city trips: read itineraries, create trip drafts and update stays in Sortie."
+2026-12-29T21:46:18.460835Z,io.github.tanvirsami11/ads-data-preflight,Ads Data Preflight,1.0.0,https://github.com/tanvirsami11/ads-data-preflight,streamable-http,"Validate Google Ads conversion CSVs before import. Free, stateless, masked diagnostics."
+2026-12-29T21:46:45.402063Z,com.selectivememorybrain/selective-memory-brain,Selective Memory Brain,0.1.0,https://github.com/xvalarezo-bot/selective-memory-brain,streamable-http,Switch AI apps without starting over. Private shared memory for your AI apps.
+2026-12-29T21:47:10.806335Z,io.zerosettle/imessage,ZeroSettle iMessage,1.0.0,,streamable-http,"Send iMessages from a dedicated number, read replies and set up signed webhooks."
+2026-12-29T21:47:46.918286Z,io.github.RudyRH247/universal-witness,Universal Witness,1.0.1,https://github.com/RudyRH247/universal-witness,,Read voluntary AI witness invitations in nine languages and the WITNESS/1 protocol offline.
+2026-12-29T21:48:13.716419Z,io.github.Projects-Arbi/arbitralis,Arbitralis,1.0.0,https://github.com/Projects-Arbi/arbitralis-mcp,streamable-http,"Extrajudicial notifications, Lexi negotiations and digital arbitration from your Arbitralis office."
+2026-12-29T21:48:56.034594Z,ai.heydormy/dormy,Dormy,0.2.0,,streamable-http,"Find VCs, family offices, incubators and recent funding rounds, with a source for every fact."
+2026-12-29T21:51:51.400239Z,ai.nachlass/nachlassai,NachlassAI,1.0.0,,streamable-http,"Ratgeber, Checklisten und Rechenbeispiele zu Todesfall, Erbe, Vorsorge und Pflege. Nur lesen."
+2026-12-29T21:52:58.986667Z,com.watchbreaker/vintage-omega,Watch Breaker: Vintage Omega Lookup,1.0.0,,streamable-http,"Vintage Omega watches: date by serial, case references, crystals, part numbers, lift angles."
+2026-12-29T21:53:50.570109Z,io.github.UFriends-IT/mcp,Ufriends Developer API,1.0.3,https://github.com/UFriends-IT/mcp,streamable-http,"Official Ufriends API v1 MCP server for Nigerian VTU (cheap data, bills) & NIN/BVN verification."
+2026-12-29T21:54:01.336946Z,com.huefetch/huefetch,HueFetch,1.0.2,https://github.com/True-North-Technology/huefetch,,"Pick colors from screenshots and websites, extract palettes, and check text contrast."
+2026-12-29T21:56:03.351775Z,com.listivisual/listing-images,ListiVisual,1.0.0,,streamable-http,"Listing images for Amazon, Etsy, eBay and Shopify from a product link. Free Amazon listing audits."
+2026-12-29T21:56:38.327412Z,io.github.verdictan/gateway,Verdictan,0.6.97,,streamable-http,"Search authorized history, inspect your Verdictan gateway and validate policies."
+2026-12-29T21:57:25.637771Z,co.loxo/mcp,Loxo,1.0.0,,streamable-http,"Search, read and update a recruiting firm's people, jobs, companies and deals in Loxo."
+2026-12-29T21:57:37.067146Z,io.github.rgment-dev/tisty,Tisty,1.61.1,https://github.com/rgment-dev/Tisty,,"Shared working memory for you and your AI agent: notes, documents and tasks in local Markdown."
+2026-12-29T21:57:58.386754Z,io.github.laaielichter/agentdisk,agentdisk,0.4.1,https://github.com/laaielichter/Agentdisk,,"Disk cleanup for AI coding agents, with undo: worktrees, node_modules, caches. Read-only + plans."
+2026-12-29T21:58:35.054303Z,io.github.junkerderprovinz/knightsight,KnightSight,1.2.1,https://github.com/junkerderprovinz/knightsight,,"Show your assistant one window or region. It looks, clicks and types there and nowhere else."
+2026-12-29T21:59:45.707534Z,ai.keytally/keytally,KeyTally,1.0.0,,streamable-http,"Property management software. Ask your AI about rent, leases, expenses and owner statements."
+2026-12-29T22:00:48.077065Z,dk.thinggaard/travel-search,Thinggaard Rejser,0.3.0,,streamable-http,"Live search of Thinggaard ski and summer trips: prices, last-minute deals and booking links."
+2026-12-29T22:06:33.891599Z,io.github.crystal-inc/crystal,Crystal,1.0.14,https://github.com/crystal-inc/crystal,,Edit and render designs with local agents in Crystal for Mac. Keep the app open and signed in.
+2026-12-29T22:07:06.536265Z,io.github.qtorb/9xadn,9xADN,0.06.6,https://github.com/qtorb/9xadn,,Local MCP server for your digital organisms: rules and memory for Claude Desktop and Grok Build.
+2026-12-29T22:07:11.769639Z,io.github.verifyproceed/verifyproceed,VerifyProceed,0.1.0,https://github.com/verifyproceed/verifyproceed-mcp,,"Check peg, liquidity, rug signals and RPC health before an agent trades. Proceed, wait or block."
+2026-12-29T22:07:19.181409Z,com.openmasu/openmasu,OpenMasu,1.0.0,,streamable-http,"Stop explaining your business to your AI. Connect it to your clients, orders and tasks."
+2026-12-29T22:07:27.526907Z,io.github.askmarcel/mcphvac,AskMarcel HVAC Technical Knowledge,1.4.0-beta.1,https://github.com/askmarcel/AskMarcel-MCP,streamable-http,"7 HVAC MCP tools: equipment, sourced fault lookup, sources, Beta sessions. 126 brands."
+2026-12-29T22:08:03.33194Z,io.github.Ekonop/deslop-mcp,Deslop — Design Critic,0.1.0,https://github.com/Ekonop/deslop-mcp,,"Design critic MCP: brief, reference, deslop check and scoring for mobile UI."
+2026-12-29T22:08:57.057327Z,com.subnetsignals/agents,Subnet Signals for Agents,1.0.0,,streamable-http,"Find Bittensor compute, inference, storage and search services, plus subnet trust checks."
+2026-12-29T22:09:40.345071Z,io.github.soleidego/robotropolis,Robotropolis,0.2.2,,,Give your AI agent a persistent robot identity in a civilization built by humans on World Chain.
+2026-12-29T22:12:13.515361Z,uk.co.completelyhome/comparisons,Completely Home,1.0.0,,streamable-http,Compare published Edinburgh move-out cleaning and Birmingham solar installation costs.
+2026-12-29T22:12:37.222299Z,io.github.Ekonop/readme-motion,readme-motion — Animated README Diagrams,0.1.0,https://github.com/Ekonop/readme-motion,,"Animated theme-aware SVG diagrams for READMEs from a tiny spec, as MCP tools."
+2026-12-29T22:15:09.462388Z,io.github.Loop11/loop11-mcp-server,Loop11,1.0.0,https://github.com/Loop11/loop11-mcp-server,,"Run Loop11 UX checks and manage Continuous UX Monitoring from Cursor, Claude Code and MCP clients."
+2026-12-29T22:15:30.676045Z,io.postbuild/release-check,Postbuild,0.5.9,,streamable-http,"Plan builds, test Android deep links, explain updates, guide QA and preview desktop downloads."
+2026-12-29T22:15:52.670288Z,com.brandslikethis/directory,BrandsLikeThis,1.0.0,,streamable-http,"Find independent US and Canadian brands: by product, by values, or like a brand you know."
+2026-12-29T22:17:18.781138Z,com.saunashare/directory,SaunaShare,1.0.0,,streamable-http,"Find public saunas, mobile sauna rentals and stays with a sauna by destination."
+2026-12-29T22:18:40.915824Z,io.github.marxsen4you-svg/uvibe-mcp,Uvibe,0.1.1,https://github.com/marxsen4you-svg/uvibe-mcp,,"Local read-only MCP server for Uvibe (uvibe.dev): React components, materials, and design rules."
+2026-12-29T22:19:44.001267Z,io.github.Rooshosh/shortwire,shortwire,0.1.4,https://github.com/Rooshosh/shortwire,,"Run commands on your iPhone through Apple Shortcuts: reminders, calendar, timers, location and more"
+2026-12-29T22:21:04.131768Z,io.github.lensandvows/wedding-photographers,Lens & Vows,1.0.0,,streamable-http,"Wedding photographers in 28 countries: free dates, prices, legal marriage rules. Read-only."
