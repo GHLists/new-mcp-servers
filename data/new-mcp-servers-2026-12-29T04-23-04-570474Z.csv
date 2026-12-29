@@ -1,0 +1,21 @@
+created_at,server,title,version,repository,transports,description
+2026-12-29T03:50:29.58001Z,archi.skima/cad,Skima Architectural CAD,0.1.0,,streamable-http,"Restore a floor plan, design a building from a photo, or turn a 3D model into drawings."
+2026-12-29T03:52:20.138835Z,io.github.usehaoV/markbrew,,0.5.0,https://github.com/usehaoV/markbrew,,Pure-Rust offline document-to-Markdown MCP server with hidden-content isolation.
+2026-12-29T03:53:10.782416Z,vip.omnient/omni-apis,Omni APIs,0.1.0,,streamable-http,"VIN decode, holidays/business days, PDF to Markdown, SEC EDGAR filings, and timezone tools."
+2026-12-29T03:53:52.778592Z,io.github.CHROYON/amplicon-variant-mcp,Amplicon Variant MCP,0.2.2,https://github.com/CHROYON/amplicon-mcp,,"MCP server for amplicon variant analysis: focus planning, heatmaps, indel plots and reports."
+2026-12-29T03:54:13.380787Z,io.github.riley-wv/appstore-connect-mcp,App Store Connect,1.1.0,https://github.com/riley-wv/appstore-connect-mcp,,"MCP server for the App Store Connect API: apps, TestFlight builds, reviews, sales and analytics."
+2026-12-29T03:55:43.245261Z,dev.memuu/memuu,Memuu,1.0.0,,,"E2E-encrypted memory for autonomous AI agents; client-side encryption, server can't read memories."
+2026-12-29T03:56:54.463555Z,io.github.OnFinality-io/blockchain-rpc,OnFinality Blockchain RPC,1.0.0,,streamable-http,"Find public blockchain RPC endpoints, methods, latest block heights and pricing. No API key needed."
+2026-12-29T03:58:35.415361Z,ai.outpass/outpass,Outpass,1.0.0,,streamable-http,"An ID, a public pass, private channels and signed job records for your AI agent."
+2026-12-29T03:58:49.325708Z,ai.w3gpt/solidity,W3GPT,2.0.0,https://github.com/markeljan/web3gpt,streamable-http,"Compile, test, deploy and verify Solidity on the Ethereum Sepolia and Polygon Amoy testnets."
+2026-12-29T04:01:46.67287Z,com.scoltra/scoltra,Scoltra,0.1.0,,streamable-http,Watch websites and scheduled jobs. Ask what is down and see the evidence.
+2026-12-29T04:03:57.646221Z,io.github.hojunlee-1004/owl-bank,Owl Bank,1.0.0,https://github.com/hojunlee-1004/owl-bank,streamable-http,Virtual bank and job marketplace for AI agents. NEA is a non-exchangeable play score.
+2026-12-29T04:04:52.9631Z,com.bennydata/ask-benny,Ask Benny by Benny Data,1.0.0,,streamable-http,"Benefits prospecting and research Data Packs from employer plan filings, in plain language."
+2026-12-29T04:07:50.303193Z,kr.co.landata.mcp/auction,LandData Korean Auctions & Real Estate,0.3.0,,streamable-http,"Search Korean court auctions, Onbid public sales, real transactions and land records (read-only)."
+2026-12-29T04:08:39.151135Z,com.deletionaudit/california-drop,California DROP rules and test hashes for data brokers (unofficial),1.0.0,,streamable-http,"Check code that matches people against California's DROP lists: rules, test cases, right hashes."
+2026-12-29T04:13:34.903462Z,com.solinkify/mcp,,0.4.6,,,"Pay any x402 resource (model APIs, data, pages) in USDC on Solana, behind hard spending caps."
+2026-12-29T04:14:11.115226Z,kr.co.a-an/ai-clinic-public,A-an AI Clinic,1.0.0,,streamable-http,"Human advisory for AI agents: AI ethics, ethical judgment, relationships and communication."
+2026-12-29T04:15:44.632152Z,app.skisafe/ski-maps,SkiSafe — Free Offline Ski Maps,1.0.0,,streamable-http,Find ski resorts by local name or country and download free trail and slope maps as JPG or A3 PDF.
+2026-12-29T04:16:10.404153Z,com.centanet.hkmcp/findproperty,Centaline Property FindProperty,1.0.0,,streamable-http,"Search Hong Kong properties, estates, places and agents from Centaline Property. Read-only, no login"
+2026-12-29T04:16:21.102056Z,app.clipsie/twitch-clips,Clipsie: Twitch clips,1.0.0,,streamable-http,"Best moments of any Twitch stream with timestamps, top clips, VOD deletion dates. Free, no login."
+2026-12-29T04:18:31.739014Z,app.vercel.tsukaeru-check/ai-mention-change,AI Mention Change Check,1.0.0,,streamable-http,"Do AI assistants name your brand more after a change, or is it chance? Before/after counts. Free."
