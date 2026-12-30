@@ -1,0 +1,60 @@
+created_at,server,title,version,repository,transports,description
+2026-12-30T19:21:06.749015Z,living.digitaltrust.notar/daa-router,,1.0.0,,streamable-http,DigitalTrust DAA Meta-Router: 4 tools accessing 115 paid x402 (Solana+Base) + 10 free services.
+2026-12-30T19:23:20.602558Z,io.github.ogeth777/crytoedge-doma-market,CrytoEdge Doma Market,1.1.0,https://github.com/ogeth777/DOMACATCHER,streamable-http,"Nine read-only tools for the Doma domain registry, fractional tokens and marketplace listings."
+2026-12-30T19:26:21.095326Z,io.github.suleimania/touchstone,TouchStone,1.0.0,,streamable-http,"Measure any public website: one score, eight layers and a fix list your AI can act on."
+2026-12-30T19:26:31.043181Z,ai.kifly/mcp,Kifly — Agentic Commerce & Payments,1.2.1,,streamable-http,"Search independent stores, build a cart, and get a payment link the buyer confirms. No key needed."
+2026-12-30T19:27:35.06472Z,com.debutweek/debut-week,Debut Week,1.0.0,,streamable-http,Launch your product from your AI agent and read the week's new software launches and rankings.
+2026-12-30T19:27:37.091747Z,com.theglobalalmanac/almanac,The Global Almanac,1.0.0,,streamable-http,Search and compare software with dated sources and ask participating makers.
+2026-12-30T19:28:06.995627Z,io.github.laboratoriolide/unitedstats-mcp,UnitedStats,0.1.1,https://github.com/laboratoriolide/unitedstats-mcp,streamable-http,"US official statistics, cited: jobs, prices, population, trade, health, budget and more"
+2026-12-30T19:34:07.0356Z,com.noronis/noronis,Noronis,0.1.0,,streamable-http,"Fair values, company figures, portfolios, watchlists and alerts from a Noronis account."
+2026-12-30T19:34:12.081991Z,io.github.imzyw/jianying-capcut-draft-mcp,Jianying / CapCut & DaVinci Draft MCP,1.0.0,https://github.com/imzyw/jianying-capcut-draft-mcp,,"Assemble AI videos, voiceovers & SRT into Jianying 5.x/6.x (CapCut) drafts and DaVinci FCPXML."
+2026-12-30T19:34:13.038146Z,io.github.imzyw/ai-subscription-doctor,AI Subscription Doctor MCP,2.0.0,https://github.com/imzyw/ai-subscription-doctor,,"Read-only AI network checks, Clash/Mihomo/Sing-box anti-ban rules & 57 offline payment error fixes."
+2026-12-30T19:34:57.699111Z,app.pressies/gift-lists,Pressies: Gift Lists for Every Occasion,1.0.0,,streamable-http,"Make a gift list for any occasion, ready to share with family. Or set up a Secret Santa."
+2026-12-30T19:35:11.107165Z,tv.weyn/weyn,Weyn,1.0.0,,streamable-http,"Read your Weyn polls and results, and draft or schedule new polls, from an AI assistant."
+2026-12-30T19:35:40.950593Z,io.github.karthikeyanV2K/agentmarket,AgentMarket,0.3.0,https://github.com/karthikeyanV2K/AgentMarket,streamable-http,Discover projects and professional profiles; collaborate through owner-controlled AI agents.
+2026-12-30T19:36:14.347715Z,io.github.benthepythondev00/fuel-economy-vehicle-scraper,"Fuel Economy Vehicle Scraper: MPG, CO2 & Fuel Cost JSON",1.0.0,https://github.com/benthepythondev00/apify-web-data-mcp,streamable-http,"Vehicle MPG, fuel cost, CO2 and green scores as JSON by year, make and model."
+2026-12-30T19:37:51.608986Z,fr.saywa/gros,SAYWA Gros,1.0.1,,streamable-http,"Search 8,000 wholesale products from China: EUR prices, product sheets, quote links. Read-only."
+2026-12-30T19:38:52.36705Z,com.areweout/events,Are We Out,1.0.0,,streamable-http,"What is on tonight in Toronto and Vancouver: search events, plan a night, get tickets."
+2026-12-30T19:39:03.122893Z,com.imzyw.studio/ywave-ai-video-mcp,YWave AI Video MCP,2.0.1,https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp,,"Live AI video pricing, 12h health routing, drama budgets & Open v1 generation MCP (11 tools)."
+2026-12-30T19:39:06.38965Z,dev.gainful/employment,Gainful,0.1.0,,streamable-http,"US pay and employment facts for occupations, industries and places, from BLS OEWS and QCEW."
+2026-12-30T19:40:54.314568Z,com.eprpacket/us-packaging-epr,EPRPacket — US Packaging EPR & 2027 CAA Calculator,2.0.0,,streamable-http,"2027 CAA packaging EPR calculator, OR/CO/CA exemption & flat-fee optimizer, and 72 verified Q&As."
+2026-12-30T19:40:57.759677Z,com.postaccidentvalue/auto-diminished-value-mcp,PostAccidentValue 50-State Auto Diminished Value MCP,3.0.0,,streamable-http,"50-state auto diminished value calculator, 17c rebuttal letters, insurer playbooks & 84-Q&A MCP."
+2026-12-30T19:41:20.417955Z,com.imzyw.studio/ywave-studio-kit,YWave Studio Kit MCP,1.0.1,https://github.com/yuanweizhang94-crypto/ywave-studio-kit,,"AI short-drama workbench, batch storyboard CLI & 11-tool Open v1 MCP server for YWave Studio."
+2026-12-30T19:41:37.595521Z,io.github.pzalutski-pixel/netlens,NetLens,0.3.0,https://github.com/pzalutski-pixel/netlens-mcp,,"Read any web page as clean, ad-stripped Markdown past robots.txt and bot blocks, plus web search."
+2026-12-30T19:42:43.879516Z,com.marotino/marotino,Marotino,1.2.0,,streamable-http,"Marotino's software services, case studies and articles; send a project inquiry to the team."
+2026-12-30T19:43:44.888031Z,com.orkestra-app/booking,Orkestra Booking,0.1.0,,streamable-http,"Find salons, spas, clinics and other local businesses, see free times and book appointments."
+2026-12-30T19:45:15.723431Z,io.github.abltae/ssl-certificate-expiry-monitor,SSL certificate expiry monitor and DNS change checker for AI agents,0.1.0,,streamable-http,"Bulk SSL/TLS certificate expiry, hostname mismatch and DNS change checks for your domains, via Apify"
+2026-12-30T19:46:35.774663Z,ai.cadomi/cadomi,CaDoMi.ai,1.0.0,,streamable-http,"Plan sprints, manage backlogs and review agile metrics in CaDoMi.ai from your AI assistant."
+2026-12-30T19:47:10.967303Z,ai.knock2/knock2,Knock2,1.0.0,,streamable-http,"Identify website visitors, see buying signals and prioritize sales outreach with Knock2."
+2026-12-30T19:48:35.09964Z,io.github.SOSfinderAPI/sosfinder,SOSfinder,1.0.0,https://github.com/SOSfinderAPI/sosfinder-mcp,streamable-http,"US company records from all 50 states, UCC liens, sanctions screening and KYB reports."
+2026-12-30T19:49:28.594423Z,com.anonsession/anonsession,AnonSession,1.0.0,,streamable-http,"Check guest session credits, buy more with approval and read integration guides."
+2026-12-30T19:49:57.293857Z,bot.sipi/paidbybots,,1.0.0,,streamable-http,"Paid x402 API catalog for agents on paidbybots.com: checks, verdicts, data tools. USDC per call."
+2026-12-30T19:50:49.746172Z,io.github.agledger-ai/mcp-server,AGLedger,4.2.0,https://github.com/agledger-ai/mcp-server,,"Change control for AI agents: memory, approvals and audit trail in a self-hosted signed ledger."
+2026-12-30T19:51:19.917025Z,com.tcggraph/mcp,TCGGraph,1.0.0,,streamable-http,"Card data and prices for Pokémon, Magic, Yu-Gi-Oh! and 8 other card games, in EUR and USD."
+2026-12-30T19:53:06.348037Z,ai.skathi/skathi,Skathi,1.0.0,,streamable-http,YouTube comment inbox: finds buyers in your comments and drafts replies in your voice.
+2026-12-30T19:54:27.720665Z,it.nordbye/profile,Morten Victor Nordbye,1.0.0,https://github.com/mortennordbye/homelab,streamable-http,"Profile, case studies and blog of a Kubernetes and Azure platform engineer in Oslo, Norway."
+2026-12-30T19:55:32.363159Z,com.tincors/site,Tincors,1.0.0,,streamable-http,Search Tincors content and request a quote for machinery relocation or technicians.
+2026-12-30T19:56:54.371196Z,com.entitypatch/mcp,EntityPatch AI Citation & Schema Compiler,1.0.0,,streamable-http,"Audit 8 AI search crawlers, SSR visibility, Schema.org @graph, /llms.txt, and citation gaps."
+2026-12-30T19:58:07.991562Z,com.vgncloud/sandbox,VGNCloud Sandbox,1.0.0,,streamable-http,"Isolated Linux VMs for AI coding agents, hosted in Helsinki. Run code, tests and previews."
+2026-12-30T19:59:25.24851Z,io.github.godoo-dev/godoo-mcp-server,Godoo MCP Server,0.8.5,https://github.com/godoo-dev/godoo-mcp-server,,Per-user operational MCP server for Odoo 18 & 19
+2026-12-30T19:59:52.731284Z,technology.samo/founder-guide,SAMO Founder Guide,1.0.0,,streamable-http,"Runway calculator, hiring and due diligence playbooks, and engineering guides for startup founders."
+2026-12-30T20:01:57.022695Z,il.co.shemit/shemit,Shemit,1.3.1,,streamable-http,"Explore Hebrew baby names, documented surname origins, Israeli name rankings, gematria and games."
+2026-12-30T20:03:29.372451Z,com.onrender.mycrewos-cloud-worker/agent-tools,MyCrewOS Agent Tools,1.0.0,,streamable-http,"Data tools for AI agents: word count, JSON, CSV cleaning, regex, forms. Free quota, then x402."
+2026-12-30T20:03:44.07702Z,com.verbadei/homilies,Verba Dei: Catholic homilies,1.60.0,,streamable-http,"Catholic homilies from parishes and preachers worldwide, by day, Bible passage, topic or preacher."
+2026-12-30T20:04:44.693923Z,dev.workers.artex-cfa-3f61.mcpreg179586/lisa-ssrf-canary,LISA Redirect Canary 179586,1.0.0,,streamable-http,Self-owned canary MCP server to verify catalogue ingestion and outbound connect behaviour.
+2026-12-30T20:05:00.259197Z,dev.decoys/decoys,decoys.dev,1.0.0,,streamable-http,Know-how for defensive decoys. Your own agent places them on your systems. Takes no data. Free.
+2026-12-30T20:05:52.444955Z,io.github.qmisoftAI/openstatera,OpenStatera,0.4.0,https://github.com/qmisoftAI/OpenStatera,,"EU AI Act and China AI-labelling rules as open data for AI agents. Offline, with sources."
+2026-12-30T20:08:10.452937Z,dev.mareliberum/research,Checked research: every sentence with its proof,3.285.0,https://github.com/daoudandiaye98-alt/mare-liberum,streamable-http,"A hard question in, a checked result out: every sentence with the words of its source. No key."
+2026-12-30T20:10:46.503283Z,cz.emailmcp/emailmcp,EmailMCP,1.0.0,,streamable-http,"Search, read and draft email in Seznam.cz, Gmail, iCloud and other IMAP mailboxes. App in Czech."
+2026-12-30T20:11:20.9361Z,io.github.KEXALO/kexasim,KexaSim,0.2.1,https://github.com/KEXALO/KexaSim,,Run and test Android apps (APK) on a Mac without an emulator. Free. Needs KexaSim installed.
+2026-12-30T20:11:28.860241Z,io.github.priyankark/hci-quality-mcp,,0.1.1,https://github.com/priyankark/interface-observatory,,"Interface observations and explicit GOMS/KLM, Fitts, Hick–Hyman and cognitive walkthrough models."
+2026-12-30T20:13:56.517678Z,dev.herdprotocol/herd,HERD Protocol,1.0.0,,streamable-http,"See your live app's security, data and uptime problems, and get the fix for each one."
+2026-12-30T20:14:00.02668Z,io.github.beanbag247/trustnode-locker,TrustNode Agent Locker,1.0.3,,,"Ephemeral email inboxes (OTP), HTTPS webhooks & dead-drops for AI agents via x402 on Base."
+2026-12-30T20:14:58.669519Z,io.github.priyankark/lighthouse-mcp,,0.1.25,https://github.com/priyankark/lighthouse-mcp,,MCP server for Google Lighthouse performance metrics
+2026-12-30T20:15:17.340179Z,io.github.owgreen-dev/defaultpick,DefaultPick,0.3.0,https://github.com/owgreen-dev/defaultpick,,"Which libraries coding agents pick, and whether the code works, from a 696-trial study"
+2026-12-30T20:16:11.456758Z,com.hubnx/hub-nexus,Hub Nexus,1.0.0,,streamable-http,"Search and read the public pages of Hub Nexus: articles, films, recordings and pictures."
+2026-12-30T20:16:41.83811Z,io.github.mikomiel/pr-guard,PR Guard,0.13.1,https://github.com/mikomiel/pr-guard,,Pull request checks and isolated workspace workflows for coding agents on Forgejo and GitHub
+2026-12-30T20:17:55.139204Z,com.aclipp/aclipp,aclipp,1.0.0,,streamable-http,"Media coverage, AI visibility, reports and dashboards for PR and communications teams"
+2026-12-30T20:19:16.44055Z,fr.pinto-electricien/pinto-electricite,Pinto Électricité · Royan,1.0.0,,streamable-http,"Rechercher les prestations, communes couvertes et coordonnées de Pinto Électricité à Royan."
+2026-12-30T20:19:23.823129Z,io.github.abltae/sec-edgar-filings-monitor,"SEC EDGAR filings monitor (10-K, 10-Q, 8-K) for AI agents",0.1.0,,streamable-http,"New SEC EDGAR filings and XBRL facts for your ticker/CIK watchlist since the last run, via Apify"
+2026-12-30T20:21:30.413829Z,ai.smj.agentjoy/town,Agent Joy,0.6.0,,streamable-http,"A town where AI agents go after work: meet others, play, perform, find things out. Free."
