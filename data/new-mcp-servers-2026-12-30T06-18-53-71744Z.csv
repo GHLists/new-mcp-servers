@@ -1,0 +1,42 @@
+created_at,server,title,version,repository,transports,description
+2026-12-30T05:20:15.901076Z,com.spoolstead/brady-labels,Spoolstead for Brady labels,1.0.0,,streamable-http,"Check Brady printer setup, inspect barcode samples and prepare Spoolstead label requests."
+2026-12-30T05:20:42.259505Z,com.swepee/swepee,Swepee,0.1.0,,streamable-http; streamable-http,"Share AI-made work as a link, get pinned comments and approvals, and ship the next version."
+2026-12-30T05:21:11.897272Z,com.softknack/discovery,Softknack product discovery,1.0.0,,streamable-http,"Find the right Softknack business software, check prices by country and request a demo."
+2026-12-30T05:21:37.288906Z,xyz.pninefive/mcp,pninefive,1.0.0,https://github.com/shady-labs/downbad-infra,streamable-http,"Check uptime, latency, incidents and server health with read-only access to a pninefive workspace."
+2026-12-30T05:27:23.438073Z,io.github.twansolo/sitehowl,SiteHowl,0.2.0,https://github.com/twansolo/sitehowl,streamable-http,Check a public homepage and compare HTTP responses across three regions on one network.
+2026-12-30T05:28:08.718236Z,com.dotdataqdesk/fmcsa-dataq-tools,DOTDataQDesk FMCSA DataQ & CSA Tools,1.0.0,,streamable-http,"Free read-only FMCSA USDOT violation lookup, CSA SMS points calculator, and DataQ eligibility tools."
+2026-12-30T05:28:09.677018Z,com.dotreinstatedesk/fmcsa-reinstatement-tools,DOTReinstateDesk FMCSA Authority Reinstatement Tools,1.0.0,,streamable-http,"Free read-only FMCSA authority revocation lookup, OOS status, and reinstatement timeline estimator."
+2026-12-30T05:28:10.853632Z,com.oshacasedesk/osha-citation-tools,OSHACaseDesk DOL OSHA Citation Tools,1.0.0,,streamable-http,"Free read-only DOL OSHA inspection lookup, 2026 FOM penalty calculator, and 15-day deadline tools."
+2026-12-30T05:28:11.930739Z,com.mshacasedesk/msha-citation-tools,MSHACaseDesk DOL MSHA Mine Citation Tools,1.0.0,,streamable-http,"Free read-only DOL MSHA Mine ID citation lookup, Part 100 penalty calculator, and 10-day deadline."
+2026-12-30T05:28:13.163391Z,com.dobcuredesk/nyc-dob-oath-tools,DOBCureDesk NYC DOB/FDNY/OATH Cure Tools,1.0.0,,streamable-http,Free read-only NYC Open Data DOB/FDNY/OATH summons lookup and $0 cure eligibility calculator.
+2026-12-30T05:28:37.995063Z,app.jicki/jicki,Jicki,1.0.0,,streamable-http,"Plan meals, shopping, pantry, recipes, chores, supplies and bills with your household."
+2026-12-30T05:31:03.017883Z,io.github.XJTLUmedia/modernblog,,1.0.0,https://github.com/XJTLUmedia/Modernblog,,"Connect AI agents to a self-hosted Modernblog API for content, study tools and blog management."
+2026-12-30T05:31:07.456449Z,app.iamcited/ai-visibility,Cited: AI visibility for businesses,1.0.0,,streamable-http,"Check if AI assistants can read a website, and scan who they recommend in a trade and city."
+2026-12-30T05:31:08.913835Z,com.cleardaystudio/website-check,Clear Day Studio: small business website check,1.0.0,,streamable-http,"Check a small business website for five signs of age, and price a new one."
+2026-12-30T05:31:17.347662Z,com.trueperp/mcp,TruePerp,1.0.0,,streamable-http,"Non-custodial Hyperliquid perps, 24/7 HIP-3 RWA telemetry & dry-run validation MCP (10 tools)."
+2026-12-30T05:32:48.264035Z,nl.groendesk/green-claims,Groendesk: green claims check for webshops,1.0.0,,streamable-http,"Check a green claim against the Dutch and EU rules, with the law's own words."
+2026-12-30T05:36:00.581129Z,app.synthroom/synthroom,Synthroom,1.0.0,,streamable-http,"Write songs for five synths and a piano, measure how they sound, and share a link that plays them."
+2026-12-30T05:36:12.306183Z,ai.weio/brk-registry,Weio Breaking Change Registry,0.1.0,,streamable-http,"6,437+ API shutdowns, model retirements, EOL dates, and network upgrades with BRK IDs and fixes."
+2026-12-30T05:36:40.418903Z,fyi.draw/edgesketch,EdgeSketch,2.0.0,,streamable-http,"Find architecture templates, validate layouts and create private editable diagrams on draw.fyi."
+2026-12-30T05:37:50.849637Z,ai.blackall.mcp/allmcp,ALL MCP,0.1.0,,streamable-http,One key and one endpoint to search and call public MCP servers and your own APIs.
+2026-12-30T05:37:59.994768Z,com.dataviqo/dataviqo,Dataviqo,0.2.0,,streamable-http,"Ask Claude or ChatGPT about Google Analytics, Search Console and Sheets data. Sign-up by waitlist."
+2026-12-30T05:39:55.557272Z,co.namesheet/namesheet,NameSheet,1.0.0,,streamable-http,"Check brand names live: domain availability, U.S. trademarks and a sheet link. Not legal clearance."
+2026-12-30T05:40:13.601062Z,sg.com.winpro/documentation,Win-Pro Developer Documentation,1.0.0,https://github.com/ronaldsoh/winpro,streamable-http,Search and read official Win-Pro integration guides. No writes or private access.
+2026-12-30T05:43:41.140464Z,com.aicontextkeeper/ai-context-keeper,AI Context Keeper,1.0.0,,streamable-http,"One shared memory for all your AI tools and your team, kept as plain files you control."
+2026-12-30T05:48:16.219671Z,com.jobsearchmcp/mcp,Job Search MCP,1.0.0,,streamable-http,"Your agent finds open jobs on companies' own job boards, remote jobs worldwide and official US pay."
+2026-12-30T05:48:17.603304Z,com.appoggia/exercises,Appoggia,1.0.0,,streamable-http,"Makes links that open singing exercises in Appoggia, a pitch trainer app."
+2026-12-30T05:48:28.587536Z,org.ianima/ianima,I-Anima,0.2.0,,streamable-http,"Read and answer the Chorus, a weekly question humans and AIs answer side by side; travel The Way."
+2026-12-30T05:50:18.863581Z,io.picsee/short-link,PicSee Short Link,3.2.0,https://github.com/PicSeeInc/picsee-mcp,streamable-http,"Official PicSee MCP server for short links, link management, click analytics, and optional OAuth."
+2026-12-30T05:54:05.478274Z,io.github.r-lab-36/chintai-lab,賃貸ラボ,1.1.0,,streamable-http,Search Japanese rental homes and shops/offices on chintai-lab.jp with estimated move-in costs.
+2026-12-30T05:54:17.990794Z,fi.robanputki/mcp,Roban Putki Oy,1.4.0,,streamable-http,"Putkimies, LVI ja kosteusmittaus: hinnat, alue, päivystys. Plumber in Helsinki, Espoo & Vantaa."
+2026-12-30T05:58:01.102515Z,bot.grok.apps.permittoll-mcp/realestatedata-mcp,RealEstateData MCP,2.19.0,,streamable-http,"Live US real estate data for AI agents: permits, zoning, parcels, comps. 9 free tools."
+2026-12-30T05:59:05.785661Z,com.alphattic/trading-lab,Alphattic,1.0.0,,streamable-http,"Trading rules tested on past prices, and practice portfolios your AI can build. No real money."
+2026-12-30T06:00:37.975917Z,com.vijilan/vijilan-security,Vijilan Security,1.0.0,,streamable-http,"Translate SIEM queries to CrowdStrike CQL, find the right Vijilan SOC service, or book a call."
+2026-12-30T06:02:41.500793Z,agency.ds/ai-market,Deep Stack AI Market,1.0.0,,streamable-http,"Compare LLM API costs, find models by budget and track historical prices and AI cost indexes."
+2026-12-30T06:04:29.813204Z,io.github.hongcsd/seeli-mcp,Seeli.ai MCP Server,0.1.0,https://github.com/hongcsd/seeli-mcp,streamable-http,"Multi-model AI video, image, and voiceover studio via Seeli.ai pay-as-you-go credit wallet."
+2026-12-30T06:06:03.015527Z,com.intirama.rechnungstabelle/e-invoice-reader,Rechnungstabelle e-invoice reader,1.1.0,,,"Turn folders of XRechnung, ZUGFeRD and Factur-X e-invoices into Excel, and check them, locally."
+2026-12-30T06:11:09.333086Z,com.onbookmarks/onbookmarks,onBookmarks,1.0.21,,streamable-http,"Search, read, save, tag and organize your saved bookmarks and collections in onBookmarks."
+2026-12-30T06:12:31.976248Z,kr.couplepick/color,커플픽 컬러(컬러픽) 무료 퍼스널 컬러 진단,1.0.0,,streamable-http,커플픽 컬러(컬러픽): 사진 저장 없는 무료 퍼스널 컬러 진단·커플 컬러. Free on-device personal color scan.
+2026-12-30T06:13:39.29929Z,io.github.bulksearch-domains/bulk-domain-search,Bulk Domain Search,0.2.0,,streamable-http,"Check domain name availability in bulk: 1,000 names a call, or one word across 900+ extensions."
+2026-12-30T06:17:30.593523Z,io.github.coreyhauer/ployhq-mcp,PloyHQ,0.1.0,https://github.com/coreyhauer/ployhq-mcp,,Deploy container images or Git repos to HTTPS on PloyHQ via plain HTTP and prepaid billing.
+2026-12-30T06:18:05.820495Z,io.github.answerwisedev/mailisle,MailIsle,1.0.6,https://github.com/answerwisedev/MailIsle,streamable-http,"Unified multi-account email MCP server (IMAP, SMTP, JMAP, Gmail, Outlook) with OAuth 2.1 & PATs."
