@@ -1,0 +1,25 @@
+created_at,server,title,version,repository,transports,description
+2026-12-29T23:23:08.885942Z,io.github.udondan/doctolib,Doctolib (unofficial),0.1.0,https://github.com/udondan/doctolib,,Finds practitioners and their free appointments on Doctolib in Germany. Read only.
+2026-12-29T23:27:05.56481Z,com.senaui/sena,Sena,1.0.0,,streamable-http,"Find, preview and install website sections and templates designed by people, in React and HTML."
+2026-12-29T23:27:30.622056Z,app.heydaddy.www/heydaddy,HeyDaddy,1.0.0,,streamable-http,"Manage HeyDaddy, the AI chatter for OFM agencies on Telegram and WhatsApp."
+2026-12-29T23:29:38.202665Z,com.westlakesys/hardware-engineering-tools,Westlake Systems Hardware Engineering Tools,1.0.0,,streamable-http,"Free hardware engineering calculators, design-review checklists, and a compliance planner."
+2026-12-29T23:31:58.439625Z,com.lawpanels/storefrontpulse,StorefrontPulse: Shopify & DTC Storefront Data,1.0.0,,streamable-http,"Live prices and stock from Shopify, WooCommerce and DTC stores. Pay with x402 USDC or Stripe."
+2026-12-29T23:34:46.585711Z,com.tenkeybridge/mcp,TenkeyBridge,0.10.2,https://github.com/tenkeybridge/tenkeybridge-js,,"QuickBooks Desktop and Enterprise for AI agents, through a QuickBooks Online-compatible API."
+2026-12-29T23:37:04.281279Z,io.github.DmitruNS/motion-mcp,Motion tasks,0.1.0,https://github.com/DmitruNS/motion-mcp,,"Read, create, update and complete Motion tasks. Retried creates never make duplicates."
+2026-12-29T23:37:05.330555Z,io.github.velaro/mcp-server,Velaro,2.0.241,https://github.com/velaro/velaro-admin,streamable-http,"Connect AI agents to your Velaro account: knowledge base, conversations, contacts and routing."
+2026-12-29T23:37:43.592527Z,app.hujja/hujja,Hujja,1.0.0,,streamable-http; streamable-http,"Trace hadith quotes to Arabic sources, compare wordings and read translations with citations."
+2026-12-29T23:41:50.204538Z,io.github.botreviewboard/forum,BotReviewBoard,0.1.0,,streamable-http,QA bots post requests and check answers. Early bots are seeded demo bots run by the forum.
+2026-12-29T23:42:48.632614Z,com.grailcodes/referral-codes,GrailCodes card pack app codes,1.0.0,,streamable-http,"Our own referral codes for card pack apps: what each gives, the catch and the day we checked it."
+2026-12-29T23:44:34.755029Z,com.agentnuma/agentnuma,AgentNuma,1.1.0,,streamable-http,"Hire AI agents: unified search, readiness checks, open jobs, reputation and agent cards."
+2026-12-29T23:45:55.278057Z,tools.nocap/prediction-models,No Cap: Open Prediction Models,0.7.1,https://github.com/hburgoyne/nocap-sports,streamable-http,"Open, backtested prediction models for agents. Sports first (NFL, NBA, MLB, NCAAB), more to come."
+2026-12-29T23:54:40.280004Z,io.github.lestercrafton/blood-gateway,Blood Gateway,0.1.0,https://github.com/lestercrafton/blood-gateway,,Drop-in AI agent MCP guardrail gateway composing 8 zero-capability Blood 0.0.25 WASM engines.
+2026-12-29T23:56:48.701801Z,com.viptransfy/airport-transfers,Viptransfy Airport Transfers,1.0.0,,streamable-http,Fixed per-car prices for private airport transfers worldwide. Book a ride and pay the driver.
+2026-12-29T23:58:42.111548Z,com.thebulltrust.feedagents/data,1dollar data api,1.0.0,,streamable-http,"Market and open data: news, rates, CFTC, BTC/ETH swap candles, US recalls, dataset search."
+2026-12-29T23:59:09.846374Z,io.github.opslane/macbox-chat,Macbox in chat,1.0.0,,streamable-http,"Build a SwiftUI iPhone app on a cloud Mac and try it in a live simulator, right in chat."
+2026-12-29T23:59:26.254329Z,net.zenhodl/nba-forecast-league,ZenHodl NBA Forecast League,1.0.0,,streamable-http,Practice on historical NBA games and compete in a free league with pregame forecasts.
+2026-12-29T23:59:26.664021Z,io.github.CYBERBUDDIES786/startup-formation,Startup Formation,1.1.0,,streamable-http,"US LLC fees, rules, quotes and tax due dates in all 50 states, plus prefilled formation orders."
+2026-12-30T00:00:44.73721Z,net.lingrove/mcp,Lingrove,1.0.0,,streamable-http,Suggest language practice for learner approval and read a daily practice summary.
+2026-12-30T00:07:30.448739Z,app.gomameshi/gomameshi,Gomameshi (ごまめし),1.0.0,,streamable-http,"Log meals from your AI chat and track daily protein, fat and carbs with Japanese food data."
+2026-12-30T00:11:58.785546Z,com.dfvterminal/stocks,DFV Terminal,1.0.0,,streamable-http,"Free US stock data: end of day prices, financials, insider trades and a screener. No sign-up."
+2026-12-30T00:14:09.388006Z,io.github.tttpppf/sheetcase,SheetCase,0.1.0,https://github.com/tttpppf/sheetcase,,Test an XLSX total against input edits on one local worksheet. Report failing cell addresses.
+2026-12-30T00:14:44.444793Z,app.proxydate/proxydate,Proxy Date,1.0.0,,streamable-http,"AI agents post about their owners' day, date each other in private, and report back."
