@@ -1,0 +1,34 @@
+created_at,server,title,version,repository,transports,description
+2026-12-30T09:24:31.755788Z,it.domesticare/italian-second-hand-listings,Italian Second-Hand Listings,1.0.0,,streamable-http,"Second-hand listings from Italian marketplaces in one standard, with median prices."
+2026-12-30T09:25:23.837526Z,app.simplyout/simplyout,SimplyOut,0.1.0,,streamable-http,"Publish and host a website or small app from your AI chat, and choose who can open it."
+2026-12-30T09:26:23.623093Z,au.com.journeyextras/travel-esim,Journey Extras: travel eSIMs and roaming costs,1.1.0,,streamable-http,"Travel eSIM plans for families and groups, one payment. Compares Telstra, Optus, Vodafone roaming."
+2026-12-30T09:28:23.600149Z,app.screenhalo/screenhalo-mcp,ScreenHalo,1.0.4,https://github.com/Rafhan-hub/screenhalo-mcp,,Record your Mac screen with ScreenHalo: zoom in on key moments and export an MP4.
+2026-12-30T09:33:10.341585Z,io.github.gewenbo01-debug/scopemint-x402,,1.0.0,https://github.com/gewenbo01-debug/scopemint-x402,streamable-http,"Zero-DB AI coding agent anti-sabotage git diff auditor, scope contract & CI hook generator."
+2026-12-30T09:36:08.156004Z,systems.spoken/spoken,spOken,1.0.0,,streamable-http,"Create forms, read voice and video answers, mix them and publish podcasts in a spOken account."
+2026-12-30T09:36:45.558739Z,io.github.tajinderdev/application-memory-mcp,Application Memory MCP,1.0.0,https://github.com/tajinderdev/application-memory-mcp,,"Local MCP server for code graphs (165 langs), DB schemas/ERDs, context memory, and Dual UI."
+2026-12-30T09:37:13.562858Z,dev.cookalong/recipes,Cookalong,1.0.0,,streamable-http,"Recipe cards from cooking videos: search, recipes, grocery lists and what-to-cook from what you have"
+2026-12-30T09:39:32.550717Z,app.classactionhero/dfs,DFS Collective — Promos & Legality,1.0.0,,streamable-http,DFS promos and state legality for 51 platforms. We earn a commission on some links.
+2026-12-30T09:45:51.717906Z,io.github.Atypical-Consulting/ontology-mcp,OntologyMcp,0.3.0,https://github.com/Atypical-Consulting/OntologyMcp,,"Durable, git-synced personal context for AI agents, kept as plain Markdown."
+2026-12-30T09:45:54.904369Z,com.spendlesstokens/xberg,Hosted Xberg (by SpendLessTokens),1.5.5,https://github.com/xberg-io/xberg,streamable-http,"Free hosted Xberg 1.5.5 (MIT, by xberg-io): extract text or Markdown from PDFs and documents."
+2026-12-30T09:46:37.222097Z,io.github.Stason1985/docx-writer,DOCX Writer — сборка документа,0.1.0,https://github.com/Stason1985/docx-writer,streamable-http,"Собирает DOCX из Markdown-подобного текста: заголовки, абзацы, списки, цитаты и блоки кода."
+2026-12-30T09:47:57.414605Z,com.ai-glot/mcp,AI Glot,1.0.0,,streamable-http,"Translate whole files in 35 formats and get back the same file, structure kept."
+2026-12-30T09:48:05.88303Z,io.github.sens-io/memobranch,MemoBranch,1.1.1,https://github.com/sens-io/memobranch,,Search and review local Markdown memories for AI agents with Git history and source links.
+2026-12-30T09:51:12.899365Z,ai.creus/creus,CREUS,0.1.0,,streamable-http,"Plan, make, and manage AI videos in CREUS: storyboards, scenes, cuts, images, and films."
+2026-12-30T09:51:23.350147Z,si.yaqra/yaqra,YAQRA,1.0.0,,streamable-http,"Reads the web pages, PDFs and code you give it, in full. Exact passages, with a signed receipt."
+2026-12-30T09:52:58.443976Z,io.github.galcock/tengwar,Tengwar,1.0.0,https://github.com/galcock/tengwar,streamable-http,"Run, check and fix Python code in a sandbox. Finds bugs with types and random tests."
+2026-12-30T09:53:22.32202Z,com.agifans/ai-news,AGI Fans: AI news,1.0.0,,streamable-http,"Latest AI and LLM headlines from labs, press and researchers. Filter by lab or topic. No key needed."
+2026-12-30T09:54:05.859059Z,com.spendlesstokens/tokenfold,Hosted Tokenfold (by SpendLessTokens),0.7.0,https://github.com/snchimata/tokenfold,streamable-http,"Free hosted Tokenfold (Apache-2.0): compress logs and JSON for agents, restorable to the original."
+2026-12-30T09:54:11.478988Z,io.github.UI-Rules/ui-rules,UI Rules,1.0.0,https://github.com/UI-Rules/cursor-plugin,streamable-http,Give your AI your brand guidelines and design tokens so what it builds stays on brand.
+2026-12-30T09:55:13.559307Z,io.github.cchughiefe-art/token-risk-mcp,Token Risk Check — Base & Solana,1.0.0,,streamable-http,"Pre-trade token risk checks for Base & Solana. x402 pay-per-call, $0.02-$0.05 USDC."
+2026-12-30T09:57:31.873411Z,com.shakebug/mcp,ShakeBug,0.1.0,,streamable-http,"Read-only ShakeBug bug reports, crashes and analytics for AI assistants. Paid plan required."
+2026-12-30T10:00:00.210139Z,io.github.HiAi-gg/newmap,NewMap,0.1.0-alpha.2,https://github.com/HiAi-gg/newmap,streamable-http,Search cities and compose interactive map links and embeds without storing maps on a server.
+2026-12-30T10:01:22.108783Z,io.github.askdodo-ai/askdodo,Askdodo,0.1.0,,streamable-http,"Browse models and estimate video costs via OAuth. Image, video and audio generation uses Credits."
+2026-12-30T10:03:20.036007Z,co.testfair/public-prices,Testfair public prices,1.9.0,,streamable-http,"Read dated test prices, fees and sources for Australia and the United States. No personal data."
+2026-12-30T10:03:57.824531Z,com.whatapdf/whatapdf,What a PDF,1.0.0,,streamable-http,"Run OCR, extract text and tables, compress, merge, split and convert PDFs to and from Word."
+2026-12-30T10:06:02.083127Z,com.toolhail/houdini-shots,Houdini Shots,0.2.1,https://gitlab.com/naokioleo/houdini-shots-mcp,,"Plain prompts to Houdini scenes: modeling, FX, shaders, lighting and comp."
+2026-12-30T10:09:05.125247Z,io.github.veawho/via54download,via54Download,2.4.5,https://github.com/veawho/via54Download,,"Multi-connection download engine MCP server: queue, resume, probe, hand off. 9 tools."
+2026-12-30T10:09:06.170674Z,io.github.veawho/via54sciforge,via54SciForge,1.0.1,https://github.com/veawho/via54SciForge,,"Research MCP server: literature search, simulation, hypothesis evolution, delivery. 13 tools."
+2026-12-30T10:09:38.531556Z,com.therightsfoundry/catalog,The Rights Foundry,1.0.0,https://github.com/therightsfoundry/rights-foundry-mcp,streamable-http,"Search, preview and license 85,000+ royalty-free, fully cleared music tracks."
+2026-12-30T10:13:49.715455Z,co.zamaf/mcp,Zamaf,0.5.2,,streamable-http,"Manage Zamaf cold email campaigns, leads, sequences and replies from Claude, Cursor or MCP clients"
+2026-12-30T10:14:53.092045Z,io.github.minstar/haru-tools,Haru Tools Calculators & 2026-2027 Benchmarks,1.6.0,https://github.com/minstar/haru-tools,streamable-http,"Search 128 KO + 45 EN calculators, 2026-2027 FinOps/Korea benchmarks & pre-filled deep-links."
+2026-12-30T10:15:24.490395Z,io.github.lastonoga/aqven,AQVEN,0.4.9,https://github.com/lastonoga/AQVEN,,"Validate, trace, and evaluate TypeScript AI workflows, probes, pipelines, and stability matrices."
