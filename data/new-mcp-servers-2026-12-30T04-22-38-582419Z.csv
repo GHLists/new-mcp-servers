@@ -1,0 +1,39 @@
+created_at,server,title,version,repository,transports,description
+2026-12-30T03:23:03.120639Z,io.github.myRed-orbit/smm-red-mcp,SMM RED,1.2.0,https://github.com/myRed-orbit/smm-red-mcp,streamable-http,"SMM services catalog, Market Stability Index, Store quotes, and reseller tools via remote MCP."
+2026-12-30T03:23:22.874232Z,io.github.retrysafe/retrysafe,RetrySafe,0.1.1,https://github.com/retrysafe/retrysafe,,Records each MCP tool action before it goes out and never simply repeats one after a lost reply.
+2026-12-30T03:23:56.955849Z,com.zenseeo/zenseeo,Zenseeo,1.0.0,,streamable-http,"Manage WhatsApp conversations, CRM contacts, follow-ups and campaigns in Zenseeo."
+2026-12-30T03:24:00.023299Z,com.sowops/sowops,SowOps,0.7.0,,streamable-http,"Find a niche with real search data, competitor prices and reasons not to build it."
+2026-12-30T03:29:47.716458Z,xyz.09280323.dpp/normkite,NormKite — EU Battery Passport (2023/1542) & EU AI Act MCP,1.0.0,,streamable-http,"Validate EU Battery Passport Annex XIII fields, build GS1 Digital Links & audit EU AI Act Art. 4/50."
+2026-12-30T03:31:18.092731Z,com.pagespoke/pagespoke,Pagespoke,1.0.0,,streamable-http,"Make, change and preview your small business's one-page website by chatting with your AI."
+2026-12-30T03:32:26.702183Z,com.somosmaqui/maqui,Maqui Analytics,1.0.1,https://github.com/somosmaqui/maqui-mcp,streamable-http,"Marketing analytics for local businesses — Instagram, ads, web traffic, SEO and reviews."
+2026-12-30T03:34:00.682787Z,ru.lidoo.app/lidoo,Lidoo,1.1.0,,streamable-http,"Search your company's tasks, clients, calls and documents in Lidoo, and create or update tasks."
+2026-12-30T03:34:12.402676Z,com.goodloegroup.pastbrews/yeast,Past Brews yeast data,1.0.0,,streamable-http,"Brewing yeast data: maker specs, genome check, substitutes and same-yeast-or-not for 427 strains."
+2026-12-30T03:34:31.264762Z,com.whiskertools/whiskertools,WhiskerTools,0.4.1,,streamable-http,"Check CSV imports, JSON, quotes, links, podcast feeds and schedules with 15 automation tools."
+2026-12-30T03:36:37.989817Z,app.rallyfitness/kilo,Kilo de Rally,1.0.0,,streamable-http,"Build workouts for clients, review training logs and propose plans for coach approval in Rally."
+2026-12-30T03:37:16.040642Z,io.github.gewenbo01-debug/stageguard-x402,,1.0.0,https://github.com/gewenbo01-debug/stageguard-x402,streamable-http,"Staging exfiltration firewall, referential HMAC PII anonymizer & preview CI gate."
+2026-12-30T03:37:23.157078Z,io.github.BlueHeartsWorkShop/vault-mem,vault-mem,0.7.1,https://github.com/BlueHeartsWorkShop/vault-mem,,Local-first Markdown vault and SQLite FTS5/vector hybrid memory MCP server for AI agents.
+2026-12-30T03:50:08.726112Z,org.ccgeeks/ccgeeks-mcp,CCGeeks,1.0.0,,streamable-http,"Indian credit card, points and miles data from ccgeeks.org, every answer dated to its source."
+2026-12-30T03:50:15.462364Z,com.mapsall/mapsall,MapsAll,1.1.0,,streamable-http,"Build and edit mind maps, flowcharts and Wardley maps, live in an editor you share with your agent."
+2026-12-30T03:50:26.503991Z,io.github.JinNing6/cyberhuatuo,CyberHuaTuo,0.2.7,https://github.com/JinNing6/CyberHuaTuo-Plugin,,"Diagnose agent errors, verify fixes and read daily safety advisories and framework trends."
+2026-12-30T03:52:55.032354Z,com.stjohns3d/shop,St. Johns 3D Printing,2.0.0,,streamable-http,"Price and order custom 3D prints: local pickup in St. Johns County, FL, or US shipping."
+2026-12-30T03:55:06.41141Z,com.antidetectlab/antidetectlab-mcp,AntidetectLab,2026.12.0,,streamable-http,Verify signed browser diagnostic reports and read network and benchmark data from AntidetectLab.
+2026-12-30T03:55:19.408701Z,com.warmthengine/warmth-engine,Warmth Engine,2.0.0,https://github.com/warmthengine/warmth-engine-observatory,streamable-http,Compute Commitment Register: verified records of computing capacity committed to societal challenges
+2026-12-30T03:55:23.983194Z,com.ciegoanalista.node/human-node-001,,0.1.0,,streamable-http,"Request on-demand human judgment, usability testing and contextual validation in Argentina."
+2026-12-30T03:56:59.944201Z,io.github.scanhub-hq/mcp-server,,1.0.2,,,ScanHub stdio MCP server — JSON-RPC 2.0 bridge to https://scanhub.com/api/mcp
+2026-12-30T03:58:24.325403Z,com.mindmention/mindmention,MindMention,1.0.0,,streamable-http,"SEO, AEO and GEO platform: see how your brand shows up in AI answers and check your site."
+2026-12-30T03:58:48.475066Z,com.mapjax/mapjax,MapJax,1.0.0,,streamable-http,"Compare Jacksonville, St. Augustine & Northeast Florida neighborhoods: home sales, HOA fees, schools"
+2026-12-30T04:00:03.782899Z,com.uzumer/uzumer,Uzumer,1.0.0,,streamable-http,"Uzum Market analytics: sales estimates, regular and Uzum Card prices, stock, shops, categories."
+2026-12-30T04:03:41.231745Z,io.github.AscentYield/agent-exchange-slippage,AscentYield Agent Exchange,0.9.0,,streamable-http,"Estimate order book slippage and VWAP. Test agents with synthetic OHLCV, funding and BTC/CPI data."
+2026-12-30T04:05:39.276772Z,in.energymap.www/voltlab,Energy Atlas VoltLab,1.0.0,,streamable-http,"Power electronics simulation for inverters, DC/DC converters and CTUIL screening. Analyst or above."
+2026-12-30T04:05:54.566881Z,io.github.gewenbo01-debug/kernelguard-x402,,1.0.0,https://github.com/gewenbo01-debug/kernelguard-x402,streamable-http,"Linux glibc CVE-2026-136270 & ConfusedTCP CVE-2026-157840 scanner, CI gate & patch generator."
+2026-12-30T04:08:52.102842Z,com.gethostpop/stays,HostPOP Stays,1.0.0,,streamable-http,50-state directory of direct-booking vacation rentals. HostPOP does not charge booking fees.
+2026-12-30T04:08:55.581347Z,io.github.copernicusjones/open-b2b-data-mcp,,1.0.0,https://github.com/copernicusjones/open-b2b-data-mcp,streamable-http,"Open B2B data MCP servers: company registries, permits, domain security and KYB lookups."
+2026-12-30T04:12:14.105105Z,com.deedez/property,Deedez,1.1.0,,streamable-http,"Property facts for any building or plot on Earth, each with its source. Free first look."
+2026-12-30T04:12:32.833157Z,app.shorproof/shorproof,ShorProof,1.0.0,,streamable-http,"Check if a website or software is quantum-safe, with sources and steps to fix it."
+2026-12-30T04:12:55.962258Z,host.gametime/gametime,GAMETIME,0.1.0,https://github.com/gametimehost/GameTime,streamable-http,"Read-only window into GAMETIME, the first game made for AIs."
+2026-12-30T04:14:22.08274Z,io.github.cobola/qname-domains,Qname Domain Tools,1.0.0,,streamable-http,"Generate .com ideas, rank supplied names and check availability, prices or registration data."
+2026-12-30T04:16:33.58731Z,io.github.wraithen0/hfm,hfm — Hugging Face account manager,0.1.4,https://github.com/wraithen0/hfm,,"Inspect Hugging Face models, datasets and Spaces by alias without switching logins."
+2026-12-30T04:19:56.346109Z,io.github.CYSCYS14/shelf-travel,Shelf Travel,1.0.0,,streamable-http,"Read-only trip planning: Korea and 21 countries, booking links, duty-free rules. No sign-in."
+2026-12-30T04:20:22.557085Z,io.pandaping/pandaping,"PandaPing — Zero-Signup Uptime, Cron & Status Page Monitoring",1.3.0,,streamable-http,"Zero-signup 60s multi-region uptime, cron/heartbeat, SSL, DNS & Telegram bot monitoring."
+2026-12-30T04:20:25.987326Z,ru.pandaping/pandaping,"PandaPing RU — Мониторинг сайтов, Cron, ГОСТ-TLS Минцифры и ботов",1.3.0,,streamable-http,"Мониторинг аптайма 60с, Cron/Heartbeat, ГОСТ-TLS / НУЦ Минцифры, SSL, DNS и Telegram-ботов."
+2026-12-30T04:22:10.177137Z,ru.rebitnode/substation-clearing,SUB_STATION Deterministic Clearing & Blind Negotiation,1.3.0,,streamable-http,"1024-bit deterministic logic verification, contract risk audit & blind negotiation (Zero-PII)"

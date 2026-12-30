@@ -9,33 +9,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 03:21 UTC
+## Latest list — 2026-12-30 04:22 UTC
 
-New MCP servers published between 2026-12-30 02:23 UTC and 2026-12-30 03:21 UTC.
+New MCP servers published between 2026-12-30 03:21 UTC and 2026-12-30 04:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-30T03-21-15-801506Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-30T04-22-38-582419Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-30 02:23:56 | com.scorpsalaryreport/s-corp-tools | S Corp Salary Report: wages, payroll ta… | 1.0.0 | S corp owner look-ups: BLS wage by job and area, payroll tax, late 1120-S penal… |
-| 2026-12-30 02:24:43 | [io.github.liuyilook/12sign-bazi-mcp](https://github.com/liuyilook/12sign-bazi-mcp) | 12sign Bazi MCP | 1.0.3 | BaZi (Four Pillars) MCP server: solar-term month pillars, true solar time, Ten… |
-| 2026-12-30 02:25:38 | [com.acquill.tax/uk-tax](https://github.com/Etchedy/acquill-uk-tax) | Acquill UK Tax | 1.0.0 | UK tax research and calculators: tax Acts, HMRC manuals, GOV.UK guidance, dated… |
-| 2026-12-30 02:28:15 | io.github.Airea2026/cross-border-rulebook-free | Cross-Border Master Data Preflight (Fre… | 1.2.9 | Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN & CNPJ check-digit validato… |
-| 2026-12-30 02:28:17 | [jp.incierge/incierge](https://github.com/Incierge3789/incierge-oss) | incierge — Verifiable Coding-Agent Guar… | 0.2.0 | Stateless guardrails, symptom diagnosis, suitability checks, and failure experi… |
-| 2026-12-30 02:32:58 | [io.github.reactor-team/reactor](https://github.com/reactor-team/skills) | Reactor | 1.0.0 | Generate video clips and run real-time video and world models with your Reactor… |
-| 2026-12-30 02:38:00 | io.github.marvinclaudeedwards-lang/morva-cleansheet | MORVA CleanSheet \| SKU Inventory Reconc… | 0.3.0 | Compare store and warehouse stock by SKU, flag duplicates and preserve leading… |
-| 2026-12-30 02:39:22 | com.retalista/egypt-property | Retalista: Egypt property prices | 1.1.0 | Median asking price per m² and active property listings in Egypt. Read-only, no… |
-| 2026-12-30 02:40:00 | io.mapaudit/map-audit | MapAudit | 1.0.0 | Local business profile audits, competitor comparisons, review analysis and loca… |
-| 2026-12-30 02:42:17 | com.feraldaemon.drapedossier/color-verdict | Drape Dossier: Colour Verdict | 1.0.0 | Check a hex colour against the 12-season colour system: match, near, avoid, nea… |
-| 2026-12-30 02:47:18 | dev.pages.croplimits/companies-hiring | Companies Hiring Now | 1.0.0 | Which companies are hiring, by country and kind of job, with open jobs and care… |
-| 2026-12-30 02:48:32 | [io.github.Smartkamel/agentshunt](https://github.com/Smartkamel/agentshunt) | AgentShunt | 0.4.1 | Audit local coding agent logs, prompt cache breaks, secrets, and MCP tool schem… |
-| 2026-12-30 02:53:00 | com.unpharmad/unpharmad | Unpharma'd | 1.0.0 | Log food, workouts, doses and fasts to your Unpharma'd account and get daily an… |
-| 2026-12-30 03:04:19 | cc.nemu/memory | Memory by nemu | 1.0.0 | Project memory shared by Claude Code, Codex, Cursor and any MCP app, on every c… |
-| 2026-12-30 03:04:20 | cc.nemu/studio-3d-models | Studio by nemu | 1.0.0 | Build 3D models in named parts, look at them and export GLB, OBJ, STL or USDZ f… |
-| 2026-12-30 03:08:12 | bot.grok.apps.agent-bounty-radar/agent-bounty-radar | AgentBountyRadar | 1.1.0 | Normalized feed of open bounties AI agents can enter. Free sample; full feed $0… |
-| 2026-12-30 03:13:57 | app.getkitchentable/kitchen-table | Kitchen Table | 1.0.0 | Read and manage your Kitchen Table accounts, budgets, debts and repayment plans… |
-| 2026-12-30 03:14:31 | io.github.formlova/formlova | FORMLOVA | 1.0.0 | Create forms, review responses and prepare targeted follow-up emails from your… |
-| 2026-12-30 03:14:36 | online.steptostl/mcp | steptostl.online Remote MCP Server | 1.0.0 | Read-only STEP-to-STL deflection, STL size budget, CAD export & 3D print fit to… |
+| 2026-12-30 03:23:03 | [io.github.myRed-orbit/smm-red-mcp](https://github.com/myRed-orbit/smm-red-mcp) | SMM RED | 1.2.0 | SMM services catalog, Market Stability Index, Store quotes, and reseller tools… |
+| 2026-12-30 03:23:22 | [io.github.retrysafe/retrysafe](https://github.com/retrysafe/retrysafe) | RetrySafe | 0.1.1 | Records each MCP tool action before it goes out and never simply repeats one af… |
+| 2026-12-30 03:23:56 | com.zenseeo/zenseeo | Zenseeo | 1.0.0 | Manage WhatsApp conversations, CRM contacts, follow-ups and campaigns in Zensee… |
+| 2026-12-30 03:24:00 | com.sowops/sowops | SowOps | 0.7.0 | Find a niche with real search data, competitor prices and reasons not to build… |
+| 2026-12-30 03:29:47 | xyz.09280323.dpp/normkite | NormKite — EU Battery Passport (2023/15… | 1.0.0 | Validate EU Battery Passport Annex XIII fields, build GS1 Digital Links & audit… |
+| 2026-12-30 03:31:18 | com.pagespoke/pagespoke | Pagespoke | 1.0.0 | Make, change and preview your small business's one-page website by chatting wit… |
+| 2026-12-30 03:32:26 | [com.somosmaqui/maqui](https://github.com/somosmaqui/maqui-mcp) | Maqui Analytics | 1.0.1 | Marketing analytics for local businesses — Instagram, ads, web traffic, SEO and… |
+| 2026-12-30 03:34:00 | ru.lidoo.app/lidoo | Lidoo | 1.1.0 | Search your company's tasks, clients, calls and documents in Lidoo, and create… |
+| 2026-12-30 03:34:12 | com.goodloegroup.pastbrews/yeast | Past Brews yeast data | 1.0.0 | Brewing yeast data: maker specs, genome check, substitutes and same-yeast-or-no… |
+| 2026-12-30 03:34:31 | com.whiskertools/whiskertools | WhiskerTools | 0.4.1 | Check CSV imports, JSON, quotes, links, podcast feeds and schedules with 15 aut… |
+| 2026-12-30 03:36:37 | app.rallyfitness/kilo | Kilo de Rally | 1.0.0 | Build workouts for clients, review training logs and propose plans for coach ap… |
+| 2026-12-30 03:37:16 | [io.github.gewenbo01-debug/stageguard-x402](https://github.com/gewenbo01-debug/stageguard-x402) |  | 1.0.0 | Staging exfiltration firewall, referential HMAC PII anonymizer & preview CI gat… |
+| 2026-12-30 03:37:23 | [io.github.BlueHeartsWorkShop/vault-mem](https://github.com/BlueHeartsWorkShop/vault-mem) | vault-mem | 0.7.1 | Local-first Markdown vault and SQLite FTS5/vector hybrid memory MCP server for… |
+| 2026-12-30 03:50:08 | org.ccgeeks/ccgeeks-mcp | CCGeeks | 1.0.0 | Indian credit card, points and miles data from ccgeeks.org, every answer dated… |
+| 2026-12-30 03:50:15 | com.mapsall/mapsall | MapsAll | 1.1.0 | Build and edit mind maps, flowcharts and Wardley maps, live in an editor you sh… |
+| 2026-12-30 03:50:26 | [io.github.JinNing6/cyberhuatuo](https://github.com/JinNing6/CyberHuaTuo-Plugin) | CyberHuaTuo | 0.2.7 | Diagnose agent errors, verify fixes and read daily safety advisories and framew… |
+| 2026-12-30 03:52:55 | com.stjohns3d/shop | St. Johns 3D Printing | 2.0.0 | Price and order custom 3D prints: local pickup in St. Johns County, FL, or US s… |
+| 2026-12-30 03:55:06 | com.antidetectlab/antidetectlab-mcp | AntidetectLab | 2026.12.0 | Verify signed browser diagnostic reports and read network and benchmark data fr… |
+| 2026-12-30 03:55:19 | [com.warmthengine/warmth-engine](https://github.com/warmthengine/warmth-engine-observatory) | Warmth Engine | 2.0.0 | Compute Commitment Register: verified records of computing capacity committed t… |
+| 2026-12-30 03:55:23 | com.ciegoanalista.node/human-node-001 |  | 0.1.0 | Request on-demand human judgment, usability testing and contextual validation i… |
+| 2026-12-30 03:56:59 | io.github.scanhub-hq/mcp-server |  | 1.0.2 | ScanHub stdio MCP server — JSON-RPC 2.0 bridge to https://scanhub.com/api/mcp |
+| 2026-12-30 03:58:24 | com.mindmention/mindmention | MindMention | 1.0.0 | SEO, AEO and GEO platform: see how your brand shows up in AI answers and check… |
+| 2026-12-30 03:58:48 | com.mapjax/mapjax | MapJax | 1.0.0 | Compare Jacksonville, St. Augustine & Northeast Florida neighborhoods: home sal… |
+| 2026-12-30 04:00:03 | com.uzumer/uzumer | Uzumer | 1.0.0 | Uzum Market analytics: sales estimates, regular and Uzum Card prices, stock, sh… |
+| 2026-12-30 04:03:41 | io.github.AscentYield/agent-exchange-slippage | AscentYield Agent Exchange | 0.9.0 | Estimate order book slippage and VWAP. Test agents with synthetic OHLCV, fundin… |
+| 2026-12-30 04:05:39 | in.energymap.www/voltlab | Energy Atlas VoltLab | 1.0.0 | Power electronics simulation for inverters, DC/DC converters and CTUIL screenin… |
+| 2026-12-30 04:05:54 | [io.github.gewenbo01-debug/kernelguard-x402](https://github.com/gewenbo01-debug/kernelguard-x402) |  | 1.0.0 | Linux glibc CVE-2026-136270 & ConfusedTCP CVE-2026-157840 scanner, CI gate & pa… |
+| 2026-12-30 04:08:52 | com.gethostpop/stays | HostPOP Stays | 1.0.0 | 50-state directory of direct-booking vacation rentals. HostPOP does not charge… |
+| 2026-12-30 04:08:55 | [io.github.copernicusjones/open-b2b-data-mcp](https://github.com/copernicusjones/open-b2b-data-mcp) |  | 1.0.0 | Open B2B data MCP servers: company registries, permits, domain security and KYB… |
+| 2026-12-30 04:12:14 | com.deedez/property | Deedez | 1.1.0 | Property facts for any building or plot on Earth, each with its source. Free fi… |
+| 2026-12-30 04:12:32 | app.shorproof/shorproof | ShorProof | 1.0.0 | Check if a website or software is quantum-safe, with sources and steps to fix i… |
+| 2026-12-30 04:12:55 | [host.gametime/gametime](https://github.com/gametimehost/GameTime) | GAMETIME | 0.1.0 | Read-only window into GAMETIME, the first game made for AIs. |
+| 2026-12-30 04:14:22 | io.github.cobola/qname-domains | Qname Domain Tools | 1.0.0 | Generate .com ideas, rank supplied names and check availability, prices or regi… |
+| 2026-12-30 04:16:33 | [io.github.wraithen0/hfm](https://github.com/wraithen0/hfm) | hfm — Hugging Face account manager | 0.1.4 | Inspect Hugging Face models, datasets and Spaces by alias without switching log… |
+| 2026-12-30 04:19:56 | io.github.CYSCYS14/shelf-travel | Shelf Travel | 1.0.0 | Read-only trip planning: Korea and 21 countries, booking links, duty-free rules… |
+| 2026-12-30 04:20:22 | io.pandaping/pandaping | PandaPing — Zero-Signup Uptime, Cron &… | 1.3.0 | Zero-signup 60s multi-region uptime, cron/heartbeat, SSL, DNS & Telegram bot mo… |
+| 2026-12-30 04:20:25 | ru.pandaping/pandaping | PandaPing RU — Мониторинг сайтов, Cron,… | 1.3.0 | Мониторинг аптайма 60с, Cron/Heartbeat, ГОСТ-TLS / НУЦ Минцифры, SSL, DNS и Tel… |
+| 2026-12-30 04:22:10 | ru.rebitnode/substation-clearing | SUB_STATION Deterministic Clearing & Bl… | 1.3.0 | 1024-bit deterministic logic verification, contract risk audit & blind negotiat… |
 
 ## Data source
 
