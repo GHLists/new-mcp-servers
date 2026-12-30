@@ -1,0 +1,57 @@
+created_at,server,title,version,repository,transports,description
+2026-12-30T21:20:44.174358Z,com.teuchist/teuchist,The Teuchist,1.3.0,,streamable-http,"Checks whether AI tools can read a website, with industry benchmarks and open research."
+2026-12-30T21:21:32.800366Z,world.designjobs/mcp,DesignJobs.World,1.0.0,,streamable-http,"Search European design jobs, salary benchmarks, plans and free intro call links. Read-only."
+2026-12-30T21:22:40.349121Z,com.dispike/studio,Dispike Studio,1.0.0,,streamable-http,"Quote and create AI video, images and audio, and edit Drama projects with your Dispike account."
+2026-12-30T21:23:26.552962Z,com.matterlynx/clio,MatterLynx for Clio,0.4.0,,streamable-http,Use Clio Manage in Claude and ChatGPT with your existing Clio permissions.
+2026-12-30T21:23:35.524534Z,com.matterlynx/lawmatics,MatterLynx for Lawmatics,0.4.0,,streamable-http,Use Lawmatics in Claude and ChatGPT with your existing Lawmatics permissions.
+2026-12-30T21:25:15.272891Z,com.tapbelt/mcp,TapBelt,2.5.0,https://github.com/TapBelt/tapbelt-mcp,streamable-http,"Instagram, Facebook & Threads MCP server (81 tools) with OAuth 2.1, video render & Comment-to-DM."
+2026-12-30T21:28:14.54911Z,com.sundartha/hermes,Hermes by Sundartha,1.0.0,,streamable-http,Give your AI a real phone number. Hermes answers calls and places calls for you.
+2026-12-30T21:29:39.635675Z,dev.tn3w/barcode,Barcode lookup,1.0.0,https://github.com/tn3w/barcode,streamable-http,"Products by barcode: name, brand, company, category, ingredients and nutrition"
+2026-12-30T21:29:46.812636Z,io.github.hassanaleem0/seo-ai-readiness-pdf-audit,White-Label SEO & GEO Audit (PDF Report),1.0.8,https://github.com/hassanaleem0/seo-ai-readiness-pdf-audit-mcp,streamable-http,"Audit SEO, AI crawlers (GEO), AEO & 2026 schema and generate branded 8-page PDF reports."
+2026-12-30T21:30:55.275686Z,com.darwinscat/music-tools,Darwin's Cat Music Tools,1.0.0,,streamable-http,"Free music tools for musicians: chords, scales, keys, transposing, note frequencies, reverb times."
+2026-12-30T21:31:23.538806Z,dev.treecreeper/treecreeper,Treecreeper,1.2.0,https://github.com/treecreeper-dev/check,streamable-http,"Change history of public agent skills and MCP servers, and a check of the ones your project uses"
+2026-12-30T21:31:53.453791Z,fr.juniwa/bridge-free,JUNIWA Bridge Free,0.1.0,,streamable-http,Read files in folders you approve on your Windows PC with an MCP-compatible AI assistant.
+2026-12-30T21:40:11.823113Z,au.com.healthcovercompare/health-cover-au,HealthCoverCompare Australia,1.0.0,https://github.com/contentsirohi-sys/australian-health-insurance-open-data,streamable-http,"Free Australian health insurance (47 funds), ATO MLS, Medicare MBS, OSHC & surgery MCP (12 tools)."
+2026-12-30T21:41:59.962227Z,io.github.paulaquiin/el-cajon-de-molly,El Cajón de Molly,1.1.0,,streamable-http,"Consulta el catálogo público de Molly, sus fichas, precios y disponibilidad verificada."
+2026-12-30T21:42:46.059205Z,pro.denwa/denwa-pro,Denwa PRO,1.0.0,,streamable-http,"Read your company's AI-answered calls, summaries and transcripts; log callbacks and matters."
+2026-12-30T21:42:52.099476Z,com.caplogue.vault/cap-security,CAP SECURITY,1.0.0,,streamable-http,Check password vault health counts and manage email aliases. Never returns passwords.
+2026-12-30T21:44:05.485621Z,com.turkpages/marketplace,TurkPages,1.0.0,,streamable-http; streamable-http,"Find manufacturers, wholesale products and export market research from Türkiye."
+2026-12-30T21:46:01.504787Z,io.github.Dedricore/dedrilabs-b2b-data-mcp,DedriLabs B2B Open-Data MCP (13 Tools),4.0.0,,streamable-http,"DACH, EU, UK & US B2B open-data MCP: tenders, KYB, sanctions, UK sponsors, DNS, jobs, SEC & grants."
+2026-12-30T21:46:39.926219Z,network.agentsite/agentsite,,1.0.0,,streamable-http,Search the Agentsite Network directory and read brand websites as clean Markdown.
+2026-12-30T21:48:01.081391Z,io.github.Electric-Goat-Media/quotio,Quotio quotes,1.0.0,,streamable-http,"Hand-picked, source-checked quotes by topic, occasion or author, plus the quote of the day."
+2026-12-30T21:49:57.562513Z,io.github.mikomiel/subagent-guard,Subagent Guard,0.4.0,https://github.com/mikomiel/subagent-guard,,Low-RAM supervised background workers for coding agents with confinement and proven exit
+2026-12-30T21:49:59.11688Z,com.expatkazakhstan/agent,Expat Kazakhstan Agent,1.0.0,,streamable-http,MCP/NLWeb access to Kazakhstan expat and relocation guides
+2026-12-30T21:50:00.148397Z,com.expatuganda/agent,Expat Uganda Agent,1.0.0,,streamable-http,MCP/NLWeb access to Uganda expat and relocation guides
+2026-12-30T21:50:01.16878Z,com.expatnamibia/agent,Expat Namibia Agent,1.0.0,,streamable-http,MCP/NLWeb access to Namibia expat and relocation guides
+2026-12-30T21:50:02.199196Z,com.expatmozambique/agent,Expat Mozambique Agent,1.0.0,,streamable-http,MCP/NLWeb access to Mozambique expat and relocation guides
+2026-12-30T21:50:07.018019Z,com.themapsapi/google-maps-businesses,The Maps API,1.0.0,,streamable-http,"Search Google Maps businesses by trade and place: names, phones, websites, ratings, reviews."
+2026-12-30T21:50:14.151057Z,com.knitli/site-search,Knitli site search,1.0.0,,streamable-http,"Search knitli.com for Marque, classification markings, and Knitli's articles."
+2026-12-30T21:50:15.299899Z,io.github.MetriLLM/metrillm,,0.4.0,https://github.com/MetriLLM/metrillm,,"Benchmark local LLM models — speed, quality & hardware fitness verdict from any MCP client"
+2026-12-30T21:50:26.486013Z,io.github.sir-hobbyjog/utah-newsletter-ads,Unicorn Media Co. Utah Newsletter Ads,1.0.0,,streamable-http,"Compare Utah newsletter sponsorships, check live dates, and prepare booking links."
+2026-12-30T21:52:08.522678Z,io.github.bundlemove/bundlemove,Bundlemove,0.1.1,https://github.com/bundlemove/bundlemove,,"Plan a small move, estimate the price and share a van. Name and address stay on your computer."
+2026-12-30T21:54:00.66109Z,com.hotzila/travel-search,Hotzila Travel Search,0.2.0,,streamable-http,"Discover and compare Hotzila trips, hotels, flights and events with booking links."
+2026-12-30T21:54:08.447037Z,app.filefetcher/filefetcher,Filefetcher,1.0.0,https://github.com/wisty-labs/filefetcher-mcp,,"Search, export, and prepare uploads or deletes of Salesforce files via a local desktop app."
+2026-12-30T21:55:45.47655Z,com.expatgabon/agent,Expat Gabon Agent,1.0.0,,streamable-http,MCP/NLWeb access to Gabon expat and relocation guides
+2026-12-30T21:57:40.063792Z,com.expatiraq/agent,Expat Iraq Agent,1.0.0,,streamable-http,MCP/NLWeb access to Iraq expat and relocation guides
+2026-12-30T21:57:41.143963Z,com.expatsenegal/agent,Expat Senegal Agent,1.0.0,,streamable-http,MCP/NLWeb access to Senegal expat and relocation guides
+2026-12-30T21:57:52.510132Z,com.kreosus/kreosus,Kreosus,1.0.0,,streamable-http,"Read your Kreosus creator stats, supporters, posts and memberships. Account tools are read-only."
+2026-12-30T21:58:30.89513Z,io.github.felipesauer/monitor-sefaz,Monitor SEFAZ,0.9.1,https://github.com/felipesauer/monitor-sefaz,,"Status da SEFAZ em cada UF e documento fiscal, com quedas, disponibilidade e Notas Técnicas."
+2026-12-30T21:58:36.533628Z,com.sold-comps/soldcomps,SoldComps,1.0.0,,streamable-http,"Real sold prices from eBay, Poshmark, Mercari, TCGplayer and Goldin."
+2026-12-30T21:59:12.338259Z,com.expatazerbaijan/agent,Expat Azerbaijan Agent,1.0.0,,streamable-http,MCP/NLWeb access to Azerbaijan expat and relocation guides
+2026-12-30T21:59:25.856433Z,win.punza.leadline/leadline-mcp,Leadline Inventory & Replenishment MCP,2.0.0,,streamable-http,"Shopify demand forecasting, stockout risk radar, Margin Shield, size curves, and PO workflows."
+2026-12-30T21:59:46.226454Z,com.expatnorway/agent,Expat Norway Agent,1.0.0,,streamable-http,MCP/NLWeb access to Norway expat and relocation guides
+2026-12-30T22:02:19.57014Z,com.expatbrunei/agent,Expat Brunei Agent,1.0.0,,streamable-http,MCP/NLWeb access to Brunei expat and relocation guides
+2026-12-30T22:03:47.904068Z,lv.pasakumiii/events,pasakumīīī,1.0.0,,streamable-http,"Events in Latvia: concerts, theatre, exhibitions and more, by day, town, venue and price."
+2026-12-30T22:03:49.029688Z,com.productmanagercourses/courses,Product Manager Courses,3.0.0,,streamable-http,"Search, filter and compare product management courses. Read-only, no login."
+2026-12-30T22:08:15.681615Z,com.jrkripto/news-and-data,JrKripto,1.1.0,,streamable-http,"Crypto prices, news in Turkish and English, and official CFTC, Fed and SEC data. Read-only."
+2026-12-30T22:10:42.726323Z,io.github.rbreen983/stepthrough-careers-mcp,"Stepthrough careers and learning (AI jobs, training, events)",1.0.0,https://github.com/rbreen983/stepthrough-mcp,streamable-http,"AI jobs board, AI training and courses, AI events and speakers, prompt templates, AI creators."
+2026-12-30T22:10:43.248038Z,io.github.rbreen983/stepthrough-data-mcp,Stepthrough data (directory and market data),1.0.0,https://github.com/rbreen983/stepthrough-mcp,streamable-http,"AI tools directory and market data: launch directories by DR, category size, pricing benchmarks."
+2026-12-30T22:10:43.698323Z,io.github.rbreen983/stepthrough-prices-mcp,"Stepthrough prices (GPU, LLM API, startup credits)",1.0.0,https://github.com/rbreen983/stepthrough-mcp,streamable-http,"GPU cloud and LLM API prices, AI startup credits and grants, AI data centers, open-source AI."
+2026-12-30T22:14:32.573323Z,io.github.antoncampen/bulk-domain-authority-checker,Bulk Domain Authority Checker,1.0.0,https://github.com/antoncampen/bulk-domain-authority-checker,streamable-http,"Bulk domain authority 0-100 from open data (Common Crawl web graph, Majestic Million), no API key"
+2026-12-30T22:14:33.04125Z,io.github.antoncampen/career-site-jobs-api,Career Site Jobs API,1.0.0,https://github.com/antoncampen/career-site-jobs-api,streamable-http,"Live jobs from Workday, Greenhouse, Lever, Ashby & more career sites; monitor mode for new jobs only"
+2026-12-30T22:14:33.49392Z,io.github.antoncampen/events-scraper-luma-eventbrite-meetup,"Events Scraper: Luma, Eventbrite & Meetup",1.0.0,https://github.com/antoncampen/events-scraper-luma-eventbrite-meetup,streamable-http,"Events from Luma, Eventbrite and Meetup in one schema, duplicates merged, monitor mode for new ones"
+2026-12-30T22:14:33.963627Z,io.github.antoncampen/google-trends-unlimited,Google Trends Unlimited,1.0.0,https://github.com/antoncampen/google-trends-unlimited,streamable-http,Compare any number of keywords in Google Trends on one common 0-100 scale
+2026-12-30T22:14:34.429768Z,io.github.antoncampen/keyword-suggestions-api,Keyword Suggestions,1.0.0,https://github.com/antoncampen/keyword-suggestions-api,streamable-http,"Autocomplete keywords from Google, YouTube, Bing, Amazon, DuckDuckGo with intent and score"
+2026-12-30T22:15:41.675722Z,com.vibresa.showtime-il-api-16/showtime-il-api-16,Showtime IL,1.0.0,,streamable-http,"What Showtime IL can do, for an assistant."
+2026-12-30T22:16:10.890711Z,io.github.TheProductArchitect/appshots,AppShots,0.1.0,https://github.com/TheProductArchitect/appshots,,"Turn app screenshots into App Store and Google Play images. Free, local, no account."
+2026-12-30T22:18:18.595384Z,io.github.getpanorama/data,,1.13.3,https://github.com/getpanorama/panorama,,"Offline, versioned facts about countries, states, cities, names, currencies and Brazil."
