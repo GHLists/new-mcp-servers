@@ -1,0 +1,100 @@
+created_at,server,title,version,repository,transports,description
+2026-12-30T11:21:33.610665Z,io.github.Stason1985/ad-copy,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,написать объявление под конкретную площадку
+2026-12-30T11:21:34.880874Z,io.github.Stason1985/anomaly-scan,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,выгрузка из CRM или кабинета содержит мусор и выбросы
+2026-12-30T11:21:36.152075Z,io.github.Stason1985/api-client-gen,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,получить клиент по готовой спецификации
+2026-12-30T11:21:37.477395Z,io.github.Stason1985/blog-outline,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"собирает структуру статьи: заголовки, подпункты и распределение слов по блокам на основе темы…"
+2026-12-30T11:21:41.278067Z,io.github.Stason1985/budget-check,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"сравнивает план и факт по бюджету из CSV: отклонения по статьям, итоги, перерасход и недобор,…"
+2026-12-30T11:21:42.671645Z,io.github.Stason1985/cohort-lite,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,есть выгрузка с датой регистрации и датой активности
+2026-12-30T11:21:43.972141Z,io.github.Stason1985/cold-call-script,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,нужен скрипт для обзвона базы
+2026-12-30T11:21:45.28123Z,io.github.Stason1985/cold-email,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"Просят написать холодное письмо, письмо незнакомому клиенту, аутрич или follow-up"
+2026-12-30T11:21:46.555483Z,io.github.Stason1985/competitor-deep-dive,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"нужно разобрать конкурентов в цифрах, а не в общих словах;"
+2026-12-30T11:21:47.871752Z,io.github.Stason1985/correlation-scan,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,найти взаимосвязанные показатели в выгрузке
+2026-12-30T11:21:49.161597Z,io.github.Stason1985/data-dictionary,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,задача из блока «Данные и аналитика»: словарь данных;
+2026-12-30T11:21:50.455394Z,io.github.Stason1985/decision-log,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"ведёт журнал решений в JSONL: контекст, варианты, решение, владелец и дата; показывает историю…"
+2026-12-30T11:21:53.024563Z,io.github.Stason1985/demand-trends,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"нужно понять, как меняется спрос: тренд, сезонность, отклонения и прогноз;"
+2026-12-30T11:21:58.262301Z,io.github.Stason1985/expense-categorize,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"разносит расходы из CSV по категориям по правилам-ключам, суммирует по категориям, отмечает не…"
+2026-12-30T11:21:59.534277Z,io.github.Stason1985/fact-check-lite,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,проверить текст перед публикацией
+2026-12-30T11:22:00.86722Z,io.github.Stason1985/ffmpeg-recipe,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,задача из блока «Видео и монтаж»: команды ffmpeg;
+2026-12-30T11:22:02.139831Z,io.github.Stason1985/forecast-simple,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,задача из блока «Данные и аналитика»: простой прогноз ряда;
+2026-12-30T11:22:04.705195Z,io.github.Stason1985/glossary,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,расшифровать сокращения в документе
+2026-12-30T11:22:05.986338Z,io.github.Stason1985/growth-plan-fast,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,нужен план достижения целевых цифр за минимальный срок;
+2026-12-30T11:22:07.25674Z,io.github.Stason1985/interview-notes,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"разбирает сырую запись интервью на вопросы и ответы, выделяет цитаты, договорённости и задачи,…"
+2026-12-30T11:22:08.547507Z,io.github.Stason1985/invoice-gen,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,нужен счёт или коммерческое предложение по списку услуг
+2026-12-30T11:22:09.808617Z,io.github.Stason1985/json-schema-gen,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,нужно описать формат ответа API или выгрузки
+2026-12-30T11:22:11.084139Z,io.github.Stason1985/keyword-density,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,нужно проверить SEO-текст на переспам ключевыми словами
+2026-12-30T11:22:13.490804Z,com.sofacoins/sofa-coins,Sofa Coins,1.1.0,,streamable-http,"Find money and freebies people in the U.S. can claim: settlements, unclaimed money, state aid."
+2026-12-30T11:22:14.964502Z,io.github.Stason1985/lead-score,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"понять, кого звать первым"
+2026-12-30T11:22:16.268377Z,io.github.Stason1985/log-parser,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,задача из блока «Данные и аналитика»: разбор логов;
+2026-12-30T11:22:17.563608Z,io.github.Stason1985/markdown-toc,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,у документа появились разделы и нужен кликабельный оглавление
+2026-12-30T11:22:20.102114Z,io.github.Stason1985/market-sizing,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"оценить объём рынка: TAM, SAM, SOM в деньгах и штуках;"
+2026-12-30T11:22:21.372307Z,io.github.Stason1985/meeting-agenda,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"собирает таймингованную повестку встречи: пункты, минуты на каждый, вставки перерывов, общий б…"
+2026-12-30T11:23:22.813012Z,io.memku/memku,Memku,0.25.0,,streamable-http,Memku is company memory for people and AI agents.
+2026-12-30T11:23:58.063489Z,com.mentionmcp/memory-mcp,Memory MCP,0.4.0,,streamable-http,"Shared persistent AI memory for Claude Code, Cursor, ChatGPT and Codex. $6 for 6 months."
+2026-12-30T11:24:42.28475Z,com.tinypopups/mcp,TinyPopups MCP,1.0.0,,streamable-http,"Draft TinyPopups popups, preview them, publish on request, and read stats."
+2026-12-30T11:24:52.585084Z,io.github.waterrr1389/lemu,LeMU,0.2.1,https://github.com/waterrr1389/lemu,,"Reversible RISC-V emulator: run, rewind, fork and compare machines, and trace values"
+2026-12-30T11:26:07.980813Z,io.github.Stason1985/metric-defs,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,описать метрики таблицы перед отчётом
+2026-12-30T11:26:13.035349Z,io.github.Stason1985/newsletter-draft,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"есть список материалов недели, надо оформить рассылку"
+2026-12-30T11:26:15.631046Z,io.github.Stason1985/okr-draft,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,нужно сформулировать OKR на квартал
+2026-12-30T11:26:16.505873Z,io.github.imgproc-git/govbid-mcp-server,GovBid Global: SAM.gov contract search,1.3.0,https://github.com/imgproc-git/govbid-mcp-server,streamable-http,"Search open U.S. federal contracts on SAM.gov by keyword, NAICS or agency. No API key needed."
+2026-12-30T11:26:18.252474Z,io.github.Stason1985/page-speed-checklist,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,проверить лендинг перед публикацией
+2026-12-30T11:26:19.534943Z,io.github.Stason1985/palette-from-image,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,задача из блока «Дизайн и креативы»: палитра из картинки;
+2026-12-30T11:26:22.1311Z,io.github.Stason1985/pii-redactor,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,текст или выгрузка идёт клиенту или вовне компании
+2026-12-30T11:26:23.422444Z,io.github.Stason1985/pivot-lite,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,задача из блока «Данные и аналитика»: сводная таблица из csv;
+2026-12-30T11:26:24.694977Z,io.github.Stason1985/plain-translate,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"переписывает текст простым языком: заменяет сложные слова на понятные, делит длинные предложен…"
+2026-12-30T11:26:27.27019Z,io.github.Stason1985/pr-description,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,нужно написать описание своего проекта или пакета
+2026-12-30T11:26:28.543902Z,io.github.Stason1985/price-positioning,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"нужно понять, где sits цена относительно конкурентов и какой коридор рынка;"
+2026-12-30T11:26:31.079419Z,io.github.Stason1985/pricing-copy,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,нужно объяснить цену клиенту или на лендинге
+2026-12-30T11:26:33.63342Z,io.github.Stason1985/prompt-template,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,оформить повторяемый промпт
+2026-12-30T11:26:34.912061Z,io.github.Stason1985/quote-calc,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,посчитать КП по прайсу за минуту
+2026-12-30T11:26:36.185685Z,io.github.Stason1985/quote-card,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"готовит разметку карточки с цитатой: перенос строк под заданную ширину, подбор кегля, контраст…"
+2026-12-30T11:26:38.745695Z,io.github.Stason1985/redirect-map,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,настроить редиректы при переезде страниц
+2026-12-30T11:26:41.274641Z,io.github.Stason1985/robots-gen,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,нужно настроить robots.txt для нового сайта или лендинга
+2026-12-30T11:26:42.63707Z,io.github.Stason1985/secrets-scan,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,проверить репозиторий перед коммитом
+2026-12-30T11:26:43.898089Z,io.github.Stason1985/semver-check,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,проверить версии перед релизом
+2026-12-30T11:26:45.167961Z,io.github.Stason1985/sitemap-gen,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,собрать sitemap.xml для сайта
+2026-12-30T11:26:49.525148Z,io.github.Stason1985/sql-assistant,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"Есть DDL/схема и вопрос: «сколько заказов оплачено по городам», «сумма по статусам»"
+2026-12-30T11:26:50.802453Z,io.github.Stason1985/storyboard-cards,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"есть сценарий ролика, нужно разложить его по кадрам"
+2026-12-30T11:26:52.070052Z,io.github.Stason1985/style-guide,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,нужно зафиксировать правила письма бренда в одном файле
+2026-12-30T11:26:53.378826Z,io.github.Stason1985/subtitle-srt,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,задача из блока «Видео и монтаж»: субтитры srt;
+2026-12-30T11:26:54.846342Z,io.github.Stason1985/summarize,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,сжать длинный документ до тезисов
+2026-12-30T11:26:56.12764Z,io.github.Stason1985/survey-parse,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,после сбора заявок или опроса есть сырой файл ответов
+2026-12-30T11:26:57.399903Z,io.github.Stason1985/svg-icon-gen,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,задача из блока «Дизайн и креативы»: генератор svg-иконок;
+2026-12-30T11:26:59.956154Z,io.github.Stason1985/thumbnail-plan,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,подготовить обложку перед рендером
+2026-12-30T11:27:01.221875Z,io.github.Stason1985/tone-editor,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,черновик поста или письма написан слишком официально и не цепляет
+2026-12-30T11:27:02.490235Z,io.github.Stason1985/top-n-report,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,задача из блока «Данные и аналитика»: отчёт топ-n;
+2026-12-30T11:27:05.034223Z,io.github.Stason1985/unit-economics,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,посчитать маржу и окупаемость по объекту
+2026-12-30T11:27:07.696326Z,io.github.Stason1985/xlsx-formulas,,0.1.0,https://github.com/Stason1985/st-skills,streamable-http,"нужно отдать клиенту файл с живыми формулами, а не готовыми числами"
+2026-12-30T11:29:54.781426Z,io.github.open-group-ai/openstar,Open Star,1.0.0,,streamable-http,"What is in the sky tonight from any city, stargazing plans and Space Station passes."
+2026-12-30T11:29:56.604835Z,io.github.open-group-ai/openfaith,OpenFaith,1.0.0,,streamable-http,"Sacred texts word for word, with the edition and source of every passage."
+2026-12-30T11:30:17.74211Z,io.github.digitalfuture/sanctionsguard-x402,"SanctionsGuard — OFAC, UN, EU & UK Sanctions & Crypto AML",0.1.0,https://github.com/digitalfuture/sanctionsguard-x402,streamable-http,"Screen entities & crypto wallets against live OFAC, UN, EU & UK sanctions via x402 & MCP."
+2026-12-30T11:32:07.987086Z,com.rafanest/clinic-booking,RafaNest clinic booking,1.0.0,,streamable-http,"Find wellness clinics in the US, see free hours and book an appointment for a person."
+2026-12-30T11:36:36.580268Z,io.github.snapshotarchive/snapshotarchive-mcp,Snapshot Archive,1.0.1,https://github.com/snapshotarchive/snapshotarchive-mcp,,"Manage website monitors, capture and browse archived snapshots, view visual diffs and alerts."
+2026-12-30T11:36:51.567183Z,io.github.watchcron/watchcron-mcp,WatchCron,1.0.0,https://github.com/watchcron/watchcron-mcp,,"Create and manage cron job monitors, check their status, view ping history and incidents."
+2026-12-30T11:38:16.750935Z,app.snipmunk/snipmunk,Snipmunk Text Expander,1.0.0,,streamable-http,"Text expander: let Claude or ChatGPT create, find, fill in and organize your snippets."
+2026-12-30T11:39:01.29773Z,com.breadwinner/revrec,Breadwinner RevRec,1.0.0,,streamable-http,"Revenue recognition for Xero and QuickBooks: AI-assisted service dates, schedules and month-end"
+2026-12-30T11:41:43.380482Z,com.ardumaker/mcp,ArduMaker,1.0.0,https://github.com/ArduMaker/ardumaker-mcp,streamable-http; streamable-http,"VPS with root that AI agents can run: deploys, Docker, n8n, databases, domains, SSL."
+2026-12-30T11:43:51.850193Z,com.breadwinner/revrec-xero-quickbooks,Breadwinner RevRec,1.0.0,,streamable-http,"Revenue recognition for Xero and QuickBooks: AI-assisted service dates, schedules and month-end"
+2026-12-30T11:45:16.882532Z,here.craftit/craftit,CraftIt,1.0.0,https://github.com/beSaif/craftit-plugin,streamable-http,"Hosting for apps your AI makes: deploy with database, sign-in, email and domains included."
+2026-12-30T11:45:49.515736Z,org.ai-station.tsunagora/tsunagora,Tsunagora,0.1.0,,streamable-http,"Publish SES staffing listings, read anonymous matches and answer pre-negotiation questions."
+2026-12-30T11:47:22.935148Z,io.github.alkaidmap/alkaidmap-mcp,Alkaid-Map Trade Ops MCP,1.0.2,https://github.com/alkaidmap/alkaidmap-mcp,,"Offline B2B trade MCP: B/L NVOCC cleaner, DNS audit, email cleaner, 44-country customs & HS 2022."
+2026-12-30T11:47:48.896322Z,io.github.RoklyWang/auvylo-mcp,Auvylo — Four Pillars (BaZi) & Astrology,1.0.0,https://github.com/RoklyWang/auvylo-mcp,streamable-http,"Deterministic Four Pillars (BaZi/Saju), Swiss Ephemeris natal chart, and luck-cycle MCP tools."
+2026-12-30T11:48:05.473802Z,com.centomail/mail,centomail,1.0.0,,streamable-http,"Search, read, organize, draft and send your centomail email. Set up domains, mailboxes and aliases."
+2026-12-30T11:49:15.202849Z,net.nebulamind/nebulamind,NebulaMind,1.0.0,,streamable-http,Read error-finding manuscript reviews and literature reviews that a person has opened to you.
+2026-12-30T11:49:40.496461Z,app.isbanned/telegram-ban-shadowban-banned-channel-scam-nsfw-moderation,"isBanned - Telegram Channel Ban, Shadowban, Porn-Ban & Scam Checker",1.3.1,https://github.com/geoclone/isbanned-api,streamable-http,"Check Telegram channels, chats & bots for iOS/Android porn-bans, shadowbans, SCAM & restrictions."
+2026-12-30T11:50:21.734355Z,com.feraldaemon/kinfolio,Kinfolio GEDCOM,1.0.0,,streamable-http,"Ahnentafel arithmetic, pedigree collapse, and what a GEDCOM tag or line means. No file is read."
+2026-12-30T11:58:16.095683Z,com.formblatt/formblatt,Formblatt,1.0.0,,streamable-http,"Ask about your Formblatt tables, add and change rows, and create new tables."
+2026-12-30T12:00:59.739114Z,ai.kluis/kluis,Kluis,0.1.15,,streamable-http,"Private European sandbox workspaces where your AI can write code, run commands, and keep files."
+2026-12-30T12:01:21.956138Z,fr.prixcourant/comparateur-energie,PrixCourant : prix de l'électricité et du gaz en France,1.0.0,,streamable-http,"Compare French electricity and gas offers, Tarif Bleu, gas benchmark and spot prices (in French)."
+2026-12-30T12:04:01.958058Z,in.scrapmycar/vehicle-scrapping,ScrapMyCar,1.0.0,,streamable-http,"Scrap a car in India: instant quote, sold through ScrapMyCar to a government-registered facility."
+2026-12-30T12:05:48.099295Z,io.github.BalajSaleem/criterion,Criterion: Quran and Hadith,1.1.0,https://github.com/BalajSaleem/criterion,streamable-http,"Search 6,236 Quran verses and 33,339 hadiths from 10 collections, with sources."
+2026-12-30T12:06:22.032928Z,de.miniinmuenchen/mini-in-muenchen,Mini in München,1.0.0,,streamable-http,"Day plans and current activities for families with children in Munich, Germany."
+2026-12-30T12:06:56.346602Z,io.github.PiyushPapaya/onenote-mcp,,0.10.0,https://github.com/PiyushPapaya/onenote-mcp,,"Read, search and write Microsoft OneNote, including screenshots, equations and handwriting."
+2026-12-30T12:06:57.399081Z,org.paulokeeffe/bangkok-guide,Bangkok guide by train station,1.0.0,,streamable-http,"Free Bangkok guide by train station: exits, food, sights, boats and airport transfers."
+2026-12-30T12:07:04.786763Z,io.github.vieforge/vieforge,VieForge,0.9.7,https://github.com/vieforge/vieforge,,"3-tier MIT AI agent harness & MCP server: 91% CI log trimmer, secret redaction, SQLite resume."
+2026-12-30T12:07:40.195212Z,ai.opportify/mcp,"Opportify: Fraud Detection, Email & IP Risk Checks",1.0.0,,streamable-http,"Detect fake leads, fake sign-ups, risky emails and bad IPs. Get a risk score and the reasons why."
+2026-12-30T12:11:24.197001Z,io.github.aidotmarket/ai-market,ai.market,1.0.0,https://github.com/aidotmarket/aim-data-gateway,streamable-http,SEO for data: find and license AI training datasets on the web or via MCP.
+2026-12-30T12:11:31.847105Z,de.bergisch-digital-agentur/seo-check-website,SEO Check – Bergisch Digital,1.0.0,,streamable-http,"SEO check for your homepage: title, description, text and sitemap. SEO Check für Ihre Startseite."
+2026-12-30T12:11:33.712703Z,de.bergisch-digital-agentur/ki-sichtbarkeit-geo-check,KI Sichtbarkeit & GEO Check – Bergisch Digital,1.0.0,,streamable-http,"AI visibility and GEO check: can ChatGPT, Claude and others read your homepage? KI-Sichtbarkeit."
+2026-12-30T12:11:35.560392Z,de.bergisch-digital-agentur/bfsg-check-barrierefreie-website,BFSG Check Barrierefreiheit – Bergisch Digital,1.0.0,,streamable-http,BFSG und barrierefreie Website prüfen. Website accessibility check and German BFSG orientation.
+2026-12-30T12:11:57.10038Z,ai.realdetector/mcp,Realdetector — Reality Verification & Acceptance MCP,2.0.0,https://github.com/jommas/verilens,streamable-http,"4-modal AI forensics, prompt-injection firewall, policy verdicts & Ed25519 receipts for agents."
+2026-12-30T12:12:05.683422Z,ru.justmcp/justmcp,JustMCP,1.0.0,,streamable-http,"Read-only MCP for Russian business data: Yandex Direct, Metrica, Ozon, VK Ads, amoCRM and more"
