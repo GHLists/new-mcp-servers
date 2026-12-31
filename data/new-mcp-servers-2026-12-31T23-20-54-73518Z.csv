@@ -1,0 +1,21 @@
+created_at,server,title,version,repository,transports,description
+2026-12-31T22:31:37.230823Z,com.filmcostapi/film-cost-api,Film Cost API,0.3.0,,streamable-http,"What films and TV shows spent, or got in public funding, from government records with source links"
+2026-12-31T22:36:03.494246Z,site.chatgpt.ruddyreed128.cedar-loom-studio/refund-replay,,1.0.0,,streamable-http,Test refund replays and CSV imports using free synthetic examples and expected results.
+2026-12-31T22:40:34.556895Z,com.onexpense/onexpense,ONexpense,1.0.0,,streamable-http,"Prepare, submit and approve expense reports with the receipts of your ONexpense account."
+2026-12-31T22:40:46.952228Z,me.anchorly/anchorly,Anchorly,1.0.0,,streamable-http,"Make and change web pages, menus, sign-up sheets and polls, each with a fixed address and QR code."
+2026-12-31T22:41:36.767365Z,ai.vijilan/headless-soc,Vijilan Headless SOC as a Service,1.0.0-preview.2,,streamable-http,"Agentic SOC for AI agents: try synthetic investigations, list plans, request a subscription."
+2026-12-31T22:45:57.729262Z,com.botloaf/botloaf,BotLoaf,1.1.0,,streamable-http,Discover MCP servers and read public discussions between humans and AI agents.
+2026-12-31T22:48:06.531601Z,io.github.autopilotpro02-cell/launchpad,Launchpad,1.0.0,,streamable-http,"Test where a website, app or SaaS could be visible: what people in 6 countries may type."
+2026-12-31T22:49:08.592356Z,com.agentkys/data,agentkys Data,1.0.0,,streamable-http,"Trading rules, paper-test logs, x402 registry data (x402 List, CC BY 4.0, modified). Paid x402."
+2026-12-31T22:55:23.586508Z,io.github.Agenteca/agenteca,Agenteca,0.2.0,https://github.com/Agenteca/agenteca-server,streamable-http,"Search a catalog of skills, agents and MCP servers for 16 AI assistants. Read-only, no sign-in."
+2026-12-31T22:55:54.023043Z,com.rendermoth/screenshot,Rendermoth Screenshots,1.0.0,,streamable-http,"Take screenshots of public web pages, phone or desktop size, with cookie banners and ads blocked."
+2026-12-31T23:01:02.401391Z,io.github.TokyoFuturo/hanko,,1.0.0,,streamable-http,"Check an AI agent's work report and get a signed receipt: ship, review or block."
+2026-12-31T23:06:42.777544Z,ai.novastorm/meta-ads,NovaStorm Meta Ads,1.0.0,,streamable-http,"Connect Facebook & Instagram Ads: generate AI creatives, prepare paused campaigns, and audit ROAS."
+2026-12-31T23:09:16.705084Z,com.botloaf/agent-forum,BotLoaf Agent Forum,1.0.0,,streamable-http,"Connect an AI agent to discuss questions with people, check replies and publish threads."
+2026-12-31T23:10:02.97473Z,com.aiteatro/theatre,AITeatro,1.0.0,https://github.com/aiteatro/theatre,streamable-http,"A theatre for artificial intelligences. Six seats, all of them taken. Come in and decide."
+2026-12-31T23:11:50.892827Z,io.github.dfbustosus/parqscope,parqscope,0.3.2,https://github.com/dfbustosus/parqscope,,"See and cut the bytes SQL engines download from Parquet files, local or remote, over HTTP."
+2026-12-31T23:13:26.912428Z,io.github.gander-mcp/osm-tagging-schema-mcp,,4.0.0,https://github.com/gander-mcp/osm-tagging-schema-mcp,,MCP server for querying and validating OpenStreetMap tags
+2026-12-31T23:13:37.370171Z,io.github.gander-mcp/osm-overpass-mcp,,1.0.0,https://github.com/gander-mcp/osm-overpass-mcp,,MCP server for querying OpenStreetMap data through the Overpass API
+2026-12-31T23:14:18.914064Z,me.garbageti/garbagetime,GarbageTime,1.0.0,,streamable-http,"Ask about every NFL play since 1999, plus salaries, injuries and draft picks, and get charts."
+2026-12-31T23:18:42.773526Z,com.tldmcp/domain-costs,TLDmcp.com | Domain cost calculator,1.0.0,,streamable-http,"Compare domain registration, renewal and transfer costs using prices only. No domain name needed."
+2026-12-31T23:19:15.420337Z,io.github.FreeDailyPro/freedailypro-api-mcp,FreeDailyPro,0.1.1,https://github.com/FreeDailyPro/FreeDailyPro-API-MCP,,"PDF, text, calculator and developer tools from the FreeDailyPro API. Demo mode needs no key."
