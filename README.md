@@ -9,55 +9,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 12:21 UTC
+## Latest list — 2026-12-31 13:18 UTC
 
-New MCP servers published between 2026-12-31 11:21 UTC and 2026-12-31 12:21 UTC.
+New MCP servers published between 2026-12-31 12:21 UTC and 2026-12-31 13:18 UTC.
 
-[Full CSV](data/new-mcp-servers-2026-12-31T12-21-50-328551Z.csv)
+[Full CSV](data/new-mcp-servers-2026-12-31T13-18-52-39404Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-31 11:22:46 | [com.emitrun/emitrun](https://github.com/EmitRun/emitrun-site) | EmitRun | 1.0.0 | Find broken household parts, get price estimates, and request 3D prints from ne… |
-| 2026-12-31 11:24:11 | org.stationpassport/passports | Station Passport | 1.0.0 | Find, read, check and draft passports for radio stations. Read-only, no sign-in. |
-| 2026-12-31 11:25:02 | [io.github.ajmalaksar25/multimodal-mcp](https://github.com/ajmalaksar25/multimodal-mcp) | Multimodal | 0.3.0 | See, hear and create media with Gemini, Vertex AI and OpenAI: images, audio and… |
-| 2026-12-31 11:25:55 | app.notily/notifications | Notily Push Notifications | 1.0.0 | Send notifications to devices, email, webhooks, and topics from AI workflows. |
-| 2026-12-31 11:28:04 | [io.github.NightTick/velotick-mcp](https://github.com/NightTick/velotick-mcp) | VeloTick Prediction Market Data | 0.1.2 | Polymarket & Predict.fun L2 book docs, settlement rules, TCA & free Parquet sam… |
-| 2026-12-31 11:32:26 | app.useinline/wait-in-line | Wait in Line with Inline | 1.0.0 | Find the waiting room for a sale or drop, get a link to join, and know when it’… |
-| 2026-12-31 11:32:26 | app.useinline/waiting-rooms | Inline Waiting Rooms | 1.0.0 | Run your waiting rooms: create them, open the doors, pause the line and post up… |
-| 2026-12-31 11:34:38 | cc.toque/sms | toque.cc | 0.19.0 | Prices, sends and follows SMS to Spanish mobile numbers, and reads the credits… |
-| 2026-12-31 11:44:50 | [io.github.Kai6Iu/url-to-markdown-rag-mcp](https://github.com/Kai6Iu/url-to-markdown-rag-mcp) | URL-to-Markdown RAG, Tech Stack & SEO A… | 1.0.0 | Convert any URL to clean LLM Markdown, extract tech stack & llms.txt, and audit… |
-| 2026-12-31 11:45:14 | [io.github.Kai6Iu/email-domain-cve-security-mcp](https://github.com/Kai6Iu/email-domain-cve-security-mcp) | Email MX/DMARC, Domain RDAP, IP ASN, OS… | 1.0.0 | Verify disposable emails & MX/DMARC, lookup RDAP WHOIS & IP ASN, scan npm/PyPI… |
-| 2026-12-31 11:47:06 | [io.github.Kai6Iu/rss-podcast-books-scholar-mcp](https://github.com/Kai6Iu/rss-podcast-books-scholar-mcp) | RSS/Podcast, Academic DOI, Book ISBN &… | 1.0.0 | Parse RSS/Atom/Podcast XML to JSON, lookup CrossRef DOIs, Open Library ISBNs &… |
-| 2026-12-31 11:47:24 | art.sanzowada/colors | Sanzo Wada Color Combinations | 1.0.0 | 348 Sanzo Wada color palettes with HEX, RGB, CMYK, NCS, RAL and paint matches.… |
-| 2026-12-31 11:47:30 | dev.pages.uibc-ts-ledger/mcp-vs1 | UIBC-VS-1 verdict checker | 0.1.0 | Checks whether run receipts are well formed as evidence, and says what it does… |
-| 2026-12-31 11:47:40 | [io.github.techskillplanet/lambdash](https://github.com/techskillplanet/lambdash) | 小羊快跑 LambDash | 1.0.0 | Verified AI deals, free credits and contests for agents, with claim experiences… |
-| 2026-12-31 11:47:59 | ch.0ps/gateway | 0ps Gateway | 0.3.1 | Check device status, read or edit shared files, and run commands within granted… |
-| 2026-12-31 11:50:12 | ai.sarton/london-clinics | SARTON AI Trust Index — London Harley S… | 1.0.0 | Live 300-run AI Trust Index & dossiers for London Harley Street's Top 30 clinic… |
-| 2026-12-31 11:50:13 | ai.sarton/gcc-clinics | SARTON AI Trust Index — Riyadh & Abu Dh… | 1.0.0 | Live 300-run AI Trust Index & dossiers for Riyadh & Abu Dhabi's Top 30 private… |
-| 2026-12-31 11:50:39 | [com.privaspot/mcp](https://github.com/Theci4x/privaspot-mcp) |  | 1.0.0 | Find restaurants, bars and cafés in France for group gatherings and private eve… |
-| 2026-12-31 11:52:31 | uk.co.aafencing/store | AA Fencing UK | 2.0.0 | Search AA Fencing UK's products, prices, delivery and fence run estimates. Read… |
-| 2026-12-31 11:57:11 | com.layer4d/atlas | LAYER4D ATLAS | 1.0.0 | Source-linked South Korea population, housing development notices and spatial d… |
-| 2026-12-31 12:01:17 | [com.reuseboard/secondhand-post-drafter](https://github.com/reuseboard/secondhand-post-drafter) | Reuseboard Secondhand Post Drafter | 0.1.0 | Draft US secondhand listings and prefill packs. Human confirms; no payments or… |
-| 2026-12-31 12:01:49 | io.github.amitcis-droid/orelynx-mcp | OreLynx Mining Operations & Compliance | 1.0.0 | Manage mining projects, sites, mineral rights, samples, lab requests & actions… |
-| 2026-12-31 12:01:51 | io.github.amitcis-droid/reachrove-mcp | ReachRove SEO, AEO & Brand Governance | 1.0.0 | Audit SEO/AEO site checks, brand sources, briefs, creatives, proposals & allowa… |
-| 2026-12-31 12:03:10 | [io.github.coinis-ltd/summario-mcp](https://github.com/coinis-ltd/summario-mcp) | Summario — YouTube Library & Video Summ… | 1.0.0 | OAuth 2.1 MCP server for Summario: search YouTube summaries, transcripts, verdi… |
-| 2026-12-31 12:03:44 | com.shopbyneed/fit | ShopByNeed | 1.1.0 | Check airline bag fit, rank backpacks, compare product specs and plan feeding f… |
-| 2026-12-31 12:04:09 | fr.kavaler/paris-chauffeur | Kavaler, private chauffeur in Paris | 1.0.0 | Fixed prices of a private chauffeur in Paris: airports, Disneyland, by the hour… |
-| 2026-12-31 12:05:14 | com.finerlist/finerlist | FINER LIST | 1.1.0 | Read-only luxury sale prices, auction records and price indexes, with dates and… |
-| 2026-12-31 12:05:21 | com.israel/shabbat-times-jewish-holidays-hebrew-calendar | Israel.com | 1.0.0 | Shabbat times by town, Jewish holidays, Hebrew date converter, Israeli company… |
-| 2026-12-31 12:06:43 | org.scrapetheworld/domainscope | DomainScope | 1.0.0 | Look up a domain, or find and count websites by filter. 24M+ domains, read-only… |
-| 2026-12-31 12:07:39 | com.khurramstudio/wedding-invitations | Khurram Studio | 1.0.0 | Design digital wedding invitations: free drafts with preview links, prices, RSV… |
-| 2026-12-31 12:10:36 | com.haven-rock/ftc-safeguards-security-plan | FTC Safeguards Rule and WISP for Tax Of… | 1.0.0 | Check FTC Safeguards Rule duties for US tax offices; see fixed-price WISP and e… |
-| 2026-12-31 12:11:03 | com.stillwater-data/company-hiring-snapshot | Company Hiring Snapshot | 1.0.0 | See which companies are hiring for a role, from live job boards. Runs on Apify,… |
-| 2026-12-31 12:12:36 | com.avrmsoft/smalltester-mcp | Small Tester MCP | 0.3.1 | Let your AI assistant drive Chrome and turn what it did into browser tests. |
-| 2026-12-31 12:12:39 | [io.github.noxfabricai/postnode](https://github.com/noxfabricai/postnode.sh) | Postnode | 0.2.0 | Send transactional email, set up domains and DNS, and manage webhooks. Hosted i… |
-| 2026-12-31 12:15:36 | tech.mirlo/voice-agent-testing | Mirlo Voice Agent Testing | 1.0.0 | Real people call your voice agent and rate it. Set up studies and read results… |
-| 2026-12-31 12:15:50 | [io.github.Bush3ro/watchtext](https://github.com/Bush3ro/watchtext) | watchtext | 0.1.2 | Lets AI agents read YouTube and TikTok videos through their captions. Free, loc… |
-| 2026-12-31 12:16:04 | com.prevps/account | PreVPS | 1.1.1 | Look up your PreVPS servers, invoices, domains and support tickets, and search… |
-| 2026-12-31 12:16:58 | com.leadcontactinfo/mcp | LeadContactInfo | 1.0.0 | Find verified B2B work emails, direct phones, LinkedIn profiles, and targeted c… |
-| 2026-12-31 12:18:40 | [io.github.tarun-sane/serial-bridge-mcp](https://github.com/tarun-sane/no-smoke-mcu/) | Serial Bridge MCP | 2.0.1 | 9-tool USB serial bridge MCP server for ESP32, RP2040, STM32 & Arduino with pre… |
-| 2026-12-31 12:18:50 | com.remotejobguru/remote-jobs | Remote Job Guru | 1.0.0 | Search open remote and hybrid jobs from company career sites by title, skill, c… |
-| 2026-12-31 12:20:30 | finance.masclet/masclet | Masclet | 3.0.0 | Backtest pump.fun trading rules, run simulated bots and check Solana tokens. No… |
+| 2026-12-31 12:23:12 | io.github.imshubhu/mycalculatorzone | MyCalculatorZone | 1.0.0 | Run 200+ tested calculators: loans, savings, Indian tax, health, math, dates an… |
+| 2026-12-31 12:24:38 | [io.github.ymchominzzo/story-integrity-check](https://github.com/ymchominzzo/story-integrity-mcp) | Story Integrity Check | 1.0.0 | Deterministic zero-LLM story continuity gate and 3D scene physics validator for… |
+| 2026-12-31 12:26:05 | [io.github.LetsFG/letsfg](https://github.com/LetsFG/LetsFG) | LetsFG — Flights & Hotels | 2026.5.80 | Search and book flights and hotels: hundreds of airlines, plus bookable hotel r… |
+| 2026-12-31 12:28:48 | com.hunterreborn.www/ranks | Hunter Reborn Ranks | 1.0.0 | Is a lift, set or run good? Ranks F to S+, one-rep max, pace, and no-equipment… |
+| 2026-12-31 12:28:53 | [io.github.j8c2026/ai-free-tier-dataset-mcp](https://github.com/j8c2026/ai-free-tier-dataset-mcp) | AI Free-Tier Dataset | 1.0.0 | Free-tier AI API quotas dataset (CC BY 4.0) with official sources, queryable vi… |
+| 2026-12-31 12:30:27 | [io.github.buxinge/buxinge-mcp](https://github.com/buxinge/buxinge-mcp) | AI Buxinge - Deterministic Chinese Divi… | 0.1.1 | Deterministic Damo Yizhangjing, Heluo Lishu and Liuyao Najia chart casting. No… |
+| 2026-12-31 12:30:29 | [io.github.Upstream17/opencode-delegate](https://github.com/Upstream17/opencode-delegate) | OpenCode Delegate | 0.5.1 | Delegate tasks to the local OpenCode CLI, watch progress, take over sessions an… |
+| 2026-12-31 12:30:50 | [io.github.MattFor/discord-profile-studio](https://github.com/MattFor/discord-profile-studio) | Discord Profile Studio | 1.0.1 | Manage Discord Rich Presence, profile widgets and saved profile favourites over… |
+| 2026-12-31 12:33:06 | [io.github.roamloop/agent-storefront](https://github.com/roamloop/agent-storefront) | Agent Storefront | 0.2.0 | Search a sample catalog and simulate local checkout with shipping, discounts an… |
+| 2026-12-31 12:34:14 | com.fitconsent/mcp | FitConsent | 1.0.0 | Consent rates by country, Consent Mode health reports with fixes, and FitConsen… |
+| 2026-12-31 12:35:29 | io.blockdock/mcp | BlockDock | 1.0.0 | TRON data and alerts for AI agents: address lists, USDT transfers, balances, su… |
+| 2026-12-31 12:40:15 | cz.benesl-automation/tia-mcp | TIA MCP by Benešl Automation | 2.29.0 | Local MCP server for Siemens TIA Portal V17-V21.1 on Windows. Commercial, not a… |
+| 2026-12-31 12:41:33 | [io.github.eviscerations/houdini-bridge-mcp](https://github.com/eviscerations/houdini-bridge-mcp) | Houdini Bridge | 0.1.1 | Houdini MCP server with 1,467 tools. Drives SideFX Houdini from Claude Desktop. |
+| 2026-12-31 12:45:31 | com.doctavian.mcp/doctavian | Doctavian | 0.9.0 | Generate documents and manage signature envelopes through Doctavian. |
+| 2026-12-31 12:46:01 | [com.mofugurashi/petbasis](https://github.com/yuzuki03250701-oss/petbasis-mcp) | PetBasis MCP — Japan Pet Nutrition, Saf… | 1.1.0 | Japan pet nutrition (MEXT 8th), toxin safety & 2,040-clinic vet fees via 10 rea… |
+| 2026-12-31 12:49:03 | [io.github.kastruppro/mailshepherd-mcp](https://github.com/kastruppro/mailshepherd-mcp) | Apple Mail for macOS | 0.2.0 | Apple Mail on macOS: mailbox insight from Mail's own index, plus reversible bul… |
+| 2026-12-31 12:53:48 | ch.skyday/docs | Documentation de skyday.ch (serveur MCP) | 1.0.0 | Chercher et lire les pages publiques de skyday.ch : produits, prix, sur-mesure,… |
+| 2026-12-31 12:54:31 | org.nephew/nephew | Nephew | 1.0.0 | Nephew helps run and grow your business: jobs, inbox, customers, quotes, invoic… |
+| 2026-12-31 12:57:06 | [io.github.NajibOladosu/applyos](https://github.com/NajibOladosu/ApplyOS) | ApplyOS | 0.1.1 | Track job applications, tailor resumes, write cover letters and practise interv… |
+| 2026-12-31 12:57:44 | [io.github.MadebyNight/twinpeek](https://github.com/MadebyNight/twinpeek) | TwinPeek | 1.2.1 | Compare local videos frame by frame or diff screenshots. Export PNGs and offlin… |
+| 2026-12-31 12:57:55 | com.pricehunt/pricehunt-mcp | PriceHunt India | 1.0.0 | Read-only Indian e-commerce prices & 180-day price history for 8,700+ models fr… |
+| 2026-12-31 13:01:26 | [io.github.Edge-Ivaikin-Group/founder-engineering-skills](https://github.com/Edge-Ivaikin-Group/founder-engineering-skills) | Founder Engineering Skills MCP | 1.0.0 | Read-only MCP server for Kelly-safe decisions, CRT/CLD/STPA RCA validation, and… |
+| 2026-12-31 13:03:35 | de.billigxxl/preisvergleich | billigxxl Preisvergleich | 1.0.0 | Produkte suchen und Preise von Händlern in Deutschland vergleichen. Nur lesend,… |
+| 2026-12-31 13:05:06 | dev.workers.mesaikalkan-app.independence-pilot-05-f7b6/independence-cost-planner | Independence · Model & API Cost Planner | 0.5.0 | Compare token costs, plan model routing, avoid duplicate API calls and optimize… |
+| 2026-12-31 13:06:48 | io.github.aback-hq/aback-tools | Aback Tools | 1.0.0 | Find a free browser tool for a task among 3,000+ and get a link that opens it r… |
+| 2026-12-31 13:07:09 | com.toolboxforagents/toolboxforagents | Toolbox for Agents | 1.0.0 | Capture and read web pages, make PDFs, images and Office files, watch pages. Tr… |
+| 2026-12-31 13:12:19 | [xyz.trusteed/developer-mcp](https://github.com/Trusteedxyz/trusteed-developer-mcp) |  | 0.3.0 | Trusteed developer assistant: agent rules, integration guides, OpenAPI fragment… |
+| 2026-12-31 13:13:55 | site.chatgpt.bar595959.orderproof/reconciliation |  | 0.4.0 | Compare supplier quotes, stock and open POs with source-row evidence. |
+| 2026-12-31 13:15:00 | [io.github.gencay-e/mcp-moat](https://github.com/gencay-e/mcp-moat) | mcp-moat | 0.8.1 | Policy proxy for local MCP servers: folder limits, approvals, secret masking an… |
+| 2026-12-31 13:15:26 | dev.pages.uibc-ts-ledger/verdict-receipt-checker | UIBC-VS-1 verdict and receipt checker | 0.1.0 | Checks whether run receipts are well formed as evidence, and says what it does… |
+| 2026-12-31 13:16:26 | [io.github.Windwanderer74/novaspace-ulc](https://github.com/Windwanderer74/novaspace-connector) | NovaSpace ULC · Universal Local Connect… | 0.3.0-beta.1 | Local Nextcloud file, mind map and Deck access. Requires paired ULC profile and… |
+| 2026-12-31 13:17:01 | info.fleeter/trucking-calculators | Fleeter trucking calculators | 1.0.0 | Truck dispatch math: detention, ETA with hours of service, pallets, trailer fit… |
+| 2026-12-31 13:17:24 | vin.check/vin-archive | CHECK.VIN — VIN Decoder & Auction Archi… | 2.0.0 | Decode VINs and inspect Copart, IAAI & Openlane auction archives with photos an… |
+| 2026-12-31 13:17:25 | bg.usacars/vin-archive | USACARS.BG — VIN проверка и аукционен а… | 2.0.0 | Проверка на VIN и публичен архив на Copart, IAAI и Openlane със снимки, щети и… |
 
 ## Data source
 
