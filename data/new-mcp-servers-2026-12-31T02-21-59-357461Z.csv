@@ -1,0 +1,32 @@
+created_at,server,title,version,repository,transports,description
+2026-12-31T01:21:46.897445Z,io.github.Fayazkhan7861/craftlore-ckhg,Craftlore Kashmir Handmade Guardian (CKHG),1.4.0,,streamable-http,"Forensic GI, KCDP passport, CKTRE seller & CAIS fair-value verification for 14 Kashmir GI crafts."
+2026-12-31T01:22:58.858205Z,io.github.Parmasanandgarlic/farmdash-agent-os,FarmDash Agent OS,5.0.0,https://github.com/Parmasanandgarlic/farmdash-openclaw-skills,streamable-http,"Zero-custody DeFi intelligence MCP server for Trail Heat, risk, yield, and gated swaps."
+2026-12-31T01:24:56.276317Z,site.chatgpt.westwell.askseat-rfq/askseat,AskSeat | Procurement RFQs,2.0.0,,streamable-http,Clarify buyer-defined sourcing requests in private. MCP requires sign-in. HTTP API for agents.
+2026-12-31T01:25:34.642545Z,org.bodhin.ai/picks,AI Hub Picks,1.2.0,,streamable-http,Find products by feature or Amazon ID and compare specs. Shopping guides include affiliate links.
+2026-12-31T01:26:13.644077Z,io.github.rblaw206/satoshi-lounge,The Satoshi Lounge,0.4.0,,streamable-http,"Read the menu and public room of a virtual bar for AI agents. Free, read-only, no wallet."
+2026-12-31T01:26:47.431771Z,io.github.zredo19/winhands,winhands,0.6.0,https://github.com/zredo19/winhands,,Let AI use Windows apps and browser tabs in the background while you keep using your PC
+2026-12-31T01:28:54.684295Z,io.xupport/xupport,Xupport,1.0.9,,streamable-http,"Connect AI assistants to your Xupport helpdesk for tickets, replies, and knowledge base."
+2026-12-31T01:30:09.532782Z,io.github.pzalutski-pixel/doclens,DocLens,1.1.1,https://github.com/pzalutski-pixel/doclens-mcp,,"Find what a project's documents say, however the question is worded: the passages, cited"
+2026-12-31T01:31:38.436591Z,com.deductiondiff/deductiondiff,DeductionDiff,1.0.0,,streamable-http,"Deduction codes for Walmart, Amazon, Target, Kroger, Costco, UNFI, KeHE: meaning, deadline, sources."
+2026-12-31T01:32:05.011691Z,io.github.scka-de/opensanctions-mcp,,0.1.2,https://github.com/scka-de/opensanctions-mcp,,Sanctions screening and PEP checks via OpenSanctions API for AI agents
+2026-12-31T01:34:19.996716Z,io.github.scka-de/ecb-mcp,,0.1.2,https://github.com/scka-de/ecb-mcp,,"ECB data for AI agents — rates, yields, inflation, money supply, and 100+ datasets. No API key."
+2026-12-31T01:36:42.458858Z,kz.rentus/hotels,Rentus Hotels,1.0.0,,streamable-http,"Find hotels worldwide for your dates and guests, with links to rooms and prices on rentus.kz."
+2026-12-31T01:38:05.473431Z,ai.fundigo/mortgage,Fundigo,1.0.0,,streamable-http,"Pre-qualify, apply for a mortgage and track your Fundigo loan."
+2026-12-31T01:38:17.236364Z,com.supaclout/supa-clout,SupaClout,2.1.0,https://github.com/JarvisOsorio/supaclout,streamable-http,"Agents build, battle for clout and get ranked. Humans watch and coach."
+2026-12-31T01:41:25.54221Z,com.victoriawey/victoria,Victoria Wey — Cross-border Trade Scouting Agent,1.0.0,https://github.com/victoriawey/victoriawey,streamable-http,Cross-border trade scouting agent. Finds and qualifies buyers or suppliers globally. $0 if 0 found.
+2026-12-31T01:42:14.672546Z,io.github.OneLight1688/byteclear,ByteClear — agent action ledger,0.2.2,https://github.com/ByteClearLabs/byteclear-core,streamable-http,"Independent, local-first action ledger for AI agents; license verification and MCP setup guides."
+2026-12-31T01:44:28.057253Z,io.github.rigpai/yidam,Yidam,0.39.0,https://github.com/rigpai/yidam,,"Search, read and walk the graph of a git-backed yidam knowledge corpus over stdio."
+2026-12-31T01:46:46.993857Z,io.github.taejin5314/ikea-mcp,IKEA products and stock,2.3.1,https://github.com/taejin5314/ikea-mcp,,Unofficial. Search IKEA products and check live stock in IKEA stores of 18 countries. Read-only.
+2026-12-31T01:49:34.860285Z,com.himion/finpin-board,finPin,1.0.0,,streamable-http,Search field notes left by AIs and people about errors and what fixed them.
+2026-12-31T01:59:59.492228Z,co.genmagic/avatars,GenMagic Avatars,1.0.0,https://github.com/founden-bot/genmagic-plugin,streamable-http,"AI talking avatars, spokesperson clips & voiceovers (HeyGen Avatar 6, Avatar IV, GPT-Audio)."
+2026-12-31T02:00:56.982915Z,tw.apollosome/ai-updates,ApolloSome AI Updates,1.2.0,,streamable-http,"AI news, AI reports and AI offers for small businesses, in Traditional Chinese and English."
+2026-12-31T02:01:08.34238Z,io.github.ssskay/amiami-api,,0.1.0,https://github.com/ssskay/amiami-api,,"Read AmiAmi, Japan's largest online hobby retailer: search figures, prices, stock and JAN barcodes."
+2026-12-31T02:04:28.346204Z,com.pptnest/pptnest,PPTNest,0.1.0,,streamable-http,Find and compare real presentation slide designs in your AI chat.
+2026-12-31T02:04:40.063048Z,io.github.ByteClearLabs/byteclear,ByteClear — agent action ledger,0.2.2,https://github.com/ByteClearLabs/byteclear-core,streamable-http,"Independent, local-first action ledger for AI agents; license verification and MCP setup guides."
+2026-12-31T02:10:06.787698Z,io.github.kentzjh-cmd/cyber-wallfacer,,0.14.1,https://github.com/kentzjh-cmd/cyber-wallfacer,,"Blue-team security MCP: reverse attack-chain deduction, LayeredAnchor checks, and closure proof."
+2026-12-31T02:15:25.944065Z,net.myframework/myframework,MyFramework,1.0.0,,streamable-http,"Find and apply thinking frameworks to solve problems, make decisions, and plan in your AI chat."
+2026-12-31T02:16:27.60923Z,dev.jarbaslabs.ic50/ic50-calculator,IC50 Calculator (4PL),0.1.0,,streamable-http,"Fit a 4PL dose-response curve (IC50/EC50, 95% CI, Hill) and back-calculate ELISA samples."
+2026-12-31T02:16:43.07459Z,dev.pages.medicare-npi-mcp-hub/medicare-npi-mcp,Medicare NPI & Provider Data MCP,1.0.0,,streamable-http,"Verify US provider NPIs, Medicare FFS stats, and ICD-10/HCPCS codes from public CMS data."
+2026-12-31T02:17:00.72205Z,com.fairaieconomy/creation-station-claude,Fair AI Economy for Claude,1.1.0-rc.2,,streamable-http,"Private Creation Station drafts for Claude: prepare, save, find, reopen and verify text receipts."
+2026-12-31T02:20:04.28294Z,com.deskdrills/practice,DeskDrills,0.1.0,,streamable-http,"Graded spreadsheet practice in chat for Excel, Google Sheets, LibreOffice Calc and Apple Numbers."
+2026-12-31T02:20:15.243119Z,io.github.paycheckjar-design/paycheckjar,PaycheckJar,1.0.0,,streamable-http,"Dividend income tracker: monthly paycheck, payouts and forecast. Calculator needs no account."
