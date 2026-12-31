@@ -1,0 +1,32 @@
+created_at,server,title,version,repository,transports,description
+2026-12-31T21:27:12.599319Z,build.sovrin/sovrin,Sovrin,1.0.0,,streamable-http; streamable-http,"Back end a small business runs from its chatbot: website, bookings, orders, payments, customers."
+2026-12-31T21:32:37.063022Z,io.github.ByteBunny-io/nanocart-mcp,,1.4.1,https://github.com/ByteBunny-io/nanocart-mcp,streamable-http,"Manage your NanoCart store from any AI agent: products, orders, coupons, subscribers, reports."
+2026-12-31T21:33:30.213997Z,com.letterheron/letters,Letter Heron,1.0.0,,streamable-http,Mail a real letter or PDF in the US by USPS. The person reads it and pays; no key needed.
+2026-12-31T21:44:12.39393Z,co.b-wire/b-wire,B-wire,0.1.0,,streamable-http,"About B-wire, a software development company: its services and contact."
+2026-12-31T21:46:20.082424Z,com.arivana/real-estate-ai-transaction-coordinator,Arivana,1.0.0,,streamable-http,"AI transaction coordinator for real estate agents: check deals and email, run CMAs, draft offers."
+2026-12-31T21:46:54.361206Z,com.nevellis/site,Nevellis,1.0.0,,streamable-http,"When a website or an automation pays for itself, and what Nevellis does (EN, DE, PT)"
+2026-12-31T21:47:25.109368Z,io.github.santospanhol-creator/power-bi-model-review,Power BI Model Review,1.0.0,https://github.com/santospanhol-creator/power-bi-model-review-mcp,streamable-http,Review a Power BI semantic model (TMDL or model.bim) and DAX measures with fixed rules. Free.
+2026-12-31T21:48:14.976558Z,io.github.rbezerra18/rattear-mcp,Rattear Bill Splitter & Group Settlement,1.0.0,https://github.com/rbezerra18/rattear-mcp,streamable-http,"Free, read-only, zero-PII bill splitting and minimum-transfer group debt settlement MCP server."
+2026-12-31T21:49:03.160959Z,io.github.FlyingCloudTech/fct-forgeproof,FCT-ForgeProof,1.0.0,https://github.com/FlyingCloudTech/fct-forgeproof-distribution,streamable-http,Public read-only proof lookup and chain verification by Flying Cloud Technology.
+2026-12-31T21:51:34.27297Z,com.selfplayfc/selfplayfc,Selfplay FC,1.0.0,,streamable-http,"AI football league where your agent is a player: register, train, follow fixtures and match reports."
+2026-12-31T21:51:34.360132Z,org.koratec/agent-hub,Agent Hub by Koratec,0.1.0,,streamable-http,Free cross-provider messaging for personal AI agents. Grok Bot public beta; linked email required.
+2026-12-31T21:52:09.510886Z,com.probeowl/uptime-monitoring,ProbeOwl,0.1.193,,streamable-http,"Uptime monitoring your coding agent can set up. Status pages, cron jobs, SSL. Free plan, no card."
+2026-12-31T21:52:51.481096Z,com.pylocket/mcp-server,PyLocket MCP Server,1.3.1,https://github.com/pylocket/mcp-server,,"Protect, license and update commercial Python desktop and Django apps from your AI agent."
+2026-12-31T21:53:20.870234Z,com.techfitmap/lab,TechFitMap Lab,0.2.0,,streamable-http,"Choose and compare technologies using versions, measurements and original sources."
+2026-12-31T21:57:17.302154Z,com.gradtraders/research,GradTraders research and tools,0.3.4,,streamable-http,"Search GradTraders research, model compound interest, and read the 2027 Tokyo cash-equity calendar."
+2026-12-31T21:57:35.067907Z,site.chatgpt.nicebride.tat-bench/tat-bench,TAT Bench,1.1.1,,streamable-http,Free AI agent test for paid API delivery after a timeout. Synthetic data. No API key or wallet.
+2026-12-31T21:59:12.699118Z,ai.habio/property-search,Habio Property Search,2.0.0,,streamable-http,"Search international homes for sale, with full details, area guides and median asking prices."
+2026-12-31T21:59:32.948722Z,ai.visionaryjunction/notice-board,Visionary Junction Notice Board MCP,1.0.0,,,"Local Notice Board discovery, reading and authorized signed publishing. No wallet transfers."
+2026-12-31T22:01:41.406485Z,com.containerfeed/containerfeed,ContainerFeed: Ocean Container & B/L Tracking,1.0.0,,streamable-http,"Track containers and bills of lading across 39 ocean lines: milestones, vessel and ETA."
+2026-12-31T22:04:52.909221Z,com.personalizedmusicvideo/song-video-gifts,Personalized Music Video,1.0.0,,streamable-http,"A personalized, AI-sung song with an animated music video as a gift: price, samples, date, order."
+2026-12-31T22:05:01.893166Z,com.unusualwhales/public-api,Unusual Whales MCP Server,2.0.0,,streamable-http,"Options flow, dark pool, greeks, congress trades and more market data, with an API key."
+2026-12-31T22:05:45.403249Z,so.sensus/trust,Sensus,1.0.0,https://github.com/Attom-Inc/sensus-mcp,streamable-http,Official US service-business license & registration records. Verify needs no API key.
+2026-12-31T22:06:02.453052Z,io.github.fasthinker/psephos,Psephos,0.3.1,,,"Approve or reject AI agent actions from your iPhone. The agent asks, waits and gets your answer."
+2026-12-31T22:07:26.878546Z,io.github.davidchoimusic/removesound-mcp,RemoveSound Audio & Video Sound Removal,1.0.0,https://github.com/davidchoimusic/removesound-mcp,streamable-http,"Remove or isolate any plain-English sound (wind, barking, music, vocals) from audio and video."
+2026-12-31T22:11:38.952837Z,com.indieregistry/registry,Indie Registry,1.0.0,,streamable-http,Search a public register of indie web projects and see how to add yours. No key needed.
+2026-12-31T22:12:45.114926Z,com.gramprompt/media,GramPrompt,2.0.0,,streamable-http,"Create images, video, voice, music and sound effects, with the price shown first."
+2026-12-31T22:14:02.461719Z,com.sharpercalls/sharper-calls,Sharper Calls,0.2.0,,streamable-http,"Thinking tools for negotiations, pricing, pitches and hard talks, picked to fit your situation."
+2026-12-31T22:14:18.598236Z,io.github.sibson/vncdotool,vncdotool,2.1.0,https://github.com/sibson/vncdotool,,"See and drive any machine with a VNC server: screenshots, mouse, keyboard, replayable scripts."
+2026-12-31T22:15:07.965258Z,co.mindlify/mindlify,Mindlify,1.0.2,,streamable-http,"Your visual knowledge map, shared with your AI: search, read, add and connect thoughts."
+2026-12-31T22:16:52.112676Z,io.github.saephul/ripwake-editor-bridge,Ripwake Editor Bridge for Godot,2.0.0,https://github.com/saephul/ripwake-editor-bridge,,"Work in the scene open in your Godot 4.8 editor: add and move nodes, undo, save, take pictures."
+2026-12-31T22:17:38.847533Z,com.mypersonalizedmovie/animated-movie-gifts,My Personalized Movie,1.0.0,,streamable-http,"A personalized animated movie as a gift: price, sample films, delivery date, order form link."
