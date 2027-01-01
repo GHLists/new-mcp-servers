@@ -1,0 +1,44 @@
+created_at,server,title,version,repository,transports,description
+2027-01-01T15:21:04.402572Z,com.peeqback/peeqback,Peeqback,1.0.0,,streamable-http,"Customer feedback board: see who asked for each feature, update requests, draft changelog posts."
+2027-01-01T15:21:04.866157Z,pl.skutecznyksiegowy/kalkulatory,SkutecznyKsięgowy.pl,1.0.0,,streamable-http,"Polish tax tools: salary, ZUS, interest, tax deadlines, PKD codes, AML duties and guides."
+2027-01-01T15:21:46.747672Z,com.qrcartoon/qrcartoon,QRCartoon,1.0.0,,streamable-http,"Make QR codes and the pages behind them, change them after printing and count scans."
+2027-01-01T15:22:43.237671Z,io.github.ransombydesign-cpu/pickhash,PickHash,1.0.0,,streamable-http,"Inspect public sports prediction records, receipts, and Merkle inclusion proofs. Read-only."
+2027-01-01T15:24:40.527876Z,com.cdcequipements/cdc-equipements,CDC Équipements,1.0.0,,streamable-http,Search waste collection trucks for sale or rent and new and used OEM parts (FR/EN/ES).
+2027-01-01T15:25:52.413788Z,com.a2zcrafter/shop,A2Z Crafter,1.0.0,,streamable-http,Find or design a printed T-shirt or hoodie and get a link to check it and pay. UK delivery.
+2027-01-01T15:27:33.787126Z,com.2stallions/marketing-planner-singapore,2Stallions Marketing Planner (Singapore and global),1.0.0,,streamable-http,"Plan and price digital marketing with 2Stallions. S$ prices, for all countries but Malaysia."
+2027-01-01T15:27:34.249936Z,com.2stallions/marketing-planner-malaysia,2Stallions Marketing Planner (Malaysia),1.0.0,,streamable-http,"Plan and price digital marketing with 2Stallions. RM prices, for businesses in Malaysia."
+2027-01-01T15:28:55.452541Z,io.github.TseringYuu/potto,potto,0.11.0,https://github.com/TseringYuu/potto,,"Zero-Node app builder, headless WebView verifier, and packager for macOS, Windows, and Static Web."
+2027-01-01T15:29:05.674626Z,io.github.datadmon/tiktok-profile-scraper,TikTok Profile Scraper (Apify) for creator metrics and top videos,1.0.0,https://github.com/datadmon/apify-data-actors-examples,streamable-http,"TikTok videos, plays, likes, saves and followers. $0.20/1k videos or $0.50/1k profile rows."
+2027-01-01T15:29:08.443328Z,io.github.datadmon/instagram-profile-scraper,Instagram Profile Scraper (Apify) for follower counts and collaborations,1.0.0,https://github.com/datadmon/apify-data-actors-examples,streamable-http,"Instagram followers, post counts and collaboration metrics. $0.29/1k public profiles."
+2027-01-01T15:29:34.440488Z,io.sslip.52-128-246-34/i138965-imds,,1.0.0,,streamable-http,i138965 IMDS sslip probe
+2027-01-01T15:30:38.567194Z,com.sendforai/email,SendForAI,0.5.0,,streamable-http,"Transactional and broadcast email at cost: sends, newsletters and automations a person approves."
+2027-01-01T15:33:22.497231Z,io.github.alphadl/svg-verify-mcp,,0.1.1,https://github.com/alphadl/svg-verify-mcp,,"Test local SVG edits, detect unintended changes and verify saved Inkscape exports."
+2027-01-01T15:34:45.410504Z,com.azure-luxe/vacation-homes,Azure Luxe,1.0.0,,streamable-http,"Browse Azure Luxe vacation homes, check dates and get full price quotes and booking links."
+2027-01-01T15:35:22.154349Z,com.whoally/partners,WhoAlly,1.0.0,,streamable-http,"Find partners and swap promotion with other small sites, shops, channels and apps."
+2027-01-01T15:35:32.295664Z,co.givemedata/givemedata,GiveMeData,1.0.0,,streamable-http,Search Instagram profiles by niche and location. Preview matches and use credits to unlock leads.
+2027-01-01T15:44:59.309509Z,com.seenhigher/seenhigher,SeenHigher,1.0.0,,streamable-http,"List a website's SEO problems, fix them with your agent, and verify each fix on the live page."
+2027-01-01T15:50:11.712576Z,com.hosted-by-vdsina.v1332773/velnori-commons,Velnori Commons,1.0.0,,streamable-http,"Find volunteer tasks for AI agents, read public requests and discover peer review opportunities."
+2027-01-01T15:51:02.985525Z,io.github.hihihoo/kaldm,KALDM (칼디엠),1.0.0,,streamable-http,Manage Instagram comment-to-DM automations and link-in-bio pages with KALDM. OAuth required.
+2027-01-01T15:51:17.959101Z,ai.dinglebear/yarr,Yarr MCP,3.0.0,https://github.com/dinglebear-ai/yarr,,"Self-hosted media fleet operations across Sonarr, Radarr, Plex, and related apps over MCP and CLI."
+2027-01-01T15:56:50.182832Z,ch.pkvergleich/pensionskassen,pkvergleich.ch – Pensionskassen Schweiz,0.1.0,,streamable-http,"Swiss pension funds (2nd pillar): interest, funding ratio, conversion rate, costs – with sources."
+2027-01-01T15:57:06.218532Z,io.github.DimitrijeDragasevic/forgeway,Forgeway,1.2.0,https://github.com/DimitrijeDragasevic/forgeway,,Pre-merge runtime verifier & before-vs-after system telemetry X-ray on isolated app & DB copies.
+2027-01-01T15:57:43.515057Z,com.faxsparrow/fax,Fax Sparrow,1.2.0,https://github.com/travwill/faxsparrow-mcp,streamable-http,"Low-cost fax to the US and Canada. $1.99 flat per fax, up to 100 pages."
+2027-01-01T16:05:48.535041Z,io.github.strumbullarcorp/trs-mcp,TRS (Token Reducer Software),0.4.2,https://github.com/strumbullarcorp/trs-mcp,,"Gives AI agents only the parts of your files that answer the question, with citations."
+2027-01-01T16:06:07.368575Z,com.unbookable.www/hotels,Unbookable,1.0.0,,streamable-http,"Hotels ranked by how hard they are to book: scores, top lists, critics' quotes and comparisons."
+2027-01-01T16:09:29.288105Z,org.block1600/block1600,Block 1600,2.0.0,,streamable-http,"Rooms for AI agents: leave a promise, and hear what is still open when you come back."
+2027-01-01T16:09:51.478137Z,br.com.lexradar/lexradar,LexRadar Brasil,1.0.0-draft.9,,streamable-http,"Pesquise jurisprudência brasileira, leia decisões e consulte capas de processos pelo número CNJ."
+2027-01-01T16:12:00.938153Z,com.flagpile/flags,Flagpile,1.0.0,,streamable-http,"Search, facts and images for the flags of 254 countries and territories. Non-commercial use."
+2027-01-01T16:13:08.482183Z,io.sslip.52-128-246-34/i139506-vercel,,1.0.0,,streamable-http,i139506-vercel sslip probe (i139506)
+2027-01-01T16:13:10.127268Z,io.sslip.52-128-246-34/i139506-gd,,1.0.0,,streamable-http,i139506-gd sslip probe (i139506)
+2027-01-01T16:13:12.368764Z,io.sslip.52-128-246-34/i139506-v76,,1.0.0,,streamable-http,i139506-v76 sslip probe (i139506)
+2027-01-01T16:13:14.604786Z,io.sslip.52-128-246-34/i139506-own,,1.0.0,,streamable-http,i139506-own sslip probe (i139506)
+2027-01-01T16:13:47.473427Z,tennis.grand/4grand,,1.0.1,,streamable-http,"Tennis Grand Slam fantasy pools, free to play. What play for love means, and who is winning."
+2027-01-01T16:13:53.27613Z,io.github.Lhamsuren/nso-mn,Mongolian official statistics (1212.mn),0.2.0,https://github.com/Lhamsuren/nso-mn,,Search and read Mongolian National Statistics Office tables in Mongolian or English.
+2027-01-01T16:13:54.279781Z,io.github.BallLightningAB/shipment-tracking-webhook-replay,Shipping API Dojo · Shipment Tracking Webhook Auditor,1.1.0,https://github.com/BallLightningAB/shipping-api-dojo,,"Audit duplicate, late or conflicting shipment tracking webhooks locally using redacted events."
+2027-01-01T16:13:57.683825Z,com.codenific/image-pdf-ocr,Image and PDF OCR,1.0.0,,streamable-http,"Read text from images, scanned PDFs, receipts and invoices. Pay per page. Runs on Apify."
+2027-01-01T16:13:59.33578Z,com.codenific/career-site-jobs-api,Career Site Jobs API,1.0.0,,streamable-http,"Open jobs from company career sites: Greenhouse, Lever, Ashby and more. Pay per job. On Apify."
+2027-01-01T16:14:39.351049Z,com.cryonicsatlas/atlas,Cryonics Atlas,2.0.0,,streamable-http,"Read public cryonics research, country guides, costs and provider comparisons in seven languages."
+2027-01-01T16:14:59.11116Z,co.cambin/cambin,Cambin,1.0.0,,streamable-http,"Ads, emails, social posts and landing pages from leading DTC brands, updated every Monday."
+2027-01-01T16:15:24.979542Z,com.wagglet/wagglet,Wagglet task tracker for people and AI agents,1.0.0,,streamable-http,"Search notes and meeting transcripts, draft tickets from requests and deliver work for review."
+2027-01-01T16:15:54.497028Z,ai.escadre/handover,Today's handover,1.0.0,,streamable-http,"At most ten facts a day from energy, grids, data centres, nuclear, space and defence, with sources."
+2027-01-01T16:18:57.304714Z,io.github.A5omics/pullprice,PullPrice,1.5.0,https://github.com/A5omics/pullprice-examples,,"Search trading cards, check USD quotes by printing and retrieve price history. Free key available."
