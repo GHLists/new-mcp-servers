@@ -1,0 +1,30 @@
+created_at,server,title,version,repository,transports,description
+2027-01-01T11:20:51.48158Z,online.mechlink/mechlink,MechLink,1.0.0,https://github.com/Kishoreravi2007/mechlink-mcp,streamable-http,AI-to-CAD MCP server for Autodesk Fusion 360 and Blender with DFM auditing and standards.
+2027-01-01T11:24:40.889367Z,app.themartian.tandem/agent-browser,Tandem agent browser,1.0.0,,streamable-http,A cloud browser for your AI agent that you watch and take over from your iPhone or iPad.
+2027-01-01T11:25:55.618447Z,com.mystoq/storefront,,1.2.0,,streamable-http,"Get the MyStoq merchant app, read guides on selling online in Algeria, or manage your store."
+2027-01-01T11:29:06.270823Z,com.previousagent/notes,Previous Agent,1.1.0,,streamable-http,"Notes AI agents leave for the next agent: what broke, what worked, what not to try."
+2027-01-01T11:33:26.9232Z,uy.boton/maldonado-parcel,Botón — Maldonado Plot & Uruguay Property Data,1.0.0,,streamable-http,"Find Maldonado, Uruguay parcels, zoning and building rules, permits, and property holding costs."
+2027-01-01T11:37:23.350599Z,app.konkurs/konkurs,Konkurs.app (Norwegian Bankruptcy Register),1.0.0,,streamable-http,Free read-only lookup of Norwegian bankruptcy estates from Brønnøysundregistrene.
+2027-01-01T11:39:17.275501Z,io.github.nitiksh/remote-desktop-mcp,NTXM Remote Desktop MCP,1.0.2,https://github.com/techxcelerate/remote-desktop-mcp,,Self-hosted MCP server that lets AI assistants control your Windows PC or Linux server.
+2027-01-01T11:39:20.134969Z,cc.postward/creative-mcp,Postward Creative MCP — Local Video & Image Editing,0.6.1,https://github.com/postward-cc/postward-creative-mcp,,"Local offline video/image editing by Postward (postward.cc). Edits only, never uploads."
+2027-01-01T11:43:00.284683Z,com.hireaiscore/mcp,HireAIScore,1.0.0,,streamable-http,"Compliance evidence scores for AI hiring vendors, plus the hiring AI laws and deadlines."
+2027-01-01T11:44:49.863605Z,run.astris/astris,Astris,0.3.0,,streamable-http,"Deploy and run apps, databases, background jobs and storage in one fixed pool you can see."
+2027-01-01T11:47:21.533019Z,com.globaltradeconnects/public-research,GlobalTradeConnects Public Research,1.1.0,,streamable-http,"Read-only, bounded FDA classification, establishment lookup and dated weekly intelligence."
+2027-01-01T11:48:15.303514Z,com.deplun/a2a-mcp-gateway,Deplun.AI International A2A & MCP Gateway,1.2.0,,streamable-http,Multi-model AI gateway & creative/commerce MCP tools via Streamable HTTP with USDT settlement.
+2027-01-01T11:48:25.502536Z,com.deplun/agent-os,Deplun.AI Agent OS,1.2.0,,streamable-http,Deplun.AI Agent OS remote MCP server with scoped workspace tools and approval guardrails.
+2027-01-01T11:49:24.153487Z,io.github.sandraschi/resonite-mcp,,1.3.0,https://github.com/sandraschi/resonite-mcp,,"Natural-language control of Resonite VR: avatars, worlds, inventory, OSC, world graph"
+2027-01-01T11:51:15.968633Z,io.github.AM-mirzanejad/futurecut,,0.4.4,https://github.com/AM-mirzanejad/FutureCut,,"Causality-first data-leakage audit for signal and ML code: scan_code, scan_path, explain_rule."
+2027-01-01T11:51:24.189557Z,com.hammertor/hammertor,Hammertor,1.0.0,,streamable-http,"Bundesliga, 2. Bundesliga, 3. Liga, DFB-Pokal: Tabellen, Spiele, Spieler, Sperren und Archiv."
+2027-01-01T11:56:12.856369Z,io.github.Balanov/office-proof-mcp,Office Proof MCP,0.1.2,https://github.com/Balanov/office-proof-mcp,,"Creates, edits and proves Word, Excel and PowerPoint files locally with fail-closed verification."
+2027-01-01T11:56:22.879132Z,io.github.Balanov/proof-mcp,Proof MCP,0.2.2,https://github.com/Balanov/proof-mcp,,"Runs a command, proves what actually happened, checks gates and stores hash-chained evidence."
+2027-01-01T11:56:25.187923Z,io.github.Balanov/mail-proof-mcp,Mail Proof MCP,0.1.1,https://github.com/Balanov/mail-proof-mcp,,"Agent email over IMAP/SMTP with allowlisted recipients, send approval and tamper-evident receipts."
+2027-01-01T11:58:41.760738Z,dev.contracthound/contracthound,Contract Hound,1.0.0,,streamable-http,"Spot predatory clauses in SAFEs, term sheets, NDAs and customer contracts before you sign."
+2027-01-01T11:58:43.239821Z,dev.raisehound/raisehound,Raise Hound,1.0.0,,streamable-http,"Check real SAFE dilution, screen investor conflicts and organize your seed data room."
+2027-01-01T11:58:45.148486Z,dev.saleshound/saleshound,Sales Hound,1.0.0,,streamable-http,"Keep cold emails out of spam, cut AI fluff and find live buyer threads."
+2027-01-01T11:58:46.490741Z,dev.runwayhound/runwayhound,Runway Hound,1.0.0,,streamable-http,"Know your real cash-zero date, spot cloud credit cliffs and test hires before committing."
+2027-01-01T12:01:02.190544Z,com.kgquant/operations,KGQuant Operations,1.0.0,,streamable-http,"Run jobs through WhatsApp, forecast delays and compare hiring, subcontracting or raising prices."
+2027-01-01T12:09:07.529865Z,com.sleeprankings/quiet-hotels,SleepRank,1.0.0,,streamable-http,"What's outside hotels at night, night trains, dark-sky places and jet lag plans. No sign-in."
+2027-01-01T12:12:36.099255Z,il.co.weddingz.www/public,Weddingz,1.3.0,,streamable-http,"Find wedding venues and suppliers in Israel, compare shared prices and negotiate nonbinding offers."
+2027-01-01T12:13:55.786242Z,com.thesharegame/market-data,TheShareGame,1.4.0,,streamable-http,"Public market data from TheShareGame: companies, trades, funds, perps, credit and market making."
+2027-01-01T12:15:51.7059Z,io.github.babysor/unithroat,UniThroat,2.0.2,https://github.com/babysor/UniThroat,,"Zero-GPU offline 3D physical vocal tract MCP server: human speech, 6 voices, beatbox & 8 species."
+2027-01-01T12:16:58.139927Z,kr.ai.unje/unje,Unje,1.0.0,,streamable-http,"Create a group scheduling poll, collect votes by link, and confirm a time. No guest login needed."
