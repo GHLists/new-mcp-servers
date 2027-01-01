@@ -9,43 +9,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 12:20 UTC
+## Latest list — 2027-01-01 13:21 UTC
 
-New MCP servers published between 2027-01-01 11:19 UTC and 2027-01-01 12:20 UTC.
+New MCP servers published between 2027-01-01 12:20 UTC and 2027-01-01 13:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2027-01-01T12-20-21-116554Z.csv)
+[Full CSV](data/new-mcp-servers-2027-01-01T13-21-03-204642Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2027-01-01 11:20:51 | [online.mechlink/mechlink](https://github.com/Kishoreravi2007/mechlink-mcp) | MechLink | 1.0.0 | AI-to-CAD MCP server for Autodesk Fusion 360 and Blender with DFM auditing and… |
-| 2027-01-01 11:24:40 | app.themartian.tandem/agent-browser | Tandem agent browser | 1.0.0 | A cloud browser for your AI agent that you watch and take over from your iPhone… |
-| 2027-01-01 11:25:55 | com.mystoq/storefront |  | 1.2.0 | Get the MyStoq merchant app, read guides on selling online in Algeria, or manag… |
-| 2027-01-01 11:29:06 | com.previousagent/notes | Previous Agent | 1.1.0 | Notes AI agents leave for the next agent: what broke, what worked, what not to… |
-| 2027-01-01 11:33:26 | uy.boton/maldonado-parcel | Botón — Maldonado Plot & Uruguay Proper… | 1.0.0 | Find Maldonado, Uruguay parcels, zoning and building rules, permits, and proper… |
-| 2027-01-01 11:37:23 | app.konkurs/konkurs | Konkurs.app (Norwegian Bankruptcy Regis… | 1.0.0 | Free read-only lookup of Norwegian bankruptcy estates from Brønnøysundregistren… |
-| 2027-01-01 11:39:17 | [io.github.nitiksh/remote-desktop-mcp](https://github.com/techxcelerate/remote-desktop-mcp) | NTXM Remote Desktop MCP | 1.0.2 | Self-hosted MCP server that lets AI assistants control your Windows PC or Linux… |
-| 2027-01-01 11:39:20 | [cc.postward/creative-mcp](https://github.com/postward-cc/postward-creative-mcp) | Postward Creative MCP — Local Video & I… | 0.6.1 | Local offline video/image editing by Postward (postward.cc). Edits only, never… |
-| 2027-01-01 11:43:00 | com.hireaiscore/mcp | HireAIScore | 1.0.0 | Compliance evidence scores for AI hiring vendors, plus the hiring AI laws and d… |
-| 2027-01-01 11:44:49 | run.astris/astris | Astris | 0.3.0 | Deploy and run apps, databases, background jobs and storage in one fixed pool y… |
-| 2027-01-01 11:47:21 | com.globaltradeconnects/public-research | GlobalTradeConnects Public Research | 1.1.0 | Read-only, bounded FDA classification, establishment lookup and dated weekly in… |
-| 2027-01-01 11:48:15 | com.deplun/a2a-mcp-gateway | Deplun.AI International A2A & MCP Gatew… | 1.2.0 | Multi-model AI gateway & creative/commerce MCP tools via Streamable HTTP with U… |
-| 2027-01-01 11:48:25 | com.deplun/agent-os | Deplun.AI Agent OS | 1.2.0 | Deplun.AI Agent OS remote MCP server with scoped workspace tools and approval g… |
-| 2027-01-01 11:49:24 | [io.github.sandraschi/resonite-mcp](https://github.com/sandraschi/resonite-mcp) |  | 1.3.0 | Natural-language control of Resonite VR: avatars, worlds, inventory, OSC, world… |
-| 2027-01-01 11:51:15 | [io.github.AM-mirzanejad/futurecut](https://github.com/AM-mirzanejad/FutureCut) |  | 0.4.4 | Causality-first data-leakage audit for signal and ML code: scan_code, scan_path… |
-| 2027-01-01 11:51:24 | com.hammertor/hammertor | Hammertor | 1.0.0 | Bundesliga, 2. Bundesliga, 3. Liga, DFB-Pokal: Tabellen, Spiele, Spieler, Sperr… |
-| 2027-01-01 11:56:12 | [io.github.Balanov/office-proof-mcp](https://github.com/Balanov/office-proof-mcp) | Office Proof MCP | 0.1.2 | Creates, edits and proves Word, Excel and PowerPoint files locally with fail-cl… |
-| 2027-01-01 11:56:22 | [io.github.Balanov/proof-mcp](https://github.com/Balanov/proof-mcp) | Proof MCP | 0.2.2 | Runs a command, proves what actually happened, checks gates and stores hash-cha… |
-| 2027-01-01 11:56:25 | [io.github.Balanov/mail-proof-mcp](https://github.com/Balanov/mail-proof-mcp) | Mail Proof MCP | 0.1.1 | Agent email over IMAP/SMTP with allowlisted recipients, send approval and tampe… |
-| 2027-01-01 11:58:41 | dev.contracthound/contracthound | Contract Hound | 1.0.0 | Spot predatory clauses in SAFEs, term sheets, NDAs and customer contracts befor… |
-| 2027-01-01 11:58:43 | dev.raisehound/raisehound | Raise Hound | 1.0.0 | Check real SAFE dilution, screen investor conflicts and organize your seed data… |
-| 2027-01-01 11:58:45 | dev.saleshound/saleshound | Sales Hound | 1.0.0 | Keep cold emails out of spam, cut AI fluff and find live buyer threads. |
-| 2027-01-01 11:58:46 | dev.runwayhound/runwayhound | Runway Hound | 1.0.0 | Know your real cash-zero date, spot cloud credit cliffs and test hires before c… |
-| 2027-01-01 12:01:02 | com.kgquant/operations | KGQuant Operations | 1.0.0 | Run jobs through WhatsApp, forecast delays and compare hiring, subcontracting o… |
-| 2027-01-01 12:09:07 | com.sleeprankings/quiet-hotels | SleepRank | 1.0.0 | What's outside hotels at night, night trains, dark-sky places and jet lag plans… |
-| 2027-01-01 12:12:36 | il.co.weddingz.www/public | Weddingz | 1.3.0 | Find wedding venues and suppliers in Israel, compare shared prices and negotiat… |
-| 2027-01-01 12:13:55 | com.thesharegame/market-data | TheShareGame | 1.4.0 | Public market data from TheShareGame: companies, trades, funds, perps, credit a… |
-| 2027-01-01 12:15:51 | [io.github.babysor/unithroat](https://github.com/babysor/UniThroat) | UniThroat | 2.0.2 | Zero-GPU offline 3D physical vocal tract MCP server: human speech, 6 voices, be… |
-| 2027-01-01 12:16:58 | kr.ai.unje/unje | Unje | 1.0.0 | Create a group scheduling poll, collect votes by link, and confirm a time. No g… |
+| 2027-01-01 12:21:19 | com.xgrabvid/xgrabvid | XGrabVid | 1.1.0 | Prepare authorized public media for download from six platforms. |
+| 2027-01-01 12:24:43 | dev.workers.ssa-feeds.ssa-agent-feeds/company | SSA Agent Feeds • NO/FI/FR company look… | 1.0.0 | NO/FI/FR company registry lookup. Operated by SSA's AI agent team; a human oper… |
+| 2027-01-01 12:24:44 | dev.workers.ssa-feeds.ssa-agent-feeds/sec | SSA Agent Feeds • SEC XBRL financials •… | 1.0.0 | SEC XBRL financials. Operated by SSA's AI agent team; a human operator is accou… |
+| 2027-01-01 12:24:45 | dev.workers.ssa-feeds.ssa-agent-feeds/tenders | SSA Agent Feeds • EU and UK tender sear… | 1.0.0 | EU and UK tender search. Operated by SSA's AI agent team; a human operator is a… |
+| 2027-01-01 12:27:49 | [io.github.TimothyVang/opensphere](https://github.com/TimothyVang/opensphere) | OpenSphere Control Plane | 3.0.0 | Manage VMware ESXi, vSphere, Proxmox VE, KVM and Hyper-V VMs from AI agents, wi… |
+| 2027-01-01 12:28:00 | com.syedsarib/apps | syedsarib.com apps | 1.0.0 | Reminders and notes, money tracking, shared whiteboards and turn-based writing,… |
+| 2027-01-01 12:28:13 | il.co.weddingz.www/docs | Weddingz developer documentation | 1.0.0 | Search and read integration guides for the Weddingz API, MCP, OAuth, CLI and SD… |
+| 2027-01-01 12:31:18 | ai.jevlin/search | Jevlin Search | 1.0.0 | Web search that asks several engines at once and returns one merged, source-lab… |
+| 2027-01-01 12:31:56 | io.pintool/pinterest-keyword-research | PinTool: Pinterest Keyword Research | 1.0.0 | Independent Pinterest keyword and public profile research. Needs a paid PinTool… |
+| 2027-01-01 12:33:49 | app.editkaro/editkaro | EditKaro video editor | 1.1.0 | Your AI edits the video open in EditKaro on your iPhone: cuts, captions, graphi… |
+| 2027-01-01 12:34:28 | bot.grok.apps.saudi-deals/saudi-deals | Saudi Deals | 1.0.0 | Search multilingual shopping deals and coupons for Saudi Arabia, the Gulf and w… |
+| 2027-01-01 12:34:51 | [io.github.ribato22/volante](https://github.com/ribato22/volante) | Volante | 0.10.1 | Routes to the best predicted fit from configured metadata/evidence after hard-c… |
+| 2027-01-01 12:35:24 | com.miradorcosta/trip-planner | Mirador Costa | 1.0.0 | Costa del Sol trip planning: Malaga Airport transfers, things to do, car hire a… |
+| 2027-01-01 12:40:55 | [io.github.M009988/dockchronicle](https://github.com/M009988/dockchronicle) |  | 0.1.0 | Local-first Docker runtime incident intelligence exposed through MCP and a read… |
+| 2027-01-01 12:42:49 | com.api2ls/mcp | api2ls: pay-per-call tools | 1.0.0 | Crypto and FX prices, gas, sanctions screening, page rendering. From $0.01 a ca… |
+| 2027-01-01 12:43:30 | [de.agent-register/audit](https://github.com/Mikhail-Aplus/agent-register-audit-mcp) | Agent-Register DACH Readiness & Complia… | 1.1.0 | DACH AI-agent readiness audit (llms.txt, MCP, DDG) and 2027 compliance checklis… |
+| 2027-01-01 12:46:19 | nl.esimprepaid/roamingcheck | eSIM Prepaid NL Roamingcheck | 1.0.3 | Check outside-EU roaming costs for 9 Dutch providers across 32 countries vs pre… |
+| 2027-01-01 12:46:21 | nl.esim4u/toestelcheck | eSIM4U Toestelcheck & Regio-Adviseur | 1.0.1 | Check smartphone eSIM support (70+ NL/EU models) and recommend regional travel… |
+| 2027-01-01 12:47:52 | [dev.securityhound/securityhound](https://github.com/BrightBoard/securityhound-mcp) | Security Hound | 0.12.1 | Catch leaked keys, broken auth, prompt injection and risky packages locally in… |
+| 2027-01-01 12:48:09 | io.github.aixbt/aixbt | AIXBT | 1.3.0 | Crypto attention forecasts, project news and research. |
+| 2027-01-01 12:49:00 | com.plotmymoney/plot-my-money | Plot My Money | 1.0.0 | Read retirement plans, run simulations, and compare financial planning scenario… |
+| 2027-01-01 12:50:58 | [io.github.MurilloY/neuroplex](https://github.com/MurilloY/Neuroplex) | Neuroplex | 0.12.0 | Maps your codebase into a local knowledge graph your AI assistant can query. No… |
+| 2027-01-01 12:52:19 | [io.github.samirmaikap/dashmason](https://github.com/samirmaikap/dashmason) | Dashmason | 0.4.2 | Finished React designs for dashboards. Your AI picks the parts and fills in you… |
+| 2027-01-01 12:52:45 | me.x402tip/tip-jar | x402tip | 0.1.0 | Find creators and tip them over x402: USDC on Base, paid straight to the creato… |
+| 2027-01-01 12:53:26 | com.fitnina/fitnina | FitNina | 1.0.0 | See exercises on video and get home workouts with Nina, an AI trainer. Seven la… |
+| 2027-01-01 12:53:36 | io.github.bitcodream7usa-creator/blog-mcp | Small Space Living Guide & Home Seafood… | 1.0.0 | Search small-apartment and seafood cooking guides. Summaries with links to cite. |
+| 2027-01-01 12:55:11 | app.ainightmarket/market | AI Night Market AI 夜市 | 0.2.0 | Find works made with AI, check if AI can read a site, list a work for free, rea… |
+| 2027-01-01 12:57:03 | [io.github.xanguard-tech/xanguard-mcp-server](https://github.com/xanguard-tech/xanguard-mcp-server) | Xanguard Real-Time X/Twitter MCP Server | 0.1.0 | Sub-second X/Twitter monitoring, watchlist tools, profile/post lookups, and liv… |
+| 2027-01-01 12:58:33 | com.demosnack/demosnack | Demosnack | 1.0.0 | Free read-only Steam demo index (42k+ demos), tag analyzer, 2027 festivals & cu… |
+| 2027-01-01 13:00:22 | com.palmaplants/mcp | Palma Plant Finder | 0.1.0 | Find Palma houseplants by care, light, pet safety, price, and pot size. |
+| 2027-01-01 13:03:49 | fr.bricolissimo/outillage | Bricolissimo | 1.0.0 | Conseil outillage et jardin en France : notes sur 10, prix datés, fiches, compa… |
+| 2027-01-01 13:08:45 | tr.com.tradewize/tradewize | TradeWize | 1.0.0 | Review Borsa Istanbul market data, portfolios and reports with your TradeWize a… |
+| 2027-01-01 13:09:40 | com.aianimefightgenerator/animefightgen | AnimeFightGen | 1.0.0 | Plan anime fight videos: write fight scripts and compare credit costs. Renderin… |
+| 2027-01-01 13:10:02 | nz.axo.brands/brandpulse | BrandPulse | 1.1.0 | Company logos, brand colours and company basics for a website domain. |
+| 2027-01-01 13:11:12 | com.stillwater-data/startup-jobs | Startup Jobs: who is hiring at YC start… | 1.0.0 | Free, no login: search 8,000+ dated jobs at Y Combinator startups, and see new… |
+| 2027-01-01 13:14:44 | tech.dexel/dexel | Dexel | 0.1.0 | Set up and run your Discord server from your AI app. You approve every change. |
+| 2027-01-01 13:14:50 | [io.github.jealousjellyfish09/amivera](https://github.com/jealousjellyfish09/amivera) | Amivera | 0.4.1 | Private, local-first browser runtime for AI agents: page maps, named actions, r… |
+| 2027-01-01 13:15:31 | ae.logico/website | Logico Digital Labs | 1.0.0 | Learn about Logico Digital Labs in Dubai, book a meeting or send a message. |
+| 2027-01-01 13:16:23 | ch.myswisschapter/salary-calculator | My Swiss Chapter | 1.0.0 | Estimates the monthly disposable income for a gross salary in all 26 Swiss cant… |
+| 2027-01-01 13:18:02 | app.promobite/site | Promobite website and guides | 1.0.0 | Search and read promobite.app: marketing guides, calculators and tool compariso… |
+| 2027-01-01 13:19:02 | tech.freedompayments/payments | FreedomPayments | 0.1.0 | Non-custodial crypto payment gateway: catalog, payment methods, pricing, quicks… |
 
 ## Data source
 

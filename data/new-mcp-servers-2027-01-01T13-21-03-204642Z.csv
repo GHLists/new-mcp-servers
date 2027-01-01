@@ -1,0 +1,42 @@
+created_at,server,title,version,repository,transports,description
+2027-01-01T12:21:19.845923Z,com.xgrabvid/xgrabvid,XGrabVid,1.1.0,,streamable-http,Prepare authorized public media for download from six platforms.
+2027-01-01T12:24:43.884419Z,dev.workers.ssa-feeds.ssa-agent-feeds/company,SSA Agent Feeds • NO/FI/FR company lookup • $0.01 USDC per call,1.0.0,,streamable-http,NO/FI/FR company registry lookup. Operated by SSA's AI agent team; a human operator is accountable.
+2027-01-01T12:24:44.508991Z,dev.workers.ssa-feeds.ssa-agent-feeds/sec,SSA Agent Feeds • SEC XBRL financials • $0.01 USDC per call,1.0.0,,streamable-http,SEC XBRL financials. Operated by SSA's AI agent team; a human operator is accountable.
+2027-01-01T12:24:45.107095Z,dev.workers.ssa-feeds.ssa-agent-feeds/tenders,SSA Agent Feeds • EU and UK tender search • $0.01 USDC per call,1.0.0,,streamable-http,EU and UK tender search. Operated by SSA's AI agent team; a human operator is accountable.
+2027-01-01T12:27:49.059866Z,io.github.TimothyVang/opensphere,OpenSphere Control Plane,3.0.0,https://github.com/TimothyVang/opensphere,,"Manage VMware ESXi, vSphere, Proxmox VE, KVM and Hyper-V VMs from AI agents, with dry-run plans."
+2027-01-01T12:28:00.11695Z,com.syedsarib/apps,syedsarib.com apps,1.0.0,,streamable-http,"Reminders and notes, money tracking, shared whiteboards and turn-based writing, in one sign-in."
+2027-01-01T12:28:13.075642Z,il.co.weddingz.www/docs,Weddingz developer documentation,1.0.0,,streamable-http,"Search and read integration guides for the Weddingz API, MCP, OAuth, CLI and SDKs."
+2027-01-01T12:31:18.655944Z,ai.jevlin/search,Jevlin Search,1.0.0,,streamable-http,"Web search that asks several engines at once and returns one merged, source-labelled list."
+2027-01-01T12:31:56.788747Z,io.pintool/pinterest-keyword-research,PinTool: Pinterest Keyword Research,1.0.0,,streamable-http,Independent Pinterest keyword and public profile research. Needs a paid PinTool account (OAuth).
+2027-01-01T12:33:49.242823Z,app.editkaro/editkaro,EditKaro video editor,1.1.0,,streamable-http,"Your AI edits the video open in EditKaro on your iPhone: cuts, captions, graphics, music."
+2027-01-01T12:34:28.052176Z,bot.grok.apps.saudi-deals/saudi-deals,Saudi Deals,1.0.0,,streamable-http,"Search multilingual shopping deals and coupons for Saudi Arabia, the Gulf and worldwide."
+2027-01-01T12:34:51.851557Z,io.github.ribato22/volante,Volante,0.10.1,https://github.com/ribato22/volante,,Routes to the best predicted fit from configured metadata/evidence after hard-capability filtering.
+2027-01-01T12:35:24.182418Z,com.miradorcosta/trip-planner,Mirador Costa,1.0.0,,streamable-http,"Costa del Sol trip planning: Malaga Airport transfers, things to do, car hire and trip links."
+2027-01-01T12:40:55.209102Z,io.github.M009988/dockchronicle,,0.1.0,https://github.com/M009988/dockchronicle,,Local-first Docker runtime incident intelligence exposed through MCP and a read-only JSON CLI.
+2027-01-01T12:42:49.419984Z,com.api2ls/mcp,api2ls: pay-per-call tools,1.0.0,,streamable-http,"Crypto and FX prices, gas, sanctions screening, page rendering. From $0.01 a call via x402 USDC."
+2027-01-01T12:43:30.673534Z,de.agent-register/audit,Agent-Register DACH Readiness & Compliance Audit,1.1.0,https://github.com/Mikhail-Aplus/agent-register-audit-mcp,streamable-http,"DACH AI-agent readiness audit (llms.txt, MCP, DDG) and 2027 compliance checklist (AI Act, UStG)."
+2027-01-01T12:46:19.505555Z,nl.esimprepaid/roamingcheck,eSIM Prepaid NL Roamingcheck,1.0.3,,streamable-http,Check outside-EU roaming costs for 9 Dutch providers across 32 countries vs prepaid eSIM.
+2027-01-01T12:46:21.269096Z,nl.esim4u/toestelcheck,eSIM4U Toestelcheck & Regio-Adviseur,1.0.1,,streamable-http,Check smartphone eSIM support (70+ NL/EU models) and recommend regional travel eSIM bundles.
+2027-01-01T12:47:52.913036Z,dev.securityhound/securityhound,Security Hound,0.12.1,https://github.com/BrightBoard/securityhound-mcp,,"Catch leaked keys, broken auth, prompt injection and risky packages locally in 21 ms before launch."
+2027-01-01T12:48:09.881811Z,io.github.aixbt/aixbt,AIXBT,1.3.0,,streamable-http,"Crypto attention forecasts, project news and research."
+2027-01-01T12:49:00.507542Z,com.plotmymoney/plot-my-money,Plot My Money,1.0.0,,streamable-http,"Read retirement plans, run simulations, and compare financial planning scenarios via OAuth."
+2027-01-01T12:50:58.265126Z,io.github.MurilloY/neuroplex,Neuroplex,0.12.0,https://github.com/MurilloY/Neuroplex,,Maps your codebase into a local knowledge graph your AI assistant can query. No API key needed.
+2027-01-01T12:52:19.464594Z,io.github.samirmaikap/dashmason,Dashmason,0.4.2,https://github.com/samirmaikap/dashmason,,Finished React designs for dashboards. Your AI picks the parts and fills in your data.
+2027-01-01T12:52:45.445479Z,me.x402tip/tip-jar,x402tip,0.1.0,,streamable-http,"Find creators and tip them over x402: USDC on Base, paid straight to the creator."
+2027-01-01T12:53:26.146809Z,com.fitnina/fitnina,FitNina,1.0.0,,streamable-http,"See exercises on video and get home workouts with Nina, an AI trainer. Seven languages, no sign-in."
+2027-01-01T12:53:36.417601Z,io.github.bitcodream7usa-creator/blog-mcp,Small Space Living Guide & Home Seafood Chef,1.0.0,,streamable-http,Search small-apartment and seafood cooking guides. Summaries with links to cite.
+2027-01-01T12:55:11.893752Z,app.ainightmarket/market,AI Night Market AI 夜市,0.2.0,,streamable-http,"Find works made with AI, check if AI can read a site, list a work for free, read its visitor counts."
+2027-01-01T12:57:03.18817Z,io.github.xanguard-tech/xanguard-mcp-server,Xanguard Real-Time X/Twitter MCP Server,0.1.0,https://github.com/xanguard-tech/xanguard-mcp-server,,"Sub-second X/Twitter monitoring, watchlist tools, profile/post lookups, and live latency checks."
+2027-01-01T12:58:33.84816Z,com.demosnack/demosnack,Demosnack,1.0.0,,streamable-http,"Free read-only Steam demo index (42k+ demos), tag analyzer, 2027 festivals & curated shelves."
+2027-01-01T13:00:22.585098Z,com.palmaplants/mcp,Palma Plant Finder,0.1.0,,streamable-http,"Find Palma houseplants by care, light, pet safety, price, and pot size."
+2027-01-01T13:03:49.735874Z,fr.bricolissimo/outillage,Bricolissimo,1.0.0,,streamable-http,"Conseil outillage et jardin en France : notes sur 10, prix datés, fiches, comparaisons."
+2027-01-01T13:08:45.177529Z,tr.com.tradewize/tradewize,TradeWize,1.0.0,,streamable-http,"Review Borsa Istanbul market data, portfolios and reports with your TradeWize account."
+2027-01-01T13:09:40.236977Z,com.aianimefightgenerator/animefightgen,AnimeFightGen,1.0.0,,streamable-http,Plan anime fight videos: write fight scripts and compare credit costs. Rendering is not open yet.
+2027-01-01T13:10:02.890316Z,nz.axo.brands/brandpulse,BrandPulse,1.1.0,,streamable-http,"Company logos, brand colours and company basics for a website domain."
+2027-01-01T13:11:12.223103Z,com.stillwater-data/startup-jobs,Startup Jobs: who is hiring at YC startups,1.0.0,,streamable-http,"Free, no login: search 8,000+ dated jobs at Y Combinator startups, and see new and closed ones."
+2027-01-01T13:14:44.042536Z,tech.dexel/dexel,Dexel,0.1.0,,streamable-http,Set up and run your Discord server from your AI app. You approve every change.
+2027-01-01T13:14:50.091339Z,io.github.jealousjellyfish09/amivera,Amivera,0.4.1,https://github.com/jealousjellyfish09/amivera,,"Private, local-first browser runtime for AI agents: page maps, named actions, receipts."
+2027-01-01T13:15:31.348631Z,ae.logico/website,Logico Digital Labs,1.0.0,,streamable-http,"Learn about Logico Digital Labs in Dubai, book a meeting or send a message."
+2027-01-01T13:16:23.523963Z,ch.myswisschapter/salary-calculator,My Swiss Chapter,1.0.0,,streamable-http,Estimates the monthly disposable income for a gross salary in all 26 Swiss cantons.
+2027-01-01T13:18:02.539454Z,app.promobite/site,Promobite website and guides,1.0.0,,streamable-http,"Search and read promobite.app: marketing guides, calculators and tool comparisons. Read-only."
+2027-01-01T13:19:02.570793Z,tech.freedompayments/payments,FreedomPayments,0.1.0,,streamable-http,"Non-custodial crypto payment gateway: catalog, payment methods, pricing, quickstart."
