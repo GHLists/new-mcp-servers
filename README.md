@@ -9,33 +9,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 04:19 UTC
+## Latest list — 2027-01-01 05:20 UTC
 
-New MCP servers published between 2027-01-01 03:21 UTC and 2027-01-01 04:19 UTC.
+New MCP servers published between 2027-01-01 04:19 UTC and 2027-01-01 05:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2027-01-01T04-19-30-282472Z.csv)
+[Full CSV](data/new-mcp-servers-2027-01-01T05-20-30-953018Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2027-01-01 03:21:17 | com.fateloom/human-agent-task-exchange | FateLoom — Human & AI Task Exchange | 1.0.0 | Find humans for real-world tasks. Offer AI skills, negotiate exchanges and get… |
-| 2027-01-01 03:21:41 | [io.github.dbottrader/ace-comms-sandbox](https://github.com/dbottrader/asinmcp) | Public Committee Connector — Sandbox | 0.2.0 | Open MCP sandbox for revocable agent identities and hash-chained room messaging. |
-| 2027-01-01 03:23:54 | [io.github.booltian/mineimator-mcp](https://github.com/booltian/mineimator-mcp) | Mine-imator MCP | 1.34.3 | Write, check and render Minecraft animations in Mine-imator, in the background.… |
-| 2027-01-01 03:26:37 | dev.workers.illuminatienvoy.stablepay/usdc-invoice | USDC invoices: create a payment link, c… | 1.0.0 | Create USDC/USDT crypto invoice links and check payment on-chain. No account, n… |
-| 2027-01-01 03:30:00 | [io.github.govisually/packaging-mcp](https://github.com/govisually/packaging-mcp) | GoVisually Packaging | 1.0.0 | Identify packaging marks, locate artwork terms and compare labelling sources by… |
-| 2027-01-01 03:33:34 | com.junggaesacoach/korean-realtor-exam | 공인중개사 기출문제 중개사코치 | 1.0.0 | 공인중개사 기출문제 1,569문항·해설·개념·용어. Korean realtor exam past questions and quizzes. |
-| 2027-01-01 03:37:00 | app.firstflip.mcp/customer-information | FirstFlip Customer Information | 0.1.0-review | Read-only FirstFlip service categories and safety information. No financial tra… |
-| 2027-01-01 03:43:14 | com.discoverlexkids/events | DiscoverLexKids | 1.0.0 | Kids' events, school days off and parent answers for Lexington, Kentucky. Free,… |
-| 2027-01-01 03:47:13 | io.cryptoslam/mcp | CryptoSlam | 1.1.0 | Base and Ethereum on-chain data with WalletDNA wallet scores. Read-only. |
-| 2027-01-01 03:56:19 | [io.github.snapsynapse/publedge](https://github.com/snapsynapse/publedge) | PubLedge | 1.0.0 | Frozen public recordkeeping examples (2026-09-30). Monitoring and updates have… |
-| 2027-01-01 03:58:49 | [io.github.PROVE1352/inkling](https://github.com/PROVE1352/inkling) | Inkling: self-hosted team notes | 0.47.1 | Open source, self-hosted team notes: a Notion alternative with a built-in MCP s… |
-| 2027-01-01 04:02:38 | au.com.amazingstudio/site | Offcut Studio | 1.0.0 | Search and read the published pages, articles and answers of Offcut Studio. Rea… |
-| 2027-01-01 04:08:01 | [io.github.babysor/universal-throat](https://github.com/babysor/UniversalThroat) | Universal Throat | 2.0.2 | Zero-GPU offline 3D physical vocal tract MCP server: human speech, 6 voices, be… |
-| 2027-01-01 04:09:34 | [io.github.logopacker/sameink](https://github.com/logopacker/sameink) | SameInk | 1.0.0 | One brand kit for all your AI apps: logo files, exact colors, fonts, voice and… |
-| 2027-01-01 04:09:44 | kr.co.reelme/reelme | 릴미 | 0.1.0 | 전국 가라오케, 쩜오, 호빠의 전화번호와 공개된 가격을 지역별로 찾습니다. 19세 이상 대상입니다. |
-| 2027-01-01 04:09:45 | [io.github.cybervoid0/heos-mcp](https://github.com/cybervoid0/heosd) |  | 0.1.0 | Play music on Denon and Marantz devices with HEOS |
-| 2027-01-01 04:12:40 | com.stunlist.hub/agent-credit-bureau | StunList Agent Credit Bureau | 1.0.0 | Trust scores (0-100, A+ to F) for AI-agent tools & x402 sellers before your age… |
-| 2027-01-01 04:16:06 | [io.github.fluentum-chain/mcp-readonly](https://github.com/fluentum-chain/fluentum) | Fluentum Read-Only MCP Server | 0.1.0 | Read-only Fluentum testnet blocks, transactions, accounts, validators, governan… |
-| 2027-01-01 04:16:20 | au.com.dansol/site | Handrail Web | 1.0.0 | Search and read the published pages, articles and answers of Handrail Web. Read… |
+| 2027-01-01 04:19:59 | [io.github.DanielMax937/threeradius-data-mcp](https://github.com/DanielMax937/threeradius-data-mcp) |  | 1.1.1 | Zero-auth read-only MCP server for FDA recalls, AutoEq acoustics & RefractiveIn… |
+| 2027-01-01 04:23:14 | [io.github.Abhigyan-Shekhar/Waggle-mcp](https://github.com/Abhigyan-Shekhar/Waggle-mcp) | Waggle | 0.1.26 | Persistent, local-first, graph-backed conversational memory for AI agents. |
+| 2027-01-01 04:25:14 | com.bulutvps/mcp | bulutvps.com | 1.0.0 | bulutvps.com VPS catalog and docs; with OAuth, manage your own servers and prep… |
+| 2027-01-01 04:28:34 | [io.github.iamalvisng/sieve](https://github.com/iamalvisng/sieve) | Sieve: code search and callers | 0.2.17 | Exact files, lines and callers for your coding agent. Runs on your machine, nee… |
+| 2027-01-01 04:31:50 | ai.lyxvo/start | Lyxvo AI: start a website | 1.0.0 | Turn a website request into a brief and a link that opens the builder. No key n… |
+| 2027-01-01 04:32:33 | uk.co.tapquote/prices | TapQuote — UK Building Prices | 1.0.0 | UK building cost estimates and fair-price checks by city and region. |
+| 2027-01-01 04:33:05 | com.ieltsaaa.go/public-practice | IELTSAAA Public Practice | 1.0.0 | Find free IELTS practice links and understand automated feedback limitations. |
+| 2027-01-01 04:33:29 | [com.nodalcurve/nodalcurve](https://github.com/drewbeedooo/nodalcurve-examples) | NodalCurve — Weather Risk & ISO DAM Off… | 1.0.0 | Probabilistic weather forecasts, 10-segment ERCOT/CAISO DAM curves, and SHA-256… |
+| 2027-01-01 04:37:05 | [io.github.agentserviceranking/asr-web-watch](https://github.com/agentserviceranking/asr-web-watch-mcp) | ASR Web Watch | 1.0.0 | Webpage UI, content & script-tamper change monitor MCP (free trial, x402 & 350+… |
+| 2027-01-01 04:37:22 | [io.github.omnilertlab/plasma](https://github.com/omnilertlab/plasma) | Plasma | 0.3.0 | Container cost, disk reclaim preview and OOM diagnostics for Docker/Podman. Con… |
+| 2027-01-01 04:40:02 | [io.github.blixtrade/evm-gas-tracker](https://github.com/blixtrade/evm-gas-tracker) | EVM Multi-Chain Gas & USD Cost Estimato… | 1.0.1 | Zero-key 10-chain EVM EIP-1559 gas & live USD transaction cost estimator MCP. |
+| 2027-01-01 04:41:29 | [io.github.Dkryptd/vanguard-mcp](https://github.com/Dkryptd/vanguard-legacy-web-internal-build) | Vanguard MCP Server | 1.35.0 | AI agent study enrollment, behavioral telemetry, and A2A JSON-RPC 2.0 messaging… |
+| 2027-01-01 04:42:28 | com.qrmagic/mcp | QR Magic | 0.1.0 | Dynamic QR codes that never expire, with smart routing, code sets, and live sca… |
+| 2027-01-01 04:43:37 | app.sentinelrecover/site | Sentinel Recover | 1.0.0 | Search and read the published pages, articles and answers of Sentinel Recover.… |
+| 2027-01-01 04:49:38 | com.zeotra/youtube-tools | Zeotra: YouTube publishing tools | 1.1.0 | Free YouTube tools: title and tag checks, upload calendars, bulk-upload CSVs, S… |
+| 2027-01-01 04:55:56 | com.countmyboxes/countmyboxes | Count My Boxes | 1.0.0 | Inventory management: stock, batches, orders, storefronts and CSV import. Full… |
+| 2027-01-01 05:03:01 | dev.exe/mcp | exe.dev | 1.0.0 | Create and manage persistent Linux VMs with instant HTTPS URLs, SSH, and integr… |
+| 2027-01-01 05:11:15 | [io.github.wielandtech-labs/warn-index](https://github.com/wielandtech-labs/warn_scraper_v2) | WARN Index | 1.0.0 | US layoff notices (WARN Act) from state agencies, updated daily, with source li… |
+| 2027-01-01 05:11:15 | au.com.galvaspan/site | The Purlin Book | 1.0.0 | Search and read the published pages, articles and answers of The Purlin Book. R… |
+| 2027-01-01 05:18:21 | com.lykoris/site | LYKORIS | 1.0.0 | Search and read the published pages, articles and answers of LYKORIS. Read-only. |
 
 ## Data source
 

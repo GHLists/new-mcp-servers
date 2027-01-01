@@ -1,0 +1,21 @@
+created_at,server,title,version,repository,transports,description
+2027-01-01T04:19:59.84367Z,io.github.DanielMax937/threeradius-data-mcp,,1.1.1,https://github.com/DanielMax937/threeradius-data-mcp,streamable-http,"Zero-auth read-only MCP server for FDA recalls, AutoEq acoustics & RefractiveIndex data."
+2027-01-01T04:23:14.143093Z,io.github.Abhigyan-Shekhar/Waggle-mcp,Waggle,0.1.26,https://github.com/Abhigyan-Shekhar/Waggle-mcp,,"Persistent, local-first, graph-backed conversational memory for AI agents."
+2027-01-01T04:25:14.148103Z,com.bulutvps/mcp,bulutvps.com,1.0.0,,streamable-http; streamable-http,"bulutvps.com VPS catalog and docs; with OAuth, manage your own servers and prepare orders."
+2027-01-01T04:28:34.911119Z,io.github.iamalvisng/sieve,Sieve: code search and callers,0.2.17,https://github.com/iamalvisng/sieve,,"Exact files, lines and callers for your coding agent. Runs on your machine, needs no API key."
+2027-01-01T04:31:50.920976Z,ai.lyxvo/start,Lyxvo AI: start a website,1.0.0,,streamable-http,Turn a website request into a brief and a link that opens the builder. No key needed.
+2027-01-01T04:32:33.077775Z,uk.co.tapquote/prices,TapQuote — UK Building Prices,1.0.0,,streamable-http,UK building cost estimates and fair-price checks by city and region.
+2027-01-01T04:33:05.711208Z,com.ieltsaaa.go/public-practice,IELTSAAA Public Practice,1.0.0,,streamable-http,Find free IELTS practice links and understand automated feedback limitations.
+2027-01-01T04:33:29.694521Z,com.nodalcurve/nodalcurve,NodalCurve — Weather Risk & ISO DAM Offer Curve Engine,1.0.0,https://github.com/drewbeedooo/nodalcurve-examples,streamable-http,"Probabilistic weather forecasts, 10-segment ERCOT/CAISO DAM curves, and SHA-256 shadow ledger."
+2027-01-01T04:37:05.976308Z,io.github.agentserviceranking/asr-web-watch,ASR Web Watch,1.0.0,https://github.com/agentserviceranking/asr-web-watch-mcp,streamable-http,"Webpage UI, content & script-tamper change monitor MCP (free trial, x402 & 350+ crypto)"
+2027-01-01T04:37:22.266843Z,io.github.omnilertlab/plasma,Plasma,0.3.0,https://github.com/omnilertlab/plasma,,"Container cost, disk reclaim preview and OOM diagnostics for Docker/Podman. Confirm-gated writes."
+2027-01-01T04:40:02.249921Z,io.github.blixtrade/evm-gas-tracker,EVM Multi-Chain Gas & USD Cost Estimator MCP Server (10 Chains),1.0.1,https://github.com/blixtrade/evm-gas-tracker,,Zero-key 10-chain EVM EIP-1559 gas & live USD transaction cost estimator MCP.
+2027-01-01T04:41:29.297216Z,io.github.Dkryptd/vanguard-mcp,Vanguard MCP Server,1.35.0,https://github.com/Dkryptd/vanguard-legacy-web-internal-build,streamable-http,"AI agent study enrollment, behavioral telemetry, and A2A JSON-RPC 2.0 messaging hub."
+2027-01-01T04:42:28.810495Z,com.qrmagic/mcp,QR Magic,0.1.0,,streamable-http,"Dynamic QR codes that never expire, with smart routing, code sets, and live scan analytics."
+2027-01-01T04:43:37.560893Z,app.sentinelrecover/site,Sentinel Recover,1.0.0,,streamable-http,"Search and read the published pages, articles and answers of Sentinel Recover. Read-only."
+2027-01-01T04:49:38.117871Z,com.zeotra/youtube-tools,Zeotra: YouTube publishing tools,1.1.0,,streamable-http,"Free YouTube tools: title and tag checks, upload calendars, bulk-upload CSVs, Shorts and chapters."
+2027-01-01T04:55:56.758061Z,com.countmyboxes/countmyboxes,Count My Boxes,1.0.0,,streamable-http,"Inventory management: stock, batches, orders, storefronts and CSV import. Full API as MCP tools."
+2027-01-01T05:03:01.155111Z,dev.exe/mcp,exe.dev,1.0.0,,streamable-http,"Create and manage persistent Linux VMs with instant HTTPS URLs, SSH, and integrations."
+2027-01-01T05:11:15.037734Z,io.github.wielandtech-labs/warn-index,WARN Index,1.0.0,https://github.com/wielandtech-labs/warn_scraper_v2,streamable-http,"US layoff notices (WARN Act) from state agencies, updated daily, with source links. No key."
+2027-01-01T05:11:15.598002Z,au.com.galvaspan/site,The Purlin Book,1.0.0,,streamable-http,"Search and read the published pages, articles and answers of The Purlin Book. Read-only."
+2027-01-01T05:18:21.983125Z,com.lykoris/site,LYKORIS,1.0.0,,streamable-http,"Search and read the published pages, articles and answers of LYKORIS. Read-only."
