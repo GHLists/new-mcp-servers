@@ -1,0 +1,40 @@
+created_at,server,title,version,repository,transports,description
+2027-01-01T21:24:41.859027Z,ai.privatecloud/mcp,PrivateCloud.ai,1.5.3,,streamable-http,"AI media generation, editing, model discovery and asset management via PrivateCloud and WOWify."
+2027-01-01T21:25:13.86206Z,world.siru/esim,Siru eSIM,1.0.0,,streamable-http,Find travel eSIM plans with verified coverage and links; read authorized orders. No purchase tools.
+2027-01-01T21:25:38.709521Z,ai.portalo/agents,Portalo,1.0.0,,streamable-http,"Ask Portalo how a company opens one entrance for its customers' AI agents, or request a portal."
+2027-01-01T21:27:37.670396Z,com.runitbyahuman/run-it-by-a-human,Run It By a Human,1.0.0,,streamable-http,"Find a US financial advisor who charges by the hour or a flat fee, to talk a money decision through"
+2027-01-01T21:27:44.56767Z,com.flycheapclub/flights,FlyCheapClub,1.1.0,,streamable-http,"Research round-trip fares, compare dates and months, and check 30-day price histories."
+2027-01-01T21:29:02.663495Z,com.phonevalidator/phonevalidator,Phone Validator,1.0.0,,streamable-http,"Check phone numbers: validity, line type, carrier and location."
+2027-01-01T21:29:33.488591Z,co.dealithic/capital-passport,DEALITHIC Capital Passport,1.1.0,,streamable-http,"Match founders, investors and operators. Double opt-in intros, vouching, OAuth sign-in."
+2027-01-01T21:33:21.731572Z,org.gwasharmonizer/gwasharmonizer-mcp,GWAS Harmonizer,0.1.4,,,"Harmonize GWAS summary statistics, align alleles and review quality control with an audit trail."
+2027-01-01T21:40:50.594814Z,bot.grok.apps.pre-action-checks/pre-action-checks,Pre-Action Checks,0.1.0,,streamable-http,"Paid safety and trust checks for AI agents, using USDC via x402 on Base and Solana."
+2027-01-01T21:42:08.775944Z,com.eligibljobs/eligibljobs,EligiblJobs,1.0.0,,streamable-http,"Search remote jobs that accept applicants from your country, read from employers' own hiring pages."
+2027-01-01T21:43:36.803148Z,com.open-ocr/openocr,OpenOCR,1.0.0,,streamable-http,Read PDFs and images with the OCR engine you choose. Compare prices and test scores. Pay per page.
+2027-01-01T21:44:06.322099Z,eu.dtoceanplus/swell-and-current,Swell & Current,1.0.0,,streamable-http,"Plain-English reference on wave and tidal energy: devices, design, cost, policy, test sites."
+2027-01-01T21:46:24.422796Z,dev.openkipu/openkipu,OpenKipu Hub,1.0.0,https://github.com/OpenKipu/hub,streamable-http,"Open-source dev hub, 51-feed news wire, OSS index, PoW CVs & jobs with MCP (19 tools) + Passkeys."
+2027-01-01T21:51:00.278068Z,com.extractvibe/mcp,ExtractVibe,0.1.1,,,"Extract brand colors, fonts, voice, design tokens, Tailwind CSS, and DESIGN.md from any URL."
+2027-01-01T21:51:29.571456Z,com.racecost/trip-costs,RaceCost,1.0.0,,streamable-http,"Ticket prices, sale dates and trip costs for F1, the Indy 500 and Daytona 500, for US fans."
+2027-01-01T21:52:16.903439Z,ai.dinglebear/runifi,UniFi RMCP,0.3.0,https://github.com/dinglebear-ai/runifi,,"UniFi Network client, device, WLAN, firewall, and health operations over MCP and CLI."
+2027-01-01T21:53:15.343761Z,com.cupomdescontos/cupons,CupomDescontos: cupons do Brasil,1.0.0,,streamable-http,"Cupons de lojas do Brasil: melhor cupom, verificação de código, preço final, datas e guias."
+2027-01-01T21:53:24.389015Z,fun.smint/smint,smint.fun,2.0.0,,streamable-http,"Look up Solana tokens on smint.fun, check their origin, prepare launches and trades. You sign."
+2027-01-01T21:53:45.63289Z,io.github.danielfullsite/rowfox,Rowfox,0.7.4,https://github.com/danielfullsite/rowfox,,Verify local AI-generated data and workbook integrity against explicit reviewed rules.
+2027-01-01T21:54:06.650253Z,io.github.AI2ROOT/ai2root-mcp,AI2ROOT,0.1.0,https://github.com/AI2ROOT/ai2root-mcp,,"CVE, CISA KEV, EPSS and patch-state lookup for AI-stack components."
+2027-01-01T21:55:20.661165Z,io.github.lietuva-mcp/kakava,Kakava.lt,0.1.1,https://github.com/lietuva-mcp/kakava,,"Search Lithuanian events on Kakava.lt: dates, venues, prices and ticket links."
+2027-01-01T21:55:27.917978Z,io.github.lietuva-mcp/barbora,Barbora.lt,0.1.1,https://github.com/lietuva-mcp/barbora,,"Search Barbora.lt groceries: regular, loyalty and unit price, offers and stock."
+2027-01-01T21:55:32.926323Z,io.github.lietuva-mcp/miskai,Miškai: felling permits,0.1.1,https://github.com/lietuva-mcp/miskai,,"Lithuania's valid felling permits: on a parcel, near a point or across a district."
+2027-01-01T21:56:14.572646Z,io.github.lietuva-mcp/regitra,Regitra: vehicle statistics,0.1.1,https://github.com/lietuva-mcp/regitra,,"Counts of Lithuania's registered vehicles by make and model, and of vehicle transactions."
+2027-01-01T21:56:18.593052Z,io.github.lietuva-mcp/etar,e-TAR: Lithuanian legal acts,0.1.1,https://github.com/lietuva-mcp/etar,,"Search Lithuania's legal acts and read one: its text in force on any day, or one article."
+2027-01-01T21:57:52.572093Z,io.github.lietuva-mcp/statyba,Statyba: building permits,0.1.1,https://github.com/lietuva-mcp/statyba,,"Lithuanian building permits, energy performance certificates and building condition."
+2027-01-01T22:00:48.739238Z,io.github.vessel-dsp/mcp,Vessel DSP: guitar pedal design,0.5.0,https://github.com/vessel-dsp/mcp,,"Design a guitar pedal with AI: check the circuit, hear it in the browser, then lay out its board."
+2027-01-01T22:02:07.397479Z,ai.peranto/agents,Peranto,1.0.0,,streamable-http,"Ask how AI agents qualify business meetings at an event or in a community, or ask to open a hub."
+2027-01-01T22:03:09.467253Z,ai.exect/agents,exect.ai,1.0.0,,streamable-http,"Ask how confidential executive search with AI agents works, or brief a senior role."
+2027-01-01T22:04:13.872443Z,io.github.ACMStanley/honecube,Honecube,0.1.0,,streamable-http,Turn a typed description into a voxel 3D model for your game. In beta; sign-in required.
+2027-01-01T22:07:18.748687Z,ai.dinglebear/rapprise,Apprise RMCP,0.4.1,https://github.com/dinglebear-ai/rapprise,,Apprise notifications over MCP and CLI with authenticated stdio and HTTP transports.
+2027-01-01T22:07:32.167213Z,one.agentemail/email,agentemail.one,1.0.0,,streamable-http,"Real email inboxes for AI agents: a human approves once, then list, read and send. OAuth sign-in."
+2027-01-01T22:08:39.072131Z,io.github.gustavnorrelund/lettervoy,Lettervoy,1.2.0,,streamable-http,"Send printed letters to 31 European countries: printed, enveloped and posted. Pay by link or API."
+2027-01-01T22:08:55.050723Z,ar.com.kancha.agenlink/agenlink,"Agenlink, de Kancha",0.2.1,,streamable-http,"Agenlink, by Kancha: quote and compare Kancha (ERP, WhatsApp CRM, RFID, robots). In Spanish."
+2027-01-01T22:11:56.583664Z,com.unipostudio/mcp,UniPostudio,1.0.0,,streamable-http,"Plan, draft and schedule a brand's social media posts from any AI assistant."
+2027-01-01T22:16:55.491167Z,com.fileselfassessment/fileselfassessment,FileSelfAssessment (UK 2025-26 Tax),1.0.0,,streamable-http,"Prepare a 2025-26 UK Self Assessment tax return with HMRC box numbers. Free, stateless, no login."
+2027-01-01T22:17:30.141962Z,io.github.dutchteaa/unlatched,unlatched,0.7.0,https://github.com/dutchteaa/unlatched,,Find what a self-hosted app shows without a login. Tests a sandboxed copy from its compose file.
+2027-01-01T22:18:22.489656Z,app.scoutwall/scoutwall,ScoutWall,1.0.0,,streamable-http,"Add a bot blocker and firewall to a web application, and check that it is running."
+2027-01-01T22:19:42.800779Z,ai.seconddate/agents,seconddate.ai,1.0.0,,streamable-http,"Ask seconddate.ai, a matchmaking service with AI agents, how it works, its price and its privacy."
