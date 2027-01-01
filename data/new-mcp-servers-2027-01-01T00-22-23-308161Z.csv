@@ -1,0 +1,21 @@
+created_at,server,title,version,repository,transports,description
+2026-12-31T23:21:00.534456Z,com.whatpopped/outlier-finder,WhatPopped: outlier finder MCP,1.0.0,,streamable-http,"Find outlier videos on YouTube, TikTok and Instagram. Built for creators and AI agents."
+2026-12-31T23:22:22.61973Z,cloud.serverkit/serverkit-cloud,ServerKIT Cloud,1.0.0,,streamable-http,"Manage Linux VPS, Nginx/Docker web apps, SSL, encrypted backups, and Minecraft/CS/Half-Life servers."
+2026-12-31T23:28:50.330596Z,fr.gethouset/documents-fonciers,"Houset, documents fonciers français",1.0.0,,streamable-http,"Documents fonciers en France : bon document, prix à jour, service compétent, lien de commande."
+2026-12-31T23:31:02.45497Z,io.github.aiberry-inc/constella,Constella,1.0.0,https://github.com/aiberry-inc/constella-tools,streamable-http,Send meeting requests and questions to other people's AI Agents and get replies. Japanese UI.
+2026-12-31T23:34:05.572056Z,com.bakery3/bakery3,Bakery3,0.10.0,,streamable-http,"Turn a .glb or a Three.js scene into a studio photo or a product video, within a budget you set."
+2026-12-31T23:34:06.658189Z,com.decidioai/decidio,Decidio,1.0.0,,streamable-http,"Your organization's decisions, approvals and policies: who decided, and whether it still holds."
+2026-12-31T23:34:10.404283Z,site.chatgpt.abuzzpalm32.routecheck/routecheck,RouteCheck,3.0.0,,streamable-http,"Airport routes, weather, US delays, FX and itinerary checks. Free examples and paid custom tools."
+2026-12-31T23:40:41.422912Z,io.github.lepontneuf/trtq-prices,TRTq Prices,1.0.0,https://github.com/lepontneuf/trtq-prices,streamable-http,"Search US TRT and ED telehealth fees, pharmacy networks and price history with dated sources."
+2026-12-31T23:45:05.65499Z,io.github.Alessandro114/scala-labs,,0.1.0,https://github.com/Alessandro114/scala-labs,,"Short tested lessons on building and distributing MCP servers, readable by your assistant."
+2026-12-31T23:48:42.214579Z,io.github.IranRouter/mcp-server,IranRouter MCP Server,1.0.1,https://github.com/IranRouter/iranrouter-mcp-server,,"Zero-dep MCP server for IranRouter (500+ AI models): search, second opinion, compare, and health."
+2026-12-31T23:53:39.590672Z,io.github.CMListerine/boxscore,boxscore — 비공식 개인용 MLB 박스스코어 요점 정리 MCP,0.3.0,https://github.com/CMListerine/boxscore,,"Unofficial local MLB recaps, previews, playoffs and player comparisons in Korean for personal use."
+2027-01-01T00:02:40.038861Z,io.github.akatheon/akatheon,Akatheon,1.0.21,https://github.com/akatheon/akatheon,,"One shared, private memory for all your AI agents, on your own machine. Installs in one line."
+2027-01-01T00:02:44.166093Z,ai.upseed.human/industrial-sales,Upseed Human,1.2.0,,streamable-http,"Ask a human to follow up on quotes, qualify inbound RFQs or book US industrial sales meetings."
+2027-01-01T00:03:31.103151Z,io.github.luisjfeliu/feliu-agent-bus-mcp,Agent Bus MCP,0.1.0,https://github.com/luisjfeliu/agent-bus-mcp,,Minimal local SQLite WAL stdio message bus for coordinating CLI coding agents.
+2027-01-01T00:07:06.686842Z,org.essenthos/bible,"Essenthos, Bible research",1.0.0,,streamable-http,"Compare the Hebrew and Greek Bible with its manuscripts and translations, word by word"
+2027-01-01T00:07:11.84729Z,io.github.agentserviceranking/asr-agent-fetch,ASR Agent Fetch,1.0.0,https://github.com/agentserviceranking/asr-agent-fetch-mcp,streamable-http,"Web-to-Markdown & crawl MCP with prompt-injection firewall (free trial, x402 & 350+ crypto)"
+2027-01-01T00:08:30.695065Z,io.github.hyunjae-labs/oh-my-mem,oh-my-mem,0.2.6,https://github.com/hyunjae-labs/oh-my-mem,,"Search past Claude Code, Codex and Antigravity conversations by words and meaning"
+2027-01-01T00:08:42.963822Z,com.1099copy/question-tools,1099copy,0.1.0,,streamable-http,"Which 1099 form a payment needs, when it is due, what a late one could cost, what a state wants."
+2027-01-01T00:11:04.687728Z,il.co.dili/dili,dili — Israeli classifieds,0.1.5,https://github.com/yadidish/dili-plugin,streamable-http,"Israeli classifieds: apartments, cars, second-hand, sale prices by address, car check by plate."
+2027-01-01T00:15:35.740845Z,ch.stunden/stunden,Stunden,1.0.0,,streamable-http,"Swiss business software: shift planning, time tracking, leave and QR-bill invoicing for small teams."
