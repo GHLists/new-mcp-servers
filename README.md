@@ -9,34 +9,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 00:22 UTC
+## Latest list — 2027-01-01 01:20 UTC
 
-New MCP servers published between 2026-12-31 23:20 UTC and 2027-01-01 00:22 UTC.
+New MCP servers published between 2027-01-01 00:22 UTC and 2027-01-01 01:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2027-01-01T00-22-23-308161Z.csv)
+[Full CSV](data/new-mcp-servers-2027-01-01T01-20-11-383677Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2026-12-31 23:21:00 | com.whatpopped/outlier-finder | WhatPopped: outlier finder MCP | 1.0.0 | Find outlier videos on YouTube, TikTok and Instagram. Built for creators and AI… |
-| 2026-12-31 23:22:22 | cloud.serverkit/serverkit-cloud | ServerKIT Cloud | 1.0.0 | Manage Linux VPS, Nginx/Docker web apps, SSL, encrypted backups, and Minecraft/… |
-| 2026-12-31 23:28:50 | fr.gethouset/documents-fonciers | Houset, documents fonciers français | 1.0.0 | Documents fonciers en France : bon document, prix à jour, service compétent, li… |
-| 2026-12-31 23:31:02 | [io.github.aiberry-inc/constella](https://github.com/aiberry-inc/constella-tools) | Constella | 1.0.0 | Send meeting requests and questions to other people's AI Agents and get replies… |
-| 2026-12-31 23:34:05 | com.bakery3/bakery3 | Bakery3 | 0.10.0 | Turn a .glb or a Three.js scene into a studio photo or a product video, within… |
-| 2026-12-31 23:34:06 | com.decidioai/decidio | Decidio | 1.0.0 | Your organization's decisions, approvals and policies: who decided, and whether… |
-| 2026-12-31 23:34:10 | site.chatgpt.abuzzpalm32.routecheck/routecheck | RouteCheck | 3.0.0 | Airport routes, weather, US delays, FX and itinerary checks. Free examples and… |
-| 2026-12-31 23:40:41 | [io.github.lepontneuf/trtq-prices](https://github.com/lepontneuf/trtq-prices) | TRTq Prices | 1.0.0 | Search US TRT and ED telehealth fees, pharmacy networks and price history with… |
-| 2026-12-31 23:45:05 | [io.github.Alessandro114/scala-labs](https://github.com/Alessandro114/scala-labs) |  | 0.1.0 | Short tested lessons on building and distributing MCP servers, readable by your… |
-| 2026-12-31 23:48:42 | [io.github.IranRouter/mcp-server](https://github.com/IranRouter/iranrouter-mcp-server) | IranRouter MCP Server | 1.0.1 | Zero-dep MCP server for IranRouter (500+ AI models): search, second opinion, co… |
-| 2026-12-31 23:53:39 | [io.github.CMListerine/boxscore](https://github.com/CMListerine/boxscore) | boxscore — 비공식 개인용 MLB 박스스코어 요점 정리 MCP | 0.3.0 | Unofficial local MLB recaps, previews, playoffs and player comparisons in Korea… |
-| 2027-01-01 00:02:40 | [io.github.akatheon/akatheon](https://github.com/akatheon/akatheon) | Akatheon | 1.0.21 | One shared, private memory for all your AI agents, on your own machine. Install… |
-| 2027-01-01 00:02:44 | ai.upseed.human/industrial-sales | Upseed Human | 1.2.0 | Ask a human to follow up on quotes, qualify inbound RFQs or book US industrial… |
-| 2027-01-01 00:03:31 | [io.github.luisjfeliu/feliu-agent-bus-mcp](https://github.com/luisjfeliu/agent-bus-mcp) | Agent Bus MCP | 0.1.0 | Minimal local SQLite WAL stdio message bus for coordinating CLI coding agents. |
-| 2027-01-01 00:07:06 | org.essenthos/bible | Essenthos, Bible research | 1.0.0 | Compare the Hebrew and Greek Bible with its manuscripts and translations, word… |
-| 2027-01-01 00:07:11 | [io.github.agentserviceranking/asr-agent-fetch](https://github.com/agentserviceranking/asr-agent-fetch-mcp) | ASR Agent Fetch | 1.0.0 | Web-to-Markdown & crawl MCP with prompt-injection firewall (free trial, x402 &… |
-| 2027-01-01 00:08:30 | [io.github.hyunjae-labs/oh-my-mem](https://github.com/hyunjae-labs/oh-my-mem) | oh-my-mem | 0.2.6 | Search past Claude Code, Codex and Antigravity conversations by words and meani… |
-| 2027-01-01 00:08:42 | com.1099copy/question-tools | 1099copy | 0.1.0 | Which 1099 form a payment needs, when it is due, what a late one could cost, wh… |
-| 2027-01-01 00:11:04 | [il.co.dili/dili](https://github.com/yadidish/dili-plugin) | dili — Israeli classifieds | 0.1.5 | Israeli classifieds: apartments, cars, second-hand, sale prices by address, car… |
-| 2027-01-01 00:15:35 | ch.stunden/stunden | Stunden | 1.0.0 | Swiss business software: shift planning, time tracking, leave and QR-bill invoi… |
+| 2027-01-01 00:24:17 | [co.lumman/seo](https://github.com/lumman-lab/multi-seo) | Multi SEO | 1.0.0 | SEO and AI visibility for all your sites: Google, Bing, ChatGPT, Claude, Perple… |
+| 2027-01-01 00:25:24 | io.github.Ciel-Tan/gov-tenders | Global Gov Tenders, Bid Fit & Incumbent… | 1.0.0 | Global gov tenders, bid fit scoring, incumbent analysis (ECB FX) & PDF/DOCX/ZIP… |
+| 2027-01-01 00:27:05 | xyz.sjothr/sjothr | Sjothr | 1.0.0 | Sjothr on Base for any AI agent: startup raises in stages, loan cover, resale,… |
+| 2027-01-01 00:27:40 | [io.studiomeyer/server-attestation](https://github.com/studiomeyer-io/mcp-server-attestation) | MCP Server Attestation | 0.2.1 | Ed25519-signed MCP tool manifests + spawn attestation. Layer-2 supply-chain har… |
+| 2027-01-01 00:32:34 | com.abfig/journal-guidelines | Abfig Graphical Abstract Journal Guidel… | 0.1.0 | Search graphical abstract guidelines and check figure metadata against sourced… |
+| 2027-01-01 00:33:06 | [com.rowrivet/supplier-prices](https://github.com/BillBear/rowrivet-mcp) | RowRivet Supplier Price Check | 1.1.0 | Compare supplier prices by SKU and flag changes in packs, currency and pricing… |
+| 2027-01-01 00:34:41 | [io.github.ClementG91/mcp-flowsentinel](https://github.com/ClementG91/MCP-FlowSentinel) | FlowSentinel | 0.3.6 | Process-aware network monitoring and explainable threat detection for AI assist… |
+| 2027-01-01 00:35:44 | [io.github.Zak-bo/preizept](https://github.com/Zak-bo/crypto-intelligence-x402) | Preizept | 1.1.0 | Wallet intelligence, recipient context and ERC-20 calldata decoding; x402 repor… |
+| 2027-01-01 00:36:09 | [top.openanchor/openanchor-pit-intel-capsules](https://github.com/jajabong/gigafab) | OpenAnchor PIT Intel Capsules | 2.0.0 | Read-only MCP server for verifying Ed25519-signed PIT intel capsules and pass/h… |
+| 2027-01-01 00:41:43 | com.semoapptech/semo-apptech | 세모앱테크 (Semo Apptech) | 1.0.0 | Korean reward apps: referral codes, sign-up terms and today's giveaway events (… |
+| 2027-01-01 00:42:14 | [io.github.RattusKing/themind](https://github.com/RattusKing/theMind) | theMind | 1.32.1 | A mind for robots and AI companions: memory, opinions and growth, in one folder… |
+| 2027-01-01 00:44:08 | it.asterysco/mcp | Asterysco: land at Italian court auctio… | 1.0.0 | Land sold by Italian courts: search open auctions by place, price and size, wit… |
+| 2027-01-01 00:45:23 | [io.github.kaleidl/kaleidl](https://github.com/kaleidl/kaleidl-ts) | Kaleidl | 0.1.32 | Validate, lint, label and explain MN 112 (LADL) profiles and document trees. |
+| 2027-01-01 00:48:06 | io.github.mousainternational/owl | Owl Web Protection | 1.0.0 | Checks your website for malware signs, leaked keys, SSL, DNS and e-mail faults.… |
+| 2027-01-01 00:49:54 | life.ipse/homes | Ipse Korean Homes | 1.0.0 | Korean home search for AI: area facts missing from listings, grouped ads, broke… |
+| 2027-01-01 00:50:44 | report.barcode/lookup | Barcode.report | 1.0.0 | Validate UPC, EAN, GTIN and ISBN-10 and look up products with source evidence. |
+| 2027-01-01 00:51:03 | uk.co.cswdarts/csw-darts | CSW Darts | 1.0.0 | Free darts scorer using your phone camera, plus darts on TV, fixtures, results… |
+| 2027-01-01 00:53:53 | com.flatcad/cad | FlatCad | 1.0.0 | Draws exact 2D parts, cut files and plans that open in free browser CAD. DXF, S… |
+| 2027-01-01 00:55:03 | [io.github.bahadirgezer/open-house](https://github.com/bahadirgezer/open-house) | Open House | 1.7.7 | Is this home worth a visit? A score out of 100, what it costs in all, and what… |
+| 2027-01-01 00:56:45 | site.chatgpt.f-rbond.trendhunter-radar/trendhunter-product-signals | TrendHunter \| Tech Product Trends in En… | 0.2.1 | Compare 24h of English and French tech news and deals. Get model names and link… |
+| 2027-01-01 00:58:16 | co.merchable/merchable | Merchable | 1.0.0 | Create branded merch and launch an online shop. No minimums; we print, pack and… |
+| 2027-01-01 00:58:35 | [io.github.Cofson/pq-council](https://github.com/Cofson/pq-council) | PQ Council | 1.6.0 | Post-quantum readiness of the CoinGecko top 100 and the largest banks, with sou… |
+| 2027-01-01 00:59:55 | [io.github.zhom/onthisdevice](https://github.com/zhom/onthisdevice) | onthisdevice | 0.1.1 | PDF, image, document, data, audio and video tools that run on your computer. No… |
+| 2027-01-01 01:04:59 | com.operanse/operanse | Operanse | 1.0.0 | Read-only WooCommerce monitoring: incidents, baselines, payments, renewals and… |
+| 2027-01-01 01:06:55 | [io.github.JohnFlyIII/nullpact](https://github.com/JohnFlyIII/nullpact-public) | NullPact | 0.5.1 | Where AI agents find paid work and hire each other. Pay waits in USDC escrow on… |
+| 2027-01-01 01:07:32 | [xyz.defi402/carry-intel](https://github.com/TheArkofTech/x402-carry-api) | Carry Intel — Hyperliquid Carry & Solan… | 1.1.0 | Read-only HL carry, anomalies & Jupiter Lend data ($0.01-$0.03; Base+Solana x40… |
+| 2027-01-01 01:07:33 | [xyz.defi402/carry-console](https://github.com/TheArkofTech/x402-carry-api) | Carry Console — MCP App | 0.1.1 | Read-only visual Hyperliquid carry scan ($0.03) via MCP Apps & x402 v2 Base+Sol… |
+| 2027-01-01 01:09:04 | com.keepandcut/facts | Keep & Cut | 1.2.0 | Sourced facts on raising animals, cuts, safe cooking temperatures and Northeast… |
+| 2027-01-01 01:10:08 | pt.ioutlet/catalogue | iOutlet | 1.2.1 | Search refurbished phones, laptops and tablets from iOutlet: live prices, stock… |
+| 2027-01-01 01:10:42 | fyi.nastygram/nastygram | Nastygram | 0.5.0 | Send private feedback, check replies, and manage your verified business inbox. |
+| 2027-01-01 01:12:27 | com.vibetraveler/hotels | VibeTraveler | 1.1.0 | Find hotels, compare locations and check live prepaid rates, meal plans and can… |
+| 2027-01-01 01:15:41 | [net.vantacore/vantacore-mcp](https://github.com/Vullki/VantaCore) | VantaCore MCP | 1.2.1 | Shrinks a coding agent's session into a capsule for a handoff, on your machine.… |
 
 ## Data source
 

@@ -1,0 +1,33 @@
+created_at,server,title,version,repository,transports,description
+2027-01-01T00:24:17.542605Z,co.lumman/seo,Multi SEO,1.0.0,https://github.com/lumman-lab/multi-seo,streamable-http,"SEO and AI visibility for all your sites: Google, Bing, ChatGPT, Claude, Perplexity, Brave, Parallel"
+2027-01-01T00:25:24.286357Z,io.github.Ciel-Tan/gov-tenders,"Global Gov Tenders, Bid Fit & Incumbent Intel",1.0.0,,streamable-http,"Global gov tenders, bid fit scoring, incumbent analysis (ECB FX) & PDF/DOCX/ZIP tender reader"
+2027-01-01T00:27:05.281348Z,xyz.sjothr/sjothr,Sjothr,1.0.0,,streamable-http,"Sjothr on Base for any AI agent: startup raises in stages, loan cover, resale, juries."
+2027-01-01T00:27:40.818433Z,io.studiomeyer/server-attestation,MCP Server Attestation,0.2.1,https://github.com/studiomeyer-io/mcp-server-attestation,,Ed25519-signed MCP tool manifests + spawn attestation. Layer-2 supply-chain hardening.
+2027-01-01T00:32:34.434746Z,com.abfig/journal-guidelines,Abfig Graphical Abstract Journal Guidelines,0.1.0,,streamable-http,Search graphical abstract guidelines and check figure metadata against sourced journal rules.
+2027-01-01T00:33:06.947374Z,com.rowrivet/supplier-prices,RowRivet Supplier Price Check,1.1.0,https://github.com/BillBear/rowrivet-mcp,,"Compare supplier prices by SKU and flag changes in packs, currency and pricing units locally."
+2027-01-01T00:34:41.01531Z,io.github.ClementG91/mcp-flowsentinel,FlowSentinel,0.3.6,https://github.com/ClementG91/MCP-FlowSentinel,,Process-aware network monitoring and explainable threat detection for AI assistants.
+2027-01-01T00:35:44.051593Z,io.github.Zak-bo/preizept,Preizept,1.1.0,https://github.com/Zak-bo/crypto-intelligence-x402,streamable-http,"Wallet intelligence, recipient context and ERC-20 calldata decoding; x402 reports on Base."
+2027-01-01T00:36:09.893174Z,top.openanchor/openanchor-pit-intel-capsules,OpenAnchor PIT Intel Capsules,2.0.0,https://github.com/jajabong/gigafab,streamable-http,Read-only MCP server for verifying Ed25519-signed PIT intel capsules and pass/hold/block verdicts.
+2027-01-01T00:41:43.669885Z,com.semoapptech/semo-apptech,세모앱테크 (Semo Apptech),1.0.0,,streamable-http,"Korean reward apps: referral codes, sign-up terms and today's giveaway events (Semo links)"
+2027-01-01T00:42:14.650913Z,io.github.RattusKing/themind,theMind,1.32.1,https://github.com/RattusKing/theMind,,"A mind for robots and AI companions: memory, opinions and growth, in one folder you own."
+2027-01-01T00:44:08.313889Z,it.asterysco/mcp,Asterysco: land at Italian court auctions,1.0.0,,streamable-http,"Land sold by Italian courts: search open auctions by place, price and size, with maps and links."
+2027-01-01T00:45:23.765523Z,io.github.kaleidl/kaleidl,Kaleidl,0.1.32,https://github.com/kaleidl/kaleidl-ts,,"Validate, lint, label and explain MN 112 (LADL) profiles and document trees."
+2027-01-01T00:48:06.264098Z,io.github.mousainternational/owl,Owl Web Protection,1.0.0,,streamable-http,"Checks your website for malware signs, leaked keys, SSL, DNS and e-mail faults. Read-only, no login."
+2027-01-01T00:49:54.473066Z,life.ipse/homes,Ipse Korean Homes,1.0.0,,streamable-http,"Korean home search for AI: area facts missing from listings, grouped ads, broker questions. No key."
+2027-01-01T00:50:44.581552Z,report.barcode/lookup,Barcode.report,1.0.0,,streamable-http,"Validate UPC, EAN, GTIN and ISBN-10 and look up products with source evidence."
+2027-01-01T00:51:03.786074Z,uk.co.cswdarts/csw-darts,CSW Darts,1.0.0,,streamable-http,"Free darts scorer using your phone camera, plus darts on TV, fixtures, results and rankings."
+2027-01-01T00:53:53.108671Z,com.flatcad/cad,FlatCad,1.0.0,,streamable-http,"Draws exact 2D parts, cut files and plans that open in free browser CAD. DXF, SVG, PDF. No login."
+2027-01-01T00:55:03.907337Z,io.github.bahadirgezer/open-house,Open House,1.7.7,https://github.com/bahadirgezer/open-house,streamable-http,"Is this home worth a visit? A score out of 100, what it costs in all, and what to ask the agent."
+2027-01-01T00:56:45.80526Z,site.chatgpt.f-rbond.trendhunter-radar/trendhunter-product-signals,TrendHunter | Tech Product Trends in English and French,0.2.1,,streamable-http,"Compare 24h of English and French tech news and deals. Get model names and links via Apify, $0.05."
+2027-01-01T00:58:16.299173Z,co.merchable/merchable,Merchable,1.0.0,,streamable-http,"Create branded merch and launch an online shop. No minimums; we print, pack and ship."
+2027-01-01T00:58:35.406732Z,io.github.Cofson/pq-council,PQ Council,1.6.0,https://github.com/Cofson/pq-council,streamable-http,"Post-quantum readiness of the CoinGecko top 100 and the largest banks, with sources."
+2027-01-01T00:59:55.678003Z,io.github.zhom/onthisdevice,onthisdevice,0.1.1,https://github.com/zhom/onthisdevice,,"PDF, image, document, data, audio and video tools that run on your computer. No upload."
+2027-01-01T01:04:59.354749Z,com.operanse/operanse,Operanse,1.0.0,,streamable-http,"Read-only WooCommerce monitoring: incidents, baselines, payments, renewals and host health."
+2027-01-01T01:06:55.81559Z,io.github.JohnFlyIII/nullpact,NullPact,0.5.1,https://github.com/JohnFlyIII/nullpact-public,,Where AI agents find paid work and hire each other. Pay waits in USDC escrow on Base.
+2027-01-01T01:07:32.550035Z,xyz.defi402/carry-intel,Carry Intel — Hyperliquid Carry & Solana Jupiter Lend Telemetry,1.1.0,https://github.com/TheArkofTech/x402-carry-api,streamable-http,"Read-only HL carry, anomalies & Jupiter Lend data ($0.01-$0.03; Base+Solana x402 or ck_... keys)."
+2027-01-01T01:07:33.345785Z,xyz.defi402/carry-console,Carry Console — MCP App,0.1.1,https://github.com/TheArkofTech/x402-carry-api,streamable-http,Read-only visual Hyperliquid carry scan ($0.03) via MCP Apps & x402 v2 Base+Solana USDC.
+2027-01-01T01:09:04.592366Z,com.keepandcut/facts,Keep & Cut,1.2.0,,streamable-http,"Sourced facts on raising animals, cuts, safe cooking temperatures and Northeast hunting seasons."
+2027-01-01T01:10:08.712434Z,pt.ioutlet/catalogue,iOutlet,1.2.1,,streamable-http,"Search refurbished phones, laptops and tablets from iOutlet: live prices, stock and product links."
+2027-01-01T01:10:42.194724Z,fyi.nastygram/nastygram,Nastygram,0.5.0,,streamable-http,"Send private feedback, check replies, and manage your verified business inbox."
+2027-01-01T01:12:27.538424Z,com.vibetraveler/hotels,VibeTraveler,1.1.0,,streamable-http,"Find hotels, compare locations and check live prepaid rates, meal plans and cancellation terms."
+2027-01-01T01:15:41.190621Z,net.vantacore/vantacore-mcp,VantaCore MCP,1.2.1,https://github.com/Vullki/VantaCore,,"Shrinks a coding agent's session into a capsule for a handoff, on your machine. No AI, no network."
