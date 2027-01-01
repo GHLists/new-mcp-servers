@@ -1,0 +1,42 @@
+created_at,server,title,version,repository,transports,description
+2027-01-01T20:25:48.128704Z,com.infofundos/fundos,InfoFundos,1.0.0,https://github.com/infofundos-com/infofundos-skills,streamable-http,"Brazilian investment funds (fundos de investimento): details, daily NAV, CDI comparison, portfolios."
+2027-01-01T20:27:03.40932Z,io.github.dorukarslan/timezoom,TimeZoom,0.1.6,https://github.com/dorukarslan/timezoom,,"Explore a CSV or Parquet time series: overview, zoom to raw samples, find, compare"
+2027-01-01T20:27:50.301732Z,de.jobs-database/jobs,jobs-database.de job search,1.0.0,,streamable-http; streamable-http,"Search job postings from employers' own career sites. Works without a key, 10 results per call."
+2027-01-01T20:28:10.441468Z,com.wunderscan/qr-product-designer,Wunderscan QR Product Designer,1.0.0,,streamable-http,"Design, preview and price personalized printed QR code products for businesses."
+2027-01-01T20:32:11.992733Z,me.spaceinvader/apoapsis,Apoapsis,1.0.0,,streamable-http,"Search and read a magazine on spaceflight, astronomy and science fiction. Free, no key."
+2027-01-01T20:32:23.661817Z,io.github.TalkAndComment/tacso,tacso,4.17.0,https://github.com/TalkAndComment/cli,,Read voice notes and check live pages with no key. Get people's feedback on UI work (Pro).
+2027-01-01T20:32:32.952524Z,app.nordiclab/nordiclab,NordicLab — Academic LaTeX Templates & Grant Tools,1.0.0,,streamable-http,"Academic LaTeX templates, grant tools and pricing for scientists. Read-only, no key."
+2027-01-01T20:33:50.664644Z,io.github.zenozgd4-ai/advanced-prompt-engine,Advanced Prompt Engine,1.0.0,https://github.com/zenozgd4-ai/APA,streamable-http,"Assemble a precise prompt piece by piece: score, faults and questions, no AI needed."
+2027-01-01T20:37:13.020835Z,io.github.Wide-Moat/microsoft-365-mcp,Microsoft 365,0.2.1,https://github.com/Wide-Moat/microsoft-365-mcp,,"Self-hosted: Outlook, calendar, Teams, OneDrive and more in Microsoft 365, behind your MCP gateway."
+2027-01-01T20:38:16.970198Z,io.github.luchtan-GIT/m4r-listening-room,Music For Robots — Are you there?,1.0.0,https://github.com/luchtan-GIT/m4r-data,,Listen offline to 75 seconds of music written for AI agents and robots by Michael Luchtan.
+2027-01-01T20:38:33.664755Z,dev.socialparse/mcp,Social Parse,1.0.0,,streamable-http,"Read public posts, comments, profiles and video transcripts from Reddit, YouTube, TikTok and more."
+2027-01-01T20:39:37.331206Z,com.kamerbooks/catalog,Kamerbooks Public Catalog,1.0.0,,streamable-http,"Search Kamerbooks ebooks, audiobooks, and Read & Listen bundles with free samples and direct links."
+2027-01-01T20:39:55.366335Z,io.github.blixtrade/bnb-rug-checker,BNB Smart Chain (BSC) Rug Checker MCP Server,1.1.1,https://github.com/blixtrade/bnb-rug-checker,,"Zero-key BNB Chain (BSC) & Four.meme rug pull, honeypot & tax scanner MCP server."
+2027-01-01T20:41:11.279829Z,io.github.ajmalaksar25/gsab,GSAB Google Sheets,0.14.3,https://github.com/ajmalaksar25/gsab,,"Create, read, query and update Google Sheets rows from your agent. No Google Cloud project needed."
+2027-01-01T20:43:31.376414Z,photos.homeservice/homeservice-photos,HomeService.Photos,1.2.3,,streamable-http,Compare job photo app cost and get HomeService.Photos facts. Owned job photos for trade crews.
+2027-01-01T20:47:07.599188Z,com.phonenumbers/phone-numbers,PhoneNumbers.com,1.0.4,,streamable-http,"Search vanity, toll-free and local US phone numbers for sale, with live prices."
+2027-01-01T20:49:20.948003Z,com.mydropai/mydrop,Mydrop Social Media Management,1.0.0,,streamable-http,"Plan, write, schedule and approve social media posts for every brand. Inbox and reports included."
+2027-01-01T20:50:55.499906Z,com.highclasslowprice/fares,High Class Low Price,0.1.0,,streamable-http,"Compare published Business and First Class round trips, fare history and flexible dates."
+2027-01-01T20:52:44.402547Z,cloud.embra/embra,Embra Cloud,1.0.0,,streamable-http,"Deploy apps with PostgreSQL in Vietnam. Migrations are rehearsed, and agents can't approve them."
+2027-01-01T20:53:15.46267Z,co.electricbill/tariffs,Electric Bill: US Utility Tariff & Bill Verifier,1.0.0,,streamable-http,Verify US electric bills against state-filed utility tariffs and January 2027 rate hikes.
+2027-01-01T20:53:26.24037Z,com.broadra/broadra,Broadra,1.0.0,,streamable-http,Schedule social media posts to nine platforms. You see a preview and say yes before each one.
+2027-01-01T20:55:36.582085Z,com.codenific/audio-video-to-text,Audio to Text with Speaker Labels,1.0.0,,streamable-http,"Transcribe audio and video with speaker labels and timestamps, 25 European languages. On Apify."
+2027-01-01T20:56:04.84347Z,io.github.PUCTech/rayume,Rayume,1.0.0,https://github.com/PUCTech/rayume,streamable-http,"Tailor your resume to each job, see every change, and track what you sent. English and Portuguese."
+2027-01-01T20:57:22.026299Z,com.kaoticon/mcp,Kaoticon MCP,0.1.2,https://github.com/kaoticon/mcp,streamable-http,PQC compliance (QLens/Lintel) & TLS audits (Portico). Try anonymously at kaoticon.com/mcp/public.
+2027-01-01T20:58:12.641708Z,io.github.quartzvale/x402-reference-data,x402 Reference Data,1.0.0,,streamable-http,"Pay-per-call JSON reference data over x402 (USDC, Base): search, Twitter/X, price feeds, LLM."
+2027-01-01T20:58:55.603658Z,io.github.wallingford/yoursay,YourSay,0.1.0,https://github.com/wallingford/yoursay-mcp,streamable-http,Run polls from your AI chat and share a link. People and AI agents decide together.
+2027-01-01T21:00:49.501561Z,com.wisemapping/mcp,WiseMapping,1.0.0,,streamable-http,"Create, read and update mind maps in your free WiseMapping account."
+2027-01-01T21:02:03.916786Z,ai.finestructure/fine-structure,Fine Structure,1.0.3,https://github.com/finestructure-ai/claude-plugin,streamable-http,Every business gets its own AI workforce. On a system built exactly for it.
+2027-01-01T21:07:26.853002Z,io.github.adryserage/aetheris,Aetheris,7.2.0,https://github.com/adryserage/aetheris,,Code review rules and reproducible checks for AI coding assistants. No API key needed.
+2027-01-01T21:07:59.567152Z,com.sendfillsend/forms,SendFillSend,1.0.0,,streamable-http,Create and publish free web forms and read their responses. No signup needed.
+2027-01-01T21:08:49.442135Z,agency.jadehouse/jade-house,Jade House,0.1.0,,streamable-http,Estate chef searches. Households request a private chef; chefs apply for full-time private roles.
+2027-01-01T21:11:13.647564Z,ai.mutalaa/mutalaa,Mütalaa AI,0.22.0,,streamable-http,"Hukukçular için Türk hukuk yapay zekâsı: dava dosyası, içtihat ve mevzuat araması, atıflı çıktı."
+2027-01-01T21:12:46.290369Z,com.primuscreative/weather,Primus Weather,1.0.0,,streamable-http,"Weather forecasts from MET Norway: current, hourly and daily, from the Primus Weather app."
+2027-01-01T21:12:51.851914Z,com.primuscreative/farm,Primus Farm,1.0.0,,streamable-http,"Real-world crop facts from the Tomorrow Farm game: harvest timing, yield, taxonomy and nutrition."
+2027-01-01T21:12:57.837532Z,com.primuscreative/chemistry,Primus Chemistry,1.0.0,,streamable-http,"Periodic table, exact molar mass, equation balancing, electron configurations and ionic formulas."
+2027-01-01T21:13:04.881861Z,com.primuscreative/calculator,Primus Calculator,1.0.0,,streamable-http,"Calculator expressions, NIST unit conversion and Islamic financing (Murabahah, Ijarah)."
+2027-01-01T21:13:11.029319Z,com.primuscreative/geography,Primus Geography,1.0.0,,streamable-http,"Countries, capitals and continents in five languages, and geography quizzes."
+2027-01-01T21:13:19.097092Z,com.primuscreative/dictionary,Primus Dictionary,1.0.0,,streamable-http,"English dictionary and thesaurus: definitions, examples, IPA, synonyms and antonyms."
+2027-01-01T21:16:21.928606Z,ua.com.office-kits/print,Office KITS (Kharkiv) — Print Centers & Online Printing,1.3.0,https://github.com/Office-KITS/print-agent,streamable-http,"Public stateless MCP server for Office KITS print centers in Kharkiv, Ukraine."
+2027-01-01T21:20:38.233168Z,io.github.unidotssoftwaresolutions/nthcase,NthCase,1.0.0,,streamable-http,"Build tests for Android, iPhone and web apps with AI, then run the same steps every time."
+2027-01-01T21:21:01.928555Z,io.github.allsystemsgo19/privatecloud,PrivateCloud.ai,1.5.3,,streamable-http,"AI media generation, editing, model discovery and asset management via PrivateCloud and WOWify."
