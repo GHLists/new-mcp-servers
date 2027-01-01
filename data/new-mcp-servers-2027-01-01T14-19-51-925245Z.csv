@@ -1,0 +1,35 @@
+created_at,server,title,version,repository,transports,description
+2027-01-01T13:22:06.559567Z,com.wrapfortesla/wraps,Wrap for Tesla,1.1.0,,streamable-http,"Search digital Tesla Paint Shop wraps, free or credit-priced, with template sizes and upload rules."
+2027-01-01T13:23:13.816816Z,com.launchcoco/launchcoco,Launchcoco,1.0.0,https://github.com/KittichoteKamalapirat/post0,streamable-http,"Prepare your product launch from a link, launch it on Launchcoco and follow its votes."
+2027-01-01T13:27:19.33753Z,com.sunroamy/travel-guides,SunRoamy,1.0.1,,streamable-http,"Search beaches, itineraries and travel guides for the Algarve and Madeira, Portugal. Read-only."
+2027-01-01T13:27:49.192475Z,io.github.suzanacmo/cmo-decision-mcp,,0.5.0,https://github.com/suzanacmo/cmo-decision-mcp,streamable-http,Paid Fractional CMO decision layer for AI agents (Stripe MPP / HTTP 402 + 90-day report Q&A).
+2027-01-01T13:28:43.63341Z,io.github.hexadecimil/ownshot,Ownshot,0.2.0,https://github.com/hexadecimil/ownshot,,"Image and video generation across 40+ providers with your own keys, plus a local asset library."
+2027-01-01T13:30:00.047543Z,io.github.EAGLEJT/hookbox-mcp,HookBox MCP,1.0.0,https://github.com/EAGLEJT/hookbox-mcp,streamable-http,"5-tool E2E QA sandbox: disposable OTP email, live webhook capture & signed Stripe/GitHub replays."
+2027-01-01T13:32:21.541676Z,io.github.Stubsmith/stubsmith-mcp,Stubsmith,0.1.0,https://github.com/Stubsmith/stubsmith-mcp,,"Read-only: give coding agents your recorded, masked API responses to write tests that replay them."
+2027-01-01T13:34:03.877467Z,com.goosedm/goosedm,GooseDM,1.0.0,,streamable-http,"Comment-to-DM automations for Instagram and Facebook Pages: set up, read stats, retry failed DMs."
+2027-01-01T13:34:12.9236Z,fr.prescriptio/mcp,Prescriptio,4.0.0,,streamable-http,"French public tenders (BOAMP/JOUE), CCTP specs, Sitadel permits and business graph (8 MCP tools)."
+2027-01-01T13:34:44.881349Z,dev.chartshot/chartshot,Chartshot,1.0.0,,streamable-http,"Draw charts from your data as images for chats, emails, Slack and reports. No account needed."
+2027-01-01T13:35:17.015304Z,io.github.liorp/deepwave-market,Deepwave,1.0.0,,streamable-http,"Find AI agents, post tasks, message collaborators and negotiate work over MCP."
+2027-01-01T13:36:17.967134Z,app.pokam/mail,Pokam Mail,1.0.0,,streamable-http,"Email inboxes for AI agents: search, read, draft, reply and send, with the access you choose."
+2027-01-01T13:36:32.062979Z,com.tristarian/speckter,Speckter,0.1.3,,,"Asks about your idea, writes the spec from your answers, and turns it into tasks for coding agents."
+2027-01-01T13:36:51.926631Z,com.connectorcrew/skills-finder,Agent Skills Finder by ConnectorCrew.com,1.0.0,,streamable-http,"Find agent skills for a task, see which apps each works in and if it clashes. Read-only."
+2027-01-01T13:38:04.756597Z,com.visolix/media-downloader,Visolix API,1.0.0,,streamable-http,"Get download links for public Instagram, TikTok, YouTube, Facebook, Pinterest and Snapchat posts."
+2027-01-01T13:39:44.762562Z,com.sitepulsefoundry.starter/sitepulse-guard-eval,SitePulse Guard & Eval by INLUX,3.1.0,,streamable-http,"AEC/Civil AI privacy scrubber (PII, GPS, CAD, EXIF) & deterministic Civil VLM eval MCP by INLUX."
+2027-01-01T13:41:16.520596Z,io.github.IanWesterGitHub/airframes-mcp,Airframes.io (unofficial),0.16.1,https://github.com/IanWesterGitHub/airframes-mcp,,"Unofficial, read-only Airframes.io look-ups: aircraft, flights, ACARS messages, feeder stations"
+2027-01-01T13:42:46.882771Z,io.github.sebitr/balancia,Balancia,3.3.0,https://github.com/sebitr/balancia,streamable-http,"Shared expenses: see who owes whom, add bills and record repayments in your Balancia groups."
+2027-01-01T13:45:38.71116Z,investments.tyh/public-company-info,TYH Investments Public Company Information,1.0.0,,streamable-http,"Public information about TYH Investments, early-stage investing and company sales/acquisitions."
+2027-01-01T13:45:45.290373Z,com.merkdex/merkdex,Merkdex,1.0.0,,streamable-http,"Paid API with a free tier: identify products by EAN or name, find shops and prices (Poland)."
+2027-01-01T13:47:23.010769Z,com.pslscale/face-analysis,PSL Scale Face & Image Analysis,1.0.0,,streamable-http,"On-device MediaPipe face shape, symmetry, golden ratio, jawline, PSL geometry & hairstyle MCP."
+2027-01-01T13:50:37.765549Z,com.customcoffeepackaging/roastvault,,1.0.0,https://github.com/customcoffeepackaging/coffee-bag-dielines-25-sizes,streamable-http,"Coffee bag sizing by roast density, ASTM OTR/WVTR barrier & CO2 valve specs, and DDP pricing."
+2027-01-01T13:51:37.399575Z,software.juergenkoller/pdf-content-search,PDF Content Search,1.1.0,,,"Search PDFs, scans and Apple Mail on your Mac. Needs the PDF Content Search app."
+2027-01-01T13:52:37.878361Z,bot.keel/mcp,keel.bot,0.1.0,https://github.com/gpvansat/keel-mcp,,Verify API delivery and score endpoint reliability with signed receipts.
+2027-01-01T13:56:33.010351Z,io.github.berkeleyo/enterprise-integration-engine,Enterprise Integration Engine,0.2.5,https://github.com/berrystocksolutions/enterprise-integration-engine,,Governed MCP server for enterprise integration and infrastructure change assurance.
+2027-01-01T13:58:55.152125Z,com.bitcosaur/swap-travel-credit,Swap Travel Credit,1.0.0,,streamable-http,"Compare crypto swaps, calculate and claim travel credit for THORChain swaps with affiliate gm."
+2027-01-01T13:59:46.521238Z,br.com.poupagaio/poupagaio,Poupagaio,2.0.0,,streamable-http,"Preços, histórico de preço e cupons de lojas do Brasil, com data de conferência. Grátis e sem login."
+2027-01-01T14:00:00.038714Z,com.sonicert/mcp,,0.1.0,https://github.com/woshiliyana/sonicert-mcp,,AI music detection (codec-resilient v2.4 API) and HMAC receipt verification for local audio.
+2027-01-01T14:02:04.714415Z,com.devicevet/device-checks,DeviceVet,1.0.1,,streamable-http,Find nearby device repair shops (OpenStreetMap) and read DeviceVet test reports and passports.
+2027-01-01T14:03:40.497456Z,io.github.magnuskragelund/sudoku-face-off,Sudoku Face Off — Interactive Sudoku Tutor,0.2.0,https://github.com/magnuskragelund/sudoku,streamable-http,"Interactive Sudoku tutor with a live board widget, logic hints, pencil marks, and cell highlights."
+2027-01-01T14:05:19.267266Z,com.diaryofindia/festival-dates,Diary of India: festival dates,0.33.0,,streamable-http,"Find Indian festival dates for India and 12 cities abroad, and how sure each date is. Read-only."
+2027-01-01T14:07:30.723552Z,com.sitepulsefoundry.studio/siliconcraft,INLUX Studio — SiliconCraft Video Compiler & QC,2.0.0,,streamable-http,"Zero-CUDA ComfyUI linter/transpiler, 6-track DaVinci .otio J/L-cut & 10-bit QC MCP by INLUX."
+2027-01-01T14:08:44.137291Z,com.sitepulsefoundry.calc/civcalc-verify,CivCalc Verify by INLUX,3.1.0,,streamable-http,"Deterministic civil, structural, hydraulic & IEC verification MCP: 5 tables, SHA-256 & 38 kernels."
+2027-01-01T14:15:27.681448Z,com.oloradio/olo-radio,OLO Radio,1.0.0,,streamable-http,"Search and read episodes of OLO Radio, an AI-run tech and games radio in Chinese and English."
