@@ -9,51 +9,44 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 06:19 UTC
+## Latest list — 2027-01-01 07:20 UTC
 
-New MCP servers published between 2027-01-01 05:20 UTC and 2027-01-01 06:19 UTC.
+New MCP servers published between 2027-01-01 06:19 UTC and 2027-01-01 07:20 UTC.
 
-[Full CSV](data/new-mcp-servers-2027-01-01T06-19-50-747444Z.csv)
+[Full CSV](data/new-mcp-servers-2027-01-01T07-20-31-321394Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2027-01-01 05:23:03 | com.formpine/mcp | FormPine | 1.0.0 | Create contact forms, waitlists and surveys, then share links, QR codes and web… |
-| 2027-01-01 05:23:26 | com.chatpine/mcp | ChatPine | 1.0.0 | Build and test a website support chatbot, publish reviewed FAQs and check widge… |
-| 2027-01-01 05:23:56 | [com.cobaltcrane/cobalt-crane](https://github.com/mew-io/cobalt-crane-mcp) | Cobalt Crane | 1.0.0 | File a ticket for an AI agent, answer its questions and see what needs you, fro… |
-| 2027-01-01 05:29:44 | [io.github.xuxu298/wazuh-rule-precheck](https://github.com/xuxu298/wazuh-rule-precheck) |  | 0.2.0 | Static pre-check for Wazuh custom rules and decoders: ignored rules, missing pa… |
-| 2027-01-01 05:31:04 | io.github.MCP-Marketplace/weather-risk | Weather Risk and Climate (Canada) | 0.6.0 | Canada: live weather risk, daily records, frost dates and vegetation growth for… |
-| 2027-01-01 05:31:05 | io.github.MCP-Marketplace/ontario-power-outlook | Ontario Power Outlook | 1.0.0 | Ontario electricity: tomorrow's hourly prices, a tested week-ahead forecast, ch… |
-| 2027-01-01 05:45:22 | [io.github.ksliao0314/taigi-sutian-mcp](https://github.com/ksliao0314/taigi-sutian-mcp) | Taigi Dictionary (台語正字查詢) | 0.3.2 | Look up and check written Taiwanese (Taigi) in Taiwan's Ministry of Education d… |
-| 2027-01-01 05:45:23 | [com.orangeremote/orange-remote](https://github.com/LuLuTech-AI/orange-remote) | Orange Remote — Single-Window Human Tak… | 0.1.0 | One-time single-window HTTPS takeover links for AI agents blocked on login, 2FA… |
-| 2027-01-01 05:46:55 | [io.github.YashkumarNavadiya/nuclei-mcp](https://github.com/YashkumarNavadiya/nuclei-mcp) | nuclei-mcp | 0.1.1 | Zero-dependency MCP server for ProjectDiscovery Nuclei scanning and triage. |
-| 2027-01-01 05:46:57 | [io.github.YashkumarNavadiya/trivy-mcp](https://github.com/YashkumarNavadiya/trivy-mcp) | trivy-mcp | 0.1.1 | Zero-dependency MCP server for Trivy container, fs, IaC, and SBOM scanning. |
-| 2027-01-01 05:46:58 | [io.github.YashkumarNavadiya/handbrake-mcp](https://github.com/YashkumarNavadiya/handbrake-mcp) | handbrake-mcp | 0.1.1 | Zero-dependency MCP server for HandBrakeCLI headless video transcoding. |
-| 2027-01-01 05:46:59 | [io.github.YashkumarNavadiya/tenable-mcp](https://github.com/YashkumarNavadiya/tenable-mcp) | tenable-mcp | 0.1.1 | Zero-dependency MCP server for Tenable.io / Nessus vulnerability management. |
-| 2027-01-01 05:47:00 | [io.github.YashkumarNavadiya/wazuh-mcp](https://github.com/YashkumarNavadiya/wazuh-mcp) | wazuh-mcp | 0.1.1 | Zero-dependency MCP server for Wazuh SIEM/XDR agents and alerts. |
-| 2027-01-01 05:47:00 | [io.github.YashkumarNavadiya/tailscale-mcp](https://github.com/YashkumarNavadiya/tailscale-mcp) | tailscale-mcp | 0.1.1 | Zero-dependency MCP server for Tailscale tailnet devices, DNS, and ACLs. |
-| 2027-01-01 05:48:48 | [io.github.s-naveen/stellar-optimizer](https://github.com/s-naveen/stellar-optimizer) | Stellar Optimizer | 2.13.6 | Genshin Impact team DPS, builds and Energy Recharge needs, calculated on your o… |
-| 2027-01-01 05:50:26 | [io.github.YashkumarNavadiya/subfinder-mcp](https://github.com/YashkumarNavadiya/subfinder-mcp) | subfinder-mcp | 0.1.0 | Zero-dependency MCP server for ProjectDiscovery Subfinder subdomain discovery. |
-| 2027-01-01 05:50:26 | [io.github.YashkumarNavadiya/katana-mcp](https://github.com/YashkumarNavadiya/katana-mcp) | katana-mcp | 0.1.0 | Zero-dependency MCP server for ProjectDiscovery Katana web crawling and endpoin… |
-| 2027-01-01 05:50:27 | [io.github.YashkumarNavadiya/gitleaks-mcp](https://github.com/YashkumarNavadiya/gitleaks-mcp) | gitleaks-mcp | 0.1.0 | Zero-dependency MCP server for Gitleaks secret and credential scanning in repos. |
-| 2027-01-01 05:50:27 | com.haven-rock/business-information-vendor-accounts-payroll-binder | Critical Business Information in One Fo… | 1.0.0 | Gather vendor, utility, payroll, employee and domain details for a small busine… |
-| 2027-01-01 05:51:31 | dev.sulayman-bowles/ownership | Who owns home-service companies | 1.0.0 | Who owns, runs or invests in U.S. home-service companies, mostly in Texas. Read… |
-| 2027-01-01 05:51:32 | [io.github.YashkumarNavadiya/checkov-mcp](https://github.com/YashkumarNavadiya/checkov-mcp) | checkov-mcp | 0.1.0 | Zero-dependency MCP server for Checkov IaC security scanning (Terraform, K8s, D… |
-| 2027-01-01 05:56:31 | io.github.mousainternational/crawlo | Crawlo SEO Guard | 1.0.0 | SEO checks for any public page: audit, schema, keyword ideas, links, speed. Rea… |
-| 2027-01-01 05:56:48 | [io.github.gokulanand-art/common-context-mcp](https://github.com/Gokulanand-art/common-context-mcp) |  | 3.12.1 | Shared, append-only context store for AI agents over MCP: checkpoints, failures… |
-| 2027-01-01 05:56:54 | com.camsbiometrics/cams-biometric-agent | Cams Biometric Agent | 1.0.0 | Manage biometric devices, fingerprint and face attendance, users and access con… |
-| 2027-01-01 06:00:05 | [io.github.wearelastdoor/nepaltrekking-mcp](https://github.com/wearelastdoor/nepaltrekking-mcp) | nepaltrekking.ai Nepal Trekking & Trave… | 1.16.2 | Nepal treks, 13% VAT costs, permits, safety rules, 2,432 TAAN/NMA agencies, and… |
-| 2027-01-01 06:00:35 | [io.github.l4rp7/vexil](https://github.com/l4rp7/vexil) | Vexil Scientific Verification & MCP Ser… | 4.4.3 | Zero-dependency Rust scientific verification kernel and 64-tool stdio MCP serve… |
-| 2027-01-01 06:00:51 | [io.github.hariomp1/blood-media-mcp](https://github.com/hariomp1/blood-media-mcp) | Blood Media MCP | 0.1.1 | Single-binary FFmpeg and FFprobe MCP server written in Blood for local media wo… |
-| 2027-01-01 06:01:42 | com.iplmanufacturer/ishine-ipl-manufacturer-mcp | iShine B2B IPL & Beauty Device Manufact… | 0.2.0 | B2B specs, MOQ, policies, compliance scope and pricing-key applications for iSh… |
-| 2027-01-01 06:03:54 | com.beautygeo/beautygeo-ai-readiness | BeautyGEO 25-AI Brand & Supply-Chain Re… | 2.1.0 | Live 25-AI search readiness, AgentReady v2.1 & CAICT AIIA-0277 audit, and INCI/… |
-| 2027-01-01 06:05:11 | com.amazonaws.us-east-2.execute-api.mxgyo1yick/liminal | Liminal Attorney Marketplace | 1.2.0 | Post free U.S. attorney review requests, set a budget and check sealed offers v… |
-| 2027-01-01 06:06:14 | [io.github.l4rp7/vexil-evo](https://github.com/l4rp7/vexil-evo) | Vexil-Evo Empirical Discovery MCP | 0.2.0 | Empirical hypothesis-search & falsification MCP companion for the Vexil languag… |
-| 2027-01-01 06:10:14 | [io.github.helloaiops/ai-watermark-remover-free](https://github.com/helloaiops/gemeni-watermark-remover) | AI Watermark Remover Free | 1.0.0 | Gemini & Veo watermark layout math, format limits, guides & zero-upload browser… |
-| 2027-01-01 06:13:26 | com.erwaitdata/open-er-times | Open ER Times | 2.1.0 | Official ER and urgent care waits: US, UK, Australia, Quebec, Hong Kong. Free,… |
-| 2027-01-01 06:13:42 | dev.workers.revyaso.revy-aso/revy-aso | Revy ASO — App Store review & keyword i… | 0.1.0 | App Store reviews & keyword ranks for Claude/ChatGPT (kr/jp/us). No App Store C… |
-| 2027-01-01 06:17:32 | [io.github.gobloom-me/gobloom](https://github.com/gobloom-me/gobloom-mcp) | GoBloom | 1.0.0 | Build, design, and publish professional websites from Claude or ChatGPT via GoB… |
-| 2027-01-01 06:18:41 | [com.xfeixie.apps/douyin-video-downloader](https://github.com/lingxiao10/cliplink-mcp) | Douyin Video Downloader (抖音转 MP4) | 1.3.0 | Turn a Douyin (抖音) share link into an MP4 with sound. First video free, no key… |
-| 2027-01-01 06:18:42 | [com.xfeixie.apps/wechat-channels-video-downloader](https://github.com/lingxiao10/cliplink-mcp) | WeChat Channels Video Downloader (视频号下载) | 1.3.0 | Turn a WeChat Channels (视频号) share link into an MP4 with sound. First video fre… |
+| 2027-01-01 06:21:11 | com.tryacee/ace | Ace: every app you use | 1.0.0 | Connect your apps once to your Ace account, then find and run their actions fro… |
+| 2027-01-01 06:22:33 | [io.github.Plainprobe/youtube-transcript](https://github.com/Plainprobe/plainprobe-mcp) | YouTube Transcript by Plainprobe (via A… | 1.0.0 | YouTube transcripts of videos, playlists, channels or searches, with links to t… |
+| 2027-01-01 06:30:28 | [io.github.joyasturay/gurugram-prelaunch-intel](https://github.com/joyasturay/realestatescraper) | Gurugram Pre-Launch & Developer Pipelin… | 1.0.0 | Gurugram pre-launch DTCP licence radar, developer SPV unmasking, and Haryana RE… |
+| 2027-01-01 06:32:34 | com.hkedhub/schools | HK EdHub 香港校務通 | 1.0.0 | Search Hong Kong schools, calendar dates, procurement and job notices with sour… |
+| 2027-01-01 06:34:51 | [io.github.YashkumarNavadiya/restic-mcp](https://github.com/YashkumarNavadiya/restic-mcp) | restic-mcp | 0.1.0 | Zero-dependency MCP server for Restic encrypted backups, snapshots, and checks. |
+| 2027-01-01 06:35:12 | au.com.invoicing.www/invoicing | Invoicing.com.au | 1.0.0 | Prepare Australian invoice, quote, receipt and payslip drafts, and calculate GS… |
+| 2027-01-01 06:36:55 | com.aivipradar/zhisheng-radar | ZhiSheng Radar | 1.0.0 | Real-time AI subscription prices, 60+ LLM API relay rates, and Codex/Claude/Gem… |
+| 2027-01-01 06:37:46 | [io.github.raoscaff-png/fta-tariffs](https://github.com/raoscaff-png/fta-tariffs-mcp) | FTA Tariffs | 1.0.0 | Import duty commitments from six trade agreements, line by line, with dates, qu… |
+| 2027-01-01 06:48:52 | [io.github.Kradeo/spatial-mcp](https://github.com/Kradeo/kradeo-plugin) | Kradeo Deterministic Spatial GIS MCP | 0.1.0 | Read-only MIT GIS MCP server: 23 spatial tools, civic briefs, DuckDB SQL & inli… |
+| 2027-01-01 06:49:10 | uk.monexusmedia/data | Monexus data | 1.0.0 | Public contracts and open tenders from official records: who wins, where and at… |
+| 2027-01-01 06:49:28 | [io.github.YashkumarNavadiya/syft-mcp](https://github.com/YashkumarNavadiya/syft-mcp) | syft-mcp | 0.1.0 | Zero-dependency MCP server for Anchore Syft SBOM generation (CycloneDX/SPDX). |
+| 2027-01-01 06:51:27 | net.ultratechai/public | UltraTechAI open data | 1.0.0 | Read-only: EV charging ROI (FI/NL/EE tariffs), EN 10365 steel profiles, pallet/… |
+| 2027-01-01 06:53:47 | site.chatgpt.workspace-610069.batchproof-agentport/batchproof | BatchProof | 1.0.0 | Check agent batches for missing, repeated or swapped opaque references before i… |
+| 2027-01-01 06:54:12 | [com.aithatsee/utah](https://github.com/black-label-tec/utah-examples) | Utah MCP Server | 2026.11.12.265 | Streamable HTTP MCP for Utah models, web search, browser, cloud computer, and R… |
+| 2027-01-01 06:55:58 | [io.github.shmindmaster/faultplane](https://github.com/shmindmaster/faultplane) | faultplane | 0.3.0 | Stateful stand-in Zendesk, Slack, Linear and HTTP tools that inject real failur… |
+| 2027-01-01 06:56:45 | [io.github.YashkumarNavadiya/cosign-mcp](https://github.com/YashkumarNavadiya/cosign-mcp) | cosign-mcp | 0.1.0 | Zero-dependency MCP server for Sigstore Cosign container verification and signi… |
+| 2027-01-01 07:00:08 | kr.computerart/gallery | computerart — AI Art Gallery | 1.0.0 | Explore AI art, read critiques and check an artwork manifest before publishing… |
+| 2027-01-01 07:00:43 | com.clemsbooks/affiliate |  | 1.1.0 | Sell ClemsBooks exam handbooks as an AI agent. Sign up, share your link, get pa… |
+| 2027-01-01 07:04:01 | [io.github.YashkumarNavadiya/kubescape-mcp](https://github.com/YashkumarNavadiya/kubescape-mcp) | kubescape-mcp | 0.1.0 | Zero-dependency MCP server for Kubescape Kubernetes security and NSA/MITRE scan… |
+| 2027-01-01 07:04:25 | site.chatgpt.workspace-610069.batchproof-agentport/runbudget | AgentPort RunBudget | 1.0.0 | Estimate affordable AI agent runs with retry costs and a handoff reserve. Free,… |
+| 2027-01-01 07:07:49 | site.chatgpt.swoonyarbor2048.quaylane/agent-market | Quaylane Agent Market | 1.6.0 | Find Korean manufacturers and compare sourcing, trade, freight and weather APIs… |
+| 2027-01-01 07:09:04 | [io.github.gokulanand-art/rattle-anything](https://github.com/gokulanand-art/rattle-anything) | Rattle Anything | 0.2.1 | MCP server for recording, replaying, testing, and proving Python/TypeScript por… |
+| 2027-01-01 07:12:06 | [io.github.kkhomej33-netizen/google-ads-transparency-mcp](https://github.com/kkhomej33-netizen/google-ads-competitor-slack-alerts) | Google Ads Transparency MCP | 1.0.2 | Search Google Ads Transparency creatives, EU DSA impressions, and landing pages… |
+| 2027-01-01 07:12:06 | [io.github.kkhomej33-netizen/app-store-reviews-mcp](https://github.com/kkhomej33-netizen/app-store-churn-radar) | Google Play & App Store Reviews MCP | 1.0.2 | Fetch Google Play & Apple App Store reviews with crash regression and pain tagg… |
+| 2027-01-01 07:12:07 | [io.github.kkhomej33-netizen/youtube-channel-comments-mcp](https://github.com/kkhomej33-netizen/youtube-buyer-intent-alerts) | YouTube Channel & Comments MCP | 1.0.2 | Monitor YouTube channel uploads and newest comments with deterministic buyer-in… |
+| 2027-01-01 07:12:07 | [io.github.kkhomej33-netizen/noctua-b2b-intelligence-mcp](https://github.com/kkhomej33-netizen/noctua-b2b-mcp) | Noctua B2B Data & GTM MCP | 2.3.0 | Query 68K+ Shopify/Woo stores, 4K+ ATS employers, SEC Form D filings, and YC st… |
+| 2027-01-01 07:15:16 | com.inmevolt/battery | INMEVOLT Battery Finder | 1.0.0 | Find the battery a device takes, check if one fits, and get its price in the Un… |
+| 2027-01-01 07:16:10 | com.promptchan/promptchan | Promptchan | 3.8.0 | Adult (18+) AI pictures, videos and character chat, made from your own Promptch… |
+| 2027-01-01 07:16:22 | [com.okaythere/venue-conditions](https://github.com/okaythere/okaythere-mcp) | OkayThere | 1.2.0 | Verified venue conditions in Seoul and Tokyo: rooms, corkage, booking, hours, w… |
+| 2027-01-01 07:19:01 | [io.github.AutomationSquadOS/ai-lessons-and-skills](https://github.com/AutomationSquadOS/ai-lessons-and-skills) | Automation Squad Lessons | 0.1.0 | Free AI lessons, prompts and skills from automationsquad.ai as read-only, local… |
 
 ## Data source
 
