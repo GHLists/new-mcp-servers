@@ -1,0 +1,24 @@
+created_at,server,title,version,repository,transports,description
+2027-01-01T01:22:42.18858Z,io.pnpm/docs,pnpm MCP server,1.0.0,,streamable-http,Search and read the current English pnpm documentation.
+2027-01-01T01:22:44.710807Z,io.github.Kinam80/plainstack,Plainstack,1.0.0,,streamable-http,Search AI skills and MCP servers listed on Plainstack.
+2027-01-01T01:24:56.863264Z,ma.einvoice/einvoice,Einvoice,2.0.0,,streamable-http,"Your Einvoice invoicing API in your AI assistant: clients, products, invoices, PDFs."
+2027-01-01T01:26:07.447641Z,site.chatgpt.f-rbond.prismmarket/prismmarket,PrismMarket | Shopping price checks and product matching via Apify,1.0.0,,streamable-http,"Check deal terms, track price drops and match product variants. FR/EN. $0.01 per valid Apify result."
+2027-01-01T01:26:30.195806Z,site.chatgpt.willedpecan5.agentlane-tools/inbox,Agentlane Webhook Inbox,1.1.0,,streamable-http,"Free temporary JSON webhook inbox for agents. Wait for video, crawler and CI callbacks."
+2027-01-01T01:30:49.07825Z,com.expattrinidad/agent,Expat Trinidad Agent,1.0.0,,streamable-http,MCP/NLWeb access to Trinidad and Tobago expat and relocation guides
+2027-01-01T01:34:30.069794Z,com.soulztrike/soul-ztrike,Soul-Ztrike,1.0.0,,streamable-http,Remote MCP gateway for payload compaction and cross-session Soul-Memory.
+2027-01-01T01:39:23.743763Z,io.github.brettsschmidt/quiet-upsell,Quiet Upsell,1.1.0,https://github.com/brettsschmidt/quiet-upsell-plugins,streamable-http,"Manage rotating email image links, brand kits, AI banners, and open analytics with Quiet Upsell."
+2027-01-01T01:40:22.571089Z,so.tld/domain-costs,TLD.so | Domain cost calculator,1.0.0,,streamable-http,"Compare domain registration, renewal and transfer costs using prices only. No domain name needed."
+2027-01-01T01:48:03.547048Z,ai.analyst/analyst-ai,,1.0.0,https://github.com/AnalystAIlab/analyst-ai-mcp,streamable-http,"Live user-perspective QA for web, Android .apk, and localhost. Ranked bugs and fix re-checks."
+2027-01-01T01:48:55.649172Z,ai.upseed.human/manufacturing-quote-follow-up,Manufacturing Quote Follow-Up by Upseed,1.3.0,,streamable-http,Ask a human to follow up on a US manufacturing quote and report blockers and next steps.
+2027-01-01T01:50:08.437106Z,com.haven-rock/small-business-outage-plan,Small Business Outage and Offline Plan,1.0.0,,streamable-http,"Free outage readiness check and first-hour checklists for small businesses, plus a $79 offline plan."
+2027-01-01T01:51:50.227131Z,io.github.wobuliangren/homeespressoplan,HomeEspressoPlan — Espresso Setup Planner,1.1.0,,streamable-http,"Espresso setup planning: budget split, cabinet fit, 54/58mm compatibility, dated prices."
+2027-01-01T01:51:51.431057Z,io.github.wobuliangren/craftsellergear,CraftSellerGear — Sticker Seller Profit Planner,1.1.0,,streamable-http,"Sticker production economics: unit cost, capacity, payback vs outsourcing, worked cases."
+2027-01-01T01:56:30.274201Z,dev.pages.au-local-holidays/public-holidays,Australian Local Public Holidays,1.0.0,,streamable-http,"Is this date a public holiday in this Australian town? Show days, part-days and statewide, 2027."
+2027-01-01T01:57:53.332864Z,ai.animerm/animerm,animerm.ai,0.1.0,,streamable-http,Render Mermaid diagrams as animated GIF or MP4 and get a download link.
+2027-01-01T01:58:48.328099Z,com.quarryui/quarryui,QuarryUI,1.0.0,,streamable-http,"Real app screens, UI parts, animated icons and design rules for coding agents, as HTML and CSS."
+2027-01-01T02:02:50.093661Z,io.github.GeoffreyKnobloch/zerobloc-mcp,ZeroBloc MCP by NEANT TV,1.2.0,https://github.com/GeoffreyKnobloch/zerobloc-mcp,,"Zero-dep AI game studio MCP: 6 3D & 2D starters, level prover, PBR/sprite/SFX/music, GLB audit & QA."
+2027-01-01T02:03:06.314129Z,ca.payhr/marketing,PayHr Marketing,1.0.0,,streamable-http,"Email marketing for small Canadian businesses. AI prepares, a person sends."
+2027-01-01T02:03:15.984859Z,com.efestum/guia-parques,Guía de parques en español,1.0.0,https://github.com/diegoromob/guia-parques-mcp,,"Planea tu día en Disneyland, California Adventure y Universal Hollywood. No oficial, en español."
+2027-01-01T02:07:04.391926Z,io.github.Kit3713/agentmeter,AgentMeter,0.9.4,https://github.com/Kit3713/AgentMeter,,"Check AI plan limits, CPU, memory, disk writes and power, and manage local watchdog alerts."
+2027-01-01T02:13:16.059186Z,cam.forma/mcp,Forma,1.0.0,,streamable-http,"Quote and generate images, video and speech with a prepaid Forma account."
+2027-01-01T02:17:08.098741Z,br.com.speedio/atlas,Speedio Atlas,1.0.0,,streamable-http,"Search Brazilian companies and get B2B contact data, with a quote before any credit is used."
