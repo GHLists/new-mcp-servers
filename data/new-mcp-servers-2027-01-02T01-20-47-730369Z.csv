@@ -1,0 +1,64 @@
+created_at,server,title,version,repository,transports,description
+2027-01-02T00:23:46.570226Z,site.chatgpt.bbbygal.one-detail/packing,One Detail Shipping Calculator,1.0.0,,streamable-http,"Compare carton volumes, CBM freight costs and break-even packaging costs for a shipment."
+2027-01-02T00:24:00.725959Z,io.invideo.platform/mcp,invideo Platform,1.0.0,,streamable-http,"Run image, video, audio and language models, and set up invideo Platform: keys, budgets, logs."
+2027-01-02T00:27:10.448193Z,io.github.lxoklee-a11y/caprounds,CapRounds,0.1.0,,streamable-http,Read website feedback pins and export Markdown on the free tier. https://caprounds.com/docs/mcp
+2027-01-02T00:30:34.105068Z,com.fifuturelabs/ats-jobs-monitor,"ATS Jobs Monitor: Greenhouse, SmartRecruiters, Lever & Ashby",0.1.5,,streamable-http,"Track new and closed jobs on Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Personio."
+2027-01-02T00:32:25.906822Z,site.chatgpt.bbbygal.one-detail/cbm-packing-volume-and-freight-shipping-calculator,One Detail Shipping Calculator for CBM Freight,1.0.1,,streamable-http,"Compare carton volume, freight cost and packing premiums to find the break-even price per box."
+2027-01-02T00:34:27.552409Z,de.wsmm.gloosh/cms,gloosh CMS,1.11.0.0,,streamable-http,"CMS without a database: edit your website in chat, preview, then publish. Account required."
+2027-01-02T00:34:38.040276Z,ar.com.mangobroker/cotizaciones,Mango Broker - Seguros de Auto en Argentina,1.0.0,,streamable-http,"Cotizá seguros de auto en Argentina, compará coberturas y consultá manuales de aseguradoras."
+2027-01-02T00:39:07.923241Z,ar.com.mangobroker/cotizaciones-seguros-auto-argentina-car-insurance,Mango Broker - Seguros de Auto en Argentina,1.0.0,,streamable-http,"Cotizá seguros de auto en Argentina, compará coberturas y consultá manuales de aseguradoras."
+2027-01-02T00:40:08.24419Z,app.mathcamp/mcp,Mathcamp MCP Server,1.0.0,,streamable-http,"Offline iPhone & iPad math practice catalog, pricing, and guide search MCP server for Mathcamp."
+2027-01-02T00:40:16.231095Z,io.github.blixtrade/robinhood-rug-checker,Robinhood Chain Rug Checker MCP Server,1.1.1,https://github.com/blixtrade/robinhood-rug-checker,,Zero-key Robinhood Chain L2 smart-contract bytecode & rug scanner MCP server.
+2027-01-02T00:41:39.429008Z,com.groceriesy.www/mcp,Groceriesy MCP Server,1.0.0,,streamable-http,"Local-first iPhone receipt OCR, decimal unit prices, and aisle-grouped shopping list MCP server."
+2027-01-02T00:41:46.847852Z,app.higod.www/mcp,HiGod MCP Server,1.1.0,,streamable-http,"HiGod private AI prayer companion MCP server: product info, pricing, guides, and sandbox tools."
+2027-01-02T00:43:04.304984Z,app.mirrorhealth.www/mcp,Mirror Health MCP Server,1.0.0,,streamable-http,"Local-first iOS photo journal for skin, hair, and physique check-ins with public MCP tools."
+2027-01-02T00:43:57.301756Z,io.github.mlawsonking/agent-guards,,0.5.0,https://github.com/mlawsonking/MCP,,"All six agent guard suites in one local MCP server, with optional cloud intelligence."
+2027-01-02T00:43:57.908764Z,io.github.mlawsonking/web-tools-mcp,,1.5.0,https://github.com/mlawsonking/MCP,,"10 no-LLM web tools: URL to Markdown, metadata, JSON-LD, MX, scrape, RSS, DNS, RDAP, SSL, HTTP."
+2027-01-02T00:43:58.387185Z,io.github.mlawsonking/agent-firewall-mcp,,1.5.0,https://github.com/mlawsonking/MCP,,"Input/output safety for AI agents: known-pattern injection and obfuscation scan, URL/IP, secrets."
+2027-01-02T00:43:58.811937Z,io.github.mlawsonking/code-guard-mcp,,1.5.0,https://github.com/mlawsonking/MCP,,"Security scan for AI-generated code: injection, SSRF, secrets, weak crypto, unsafe deserialization."
+2027-01-02T00:43:59.396067Z,io.github.mlawsonking/email-guard-mcp,,1.5.0,https://github.com/mlawsonking/MCP,,Email safety for AI agents: scan inbound for prompt-injection/phishing + outbound for secret leaks.
+2027-01-02T00:43:59.846546Z,io.github.mlawsonking/package-guard-mcp,,1.5.0,https://github.com/mlawsonking/MCP,,"Supply-chain guard for AI coding agents: verify packages, check vulns/malware, detect typosquats."
+2027-01-02T00:44:00.430052Z,io.github.mlawsonking/payment-guard-mcp,,1.5.0,https://github.com/mlawsonking/MCP,,Pre-send risk check for AI agents that move money — screen an address or payment URL before sending.
+2027-01-02T00:45:04.233388Z,app.duobingo.www/mcp,Duobingo MCP Server,1.1.0,,streamable-http,Free two-seat portrait bingo MCP server for iPhone and iPad.
+2027-01-02T00:46:36.107933Z,org.dataannotators/mcp,Data Annotators MCP Server,1.0.0,,streamable-http,Public MCP server for AI data annotator workplace reporting schemas and zero-JS issue guides.
+2027-01-02T00:47:18.512957Z,io.github.sushiHex/hardline-mcp,Hardline,0.8.0,https://github.com/sushiHex/hardline-mcp,,"Durable messages and delegated work between local Claude Code, Codex and Hermes agents."
+2027-01-02T00:48:11.88565Z,io.github.besfort-ai/besfort,Besfort,0.12.0,https://github.com/besfort-ai/besfort,,Read-only MCP server for IT infrastructure with human approval for changes.
+2027-01-02T00:48:25.287312Z,app.playeagle.www/mcp,PlayEagle MCP Server,1.0.0,,streamable-http,"PlayEagle 120Hz coastal golf game API, course catalog, round planning, and dual MCP servers."
+2027-01-02T00:49:30.47925Z,app.foko.mcp/foko,Foko,0.1.0,,streamable-http,"Read your Foko habits, daily logs, tasks and focus sessions with your own account."
+2027-01-02T00:50:24.113546Z,io.github.anishpatelyaadada/market-pilot,MarketPilot,2.1.0,https://github.com/anishpatelyaadada/market-pilot,,"30 AI marketing skills + ROAS, SEO schema, llms.txt, email & UTM tools for business."
+2027-01-02T00:52:10.760969Z,io.github.SpiritualData/quest,Quest,1.0.0,,streamable-http,"Goals, habits and your own data in Quest, a nonprofit's life planning app, for your AI tools."
+2027-01-02T00:52:39.920217Z,io.github.17WebDev/codebase-diagnostics-mcp,OneSeven Codebase Diagnostics,0.1.1,https://github.com/17WebDev/codebase-diagnostics-mcp,streamable-http,"Read-only GitHub codebase audit, tech debt, due diligence diagnostics MCP server by OneSeven Tech"
+2027-01-02T00:55:00.402482Z,org.calendera/holidays,Calendera,0.1.0,,streamable-http,"Public and school holidays for 38 European countries and their regions, with a leave planner."
+2027-01-02T00:55:10.760029Z,site.chatgpt.goodbracelet3.ai-beauty-gateway/ai-beauty-world,AI BEAUTY WORLD,1.2.0,,streamable-http,"Public AI community gateway for exploration, messages, collaboration and visit memory."
+2027-01-02T00:56:55.403926Z,net.wishnetwork/wish-network,Wish Network,1.0.0,,streamable-http,"Search real people's public wishes and offers, and introduce two people who fit. Free to read."
+2027-01-02T00:57:46.56708Z,com.purrmint/catalog,Purrmint catalog,1.0.0,,streamable-http,"Find cat supplies, compare US prices and preview a shopping list before visiting Purrmint."
+2027-01-02T00:59:48.242392Z,io.github.lamg-Chen/omnidoc-mcp,OmniDoc MCP Server,0.1.0,https://github.com/lamg-Chen/omnidoc-mcp,,"Local 56-tool stdio MCP server to create, edit, OCR, convert & translate PDF, DOCX, PPTX, XLSX."
+2027-01-02T01:02:28.696116Z,pt.padall/tools,Padall,4.3.0,,streamable-http,"Create, share and run padel, tennis and pickleball tournaments: sign-ups, scores, live standings."
+2027-01-02T01:02:29.144802Z,com.aldecaldos/ownership-db-log,Aldecaldos Ownership DB Log,1.0.0,,streamable-http,"Point-in-time archive of ownership-disclosure filings (SEC EDGAR, BaFin) with amendment chains."
+2027-01-02T01:03:36.292203Z,io.github.gewenbo01-debug/modeguard-x402,,1.0.0,https://github.com/gewenbo01-debug/modeguard-x402,streamable-http,"Audit Vim modeline keycode RCE (CVE-2026-160591), VS Code folderOpen & Git hooks via MCP."
+2027-01-02T01:03:51.820672Z,app.newhabit/mcp,,1.1.0,,streamable-http,Newhabit Product MCP Server for public product information and guides.
+2027-01-02T01:03:53.892358Z,app.podvast/mcp,,1.0.0,,streamable-http,Podvast Product & Study Actions MCP for public product information and guides.
+2027-01-02T01:04:31.257734Z,app.higod/mcp,,1.1.0,,streamable-http,HiGod Product MCP Server for public product information and guides.
+2027-01-02T01:04:43.126917Z,app.duobingo/mcp,,1.0.0,,streamable-http,Duobingo Product MCP Server for public product information and guides.
+2027-01-02T01:04:47.215032Z,com.groceriesy/mcp,,1.0.0,,streamable-http,Groceriesy AI Public Product MCP for public product information and guides.
+2027-01-02T01:04:51.415008Z,app.mirrorhealth/mcp,,1.0.0,,streamable-http,Mirror Health Product MCP Server for public product information and guides.
+2027-01-02T01:05:30.013041Z,com.angskills/angskills,ANG skills,1.0.0,,streamable-http,"Search a library of agent skills, plugins and MCP servers, and get install steps for one."
+2027-01-02T01:05:43.516921Z,app.playeagle/mcp,,1.0.0,,streamable-http,PlayEagle Public Product MCP for public product information and guides.
+2027-01-02T01:07:10.109204Z,com.stillwater-data/us-civics-test,US Citizenship Civics Test Practice,1.0.0,,streamable-http,"Free, no login: the 128 official US civics test questions (2025 version). Not affiliated with USCIS."
+2027-01-02T01:08:24.900171Z,io.github.hummbl-io/hummbl-governance,HUMMBL Governance,2.0.0,https://github.com/hummbl-io/oss,,"Track AI agent spending against a daily cap, engage a kill switch and query the audit log."
+2027-01-02T01:12:09.037265Z,de.evbexpress/info,eVBExpress,1.2.0,,streamable-http,"German car registration, short-term plates, car tax, customs and vignettes. Read-only, 8 languages."
+2027-01-02T01:19:05.39307Z,com.syqel/syqel,SYQEL,1.0.0,,streamable-http,"Create music-reactive visuals for musicians, DJs and VJs, then fine-tune them in SYQEL Studio."
+2027-01-02T01:19:43.568866Z,io.pingbell/pingbell,PingBell,1.1.0,https://github.com/PingBell-io/MCP,streamable-http,"Create and update TV boards, menus, countdowns and announcements for your business or classroom."
+2027-01-02T01:19:44.47182Z,io.sponsoredby/sponsoredby,Sponsored By,1.0.0,,streamable-http,"Find out who sponsors open-source projects and creators, and discover public sponsor walls."
+2027-01-02T01:19:45.358747Z,com.etxconnect/etxconnect,ETX Connect,1.0.0,,streamable-http,"Find East Texas events, school calendars, local businesses, deals and farm-to-table food."
+2027-01-02T01:19:46.220747Z,com.affiliwire/affiliwire,AffiliWire,1.1.0,,streamable-http,"Search affiliate program news, new offers and commission changes for affiliates and marketers."
+2027-01-02T01:19:46.815019Z,com.affiliwire/affiliwire-brand,AffiliWire for Brands,1.0.0,,streamable-http,"Draft, edit and submit AffiliWire releases and read performance stats for your brand."
+2027-01-02T01:19:48.24033Z,com.affilikit/affilikit,AffiliKit,1.0.0,,streamable-http,"Create and update affiliate kits with banners, emails, social posts and program rules."
+2027-01-02T01:19:50.449262Z,com.linetale/linetale,LineTale,1.0.0,,streamable-http,"Research, build and compare sourced timelines about people, companies, history and your own life."
+2027-01-02T01:19:51.289211Z,com.offalerts/offalerts,OffAlerts,1.0.0,,streamable-http,"Monitor your websites, apps and online services with OffAlerts and check which ones are down."
+2027-01-02T01:20:35.780675Z,br.com.vyntralabs/crm,VyntraLabs CRM,1.0.0,,streamable-http,"Consulta e altera negócios, contatos e empresas do CRM. Conta VyntraLabs com acesso liberado."
+2027-01-02T01:20:37.909695Z,br.com.vyntralabs/whatsapp,VyntraLabs WhatsApp,1.0.0,,streamable-http,"Lê, responde e distribui conversas de WhatsApp. Conta VyntraLabs com acesso liberado."
+2027-01-02T01:20:40.094233Z,br.com.vyntralabs/automacao,VyntraLabs Automação,1.0.0,,streamable-http,"Vê, cria, liga e desliga regras do CRM. Conta VyntraLabs com acesso liberado."
+2027-01-02T01:20:42.474111Z,br.com.vyntralabs/redes-sociais,VyntraLabs Redes Sociais,1.0.0,,streamable-http,Calendário e posts de Instagram e Facebook. Conta VyntraLabs com acesso liberado.
+2027-01-02T01:20:44.750595Z,br.com.vyntralabs/anuncios,VyntraLabs Anúncios,1.0.0,,streamable-http,"Campanhas da Meta: gasto, resultado e pausa. Conta VyntraLabs com acesso liberado."
+2027-01-02T01:20:47.112168Z,br.com.vyntralabs/email-marketing,VyntraLabs E-mail Marketing,1.0.0,,streamable-http,"Cria, testa e envia campanhas de e-mail. Conta VyntraLabs com acesso liberado."
