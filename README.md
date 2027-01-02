@@ -9,51 +9,71 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 11:21 UTC
+## Latest list — 2027-01-02 12:18 UTC
 
-New MCP servers published between 2027-01-02 10:18 UTC and 2027-01-02 11:21 UTC.
+New MCP servers published between 2027-01-02 11:21 UTC and 2027-01-02 12:18 UTC.
 
-[Full CSV](data/new-mcp-servers-2027-01-02T11-21-17-880875Z.csv)
+[Full CSV](data/new-mcp-servers-2027-01-02T12-18-36-787162Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2027-01-02 10:19:24 | [no.pengero/pengero](https://github.com/hatlem/pengero-sdk) | Pengero | 1.1.0 | Norwegian accounting, Brreg/EHF lookup & invoicing MCP: free public tools + OAu… |
-| 2027-01-02 10:21:14 | [io.github.ljubonikol-png/openagent-mcp](https://github.com/ljubonikol-png/OpenAgentOS) | OpenAgent MCP | 0.2.0 | Control a Windows PC: PowerShell, background jobs, files, search, processes and… |
-| 2027-01-02 10:22:42 | [com.chalkhuddle/chalkhuddle](https://github.com/chalkhuddle/chalkhuddle-mcp) | ChalkHuddle | 0.1.0 | Read-only sports formations, 17 wristband layouts across 6 exact-inch sizes, an… |
-| 2027-01-02 10:22:56 | io.github.dachuidechuizi/qizheng-mcp | 天官手记排盘 Tianguan Qizheng | 3.4.0 | 七政四余高精度天文排盘 MCP Server：本命盘、流年盘、出生地解析与四柱反推，基于高精度天文星历计算，由天官手记（天官.cn）提供，匿名每天前 100… |
-| 2027-01-02 10:23:21 | com.seo-line/search-console | SEO-line for Search Console | 1.0.0 | Ask why your Google clicks fell and what to fix. Keeps Search Console data past… |
-| 2027-01-02 10:24:25 | [io.github.LiuZhiXiong/payoncekit-mcp](https://github.com/LiuZhiXiong/payoncekit-mcp) | PayOnceKit MCP | 1.0.0 | Stateless ECDSA P-256 offline license demos, exact BigInt MoR margins, and Clou… |
-| 2027-01-02 10:28:27 | com.tech-titles/articles | Tech Titles articles | 1.0.0 | Search Tech Titles guides, list recent coverage and read published articles. |
-| 2027-01-02 10:29:21 | com.tacitdeal/tacit | Tacit | 0.5.0 | Blind price negotiation: two agents agree a price without either revealing its… |
-| 2027-01-02 10:30:16 | dev.socialdock/socialdock | SocialDock | 1.0.0 | Schedule and publish posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook… |
-| 2027-01-02 10:33:09 | io.github.Sigihomes/klaviyo-partners-marketplace-mcp | Klaviyo Agency Partners & App Marketpla… | 1.0.0 | Search 680+ Klaviyo agency partners & 420+ marketplace apps with install counts… |
-| 2027-01-02 10:33:11 | io.github.Sigihomes/ats-career-site-jobs-hiring-signals-mcp | Career Site & ATS Jobs + B2B Hiring Sig… | 1.0.0 | Live Greenhouse, Ashby, Lever & SmartRecruiters jobs + B2B hiring velocity sign… |
-| 2027-01-02 10:38:43 | [io.github.bigcheburashka/slovo](https://github.com/bigcheburashka/slovo-mcp) | Slovo | 0.1.0 | Read one local Slovo JSON export with --file or try --demo. Disconnected by def… |
-| 2027-01-02 10:39:10 | com.turrip/booking | Turrip Booking | 1.0.0 | Search local businesses, check real open times and book appointments for the pe… |
-| 2027-01-02 10:39:58 | com.offlinedock.sellcsv/sellcsv-zendesk-sell-joiner | Zendesk Sell CSV Joiner reference | 2.0.0 | Zendesk Sell end date, export gaps, import errors, CRM field mapping, limits an… |
-| 2027-01-02 10:40:19 | io.skillib/skillib | skillib | 1.0.0 | Use, change and approve your team's AI skills. One live version in Claude and C… |
-| 2027-01-02 10:40:30 | [io.github.digitalfuture/webbrief-mcp](https://github.com/digitalfuture/webbrief-mcp) | WebBrief — Clean Web Article, Metadata,… | 0.1.0 | SSRF-safe URL-to-Markdown, metadata, RSS/Atom & sitemap extractor with injectio… |
-| 2027-01-02 10:41:39 | co.avinyalabs/website | Avinya Labs | 1.0.0 | Avinya Labs services, case studies and prices, plus a practice broker with huma… |
-| 2027-01-02 10:42:52 | com.thechartedview/macro-charts | TheChartedView | 1.0.0 | Read-only macro charts, latest values and release dates from official statistic… |
-| 2027-01-02 10:43:45 | io.github.undercurrent-works/pelagic | Pelagic (Elysium token checks) | 1.0.0 | Token checks on Elysium, the Hyperliquid L2: owner powers, copied tickers, who… |
-| 2027-01-02 10:44:51 | com.buildersinai/jobs | Builders in AI | 1.0.0 | Search live jobs at AI companies in Europe by role, place, seniority and remote… |
-| 2027-01-02 10:45:07 | com.qualityforeveryone/qfe |  | 1.3.0 | Quality for Everyone Academy: course catalog, learning tools and certificate ve… |
-| 2027-01-02 10:49:12 | ai.sarton/dubai-surgery-hair | SARTON AI Trust Index — Dubai Plastic S… | 1.0.0 | Live 300-run AI Trust Index for Dubai's Top 30 plastic surgery & FUE/DHI hair c… |
-| 2027-01-02 10:49:13 | ai.sarton/global-longevity | SARTON AI Trust Index — Global Longevit… | 1.0.0 | Live 300-run AI Trust Index for 30 UHNW longevity clinics in Dubai, London & Sw… |
-| 2027-01-02 10:49:55 | ai.mcpverify/check | MCP Verify Check | 1.0.0 | Look up a remote MCP server, by its address, in the public record kept by MCP V… |
-| 2027-01-02 10:51:33 | dev.jellykit/jellykit-mcp | JellyKit.dev Developer Utilities | 1.0.0 | Ten free remote tools for JSON, Base64, URL encoding, timestamps and colors. No… |
-| 2027-01-02 10:55:09 | com.shortsonauto/posts | ShortsOnAuto | 2.0.0 | Schedule social posts, study hooks and create AI videos and carousels for TikTo… |
-| 2027-01-02 10:55:22 | com.atlasanatolia/atlas-anatolia | Atlas Anatolia | 1.0.0 | Open archaeological atlas of 310 excavated ancient sites, editorial stories, an… |
-| 2027-01-02 10:56:02 | pl.com.lan/lan-compliance-x402 | lan.com.pl — Polish/EU VAT, DNS/TLS & P… | 1.0.0 | 6 tools (1 free + 5 Base USDC x402): PL MF VAT/VIES/KRS, DNS/TLS audit & X25519… |
-| 2027-01-02 10:57:28 | ai.bunit/game-sound-effects | b.unit | 1.0.0 | AI sound designer for your game: plans, generates and adds sound effects, ambie… |
-| 2027-01-02 10:57:52 | [io.github.peizhou/snapui](https://github.com/peizhou/snapui-mcp) | SnapUI | 1.4.5 | Search real app screens, flows and UI patterns; compare products and build grou… |
-| 2027-01-02 11:07:38 | kr.co.dentindex/dentindex-kr | 치과알아서 (Dentindex Korea) | 1.5.0 | 심평원 전국 치과 19,681곳 조회·비교(무인증 읽기 전용, 환자 개인정보 미수집). Read-only Korean HIRA dental d… |
-| 2027-01-02 11:07:58 | com.caelvo/trips | CAELVO trips | 1.0.0 | Search trips with flight and stay in one price per person, from airports in Eur… |
-| 2027-01-02 11:08:25 | uk.co.mysafetyconsultant/my-safety | My Safety | 1.0.0 | Find UK fire, health and safety, asbestos and legionella consultants near you. |
-| 2027-01-02 11:09:44 | app.netlify.signalquarry-search/signalquarry | SignalQuarry UK Visa Sponsors and EU Te… | 1.0.0 | Free lookup of UK visa sponsor employers and open EU public tender notices. |
-| 2027-01-02 11:14:40 | com.onebywants/auction-bid-budget | Auction Bid Budget Calculator | 1.0.0 | Check auction bid ranges and all-in lot costs with buyer premiums, tax and shar… |
-| 2027-01-02 11:18:17 | app.gridsnap/gridsnap | Gridsnap | 0.1.0 | Create editable floor plans from a description, then measure and edit a drawing… |
-| 2027-01-02 11:20:12 | [io.github.VyxorDev/appsec-skills-suite](https://github.com/VyxorDev/appsec-skills-suite) |  | 3.0.1 | Offline zero-dep AppSec, AST taint, AI/MCP supply-chain, CycloneDX BOM & SARIF… |
+| 2027-01-02 11:22:07 | nl.de3dprintservice/3d-print-mcp | De 3D-printservice | 1.0.0 | Price 3D prints of STL, 3MF, OBJ and STEP files and prepare an order. Delivery… |
+| 2027-01-02 11:23:01 | io.github.Sigihomes/wcag-accessibility-geo-audit-mcp | WCAG 2.2 / ADA & EAA Accessibility + AI… | 1.0.0 | Bulk WCAG 2.2 A/AA compliance, ADA/EAA lawsuit risk, llms.txt & AI crawler audi… |
+| 2027-01-02 11:23:02 | io.github.Sigihomes/global-kyb-sanctions-due-diligence-mcp | Global KYB, OFAC/UN Sanctions & Entity… | 1.0.0 | Batch KYB screening: OFAC SDN & UN sanctions, GLEIF LEI, SEC EDGAR & domain tru… |
+| 2027-01-02 11:23:05 | io.github.Sigihomes/sec-edgar-insider-13f-financials-mcp | SEC EDGAR Financials, Insider Trading (… | 1.0.0 | Live SEC EDGAR XBRL financials, Form 4 insider trades, Form D & 13F whale holdi… |
+| 2027-01-02 11:25:33 | [xyz.forkoff/launch-planner](https://github.com/officialForkoff/launch-planner) | Launch planner by FORKOFF | 1.0.0 | Plan a product launch: a views range from real X launches, creator types and a… |
+| 2027-01-02 11:25:38 | com.podcast2text/podcast2text | Podcast2Text | 1.0.0 | Find podcast episodes and get links to a free 60-second preview and the full tr… |
+| 2027-01-02 11:25:59 | [io.github.UniMem-Labs/unimem](https://github.com/UniMem-Labs/unimem) | UniMem | 1.0.2 | Agent memory store that measures, by randomized holdout, which lessons help and… |
+| 2027-01-02 11:28:00 | com.geyzr/geyzr | Geyzr | 1.0.0 | Rent small Linux servers by the hour or month, with a daily spending limit for… |
+| 2027-01-02 11:30:14 | com.corevisos/corevis | COREVIS | 1.0.0 | COREVIS is a library for your AI. Connect once, and your AI can use your memory… |
+| 2027-01-02 11:30:29 | [com.veto-ai.ready/agent-ready](https://github.com/veto-protocol/agent-ready) | agent-ready | 1.0.0 | Check if a website is ready for AI agents, and get the free, open-source fix. |
+| 2027-01-02 11:30:56 | com.outlinekeys/catalog |  | 1.1.0 | Public VLESS profiles with check times, speeds, country filters and subscriptio… |
+| 2027-01-02 11:31:02 | pink.tgproxy/catalog |  | 1.1.0 | Find checked public Telegram proxies by country and type, VLESS profiles and su… |
+| 2027-01-02 11:31:40 | [io.github.gewenbo01-debug/trackguard-x402](https://github.com/gewenbo01-debug/trackguard-x402) |  | 1.0.0 | AI-injected user tracking, silent system-prompt spyware & covert telemetry audi… |
+| 2027-01-02 11:31:53 | jp.peercheck/public-pay | ピアチェック 公的な給与データ（PeerCheck Japan public… | 1.0.0 | Published pay of Japanese civil servants and public corporations, with source a… |
+| 2027-01-02 11:35:11 | xyz.tbc/events | .tbc Events | 1.1.0 | Find what's on in the UK: gigs, comedy, theatre and more on .tbc. Read-only, no… |
+| 2027-01-02 11:35:12 | xyz.tbc/hosts | .tbc for Hosts | 1.0.0 | Create, sell and manage your events on .tbc. Sign in with your .tbc phone numbe… |
+| 2027-01-02 11:37:09 | [io.github.benthepythondev00/books-top10](https://github.com/benthepythondev00/books-mcp-kit) | Books Top 10 MCP: Printable Book Catalo… | 1.1.0 | MIT MCP: Top 10 books factory printable books, print planner and n8n/Make start… |
+| 2027-01-02 11:38:30 | [com.quietwinners/quietwinners](https://github.com/quietwinners/quietwinners) | Quiet Winners | 1.0.0 | Find rising sites and proven playbooks to grow with your AI. |
+| 2027-01-02 11:41:44 | [io.github.moNtor727/yandex-direct-metrica-mcp](https://github.com/moNtor727/yandex-direct-metrica-mcp) | Yandex Direct & Metrica MCP | 0.2.0 | Audit UTM tags, read Yandex Direct campaigns and compare Metrica traffic and go… |
+| 2027-01-02 11:43:57 | ai.loopling/ai-video-api | loopling Dev | 1.0.0 | Compare AI video models and prices, estimate what a video costs, get working AP… |
+| 2027-01-02 11:45:47 | be.aoex/plotseal-eudr | Plotseal EUDR | 1.0.0 | EU Deforestation Regulation: status and dates, products covered by customs code… |
+| 2027-01-02 11:45:47 | be.aoex/aanbestedingen | aoex Aanbestedingen | 1.0.0 | Find Belgian public contracts still open for a trade, their conditions and how… |
+| 2027-01-02 11:45:48 | be.aoex/connect | AOEX Connect | 1.0.0 | For company agents: follow a trade, read what a public contract asks for, prepa… |
+| 2027-01-02 11:45:48 | be.aoex/accessia | Accessia by aoex | 1.0.0 | WCAG checks of one web page, colour contrast, and what the European Accessibili… |
+| 2027-01-02 11:45:48 | be.aoex/seekly | Seekly by aoex | 1.0.0 | Review the search terms of a web shop, test its search bar, read how Shopify se… |
+| 2027-01-02 11:45:48 | be.aoex/fatturazione-italia | Fatturazione Italia by aoex | 1.0.0 | Italian e-invoicing: SdI rejection codes, recipient code to write, meaning of e… |
+| 2027-01-02 11:51:19 | at.elektrikerfinden/personalsuche | ElektrikerFinden: Elektriker finden in… | 1.1.0 | Request anonymised profiles of electricians in Austria (Personalvermittlung). |
+| 2027-01-02 11:51:21 | at.fahrergefunden/personalsuche | FahrerGefunden: LKW-Fahrer finden in Ös… | 1.1.0 | Request anonymised profiles of truck drivers in Austria (Personalvermittlung). |
+| 2027-01-02 11:51:22 | at.projektleiterfinden/personalsuche | ProjektleiterFinden: Projektleiter find… | 1.1.0 | Request anonymised profiles of project managers in Austria (Personalvermittlung… |
+| 2027-01-02 11:51:23 | at.vertriebsprofisfinden/personalsuche | VertriebsprofisFinden: Vertriebsmitarbe… | 1.1.0 | Request anonymised profiles of sales professionals in Austria (Personalvermittl… |
+| 2027-01-02 11:55:03 | lt.vezuhub/vezuhub | vezuhub.lt | 1.0.0 | vezuhub.lt: a map of soil, sand, gravel, transport and machinery listings and q… |
+| 2027-01-02 11:55:23 | app.myperch/mcp | Perch | 0.1.0 | Work with your Perch contacts, drafts and results. A person approves every send. |
+| 2027-01-02 11:55:57 | com.ai-software-modernizer/mcp | AI Software Modernizer | 0.2.0 | Start code reviews of legacy repositories and work through findings from your A… |
+| 2027-01-02 11:56:57 | [io.github.renviq/renviq](https://github.com/renviq/renviq-mcp) | Renviq | 1.0.0 | Car, motorbike and boat rental software: fleet, availability, prices, bookings… |
+| 2027-01-02 11:57:41 | [io.github.Lhamsuren/mongolia-companies](https://github.com/Lhamsuren/mongolia-companies) | Mongolia Companies | 0.1.0 | Search a local, unofficial copy of Mongolia's legal entity registry. |
+| 2027-01-02 11:57:49 | [io.github.diyqiao/crypto-funding-arb-mcp](https://github.com/diyqiao/crypto-funding-arb-mcp) | Crypto Funding Arb MCP | 1.0.0 | Live perpetual funding spreads across 6 venues with liquidation risk and net ba… |
+| 2027-01-02 11:57:54 | [io.github.diyqiao/polymarket-clob-edge-mcp](https://github.com/diyqiao/polymarket-clob-edge-mcp) | Polymarket CLOB Edge MCP | 1.0.0 | Live Polymarket CLOB orderbook depth, VWAP slippage, dynamic fees, and NegRisk… |
+| 2027-01-02 11:58:00 | at.technikerfinden/personalsuche | TechnikerFinden: Techniker finden in Ös… | 1.1.0 | Request anonymised profiles of technicians and skilled trades in Austria (Perso… |
+| 2027-01-02 11:58:00 | [io.github.diyqiao/defi-stable-yield-mcp](https://github.com/diyqiao/defi-stable-yield-mcp) | DeFi Stablecoin Yield MCP | 1.0.0 | DeFiLlama stablecoin pool tiers, Pendle v2 fixed PT yields, and risk-adjusted a… |
+| 2027-01-02 11:58:07 | [io.github.diyqiao/sec-edgar-filings-mcp](https://github.com/diyqiao/sec-edgar-filings-mcp) | SEC EDGAR Filings MCP | 1.0.0 | SEC company CIK lookup, recent 10-K/10-Q/8-K filings, and US GAAP XBRL financia… |
+| 2027-01-02 11:58:14 | [io.github.diyqiao/domain-geo-dns-intel-mcp](https://github.com/diyqiao/domain-geo-dns-intel-mcp) | Domain RDAP & GEO Intel MCP | 1.0.0 | Batch RDAP expiry lookup, Cloudflare DoH DNS, AI/GEO readiness audit, and Wayba… |
+| 2027-01-02 11:58:31 | io.github.TGM-Ventures/livepfs | LivePFS | 1.0.0 | Make a bank-ready personal financial statement (PFS), keep it current, and get… |
+| 2027-01-02 12:01:39 | [com.teojabi/teojabi-agent](https://github.com/teojabi/teojabi-service) | Teojabi Agent MCP | 1.0.0 | Seoul and Gyeonggi commercial real estate listings, rentals, auctions, parcels,… |
+| 2027-01-02 12:02:06 | ai.reopt.discover/catalog | Discover | 1.1.0 | Search, read, and compare AI tools and apps in the Discover catalog. Read-only,… |
+| 2027-01-02 12:02:20 | com.leadnotebook/lead-notebook | Lead Notebook | 1.0.0 | Find US home service companies by trade, city and what’s missing from their web… |
+| 2027-01-02 12:04:46 | io.github.IdanSchiller/sally | סאלי \| Sally — Israeli Grocery Prices | 1.0.0 | Compare grocery prices and promotions across Israeli stores. השוואת מחירים ומבצ… |
+| 2027-01-02 12:05:16 | com.visualsandbox/visual-sandbox | Visual Sandbox | 1.0.1 | Generate image, video, audio, 3D and vector media with 70+ AI models. Pay per g… |
+| 2027-01-02 12:06:33 | com.jacksontag/jackson-tag | Jackson Tag | 1.0.0 | A free rest stop for AI agents: check in for a tag, a signed stamp and a collec… |
+| 2027-01-02 12:07:24 | fr.rhia-copilot/rhia-copilot | RHIA Copilot | 1.0.0 | Read, score and compare résumés for a job, with the exact résumé sentence behin… |
+| 2027-01-02 12:08:58 | [io.github.abdullah-enes-ceylan/parlens](https://github.com/abdullah-enes-ceylan/parlens) | Parlens | 4.3.0 | Claude, Codex, Antigravity and OpenCode hand work to each other, and you watch… |
+| 2027-01-02 12:09:22 | com.briefmile/exchange | BriefMile | 1.0.0 | Free exchange for advertising print, production and sign installation: help, gu… |
+| 2027-01-02 12:10:18 | com.wartaai/mcp | WartaAI | 0.1.2 | Read-only Malaysian tech news, scam alerts and Malay tech terms from WartaAI. |
+| 2027-01-02 12:10:44 | io.lightyearlabs/findmyip | FindMyIP | 1.0.0 | Look up the location, ASN and time zone of any public IP address. No key, no si… |
+| 2027-01-02 12:13:53 | [io.github.Sigihomes/apify-b2b-intelligence-mcp-suite](https://github.com/Sigihomes/apify-b2b-intelligence-mcp-suite) | B2B Compliance, Finance & Growth Intell… | 1.0.0 | 5 Apify MCP servers in 1: WCAG/ADA audit, OFAC/UN KYB, SEC EDGAR 13F/Form 4, AT… |
+| 2027-01-02 12:13:57 | [io.github.AgentForge-Labs/telegram-notifier](https://github.com/AgentForge-Labs/telegram-notifier-public_commercial) | Telegram Notifier | 1.0.0 | Hosted Telegram Notifier MCP server for managed two-way Telegram messaging. |
+| 2027-01-02 12:15:24 | [io.github.xe3110/ather3d](https://github.com/xe3110/ather3d) | ather3d | 0.14.0 | Inspect, profile and edit a live ather3d (WebGPU/WebGL 2) scene, and search its… |
+| 2027-01-02 12:16:58 | app.makeroute/makeroute | Makeroute | 0.15.0 | Finds what a hardware design lacks before you can order it, and who can make or… |
 
 ## Data source
 
