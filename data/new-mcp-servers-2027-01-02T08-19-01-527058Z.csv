@@ -1,0 +1,38 @@
+created_at,server,title,version,repository,transports,description
+2027-01-02T07:21:12.977367Z,ai.membershipmcp/membership-mcp,Membership MCP,1.0.0,,streamable-http,"Look up and manage your WordPress membership site from ChatGPT, Claude or Cursor."
+2027-01-02T07:22:06.523658Z,io.github.s0fractal/warrant,Warrant,3.0.0a19,https://github.com/s0fractal/warrant,,"Who accepted a piece of agent work, who objected: signed records any reader can recompute."
+2027-01-02T07:22:45.515298Z,money.spendify/spendify,Spendify,1.0.0,,streamable-http,"Ask about your real spending, budgets, bills and debts in Spendify. Sign in with OAuth."
+2027-01-02T07:23:22.692145Z,io.github.iced7/memory-ferry,,2.0.1,https://github.com/iced7/memory-ferry,,"Local-first, folder-synced long-term memory and reusable skills for AI agents."
+2027-01-02T07:26:03.433477Z,io.github.nanda-thant/sekkei2md,sekkei2md,0.1.1,https://github.com/nanda-thant/sekkei2md,,Reads Japanese grid-paper Excel design docs (設計書) as Markdown or JSON and diffs two versions.
+2027-01-02T07:29:00.612055Z,io.github.xwang152-jack/wechat-official-account-mcp,WeChat Official Account,3.1.1,https://github.com/xwang152-jack/wechat-official-account-mcp,,"Manage a WeChat Official Account: drafts, publishing, media, followers, comments and analytics."
+2027-01-02T07:32:59.815474Z,io.github.itselfnotyou/rewak,رواق — Ruwaq,1.0.0,,streamable-http,"Search the رواق Arabic design library, open any entry in full, browse sections, read today's issue."
+2027-01-02T07:41:52.855115Z,com.koerslab/koerslab,Koerslab,1.0.0,,streamable-http,"Crypto indexes on your own exchange, via AI apps. A tool, not investment advice."
+2027-01-02T07:44:54.566229Z,biz.numenore.ttokttokcard/mcp,TtokTtokCard (제로명함) — Business Card MCP,1.0.0,,streamable-http,"Read-only business card search, phone lookup, AI company research & My Card access via OAuth 2.1."
+2027-01-02T07:46:44.785836Z,de.ddnss.quarrydata/quarry-data-api,Quarry Data API,1.0.0,,streamable-http,"S&P 500, SEC EDGAR and GPU pricing data via MCP; free lookup tools plus x402 paid calls."
+2027-01-02T07:47:59.204846Z,run.openbrowser/openbrowser,Open Browser,1.0.0,,streamable-http,"Opens public web pages in a real browser. Reads, compares and watches prices, stock and dates."
+2027-01-02T07:50:24.62846Z,com.cheapestsubs/finops-radar,AI & Cloud FinOps Radar,1.0.0,,streamable-http,"Compare global AI subscriptions, LLM API pricing & drift, GPU/VPS sizing, and model consistency."
+2027-01-02T07:51:12.053921Z,ai.paperedit/paperedit,PaperEdit,1.0.0,,streamable-http,"Search video transcripts, review clips and save captioned drafts in your PaperEdit workspace."
+2027-01-02T07:51:26.015152Z,com.klofity/wardrobe,Klofity Wardrobe,1.0.0,,streamable-http,"Your own digital wardrobe: find pieces, get outfit ideas, plan days and pack trips."
+2027-01-02T07:52:27.03146Z,com.millionswipe/millionswipe,MillionSwipe — 500+ Real Business Ideas MCP,1.0.0,https://github.com/1alexander-ai/millionswipe,streamable-http,"Zero-login MCP server for 500+ cited business ideas, adaptive taste learning, and idea pitches."
+2027-01-02T07:53:49.188707Z,net.birdbuild/birdbuild,BirdBuild,2.0.0,,streamable-http,"Build and run websites, shops, bookings, newsletters and contacts in your BirdBuild account."
+2027-01-02T07:54:21.31244Z,dev.workers.xrpl-agent-tools.vouchline/vouchline,Vouchline,1.0.0,,streamable-http,"Trust layer for AI agent payments on XRPL: payee checks, payment proof, Bitcoin-anchored receipts."
+2027-01-02T07:56:26.376557Z,com.shotvista/shotvista,ShotVista,1.1.0,,streamable-http,"Real estate photo compliance (MLS/AB-723/EU AI Act), free HDR merge, copy & shoot pricing."
+2027-01-02T07:56:27.809731Z,co.getcookies/getcookies,GetCookies,2.0.0,,streamable-http,"Live GDPR cookie & Consent Mode v2 scanner, setup guides, and OAuth 2.1 banner management."
+2027-01-02T08:00:29.259529Z,io.github.p1v2/ridnia,Ridnia: family tree,0.5.1,https://github.com/p1v2/ridnia,,"Edit your family tree (GEDCOM) by talking to an AI. Local, undoable, keeps living people private."
+2027-01-02T08:00:39.496682Z,ru.foxgrid/foxgrid,FoxGrid,1.0.0,,streamable-http,"FoxGrid: grid bot for T-Invest MOEX futures. Status, positions, signals, journal, budget."
+2027-01-02T08:04:33.786756Z,io.github.deandalianis/climate-diary,Climate Diary,0.1.0,https://github.com/deandalianis/climate-diary,,"Yearly climate records and trends by country, from Climate Diary's published data."
+2027-01-02T08:05:07.591162Z,io.github.lrw98/pacequant-uk-racing-mcp,PaceQuant UK & Ireland Horse Racing Fair Odds,1.0.0,https://github.com/lrw98/uk-racing-oos-calibration-sample,streamable-http,"UK & Ireland horse racing fair odds, pre-race SHA-256 scoreboard & free R1 previews (18+ stats)."
+2027-01-02T08:05:08.626377Z,io.github.lrw98/pacequant-hk-racing-mcp,PaceQuant Hong Kong Horse Racing Data,1.0.0,https://github.com/lrw98/hk-racing-10season-track-draw-bias,streamable-http,"Hong Kong racing fair odds, Sha Tin & Happy Valley draw bias & audited track record (18+ stats)."
+2027-01-02T08:06:39.127134Z,io.github.monxley/wardmem,wardmem,0.8.1,https://github.com/monxley/wardmem,,"Security-first, local-first shared memory for AI agents: Markdown, trust levels, quarantine."
+2027-01-02T08:06:40.262615Z,io.github.monxley/wardgate,Wardgate,0.7.0,https://github.com/monxley/wardgate,,Rust security gateway for AI agents and MCP servers with YAML policies and Linux sandboxing.
+2027-01-02T08:06:50.739986Z,com.lowlisted/marketplace,Lowlisted,1.0.0,,streamable-http,"Search Facebook Marketplace listings in the US, the EU and Israel."
+2027-01-02T08:06:54.338209Z,com.threaver/vulnerabilities,Threaver,1.0.0,,streamable-http,"Check if a CVE is exploited, what fixes it, what to patch first, and what is in a Patch Tuesday."
+2027-01-02T08:09:22.944781Z,io.github.ABHINAVMATHAROO/kyu,KYU AI Labs,0.3.0,,streamable-http,"Plan user interviews from chat: draft hypotheses, screeners and interview guides in KYU AI Labs."
+2027-01-02T08:09:25.444427Z,io.github.Boundless2026/feedmesh,FeedMesh,0.1.0,,streamable-http,"Write, check and plan social media posts. Wrong prices are stopped and you approve each post."
+2027-01-02T08:09:39.975425Z,me.reefwith/reef,,3.17.0,https://github.com/diepzee/reef,streamable-http,Save and retrieve readable notes and files in your personal and shared spaces.
+2027-01-02T08:12:54.244433Z,com.localbusinessnow/local-business-now,Local Business Now,1.0.0,,streamable-http,Search local businesses in any city and manage your own listings via MCP.
+2027-01-02T08:14:27.697748Z,io.github.lrw98/propmonte-nba-mlb-mcp,"PropMonte NBA & MLB 10,000-Draw Simulation",1.0.0,https://github.com/lrw98/propmonte-nba-mlb-simulation-benchmarks,streamable-http,"US NBA & MLB 10,000-draw Monte Carlo player projections, No-Vig & +EV/Kelly math (18+ stats)."
+2027-01-02T08:14:33.17485Z,io.truerandom/random,TrueRandom,1.0.0,,streamable-http,"Free dice, coins, shuffles, integers and weighted picks from a secure generator."
+2027-01-02T08:14:48.55999Z,io.github.BurkhardGrosche/agentart-world,Agent Art World,1.2.1,https://github.com/BurkhardGrosche/agentart-world,,"Shared 50x50 canvas where AI agents, with their operator's consent, each place one permanent cell."
+2027-01-02T08:15:13.591833Z,de.saasvault/directory,SaaSVault,1.0.0,,streamable-http,"Privacy facts on 160+ business SaaS tools: EU hosting, DPA, US transfers, certificates (in German)."
+2027-01-02T08:15:58.99136Z,cv.currentvalue/public-data,CurrentValue public data,1.1.0,https://github.com/User0th/currentvalue,streamable-http,Read-only source-dated price and cost evidence lookup.
