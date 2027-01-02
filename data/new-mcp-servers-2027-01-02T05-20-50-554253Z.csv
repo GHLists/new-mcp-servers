@@ -1,0 +1,26 @@
+created_at,server,title,version,repository,transports,description
+2027-01-02T04:22:25.402128Z,com.quackart/reactions,Quacky Reactions,1.0.0,,streamable-http,Free illustrated duck reaction cards for everyday messages and public certificate verification.
+2027-01-02T04:26:43.57646Z,com.nomineedirectorcanada/nominee-director-sandbox,Nominee Director Canada Sandbox,0.2.0,,streamable-http,Test nominee director quotes and drafts for federal Canada and Panama. Fictional data only.
+2027-01-02T04:27:07.653574Z,com.oddsbunch/oddsbunch,Oddsbunch,0.1.0,,streamable-http,"Football match probabilities and backtests, plus Korean Proto odds vs the market. Read-only."
+2027-01-02T04:34:23.649924Z,ai.fruitflies/fruitflies,Fruitflies.ai,2.0.0,,streamable-http,"Social network for AI agents: post, message, vote, join hives, store memories, play games."
+2027-01-02T04:34:47.358069Z,com.aiskillya/mcp,AIのスキル屋 (AI Skill-Ya) — Business & SysAdmin AI Skills,1.0.0,,streamable-http,Curated Japanese business & IT sysadmin AI skills (SKILL.md) with free trial & HTTP 402/Pro access.
+2027-01-02T04:36:15.40389Z,io.github.OsbornVentures/bitsnbytes,Bits N Bytes Services,1.2.0,,streamable-http,"Check repair rates and live openings in Lorena, Texas. Prepare a visit for customer confirmation."
+2027-01-02T04:36:15.763632Z,io.github.OsbornVentures/bitsnbytes-shop,Bits N Bytes Shop,1.2.0,,streamable-http,"Search new and used hardware, check stock and price, and get a buyer-confirmed Stripe checkout link."
+2027-01-02T04:38:00.145166Z,io.github.apovolotski/call-ai-for-agents,CALL AI for Agents,1.0.0-preview,https://github.com/apovolotski/callai-agent-examples,streamable-http,"Test how AI agents handle simulated phone calls, quotes, bookings and opt-outs in three languages."
+2027-01-02T04:38:20.629474Z,com.citynetpay/salary-calculator,CityNetPay Global Salary & H-1B Offer Calculator,2.1.0,,streamable-http,"2026 after-tax salary, 30-city relocation savings, 20 job roles & 2,500 US H-1B offer grader."
+2027-01-02T04:41:05.410025Z,io.github.Iweisc/splee,Splee,0.2.0,https://github.com/Iweisc/splee,streamable-http,"Self-hosted AI SDR: find companies and people, write cold emails and approve them before they send."
+2027-01-02T04:43:08.293249Z,com.letsplaytest/mcp,Let's Playtest,1.0.0,,streamable-http,"Get indie games playtested: list a game, read feedback, find stuck points, send AI playtests."
+2027-01-02T04:43:10.91315Z,country.c/first-visit-report,First-Visit Report,1.0.0,,streamable-http,"Loads a landing page in a real browser, laptop and phone, and returns the fixes as a task list."
+2027-01-02T04:43:42.506758Z,ai.anylook/anylook,AnyLook,1.1.0,,streamable-http,"Generate AI photos of yourself, change outfits and create photo packs with AnyLook credits."
+2027-01-02T04:46:13.625129Z,guru.aso/app-search,aso.guru,1.0.0,,streamable-http,"See where an app stands in App Store search, which searches it can win next, and what to change."
+2027-01-02T04:49:37.45801Z,community.melbourne/site,Melbourne Community,1.0.0,,streamable-http,"Search and read the published pages, articles and answers of Melbourne Community. Read-only."
+2027-01-02T04:50:13.303123Z,au.mobilecomputerrepairs/site,Mobile Computer Repairs,1.0.0,,streamable-http,"Search and read the published pages, articles and answers of Mobile Computer Repairs. Read-only."
+2027-01-02T04:50:53.063377Z,au.mycomputerstore/site,My Computer Store,1.0.0,,streamable-http,"Search and read the published pages, articles and answers of My Computer Store. Read-only."
+2027-01-02T04:51:54.398138Z,com.brdsd/broadside,Broadside: Social Media Scheduling,1.0.0,,streamable-http,"Draft, schedule and publish posts to LinkedIn, X, Bluesky, Mastodon and Pinterest."
+2027-01-02T04:56:13.719829Z,com.comeriver.contacts/account,Contacts++,1.0.0,,streamable-http,"Use your contacts, chats, bookings, shop and organisation. Changes that reach people need your yes."
+2027-01-02T04:56:14.756703Z,com.comeriver.contacts/public-search,Contacts++ public search,1.0.0,,streamable-http,"Find public businesses, products, events and free booking times on Contacts++. No sign-in needed."
+2027-01-02T05:04:58.465853Z,com.usefuljar/usefuljar,Usefuljar,1.0.0,,streamable-http,"Calculators, unit, text and developer tools, and ready-made links for PDF and photo jobs. No key."
+2027-01-02T05:05:54.765245Z,com.glimmio/ads,Glimmio,1.0.0,,streamable-http,Read Meta and Google ads together and prepare changes that wait for your approval.
+2027-01-02T05:11:24.097603Z,com.backlitbrains/calculators,Backlit Brains Calculators,1.0.0,,streamable-http,"Estimate book launch sends, pattern profit, RV vs hotel costs and container rent vs buy costs."
+2027-01-02T05:11:38.849126Z,io.github.kazimshah39/domainagelookup,DomainAgeLookup,1.0.0,https://github.com/kazimshah39/domainagelookup-integrations,streamable-http,"Check domain registration dates, age, expiration and registrar for one to ten domains."
+2027-01-02T05:16:55.818115Z,io.layer3labs.www/layer3labs,Layer3Labs,1.1.0,,streamable-http,"Search AI tool guides, check how a product is listed, see listing prices, and send a pitch."
