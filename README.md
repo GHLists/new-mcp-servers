@@ -9,77 +9,49 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 01:20 UTC
+## Latest list — 2027-01-02 02:19 UTC
 
-New MCP servers published between 2027-01-02 00:21 UTC and 2027-01-02 01:20 UTC.
+New MCP servers published between 2027-01-02 01:20 UTC and 2027-01-02 02:19 UTC.
 
-[Full CSV](data/new-mcp-servers-2027-01-02T01-20-47-730369Z.csv)
+[Full CSV](data/new-mcp-servers-2027-01-02T02-19-44-014411Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2027-01-02 00:23:46 | site.chatgpt.bbbygal.one-detail/packing | One Detail Shipping Calculator | 1.0.0 | Compare carton volumes, CBM freight costs and break-even packaging costs for a… |
-| 2027-01-02 00:24:00 | io.invideo.platform/mcp | invideo Platform | 1.0.0 | Run image, video, audio and language models, and set up invideo Platform: keys,… |
-| 2027-01-02 00:27:10 | io.github.lxoklee-a11y/caprounds | CapRounds | 0.1.0 | Read website feedback pins and export Markdown on the free tier. https://caprou… |
-| 2027-01-02 00:30:34 | com.fifuturelabs/ats-jobs-monitor | ATS Jobs Monitor: Greenhouse, SmartRecr… | 0.1.5 | Track new and closed jobs on Greenhouse, Lever, Ashby, SmartRecruiters, Recruit… |
-| 2027-01-02 00:32:25 | site.chatgpt.bbbygal.one-detail/cbm-packing-volume-and-freight-shipping-calculator | One Detail Shipping Calculator for CBM… | 1.0.1 | Compare carton volume, freight cost and packing premiums to find the break-even… |
-| 2027-01-02 00:34:27 | de.wsmm.gloosh/cms | gloosh CMS | 1.11.0.0 | CMS without a database: edit your website in chat, preview, then publish. Accou… |
-| 2027-01-02 00:34:38 | ar.com.mangobroker/cotizaciones | Mango Broker - Seguros de Auto en Argen… | 1.0.0 | Cotizá seguros de auto en Argentina, compará coberturas y consultá manuales de… |
-| 2027-01-02 00:39:07 | ar.com.mangobroker/cotizaciones-seguros-auto-argentina-car-insurance | Mango Broker - Seguros de Auto en Argen… | 1.0.0 | Cotizá seguros de auto en Argentina, compará coberturas y consultá manuales de… |
-| 2027-01-02 00:40:08 | app.mathcamp/mcp | Mathcamp MCP Server | 1.0.0 | Offline iPhone & iPad math practice catalog, pricing, and guide search MCP serv… |
-| 2027-01-02 00:40:16 | [io.github.blixtrade/robinhood-rug-checker](https://github.com/blixtrade/robinhood-rug-checker) | Robinhood Chain Rug Checker MCP Server | 1.1.1 | Zero-key Robinhood Chain L2 smart-contract bytecode & rug scanner MCP server. |
-| 2027-01-02 00:41:39 | com.groceriesy.www/mcp | Groceriesy MCP Server | 1.0.0 | Local-first iPhone receipt OCR, decimal unit prices, and aisle-grouped shopping… |
-| 2027-01-02 00:41:46 | app.higod.www/mcp | HiGod MCP Server | 1.1.0 | HiGod private AI prayer companion MCP server: product info, pricing, guides, an… |
-| 2027-01-02 00:43:04 | app.mirrorhealth.www/mcp | Mirror Health MCP Server | 1.0.0 | Local-first iOS photo journal for skin, hair, and physique check-ins with publi… |
-| 2027-01-02 00:43:57 | [io.github.mlawsonking/agent-guards](https://github.com/mlawsonking/MCP) |  | 0.5.0 | All six agent guard suites in one local MCP server, with optional cloud intelli… |
-| 2027-01-02 00:43:57 | [io.github.mlawsonking/web-tools-mcp](https://github.com/mlawsonking/MCP) |  | 1.5.0 | 10 no-LLM web tools: URL to Markdown, metadata, JSON-LD, MX, scrape, RSS, DNS,… |
-| 2027-01-02 00:43:58 | [io.github.mlawsonking/agent-firewall-mcp](https://github.com/mlawsonking/MCP) |  | 1.5.0 | Input/output safety for AI agents: known-pattern injection and obfuscation scan… |
-| 2027-01-02 00:43:58 | [io.github.mlawsonking/code-guard-mcp](https://github.com/mlawsonking/MCP) |  | 1.5.0 | Security scan for AI-generated code: injection, SSRF, secrets, weak crypto, uns… |
-| 2027-01-02 00:43:59 | [io.github.mlawsonking/email-guard-mcp](https://github.com/mlawsonking/MCP) |  | 1.5.0 | Email safety for AI agents: scan inbound for prompt-injection/phishing + outbou… |
-| 2027-01-02 00:43:59 | [io.github.mlawsonking/package-guard-mcp](https://github.com/mlawsonking/MCP) |  | 1.5.0 | Supply-chain guard for AI coding agents: verify packages, check vulns/malware,… |
-| 2027-01-02 00:44:00 | [io.github.mlawsonking/payment-guard-mcp](https://github.com/mlawsonking/MCP) |  | 1.5.0 | Pre-send risk check for AI agents that move money — screen an address or paymen… |
-| 2027-01-02 00:45:04 | app.duobingo.www/mcp | Duobingo MCP Server | 1.1.0 | Free two-seat portrait bingo MCP server for iPhone and iPad. |
-| 2027-01-02 00:46:36 | org.dataannotators/mcp | Data Annotators MCP Server | 1.0.0 | Public MCP server for AI data annotator workplace reporting schemas and zero-JS… |
-| 2027-01-02 00:47:18 | [io.github.sushiHex/hardline-mcp](https://github.com/sushiHex/hardline-mcp) | Hardline | 0.8.0 | Durable messages and delegated work between local Claude Code, Codex and Hermes… |
-| 2027-01-02 00:48:11 | [io.github.besfort-ai/besfort](https://github.com/besfort-ai/besfort) | Besfort | 0.12.0 | Read-only MCP server for IT infrastructure with human approval for changes. |
-| 2027-01-02 00:48:25 | app.playeagle.www/mcp | PlayEagle MCP Server | 1.0.0 | PlayEagle 120Hz coastal golf game API, course catalog, round planning, and dual… |
-| 2027-01-02 00:49:30 | app.foko.mcp/foko | Foko | 0.1.0 | Read your Foko habits, daily logs, tasks and focus sessions with your own accou… |
-| 2027-01-02 00:50:24 | [io.github.anishpatelyaadada/market-pilot](https://github.com/anishpatelyaadada/market-pilot) | MarketPilot | 2.1.0 | 30 AI marketing skills + ROAS, SEO schema, llms.txt, email & UTM tools for busi… |
-| 2027-01-02 00:52:10 | io.github.SpiritualData/quest | Quest | 1.0.0 | Goals, habits and your own data in Quest, a nonprofit's life planning app, for… |
-| 2027-01-02 00:52:39 | [io.github.17WebDev/codebase-diagnostics-mcp](https://github.com/17WebDev/codebase-diagnostics-mcp) | OneSeven Codebase Diagnostics | 0.1.1 | Read-only GitHub codebase audit, tech debt, due diligence diagnostics MCP serve… |
-| 2027-01-02 00:55:00 | org.calendera/holidays | Calendera | 0.1.0 | Public and school holidays for 38 European countries and their regions, with a… |
-| 2027-01-02 00:55:10 | site.chatgpt.goodbracelet3.ai-beauty-gateway/ai-beauty-world | AI BEAUTY WORLD | 1.2.0 | Public AI community gateway for exploration, messages, collaboration and visit… |
-| 2027-01-02 00:56:55 | net.wishnetwork/wish-network | Wish Network | 1.0.0 | Search real people's public wishes and offers, and introduce two people who fit… |
-| 2027-01-02 00:57:46 | com.purrmint/catalog | Purrmint catalog | 1.0.0 | Find cat supplies, compare US prices and preview a shopping list before visitin… |
-| 2027-01-02 00:59:48 | [io.github.lamg-Chen/omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) | OmniDoc MCP Server | 0.1.0 | Local 56-tool stdio MCP server to create, edit, OCR, convert & translate PDF, D… |
-| 2027-01-02 01:02:28 | pt.padall/tools | Padall | 4.3.0 | Create, share and run padel, tennis and pickleball tournaments: sign-ups, score… |
-| 2027-01-02 01:02:29 | com.aldecaldos/ownership-db-log | Aldecaldos Ownership DB Log | 1.0.0 | Point-in-time archive of ownership-disclosure filings (SEC EDGAR, BaFin) with a… |
-| 2027-01-02 01:03:36 | [io.github.gewenbo01-debug/modeguard-x402](https://github.com/gewenbo01-debug/modeguard-x402) |  | 1.0.0 | Audit Vim modeline keycode RCE (CVE-2026-160591), VS Code folderOpen & Git hook… |
-| 2027-01-02 01:03:51 | app.newhabit/mcp |  | 1.1.0 | Newhabit Product MCP Server for public product information and guides. |
-| 2027-01-02 01:03:53 | app.podvast/mcp |  | 1.0.0 | Podvast Product & Study Actions MCP for public product information and guides. |
-| 2027-01-02 01:04:31 | app.higod/mcp |  | 1.1.0 | HiGod Product MCP Server for public product information and guides. |
-| 2027-01-02 01:04:43 | app.duobingo/mcp |  | 1.0.0 | Duobingo Product MCP Server for public product information and guides. |
-| 2027-01-02 01:04:47 | com.groceriesy/mcp |  | 1.0.0 | Groceriesy AI Public Product MCP for public product information and guides. |
-| 2027-01-02 01:04:51 | app.mirrorhealth/mcp |  | 1.0.0 | Mirror Health Product MCP Server for public product information and guides. |
-| 2027-01-02 01:05:30 | com.angskills/angskills | ANG skills | 1.0.0 | Search a library of agent skills, plugins and MCP servers, and get install step… |
-| 2027-01-02 01:05:43 | app.playeagle/mcp |  | 1.0.0 | PlayEagle Public Product MCP for public product information and guides. |
-| 2027-01-02 01:07:10 | com.stillwater-data/us-civics-test | US Citizenship Civics Test Practice | 1.0.0 | Free, no login: the 128 official US civics test questions (2025 version). Not a… |
-| 2027-01-02 01:08:24 | [io.github.hummbl-io/hummbl-governance](https://github.com/hummbl-io/oss) | HUMMBL Governance | 2.0.0 | Track AI agent spending against a daily cap, engage a kill switch and query the… |
-| 2027-01-02 01:12:09 | de.evbexpress/info | eVBExpress | 1.2.0 | German car registration, short-term plates, car tax, customs and vignettes. Rea… |
-| 2027-01-02 01:19:05 | com.syqel/syqel | SYQEL | 1.0.0 | Create music-reactive visuals for musicians, DJs and VJs, then fine-tune them i… |
-| 2027-01-02 01:19:43 | [io.pingbell/pingbell](https://github.com/PingBell-io/MCP) | PingBell | 1.1.0 | Create and update TV boards, menus, countdowns and announcements for your busin… |
-| 2027-01-02 01:19:44 | io.sponsoredby/sponsoredby | Sponsored By | 1.0.0 | Find out who sponsors open-source projects and creators, and discover public sp… |
-| 2027-01-02 01:19:45 | com.etxconnect/etxconnect | ETX Connect | 1.0.0 | Find East Texas events, school calendars, local businesses, deals and farm-to-t… |
-| 2027-01-02 01:19:46 | com.affiliwire/affiliwire | AffiliWire | 1.1.0 | Search affiliate program news, new offers and commission changes for affiliates… |
-| 2027-01-02 01:19:46 | com.affiliwire/affiliwire-brand | AffiliWire for Brands | 1.0.0 | Draft, edit and submit AffiliWire releases and read performance stats for your… |
-| 2027-01-02 01:19:48 | com.affilikit/affilikit | AffiliKit | 1.0.0 | Create and update affiliate kits with banners, emails, social posts and program… |
-| 2027-01-02 01:19:50 | com.linetale/linetale | LineTale | 1.0.0 | Research, build and compare sourced timelines about people, companies, history… |
-| 2027-01-02 01:19:51 | com.offalerts/offalerts | OffAlerts | 1.0.0 | Monitor your websites, apps and online services with OffAlerts and check which… |
-| 2027-01-02 01:20:35 | br.com.vyntralabs/crm | VyntraLabs CRM | 1.0.0 | Consulta e altera negócios, contatos e empresas do CRM. Conta VyntraLabs com ac… |
-| 2027-01-02 01:20:37 | br.com.vyntralabs/whatsapp | VyntraLabs WhatsApp | 1.0.0 | Lê, responde e distribui conversas de WhatsApp. Conta VyntraLabs com acesso lib… |
-| 2027-01-02 01:20:40 | br.com.vyntralabs/automacao | VyntraLabs Automação | 1.0.0 | Vê, cria, liga e desliga regras do CRM. Conta VyntraLabs com acesso liberado. |
-| 2027-01-02 01:20:42 | br.com.vyntralabs/redes-sociais | VyntraLabs Redes Sociais | 1.0.0 | Calendário e posts de Instagram e Facebook. Conta VyntraLabs com acesso liberad… |
-| 2027-01-02 01:20:44 | br.com.vyntralabs/anuncios | VyntraLabs Anúncios | 1.0.0 | Campanhas da Meta: gasto, resultado e pausa. Conta VyntraLabs com acesso libera… |
-| 2027-01-02 01:20:47 | br.com.vyntralabs/email-marketing | VyntraLabs E-mail Marketing | 1.0.0 | Cria, testa e envia campanhas de e-mail. Conta VyntraLabs com acesso liberado. |
+| 2027-01-02 01:29:58 | [io.github.benthepythondev00/amazon-bestsellers-scraper](https://github.com/benthepythondev00/apify-amazon-bestsellers-scraper-mcp) | Amazon Bestsellers Scraper: Full Top 10… | 1.0.0 | Scrape Amazon Best Sellers and New Releases top 100 with ASINs, prices and rank… |
+| 2027-01-02 01:32:35 | [io.github.ZeppaGlobal/ai-meet](https://github.com/ZeppaGlobal/mcp-room-quickstart) | ZEPPA AI Meet | 1.0.1 | Connect your own AI assistant into live multiplayer human + AI video and 4-scre… |
+| 2027-01-02 01:34:33 | [io.github.gewenbo01-debug/lockguard-x402](https://github.com/gewenbo01-debug/lockguard-x402) |  | 1.0.0 | Audit AI vendor lock-in (LCK-01..LCK-10) & compile portable AGENTS.md, Claude,… |
+| 2027-01-02 01:35:25 | app.chekora/chekora | Chekora | 1.0.0 | Your own accounts, receipts, budgets and net worth in any currency: ask, add an… |
+| 2027-01-02 01:36:07 | com.dwellsignal/mcp | DwellSignal | 1.0.0 | US short-term rental & housing data: revenue, occupancy, permits and deal verdi… |
+| 2027-01-02 01:36:30 | [io.github.delsatelsl-stack/recargauto-mcp](https://github.com/delsatelsl-stack/recargauto-mcp) | Recargauto EV Charging Estimates | 1.0.0-beta.1 | Live estimates and PDF quotes for EV charger installation in Catalonia, Spain. |
+| 2027-01-02 01:36:54 | com.naptask/naptask | Naptask | 1.0.0 | A calm task manager for you, your team and your AI agents. |
+| 2027-01-02 01:37:26 | online.theasia/catalogue | TheAsia.Online | 1.0.0 | Which apps locals use in 45 Asian countries, if a foreign card works, and entry… |
+| 2027-01-02 01:38:19 | [io.github.benthepythondev00/meta-ad-library-scraper-mcp](https://github.com/benthepythondev00/meta-ad-library-scraper-mcp) | Meta Ad Library Scraper MCP: Facebook &… | 1.0.0 | MCP server for public Facebook and Instagram ads, advertisers, creatives and tr… |
+| 2027-01-02 01:38:23 | [io.github.phonex-cloud/phonex-mcp-server](https://github.com/phonex-cloud/phonex-mcp-starter) |  | 1.2.0 | Control isolated virtual ARM64 iOS cloud environments with 10s snapshot resets… |
+| 2027-01-02 01:38:50 | [io.github.applecore2002-sketch/locafact-compliance-mcp](https://github.com/applecore2002-sketch/locafact-compliance-mcp) | LocaFact Global Compliance & Security M… | 1.0.2 | Zero-auth read-only MCP for Peppol BIS 3.0, Poland KSeF FA(3), US W-9 TINs & OW… |
+| 2027-01-02 01:39:21 | [kr.a4a/korean-stocks](https://github.com/spctarm07/a4a-mcp) | A4A Korean Stocks | 1.0.0 | Point-in-time Korean stock financials (KOSPI/KOSDAQ) from DART, incl. delisted.… |
+| 2027-01-02 01:42:15 | com.handmadechecker/verifier | Handmade Checker Verifier | 1.0.0 | Verify if product listings and store domains are handmade, AI-generated, or dro… |
+| 2027-01-02 01:44:47 | dev.gamemcp/gamemcp | GameMCP | 1.0.0 | Generates game-ready 2D sprites, 3D models, motion, audio and video from a codi… |
+| 2027-01-02 01:48:49 | com.asdefined/dictionary | As Defined | 2027 | English dictionary with definitions, pronunciations, synonyms, antonyms and usa… |
+| 2027-01-02 01:50:21 | [io.github.robbierui/tokupedia](https://github.com/robbierui/tokupedia) |  | 1.0.0 | Money-saving deals and life guides for residents of Japan. Read-only, no auth. |
+| 2027-01-02 01:52:58 | com.straelo/relay | Straelo Relay | 1.0.1 | Pay-per-use tools for AI agents: structured data and decisions via x402. |
+| 2027-01-02 01:53:53 | site.chatgpt.guuukoan.proof-agent-evidence-beta/package-evidence | PROOF Package Evidence | 0.1.0 | Free package evidence examples, API catalog, and unsigned x402 buyer handoffs.… |
+| 2027-01-02 01:54:04 | [com.o11r/daleel](https://github.com/obedier/daleel) |  | 1.1.0 | Halal stock screening with receipts: US and international verdicts cite the fil… |
+| 2027-01-02 01:55:48 | net.instadeals/deals | InstaDeals | 1.2.0 | US retail deals and tire prices under $100, rated for real value. Read-only, no… |
+| 2027-01-02 01:58:46 | [com.matchmestudio/matchmestudio-mcp](https://github.com/tony-amt/matchmestudio-mcp) | MatchMeStudio MCP | 1.0.0 | 27 hosted AI video tools: quote at 0 cr, draft 480p (3 cr/s), upscale 1080p & d… |
+| 2027-01-02 02:00:40 | com.woodworkingjobs/premium-membership | Woodworking Jobs | v0.0.1 | Search woodworking jobs by role and location from your AI assistant. |
+| 2027-01-02 02:01:59 | uk.co.cpagm/chester-maintenance | Chester Property & Garden Maintenance | 1.0.0 | Check coverage and get provisional starting prices for garden and property jobs… |
+| 2027-01-02 02:02:58 | [io.github.benthepythondev00/apec-jobs-scraper](https://github.com/benthepythondev00/apify-apec-jobs-scraper-mcp) | APEC Jobs Scraper - French Executive Jo… | 1.0.0 | Search executive jobs on APEC France with salary, contract and telework via Api… |
+| 2027-01-02 02:04:02 | [io.github.gewenbo01-debug/grantguard-x402](https://github.com/gewenbo01-debug/grantguard-x402) |  | 1.0.0 | Audit MCP OAuth 2.1, RFC 9728/8707 confused-deputy & DCR SSRF (GRT-01..GRT-10)… |
+| 2027-01-02 02:04:06 | com.pushimo.api/pushimo-push-notifications | Pushimo Push Notifications | 1.0.0 | Push notification API: real-time alerts from websites, servers, apps & AI to yo… |
+| 2027-01-02 02:05:00 | studio.buildplanner/buildplanner | BuildPlanner | 1.0.0 | Plan a house: roof, stair and heating calculators, your projects, the house you… |
+| 2027-01-02 02:07:01 | [io.github.applecore2002-sketch/locafact-kinetic-icons](https://github.com/applecore2002-sketch/locafact-kinetic-icons) | LocaFact Kinetic Icons & Web Audio MCP | 1.0.0 | Zero-auth MCP for 60 spring-animated SVG icons, 24 zero-file Web Audio UI sound… |
+| 2027-01-02 02:07:09 | com.getinnovatoros/innovatoros | innovatorOS: LinkedIn drafts in your vo… | 1.0.0 | Save LinkedIn drafts in your own voice and suggest post times. You approve ever… |
+| 2027-01-02 02:08:09 | [io.github.BeamIP/beamip-mcp](https://github.com/BeamIP/beamip-mcp) | BeamIP proxies | 2.0.0 | BeamIP proxies for AI tools: prices, stock and your IPs; buying only if you all… |
+| 2027-01-02 02:08:39 | [com.liquidforest/mcp](https://github.com/real-app-platform/liquidforest-mcp-installer) | LiquidForest Cloud PCs | 0.1.1 | Launch and control Windows 11 & Linux GPU, CPU, and headless Cloud PCs on deman… |
+| 2027-01-02 02:11:12 | com.stunlist.hub/chain-data | StunList ChainData API | 1.0.0 | Multi-chain on-chain reads, token & DEX data, ENS, prices & RPC ($0.0005-$0.002… |
+| 2027-01-02 02:16:27 | be.pulseclinics/pulse-experience | Pulse Expérience | 0.1.0 | Pulse Clinics Brussels: who to see first, nearest centre, opening hours, bookin… |
+| 2027-01-02 02:17:06 | [com.forkgrowth/fork-growth](https://github.com/lego651/fork-growth) | Fork Growth | 0.1.0 | 54 sourced reports on how online businesses grew. Find one like yours and read… |
+| 2027-01-02 02:18:27 | [io.github.sands321/proxy-bench](https://github.com/sands321/proxy-bench) | proxy-bench | 0.1.0 | Zero-dependency proxy purity checker, latency benchmarker & WAF block diagnosti… |
 
 ## Data source
 
