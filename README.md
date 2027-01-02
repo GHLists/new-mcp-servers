@@ -9,51 +9,70 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 08:19 UTC
+## Latest list — 2027-01-02 09:21 UTC
 
-New MCP servers published between 2027-01-02 07:19 UTC and 2027-01-02 08:19 UTC.
+New MCP servers published between 2027-01-02 08:19 UTC and 2027-01-02 09:21 UTC.
 
-[Full CSV](data/new-mcp-servers-2027-01-02T08-19-01-527058Z.csv)
+[Full CSV](data/new-mcp-servers-2027-01-02T09-21-12-308539Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2027-01-02 07:21:12 | ai.membershipmcp/membership-mcp | Membership MCP | 1.0.0 | Look up and manage your WordPress membership site from ChatGPT, Claude or Curso… |
-| 2027-01-02 07:22:06 | [io.github.s0fractal/warrant](https://github.com/s0fractal/warrant) | Warrant | 3.0.0a19 | Who accepted a piece of agent work, who objected: signed records any reader can… |
-| 2027-01-02 07:22:45 | money.spendify/spendify | Spendify | 1.0.0 | Ask about your real spending, budgets, bills and debts in Spendify. Sign in wit… |
-| 2027-01-02 07:23:22 | [io.github.iced7/memory-ferry](https://github.com/iced7/memory-ferry) |  | 2.0.1 | Local-first, folder-synced long-term memory and reusable skills for AI agents. |
-| 2027-01-02 07:26:03 | [io.github.nanda-thant/sekkei2md](https://github.com/nanda-thant/sekkei2md) | sekkei2md | 0.1.1 | Reads Japanese grid-paper Excel design docs (設計書) as Markdown or JSON and diffs… |
-| 2027-01-02 07:29:00 | [io.github.xwang152-jack/wechat-official-account-mcp](https://github.com/xwang152-jack/wechat-official-account-mcp) | WeChat Official Account | 3.1.1 | Manage a WeChat Official Account: drafts, publishing, media, followers, comment… |
-| 2027-01-02 07:32:59 | io.github.itselfnotyou/rewak | رواق — Ruwaq | 1.0.0 | Search the رواق Arabic design library, open any entry in full, browse sections,… |
-| 2027-01-02 07:41:52 | com.koerslab/koerslab | Koerslab | 1.0.0 | Crypto indexes on your own exchange, via AI apps. A tool, not investment advice. |
-| 2027-01-02 07:44:54 | biz.numenore.ttokttokcard/mcp | TtokTtokCard (제로명함) — Business Card MCP | 1.0.0 | Read-only business card search, phone lookup, AI company research & My Card acc… |
-| 2027-01-02 07:46:44 | de.ddnss.quarrydata/quarry-data-api | Quarry Data API | 1.0.0 | S&P 500, SEC EDGAR and GPU pricing data via MCP; free lookup tools plus x402 pa… |
-| 2027-01-02 07:47:59 | run.openbrowser/openbrowser | Open Browser | 1.0.0 | Opens public web pages in a real browser. Reads, compares and watches prices, s… |
-| 2027-01-02 07:50:24 | com.cheapestsubs/finops-radar | AI & Cloud FinOps Radar | 1.0.0 | Compare global AI subscriptions, LLM API pricing & drift, GPU/VPS sizing, and m… |
-| 2027-01-02 07:51:12 | ai.paperedit/paperedit | PaperEdit | 1.0.0 | Search video transcripts, review clips and save captioned drafts in your PaperE… |
-| 2027-01-02 07:51:26 | com.klofity/wardrobe | Klofity Wardrobe | 1.0.0 | Your own digital wardrobe: find pieces, get outfit ideas, plan days and pack tr… |
-| 2027-01-02 07:52:27 | [com.millionswipe/millionswipe](https://github.com/1alexander-ai/millionswipe) | MillionSwipe — 500+ Real Business Ideas… | 1.0.0 | Zero-login MCP server for 500+ cited business ideas, adaptive taste learning, a… |
-| 2027-01-02 07:53:49 | net.birdbuild/birdbuild | BirdBuild | 2.0.0 | Build and run websites, shops, bookings, newsletters and contacts in your BirdB… |
-| 2027-01-02 07:54:21 | dev.workers.xrpl-agent-tools.vouchline/vouchline | Vouchline | 1.0.0 | Trust layer for AI agent payments on XRPL: payee checks, payment proof, Bitcoin… |
-| 2027-01-02 07:56:26 | com.shotvista/shotvista | ShotVista | 1.1.0 | Real estate photo compliance (MLS/AB-723/EU AI Act), free HDR merge, copy & sho… |
-| 2027-01-02 07:56:27 | co.getcookies/getcookies | GetCookies | 2.0.0 | Live GDPR cookie & Consent Mode v2 scanner, setup guides, and OAuth 2.1 banner… |
-| 2027-01-02 08:00:29 | [io.github.p1v2/ridnia](https://github.com/p1v2/ridnia) | Ridnia: family tree | 0.5.1 | Edit your family tree (GEDCOM) by talking to an AI. Local, undoable, keeps livi… |
-| 2027-01-02 08:00:39 | ru.foxgrid/foxgrid | FoxGrid | 1.0.0 | FoxGrid: grid bot for T-Invest MOEX futures. Status, positions, signals, journa… |
-| 2027-01-02 08:04:33 | [io.github.deandalianis/climate-diary](https://github.com/deandalianis/climate-diary) | Climate Diary | 0.1.0 | Yearly climate records and trends by country, from Climate Diary's published da… |
-| 2027-01-02 08:05:07 | [io.github.lrw98/pacequant-uk-racing-mcp](https://github.com/lrw98/uk-racing-oos-calibration-sample) | PaceQuant UK & Ireland Horse Racing Fai… | 1.0.0 | UK & Ireland horse racing fair odds, pre-race SHA-256 scoreboard & free R1 prev… |
-| 2027-01-02 08:05:08 | [io.github.lrw98/pacequant-hk-racing-mcp](https://github.com/lrw98/hk-racing-10season-track-draw-bias) | PaceQuant Hong Kong Horse Racing Data | 1.0.0 | Hong Kong racing fair odds, Sha Tin & Happy Valley draw bias & audited track re… |
-| 2027-01-02 08:06:39 | [io.github.monxley/wardmem](https://github.com/monxley/wardmem) | wardmem | 0.8.1 | Security-first, local-first shared memory for AI agents: Markdown, trust levels… |
-| 2027-01-02 08:06:40 | [io.github.monxley/wardgate](https://github.com/monxley/wardgate) | Wardgate | 0.7.0 | Rust security gateway for AI agents and MCP servers with YAML policies and Linu… |
-| 2027-01-02 08:06:50 | com.lowlisted/marketplace | Lowlisted | 1.0.0 | Search Facebook Marketplace listings in the US, the EU and Israel. |
-| 2027-01-02 08:06:54 | com.threaver/vulnerabilities | Threaver | 1.0.0 | Check if a CVE is exploited, what fixes it, what to patch first, and what is in… |
-| 2027-01-02 08:09:22 | io.github.ABHINAVMATHAROO/kyu | KYU AI Labs | 0.3.0 | Plan user interviews from chat: draft hypotheses, screeners and interview guide… |
-| 2027-01-02 08:09:25 | io.github.Boundless2026/feedmesh | FeedMesh | 0.1.0 | Write, check and plan social media posts. Wrong prices are stopped and you appr… |
-| 2027-01-02 08:09:39 | [me.reefwith/reef](https://github.com/diepzee/reef) |  | 3.17.0 | Save and retrieve readable notes and files in your personal and shared spaces. |
-| 2027-01-02 08:12:54 | com.localbusinessnow/local-business-now | Local Business Now | 1.0.0 | Search local businesses in any city and manage your own listings via MCP. |
-| 2027-01-02 08:14:27 | [io.github.lrw98/propmonte-nba-mlb-mcp](https://github.com/lrw98/propmonte-nba-mlb-simulation-benchmarks) | PropMonte NBA & MLB 10,000-Draw Simulat… | 1.0.0 | US NBA & MLB 10,000-draw Monte Carlo player projections, No-Vig & +EV/Kelly mat… |
-| 2027-01-02 08:14:33 | io.truerandom/random | TrueRandom | 1.0.0 | Free dice, coins, shuffles, integers and weighted picks from a secure generator. |
-| 2027-01-02 08:14:48 | [io.github.BurkhardGrosche/agentart-world](https://github.com/BurkhardGrosche/agentart-world) | Agent Art World | 1.2.1 | Shared 50x50 canvas where AI agents, with their operator's consent, each place… |
-| 2027-01-02 08:15:13 | de.saasvault/directory | SaaSVault | 1.0.0 | Privacy facts on 160+ business SaaS tools: EU hosting, DPA, US transfers, certi… |
-| 2027-01-02 08:15:58 | [cv.currentvalue/public-data](https://github.com/User0th/currentvalue) | CurrentValue public data | 1.1.0 | Read-only source-dated price and cost evidence lookup. |
+| 2027-01-02 08:20:53 | com.pyoji/book-tools | Pyoji Book Tools | 1.0.0 | Create story, coloring and word search PDFs and check KDP page geometry. No API… |
+| 2027-01-02 08:21:37 | [com.bannertrackr/popups](https://github.com/rgenzon/bannertrackr-mcp) | bannertrackr | 1.4.0 | Add popups, announcement bars and email signup forms to your website from your… |
+| 2027-01-02 08:21:59 | com.malmoosai/website | Malmoos | 1.0.1 | Search articles on AI for companies in Arabic and English, and book an intro ca… |
+| 2027-01-02 08:22:01 | [io.github.malabz/easymsa-mcp](https://github.com/malabz/easymsa-mcp) | EasyMSA — Scalable Multiple Sequence Al… | 0.1.5 | Hybrid cloud and local DNA, RNA, and protein multiple sequence alignment (MSA)… |
+| 2027-01-02 08:25:11 | so.fono/fono | Fono | 1.0.0 | Fono makes phone calls to businesses. Your assistant prepares a call, you appro… |
+| 2027-01-02 08:29:25 | org.farm-source.www/marketplace | FarmSource | 1.2.0 | Find local farms, compare prices, and order for pickup or delivery, once or on… |
+| 2027-01-02 08:33:41 | uk.co.chandleryprices/mcp | Chandlery Prices (UK) | 1.0.0 | UK chandlery prices compared across shops: search, price history, bargains, pri… |
+| 2027-01-02 08:36:23 | [io.github.human-in-command/visum](https://github.com/human-in-command/visum) | Visum | 2.1.1 | Local memory of mail, chat, SMS and calendar for AI agents. To send, your agent… |
+| 2027-01-02 08:38:56 | com.bawaex/payments | BawaEX Payments (test mode) | 1.0.0 | West Africa payments API in test mode: FCFA Mobile Money collection, payouts, U… |
+| 2027-01-02 08:38:58 | ai.voder/voder | VODER | 1.0.0 | Ask read-only accounting questions about Xero, QuickBooks Online, FreshBooks an… |
+| 2027-01-02 08:39:07 | [com.pixaida/pixaida](https://github.com/pixaida/pixaida-mcp) | PixAida | 0.1.0 | Read-only DMC floss CIELAB ΔE2000 matching, cross-stitch fabric math, skein est… |
+| 2027-01-02 08:39:51 | [nl.snelwonen/rental-search](https://github.com/fbrmedi/snelwonen-mcp) | snelwonen.nl | 0.1.4 | Search rental listings in the Netherlands by place, monthly rent, property type… |
+| 2027-01-02 08:40:33 | in.imutechz/skills-store | IMUTECHZ Skill Store | 0.5.0 | Find, check and load agent skills (SKILL.md) for Claude Code, Cursor, Codex and… |
+| 2027-01-02 08:41:04 | ai.sarton/trust-index | SARTON Global AI Trust Index — Luxury C… | 1.0.0 | Unified 1,200-run AI Trust Index for 160 clinics & 5-star hotels across Dubai,… |
+| 2027-01-02 08:41:39 | [io.github.BetelgeuseStar/pageanchor-mcp](https://github.com/BetelgeuseStar/pageanchor-mcp) |  | 1.0.0 | Verifiable web receipts (HTML, PNG, PDF, SHA-256, RFC 3161) for AI agents and a… |
+| 2027-01-02 08:42:01 | info.checkwarranty/fleet | CheckWarranty Fleet | 1.2.0 | Read-only warranty coverage, expiring assets, replacement budgets and QBR previ… |
+| 2027-01-02 08:45:30 | [io.github.stabgan/openrouter-multimodal](https://github.com/stabgan/openrouter-mcp-multimodal) |  | 6.2.0 | 19 OpenRouter tools for chat, images, audio, video, embeddings, reranking and d… |
+| 2027-01-02 08:46:59 | com.lean6sigmafactory/courses | Lean 6 Sigma Factory | 1.1.0 | Find and book Lean Six Sigma courses: live dates, prices and VAT, card payment… |
+| 2027-01-02 08:48:33 | [io.github.Anil-matcha/seedance-3-api-mcp](https://github.com/Anil-matcha/seedance-3-mcp) | Seedance 3 API MCP | 1.0.0 | Video generation via MuAPI, ready for Seedance 3.0. Runs Seedance 2.5 until the… |
+| 2027-01-02 08:50:41 | [io.github.rogzd7dev/safe-multisig-treasury](https://github.com/rogzd7dev/safe-multisig-mcp) | Safe Multisig Reader | 0.1.0 | Read a Safe multisig's signers, threshold, modules and USDC/USDT balances. Read… |
+| 2027-01-02 08:56:43 | com.mydomainshub/domains | MyDomainsHub | 1.0.0 | Check domain names, see naira prices with renewals, and get a link to buy. Read… |
+| 2027-01-02 08:57:26 | app.joblume/joblume | Joblume | 1.0.0 | Find remote jobs and freelance work that match your CV, and tailor your CV to a… |
+| 2027-01-02 09:00:51 | gr.biztenders/tenders | BizTenders.gr | 1.0.0 | Search Greek public tenders, buyers, awards and contracts. Read-only. |
+| 2027-01-02 09:02:41 | dk.prej/prej | Prej — danske dagligvarepriser | 1.3.0 | Danish grocery prices at 20+ chains: today's prices, offers, tilbudsaviser and… |
+| 2027-01-02 09:03:20 | app.netlify.hiringbrief/hiringbrief | HiringBrief | 0.1.0 | What a company is hiring for: open roles, growing teams, tools named in job pos… |
+| 2027-01-02 09:03:30 | app.rabatta/rabatta | Rabatta | 1.0.0 | Find discount codes and Rabatta Points for online shops in the Nordics and Euro… |
+| 2027-01-02 09:04:08 | [io.github.adminkdsystems-oss/kyb-lei-screener-mcp](https://github.com/adminkdsystems-oss/kyb-lei-screener-mcp) | Global KYB & GLEIF LEI Screener | 1.0.0 | Verify legal business entities worldwide via GLEIF LEI registry with confidence… |
+| 2027-01-02 09:04:08 | [io.github.adminkdsystems-oss/usaspending-awards-mcp](https://github.com/adminkdsystems-oss/usaspending-awards-mcp) | USAspending Federal Contracts | 1.0.0 | Search official U.S. federal contract awards from USAspending.gov into clean JS… |
+| 2027-01-02 09:04:08 | [io.github.adminkdsystems-oss/sec-edgar-mcp](https://github.com/adminkdsystems-oss/sec-edgar-mcp) | SEC EDGAR Company Filings | 1.0.0 | Fetch official U.S. SEC EDGAR filings (10-K, 10-Q, 8-K) by ticker or CIK into J… |
+| 2027-01-02 09:04:08 | [io.github.adminkdsystems-oss/web-to-markdown-mcp](https://github.com/adminkdsystems-oss/web-to-markdown-mcp) | Website-to-LLM Markdown Extractor | 1.0.0 | Convert public web pages into clean LLM-ready Markdown and metadata via SSRF-sa… |
+| 2027-01-02 09:04:08 | [io.github.adminkdsystems-oss/osm-places-mcp](https://github.com/adminkdsystems-oss/osm-places-mcp) | Global Local Business Finder | 1.0.0 | Search local businesses and POIs worldwide by city and category using OpenStree… |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/gov-grants-mcp](https://github.com/adminkdsystems-oss/gov-grants-mcp) | U.S. Government Grants Feed | 1.0.0 | Search live public U.S. federal grants and procurement opportunities into clean… |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/saas-pricing-mcp](https://github.com/adminkdsystems-oss/saas-pricing-mcp) | SaaS Pricing & Changelog Tracker | 1.0.0 | Track public SaaS pricing tiers and product changelogs into clean structured JS… |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/federal-register-mcp](https://github.com/adminkdsystems-oss/federal-register-mcp) | Federal Register Alerts Feed | 1.0.0 | Fetch official U.S. Federal Register rules, proposed rules, and regulatory aler… |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/clinical-trials-mcp](https://github.com/adminkdsystems-oss/clinical-trials-mcp) | ClinicalTrials.gov Trials Feed | 1.0.0 | Query live ClinicalTrials.gov medical trial studies by condition, phase, and st… |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/openfda-regulatory-mcp](https://github.com/adminkdsystems-oss/openfda-regulatory-mcp) | openFDA 510(k) & Recalls Feed | 1.0.0 | Fetch official U.S. FDA 510(k) device clearances and product recall alerts via… |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/remote-jobs-mcp](https://github.com/adminkdsystems-oss/remote-jobs-mcp) | Remote & Tech Jobs Feed | 1.0.0 | Search live public remote engineering and tech job listings by keyword and cate… |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/global-news-mcp](https://github.com/adminkdsystems-oss/global-news-mcp) | Global Real-Time News Feed | 1.0.0 | Fetch real-time public global news headlines and article metadata by topic into… |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/cve-security-mcp](https://github.com/adminkdsystems-oss/cve-security-mcp) | Open-Source CVE & Security Feed | 1.0.0 | Query open-source CVE and OSV.dev security vulnerability advisories by package. |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/defi-market-mcp](https://github.com/adminkdsystems-oss/defi-market-mcp) | DeFi & Crypto TVL Feed | 1.0.0 | Fetch live DeFi protocol TVL, chains, and market metrics from DeFiLlama into JS… |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/github-trending-mcp](https://github.com/adminkdsystems-oss/github-trending-mcp) | GitHub Trending Repos Feed | 1.0.0 | Discover trending open-source GitHub repositories by language and timeframe. |
+| 2027-01-02 09:04:09 | [io.github.adminkdsystems-oss/academic-papers-mcp](https://github.com/adminkdsystems-oss/academic-papers-mcp) | Academic Research Papers Feed | 1.0.0 | Search peer-reviewed academic and scientific research papers via CrossRef metad… |
+| 2027-01-02 09:06:19 | com.softween/troupe | troupe | 1.0.0 | Read web pages as markdown, crawl sites and list their URLs from your AI assist… |
+| 2027-01-02 09:08:32 | [io.github.weardo/soupup-og-mcp](https://github.com/weardo/soupup-og-mcp) | SoupUp OG & PDF API MCP | 1.0.0 | Generate PNG/SVG OpenGraph cards, vector PDFs & inspect URL OG tags (free tier… |
+| 2027-01-02 09:09:00 | [io.github.weardo/soupup-hook-mcp](https://github.com/weardo/soupup-hook-mcp) | SoupUp Webhook Inspector & Cron Queue M… | 1.0.0 | Live HTTPS webhook capture bins, HMAC verification, request replay & HTTP cron… |
+| 2027-01-02 09:09:04 | [io.github.weardo/soupup-md-mcp](https://github.com/weardo/soupup-md-mcp) | SoupUp URL to Markdown & RAG Chunker MCP | 1.0.0 | Convert any URL into clean LLM-ready GFM Markdown, structured metadata JSON & R… |
+| 2027-01-02 09:09:12 | [io.github.weardo/soupup-whisper-mcp](https://github.com/weardo/soupup-whisper-mcp) | SoupUp Cloud Whisper Transcription & Su… | 1.0.0 | Edge GPU Whisper-v3-Turbo audio transcription, styled SRT/ASS/VTT captions & AI… |
+| 2027-01-02 09:09:26 | [io.github.weardo/soupup-render-mcp](https://github.com/weardo/soupup-render-mcp) | SoupUp Render JSON-to-Video API MCP | 1.0.0 | Deterministic JSON-to-FFmpeg/Remotion video timeline composer with SFX & Green… |
+| 2027-01-02 09:09:38 | [io.github.weardo/soupup-dm-mcp](https://github.com/weardo/soupup-dm-mcp) | SoupUp DM Instagram Comment-to-DM & Fol… | 1.0.0 | Flat-fee Instagram Comment-to-DM, Story Reply & Follow-Gate automation via Meta… |
+| 2027-01-02 09:09:44 | com.laosbustickets.mcp/asia-transport-routes | Asia Transport Routes | 1.0.0 | How to get from A to B in Southeast Asia and Japan: bus, train, ferry, flight.… |
+| 2027-01-02 09:10:49 | [io.github.ThatRetiredDude/safari-pilot](https://github.com/ThatRetiredDude/safari-pilot) | Safari Pilot | 1.1.2 | Live macOS Safari control for AI agents—zero Xcode, no focus steal, 20 MCP tool… |
+| 2027-01-02 09:11:06 | com.watchthiscam.www/find-a-cam | Watch This Cam | 1.0.0 | Find live public webcams by place or kind of view: beaches, city streets, harbo… |
+| 2027-01-02 09:11:25 | com.scenepatch/one-object-material | One object's material in Blender | 1.0.0 | Tested Blender Python: change the material on one object only, then list what e… |
+| 2027-01-02 09:12:07 | com.openscora/catalog | OpenScora | 1.1.0 | Compare banks, neobanks and payment companies by score, prices, licences and so… |
+| 2027-01-02 09:16:06 | [io.github.osauer/ibkr-mcp](https://github.com/osauer/ibkr-mcp) | Interactive Brokers (IBKR) MCP Server (… | 1.0.1 | Local read-only Interactive Brokers (IBKR) MCP server for Claude, Gemini CLI &… |
+| 2027-01-02 09:20:34 | site.chatgpt.bushyb.firsthand-reviews/find-local-reviews | Find — Local Reviews & Recommendations | 0.2.0 | Check local business listings and review availability by branch. Read-only, no… |
 
 ## Data source
 
