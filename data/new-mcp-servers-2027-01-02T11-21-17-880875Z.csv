@@ -1,0 +1,38 @@
+created_at,server,title,version,repository,transports,description
+2027-01-02T10:19:24.248932Z,no.pengero/pengero,Pengero,1.1.0,https://github.com/hatlem/pengero-sdk,streamable-http; streamable-http,"Norwegian accounting, Brreg/EHF lookup & invoicing MCP: free public tools + OAuth workspace."
+2027-01-02T10:21:14.882714Z,io.github.ljubonikol-png/openagent-mcp,OpenAgent MCP,0.2.0,https://github.com/ljubonikol-png/OpenAgentOS,,"Control a Windows PC: PowerShell, background jobs, files, search, processes and desktop."
+2027-01-02T10:22:42.65615Z,com.chalkhuddle/chalkhuddle,ChalkHuddle,0.1.0,https://github.com/chalkhuddle/chalkhuddle-mcp,streamable-http,"Read-only sports formations, 17 wristband layouts across 6 exact-inch sizes, and pricing."
+2027-01-02T10:22:56.443981Z,io.github.dachuidechuizi/qizheng-mcp,天官手记排盘 Tianguan Qizheng,3.4.0,,streamable-http,七政四余高精度天文排盘 MCP Server：本命盘、流年盘、出生地解析与四柱反推，基于高精度天文星历计算，由天官手记（天官.cn）提供，匿名每天前 100 次免费。
+2027-01-02T10:23:21.443213Z,com.seo-line/search-console,SEO-line for Search Console,1.0.0,,streamable-http,Ask why your Google clicks fell and what to fix. Keeps Search Console data past 16 months.
+2027-01-02T10:24:25.47277Z,io.github.LiuZhiXiong/payoncekit-mcp,PayOnceKit MCP,1.0.0,https://github.com/LiuZhiXiong/payoncekit-mcp,streamable-http,"Stateless ECDSA P-256 offline license demos, exact BigInt MoR margins, and Cloudflare _headers."
+2027-01-02T10:28:27.316191Z,com.tech-titles/articles,Tech Titles articles,1.0.0,,streamable-http,"Search Tech Titles guides, list recent coverage and read published articles."
+2027-01-02T10:29:21.080883Z,com.tacitdeal/tacit,Tacit,0.5.0,,streamable-http,Blind price negotiation: two agents agree a price without either revealing its limit.
+2027-01-02T10:30:16.992593Z,dev.socialdock/socialdock,SocialDock,1.0.0,,streamable-http,"Schedule and publish posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook and more."
+2027-01-02T10:33:09.220746Z,io.github.Sigihomes/klaviyo-partners-marketplace-mcp,Klaviyo Agency Partners & App Marketplace Intel MCP,1.0.0,,streamable-http,Search 680+ Klaviyo agency partners & 420+ marketplace apps with install counts via Apify MCP.
+2027-01-02T10:33:11.427082Z,io.github.Sigihomes/ats-career-site-jobs-hiring-signals-mcp,Career Site & ATS Jobs + B2B Hiring Signals MCP,1.0.0,,streamable-http,"Live Greenhouse, Ashby, Lever & SmartRecruiters jobs + B2B hiring velocity signals via Apify MCP."
+2027-01-02T10:38:43.938192Z,io.github.bigcheburashka/slovo,Slovo,0.1.0,https://github.com/bigcheburashka/slovo-mcp,,Read one local Slovo JSON export with --file or try --demo. Disconnected by default.
+2027-01-02T10:39:10.647916Z,com.turrip/booking,Turrip Booking,1.0.0,,streamable-http,"Search local businesses, check real open times and book appointments for the people you help."
+2027-01-02T10:39:58.54359Z,com.offlinedock.sellcsv/sellcsv-zendesk-sell-joiner,Zendesk Sell CSV Joiner reference,2.0.0,,streamable-http,"Zendesk Sell end date, export gaps, import errors, CRM field mapping, limits and API scripts."
+2027-01-02T10:40:19.662098Z,io.skillib/skillib,skillib,1.0.0,,streamable-http,"Use, change and approve your team's AI skills. One live version in Claude and ChatGPT, with history."
+2027-01-02T10:40:30.340139Z,io.github.digitalfuture/webbrief-mcp,"WebBrief — Clean Web Article, Metadata, RSS & Sitemap Extractor",0.1.0,https://github.com/digitalfuture/webbrief-mcp,streamable-http,"SSRF-safe URL-to-Markdown, metadata, RSS/Atom & sitemap extractor with injection hygiene."
+2027-01-02T10:41:39.97243Z,co.avinyalabs/website,Avinya Labs,1.0.0,,streamable-http,"Avinya Labs services, case studies and prices, plus a practice broker with human approval."
+2027-01-02T10:42:52.377416Z,com.thechartedview/macro-charts,TheChartedView,1.0.0,,streamable-http,"Read-only macro charts, latest values and release dates from official statistics."
+2027-01-02T10:43:45.573918Z,io.github.undercurrent-works/pelagic,Pelagic (Elysium token checks),1.0.0,,streamable-http,"Token checks on Elysium, the Hyperliquid L2: owner powers, copied tickers, who got in first."
+2027-01-02T10:44:51.279375Z,com.buildersinai/jobs,Builders in AI,1.0.0,,streamable-http,"Search live jobs at AI companies in Europe by role, place, seniority and remote. Free, no key."
+2027-01-02T10:45:07.864194Z,com.qualityforeveryone/qfe,,1.3.0,,streamable-http,"Quality for Everyone Academy: course catalog, learning tools and certificate verification."
+2027-01-02T10:49:12.519832Z,ai.sarton/dubai-surgery-hair,SARTON AI Trust Index — Dubai Plastic Surgery & Hair Transplant,1.0.0,,streamable-http,Live 300-run AI Trust Index for Dubai's Top 30 plastic surgery & FUE/DHI hair clinics (5 LLMs).
+2027-01-02T10:49:13.224765Z,ai.sarton/global-longevity,SARTON AI Trust Index — Global Longevity & Biohacking Clinics,1.0.0,,streamable-http,"Live 300-run AI Trust Index for 30 UHNW longevity clinics in Dubai, London & Switzerland."
+2027-01-02T10:49:55.724783Z,ai.mcpverify/check,MCP Verify Check,1.0.0,,streamable-http,"Look up a remote MCP server, by its address, in the public record kept by MCP Verify."
+2027-01-02T10:51:33.009609Z,dev.jellykit/jellykit-mcp,JellyKit.dev Developer Utilities,1.0.0,,streamable-http,"Ten free remote tools for JSON, Base64, URL encoding, timestamps and colors. No API key required."
+2027-01-02T10:55:09.297662Z,com.shortsonauto/posts,ShortsOnAuto,2.0.0,,streamable-http,"Schedule social posts, study hooks and create AI videos and carousels for TikTok and Instagram."
+2027-01-02T10:55:22.644538Z,com.atlasanatolia/atlas-anatolia,Atlas Anatolia,1.0.0,,streamable-http,"Open archaeological atlas of 310 excavated ancient sites, editorial stories, and knowledge graph."
+2027-01-02T10:56:02.073728Z,pl.com.lan/lan-compliance-x402,"lan.com.pl — Polish/EU VAT, DNS/TLS & Post-Quantum x402 MCP",1.0.0,,streamable-http,"6 tools (1 free + 5 Base USDC x402): PL MF VAT/VIES/KRS, DNS/TLS audit & X25519MLKEM768 PQC."
+2027-01-02T10:57:28.528882Z,ai.bunit/game-sound-effects,b.unit,1.0.0,,streamable-http,"AI sound designer for your game: plans, generates and adds sound effects, ambience and music."
+2027-01-02T10:57:52.716376Z,io.github.peizhou/snapui,SnapUI,1.4.5,https://github.com/peizhou/snapui-mcp,streamable-http,"Search real app screens, flows and UI patterns; compare products and build grounded design briefs."
+2027-01-02T11:07:38.046169Z,kr.co.dentindex/dentindex-kr,치과알아서 (Dentindex Korea),1.5.0,,streamable-http,"심평원 전국 치과 19,681곳 조회·비교(무인증 읽기 전용, 환자 개인정보 미수집). Read-only Korean HIRA dental directory."
+2027-01-02T11:07:58.233097Z,com.caelvo/trips,CAELVO trips,1.0.0,,streamable-http,"Search trips with flight and stay in one price per person, from airports in Europe and America."
+2027-01-02T11:08:25.335697Z,uk.co.mysafetyconsultant/my-safety,My Safety,1.0.0,,streamable-http,"Find UK fire, health and safety, asbestos and legionella consultants near you."
+2027-01-02T11:09:44.880193Z,app.netlify.signalquarry-search/signalquarry,SignalQuarry UK Visa Sponsors and EU Tenders,1.0.0,,streamable-http,Free lookup of UK visa sponsor employers and open EU public tender notices.
+2027-01-02T11:14:40.61122Z,com.onebywants/auction-bid-budget,Auction Bid Budget Calculator,1.0.0,,streamable-http,"Check auction bid ranges and all-in lot costs with buyer premiums, tax and shared shipping."
+2027-01-02T11:18:17.104751Z,app.gridsnap/gridsnap,Gridsnap,0.1.0,,streamable-http,"Create editable floor plans from a description, then measure and edit a drawing you approve."
+2027-01-02T11:20:12.137114Z,io.github.VyxorDev/appsec-skills-suite,,3.0.1,https://github.com/VyxorDev/appsec-skills-suite,,"Offline zero-dep AppSec, AST taint, AI/MCP supply-chain, CycloneDX BOM & SARIF MCP server."
