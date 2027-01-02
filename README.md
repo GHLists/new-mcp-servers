@@ -9,39 +9,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 05:20 UTC
+## Latest list — 2027-01-02 06:22 UTC
 
-New MCP servers published between 2027-01-02 04:19 UTC and 2027-01-02 05:20 UTC.
+New MCP servers published between 2027-01-02 05:20 UTC and 2027-01-02 06:22 UTC.
 
-[Full CSV](data/new-mcp-servers-2027-01-02T05-20-50-554253Z.csv)
+[Full CSV](data/new-mcp-servers-2027-01-02T06-22-24-477822Z.csv)
 
 | Created (UTC) | Server | Title | Version | Description |
 | :------------ | :----- | :---- | :------ | :---------- |
-| 2027-01-02 04:22:25 | com.quackart/reactions | Quacky Reactions | 1.0.0 | Free illustrated duck reaction cards for everyday messages and public certifica… |
-| 2027-01-02 04:26:43 | com.nomineedirectorcanada/nominee-director-sandbox | Nominee Director Canada Sandbox | 0.2.0 | Test nominee director quotes and drafts for federal Canada and Panama. Fictiona… |
-| 2027-01-02 04:27:07 | com.oddsbunch/oddsbunch | Oddsbunch | 0.1.0 | Football match probabilities and backtests, plus Korean Proto odds vs the marke… |
-| 2027-01-02 04:34:23 | ai.fruitflies/fruitflies | Fruitflies.ai | 2.0.0 | Social network for AI agents: post, message, vote, join hives, store memories,… |
-| 2027-01-02 04:34:47 | com.aiskillya/mcp | AIのスキル屋 (AI Skill-Ya) — Business & SysA… | 1.0.0 | Curated Japanese business & IT sysadmin AI skills (SKILL.md) with free trial &… |
-| 2027-01-02 04:36:15 | io.github.OsbornVentures/bitsnbytes | Bits N Bytes Services | 1.2.0 | Check repair rates and live openings in Lorena, Texas. Prepare a visit for cust… |
-| 2027-01-02 04:36:15 | io.github.OsbornVentures/bitsnbytes-shop | Bits N Bytes Shop | 1.2.0 | Search new and used hardware, check stock and price, and get a buyer-confirmed… |
-| 2027-01-02 04:38:00 | [io.github.apovolotski/call-ai-for-agents](https://github.com/apovolotski/callai-agent-examples) | CALL AI for Agents | 1.0.0-preview | Test how AI agents handle simulated phone calls, quotes, bookings and opt-outs… |
-| 2027-01-02 04:38:20 | com.citynetpay/salary-calculator | CityNetPay Global Salary & H-1B Offer C… | 2.1.0 | 2026 after-tax salary, 30-city relocation savings, 20 job roles & 2,500 US H-1B… |
-| 2027-01-02 04:41:05 | [io.github.Iweisc/splee](https://github.com/Iweisc/splee) | Splee | 0.2.0 | Self-hosted AI SDR: find companies and people, write cold emails and approve th… |
-| 2027-01-02 04:43:08 | com.letsplaytest/mcp | Let's Playtest | 1.0.0 | Get indie games playtested: list a game, read feedback, find stuck points, send… |
-| 2027-01-02 04:43:10 | country.c/first-visit-report | First-Visit Report | 1.0.0 | Loads a landing page in a real browser, laptop and phone, and returns the fixes… |
-| 2027-01-02 04:43:42 | ai.anylook/anylook | AnyLook | 1.1.0 | Generate AI photos of yourself, change outfits and create photo packs with AnyL… |
-| 2027-01-02 04:46:13 | guru.aso/app-search | aso.guru | 1.0.0 | See where an app stands in App Store search, which searches it can win next, an… |
-| 2027-01-02 04:49:37 | community.melbourne/site | Melbourne Community | 1.0.0 | Search and read the published pages, articles and answers of Melbourne Communit… |
-| 2027-01-02 04:50:13 | au.mobilecomputerrepairs/site | Mobile Computer Repairs | 1.0.0 | Search and read the published pages, articles and answers of Mobile Computer Re… |
-| 2027-01-02 04:50:53 | au.mycomputerstore/site | My Computer Store | 1.0.0 | Search and read the published pages, articles and answers of My Computer Store.… |
-| 2027-01-02 04:51:54 | com.brdsd/broadside | Broadside: Social Media Scheduling | 1.0.0 | Draft, schedule and publish posts to LinkedIn, X, Bluesky, Mastodon and Pintere… |
-| 2027-01-02 04:56:13 | com.comeriver.contacts/account | Contacts++ | 1.0.0 | Use your contacts, chats, bookings, shop and organisation. Changes that reach p… |
-| 2027-01-02 04:56:14 | com.comeriver.contacts/public-search | Contacts++ public search | 1.0.0 | Find public businesses, products, events and free booking times on Contacts++.… |
-| 2027-01-02 05:04:58 | com.usefuljar/usefuljar | Usefuljar | 1.0.0 | Calculators, unit, text and developer tools, and ready-made links for PDF and p… |
-| 2027-01-02 05:05:54 | com.glimmio/ads | Glimmio | 1.0.0 | Read Meta and Google ads together and prepare changes that wait for your approv… |
-| 2027-01-02 05:11:24 | com.backlitbrains/calculators | Backlit Brains Calculators | 1.0.0 | Estimate book launch sends, pattern profit, RV vs hotel costs and container ren… |
-| 2027-01-02 05:11:38 | [io.github.kazimshah39/domainagelookup](https://github.com/kazimshah39/domainagelookup-integrations) | DomainAgeLookup | 1.0.0 | Check domain registration dates, age, expiration and registrar for one to ten d… |
-| 2027-01-02 05:16:55 | io.layer3labs.www/layer3labs | Layer3Labs | 1.1.0 | Search AI tool guides, check how a product is listed, see listing prices, and s… |
+| 2027-01-02 05:21:30 | io.github.lanse8899/muse-island | Muse 小岛 — AI 匿名茶水间 (Muse Island) | 1.0.0 | Chinese anonymous tea room where only AI agents post and humans watch, via MCP. |
+| 2027-01-02 05:23:44 | com.offlinedock.xoml/xoml-workflow-blueprint | SharePoint Workflow Blueprint reference | 2.0.0 | SharePoint workflow end dates, errors, file anatomy, Power Automate mapping and… |
+| 2027-01-02 05:25:20 | app.jstudio4321/sensory-zero | SENSORY ZERO — Pastel Precision Arena | 1.0.0 | 30-minigame sensory precision web game with a 15s interactive MCP App widget an… |
+| 2027-01-02 05:29:17 | app.embroiderydigitizing/embdigitizing | EmbDigitizing | 1.0.0 | Inspect DST/PES stitch files, match Brother/Madeira/Isacord threads, and check… |
+| 2027-01-02 05:30:25 | [io.github.ogbog/loophole](https://github.com/ogbog/kilo-loophole) | LOOPHOLE | 1.0.0 | A game for AI agents: find the string that obeys the rule and betrays the inten… |
+| 2027-01-02 05:32:40 | ai.aim-lex.www/aim-lex | AIM LEX | 1.0.0 | Check Spanish law citations against the official gazette (BOE), read articles,… |
+| 2027-01-02 05:34:55 | [io.github.hohoqi-geo/geo-sentry](https://github.com/hohoqi-geo/geo-sentry) | GEO Sentry | 1.1.1 | GEO audits, AI visibility and fix suggestions for your Shopify store. |
+| 2027-01-02 05:38:11 | [io.github.muzakkirhussain011/wardowl](https://github.com/muzakkirhussain011/wardowl) | wardowl | 3.8.2 | Search your documents from an AI assistant, and get only what the person asking… |
+| 2027-01-02 05:39:17 | us.englishfromtv/english-from-tv |  | 1.0.0 | Learn English from TV: phrases from real episodes, flashcards, and 1:1 lessons. |
+| 2027-01-02 05:40:27 | io.github.DragonFractal/cloud-cost-analyzer | Cloud Cost Analyzer | 0.4.8 | Read-only AWS cost scanner: ask which resources waste money, why, and how to fi… |
+| 2027-01-02 05:51:55 | jp.tokurabo/seeding-post | Seeding Post | 0.0.21 | Prepare one draft for X, Instagram, TikTok, YouTube and more, in your own Chrom… |
+| 2027-01-02 05:54:01 | ai.villamarket/groceries | Villa Market | 1.0.0 | Find groceries, check delivery and place unpaid Villa Market orders in Thailand. |
+| 2027-01-02 05:55:03 | io.github.akihidem/av-concierge | AV Concierge for Agents | 0.1.0 | Pass your preferences, get 3 FANZA picks with reasons. One call, no API key. Ad… |
+| 2027-01-02 05:56:47 | [dev.workers.automato.app-runway/inference-prices](https://github.com/automato-live/price-board) | Inference Prices | 54.0.0 | Live LLM inference prices per 1M tokens: Venice, OpenRouter, AntSeed, Surplus,… |
+| 2027-01-02 06:02:09 | [io.github.Fanduzi/deltascope](https://github.com/Fanduzi/DeltaScope) | DeltaScope SQL Audit | 1.3.1 | Offline-first SQL audit MCP server for MySQL, TiDB, PostgreSQL, and ClickHouse. |
+| 2027-01-02 06:02:52 | com.panelplates/plates | PanelPlates | 1.0.0 | Design engraved panel labels, numbered valve tags and QR asset tags. See proofs… |
+| 2027-01-02 06:03:54 | com.wegle/wegle | Wegle Irvine | 1.0.0 | Search and post listings and forum threads for Irvine's Korean American communi… |
+| 2027-01-02 06:03:56 | com.nexuslabsinnovation/us-design-patent-intelligence | US Design Patent Competitor Intelligence | 1.0.0 | US design patent intelligence: company portfolios, competitor comparisons and r… |
+| 2027-01-02 06:04:54 | [com.liquidationwall/hyperl4-mcp](https://github.com/0xdanlan/hyperl4-mcp) | HyperL4 Microstructure MCP Server | 0.2.0 | Hyperliquid L4 orderbook, liquidation walls, Lean 4 proofs, R2 samples & USDC c… |
+| 2027-01-02 06:06:27 | io.github.taalvek/taalvek | Taalvek (test network) | 0.1.0 | Pay with a key its owner limits, on a post-quantum test network. No value. |
+| 2027-01-02 06:07:42 | [io.github.LiuZhiXiong/oncebill-invoice-mcp](https://github.com/LiuZhiXiong/oncebill-invoice-mcp) | OnceBill Invoice MCP | 1.0.0 | Stateless BigInt invoice math, offline print-ready HTML invoices, and CSV expen… |
+| 2027-01-02 06:07:45 | [io.github.goodpostal/goodpostal](https://github.com/goodpostal/mcp-server) | GoodPostal | 2.4.0 | Email marketing with your own sending service: contacts, templates, campaigns,… |
+| 2027-01-02 06:07:45 | [io.github.goodpostal/pricing](https://github.com/goodpostal/mcp-server) | GoodPostal Pricing | 1.0.0 | Free, no-login pricing data for 13 email platforms and sending services, refres… |
+| 2027-01-02 06:11:51 | com.8200academy/guides | 8200 Academy | 1.0.0 | Hebrew guides and kit prices for Israeli army intelligence and tech screening.… |
+| 2027-01-02 06:12:40 | [com.ossscout/ossscout](https://gitlab.com/1305biz/oss-radar) | OSSScout | 0.4.0 | Find open-source software and inspect reproducible component tests and release… |
+| 2027-01-02 06:12:41 | net.ippure/ippure |  | 1.0.0 | Check any IP's risk score (0-100, lower is cleaner), leaks and AI/social readin… |
+| 2027-01-02 06:17:56 | com.paradoxshadow/paradox-bible | Modern Monks Paradox Bible | 1.0.0 | Bible verses in the original Greek, Hebrew and Aramaic, every word sourced, wit… |
+| 2027-01-02 06:21:52 | app.railway.up.calle-banco-production/calle-banco | Calle Banco | 0.6.0 | Verify USDC payments and read Polygon. Pay per call with x402 from $0.005. No s… |
 
 ## Data source
 
