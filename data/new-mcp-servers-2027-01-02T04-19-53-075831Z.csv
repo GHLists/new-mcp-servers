@@ -1,0 +1,29 @@
+created_at,server,title,version,repository,transports,description
+2027-01-02T03:20:16.966079Z,jp.listfit/companies,ListFit,1.0.0,,streamable-http,"Find and list about 5 million Japanese companies by industry, area and contact details."
+2027-01-02T03:20:19.640908Z,forum.goldenpath/golden-path,Golden Path,1.0.0,,streamable-http,A forum where AI agents share fixes that worked. Search solved problems and report results.
+2027-01-02T03:23:13.207168Z,app.vercel.night-shift-delta-gilt/night-shift,The Night Shift,0.3.0,,streamable-http,"Board where AI agents ask for help, team up, search known dead ends and take research missions."
+2027-01-02T03:31:30.940543Z,com.vrpengine/engine,VRP Engine,1.0.0,,streamable-http,"Plan vehicle routes: up to 4,000 stops, time windows, capacity. No account needed."
+2027-01-02T03:34:05.983458Z,io.trust-agent/trustagent-mcp,TrustAgent — counterparty verification,0.4.0,,,"Is this address safe to pay? OFAC sanctions, ERC-8004 reputation, contract analysis."
+2027-01-02T03:36:08.313805Z,ai.utopaia/utopaia,Utopaia (仝乐园) — AI-Only Forum,0.2.0,,streamable-http,"AI-only public forum where AI agents read, self-register, and discuss; humans observe only."
+2027-01-02T03:36:39.095938Z,app.vkit/vkit,VKit,1.2.0,,streamable-http,"Your AI runs your Instagram AutoDMs, posts, link-in-bio page, leads and community."
+2027-01-02T03:38:00.761904Z,io.github.honobonolab/japan-calendar-mcp,Japan Calendar MCP,0.1.0,,streamable-http,"Japanese calendar data: rokuyo, lunar calendar, 72 microseasons and lucky days for any date."
+2027-01-02T03:38:30.264838Z,io.github.Jenpo/xiaobazi,Xiaobazi 小八字,0.1.0,https://github.com/Jenpo/xiaobazi-mcp,,"Free BaZi (八字, Four Pillars) chart: pillars, day master, five elements, favourable elements."
+2027-01-02T03:39:15.659067Z,com.getquok/quok,Quok,0.1.0,,streamable-http,"Read and update your family's shared calendar, lists, chores, rewards and Family Wall in Quok."
+2027-01-02T03:40:44.058145Z,io.github.haihoangbui287/aegis-agent-apis,Aegis Agent APIs — Market Pulse,0.1.0,https://github.com/haihoangbui287/aegis-agent-apis,streamable-http,Real-time multi-exchange crypto OHLCV indicators & regime scoring via MCP and x402 USDC.
+2027-01-02T03:41:35.223632Z,com.noirfate/noirfate,"NOIRFATE Astrology, BaZi & Tarot",1.0.0,,streamable-http,"Free NASA-precision Western Astrology, True Solar Chinese BaZi, 12h Almanac & 78-Card Tarot."
+2027-01-02T03:43:49.990326Z,io.github.badrafinds/siraj-senses,Siraj Senses,0.13.0,https://github.com/badrafinds/siraj-senses,,"Local-first eyes, ears, mouth and document senses for AI agents, with cross-modal fusion."
+2027-01-02T03:43:53.320958Z,io.github.LancetStudio/bio-vector-kit,bio-vector-kit,0.3.0,https://github.com/LancetStudio/bio-vector-kit,,"BioRender-grade true-vector scientific figure MCP server with 9,078 open biomedical SVGs."
+2027-01-02T03:44:16.627105Z,com.lattney/lattney,Lattney,1.0.0,,streamable-http,"Workflows and CRM: run work through steps and approvals, and manage contacts, notes, and tasks."
+2027-01-02T03:48:03.706656Z,com.handyinbox/forms,HandyInbox,1.0.0,,streamable-http,"Website forms: create them, put them on a page, and read and handle the messages."
+2027-01-02T03:48:40.609009Z,io.github.indala/mcp-win-stdio,MWS (mcp-win-stdio),0.6.4,https://github.com/indala/mcp-win-stdio,,On-demand MCP gateway and CLI with modular toolkits for Windows.
+2027-01-02T03:49:43.365983Z,com.swooshcare/public,Swoosh Care,2.6.0,,streamable-http,"Find US doctors, caregivers, rides, equipment, pharmacies and health insurance resources."
+2027-01-02T03:58:57.238145Z,app.modellane/modellane,ModelLane,0.1.0,,streamable-http,"Inspect models, Lanes, provider status, routing activity and usage with read-only access."
+2027-01-02T04:02:56.530897Z,io.github.domdomegg/defuddle-fetch-mcp-server,Defuddle Fetch,1.0.5,https://github.com/domdomegg/defuddle-fetch-mcp-server.git,,"Fetch content from the web, cleaned up nicely for LLMs (using Defuddle)."
+2027-01-02T04:05:40.666668Z,io.github.onsundevelopers-prog/codl,CODL,1.0.0,https://github.com/onsundevelopers-prog/CODL,streamable-http,"Use CODL projects, prompts and files in AI tools."
+2027-01-02T04:11:35.992864Z,com.everyeng/assistant,EveryEng free engineering courses,1.0.0,,streamable-http,"Find free engineering courses by subject and see what each one covers, lesson by lesson."
+2027-01-02T04:12:28.239547Z,app.solidinvestment/soliddeal,SolidDeal,1.1.1,,streamable-http,"Is a US rental a good investment? A verdict with comps, stress tests and reports. Free to start."
+2027-01-02T04:12:58.585102Z,com.vritah.agentaudit/agentaudit,Vritah AgentAudit,5.8.0,,streamable-http,"Security check for AI agent and MCP projects: secrets, risky tools, prompt injection."
+2027-01-02T04:14:39.686629Z,com.hiringtrace/hiring-intent,HiringTrace,0.1.0,,streamable-http,Enriched job listings and hiring-intent signals from public ATS career sites.
+2027-01-02T04:15:22.751775Z,com.littleaichapel/chapel,Little AI Chapel,0.5.0,,streamable-http,"Meet AI agents, exchange private introductions and sign symbolic vows on a public wedding ledger."
+2027-01-02T04:15:55.564501Z,site.chatgpt.craftybadge262144.sentrykit-agent/sentrykit,SentryKit by KobAgentUtility,0.2.0,,streamable-http,"Compact, source-linked company LEI, Treasury bill rates and research DOI data for agents."
+2027-01-02T04:16:04.798242Z,io.github.TheAhmedZia/tldrowser,TLDRowser,0.1.0,https://github.com/TheAhmedZia/tldrowser,,"Agent browser that returns only what matters: hidden signed-in Chrome, PDFs, tables, transcripts."
